@@ -75,7 +75,7 @@ class BackendScreen {
     void navigate(Section section);
     void revalidate(const BackendTableData& table, const std::vector<AlphabetEntry>& alphabet);
     void reset() noexcept;
-    bool modalOpen() const { return formOpen_ || confirmation_.has_value() || rowDetailsOpen_; }
+    bool modalOpen() const { return formOpen_ || confirmation_.has_value() || rowDetailsOpen_ || alphabetDetail_.has_value(); }
     bool tab(Section section, UserRole role, const BackendTableData& table,
              const std::vector<AlphabetEntry>& alphabet, const BackendActivityState& activity,
              const std::string& message = {});
@@ -92,7 +92,9 @@ class BackendScreen {
     Section section_ = Section::Dashboard;
     BackendId selected_;
     std::size_t scrollOffset_ = 0;
-    std::size_t alphabetScrollOffset_ = 0;
+    float alphabetScrollOffset_ = 0.0f, alphabetNoteOffset_ = 0.0f;
+    double alphabetTabChanged_ = -1.0, alphabetDetailOpened_ = -1.0;
+    std::optional<AlphabetId> alphabetDetail_;
     std::size_t quizQuestionIndex_ = 0;
     float quizOffset_ = 0.0f, quizResultOffset_ = 0.0f;
     Vector2 quizViewportSize_{};
@@ -100,6 +102,8 @@ class BackendScreen {
     bool rowDetailsOpen_ = false;
     float rowDetailsOffset_ = 0.0f;
     float reviewDetailsScrollOffset_ = 0.0f;
+    mutable bool reviewShowingAnswer_ = false;
+    mutable double reviewTurnedAt_ = -1.0;
     std::size_t accountRoleFilter_ = 0;
     bool alphabetKatakana_ = false;
     FolderField packageFolder_{"outputs/resource-package"};
@@ -121,6 +125,8 @@ class BackendScreen {
     void openCreateForm(Section section);
     void drawForm(Section section, const std::string& error) const;
     BackendScreenEvent updateReview(Rectangle list, float actionX, float actionY, const BackendActivityState& activity);
+    float reviewTurnProgress() const;
+    bool reviewAnswerReady() const { return reviewTurnProgress() >= 0.68f; }
     BackendScreenEvent updateQuiz(Rectangle list, float actionX, float actionY, const BackendActivityState& activity);
     void addStudyControls(std::vector<int>& order, Section section, const BackendActivityState& activity) const;
     void revealQuizOption(Rectangle list, const BackendActivityState& activity);
@@ -136,8 +142,8 @@ class BackendScreen {
     void drawTablePage(Rectangle content, Rectangle list, Section section,
                        const BackendTableData& table, const std::vector<std::size_t>* sourceRows,
                        bool statisticsPage) const;
-    void drawAlphabetPage(Rectangle list, const std::vector<AlphabetEntry>& rows,
-                          bool katakana, std::size_t scrollOffset) const;
+    void updateAlphabet(Rectangle list, const std::vector<AlphabetEntry>& entries);
+    void drawAlphabetPage(Rectangle list, const std::vector<AlphabetEntry>& entries) const;
     static bool click(Rectangle bounds);
     static void button(Rectangle bounds, const char* label, bool primary = false, bool enabled = true);
     void controlButton(int control, Rectangle bounds, const char* label, bool primary = false, bool enabled = true) const;

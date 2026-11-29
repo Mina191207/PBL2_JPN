@@ -77,6 +77,7 @@ bool AppController::initializeWindow() {
     windowReady_ = true;
     SetWindowMinSize(800, 560);
     fontReady_ = UiText::initialize();
+    UITheme::loadArtwork();
     const int monitor = GetCurrentMonitor();
     const int monitorWidth = GetMonitorWidth(monitor);
     const int monitorHeight = GetMonitorHeight(monitor);
@@ -304,6 +305,7 @@ void AppController::shutdownWindow() {
     changePasswordDialog_.close();
     if (!windowReady_) return;
     loginScreen_.clearPassword();
+    UITheme::unloadArtwork();
     UiText::shutdown();
     CloseWindow();
     windowReady_ = false;

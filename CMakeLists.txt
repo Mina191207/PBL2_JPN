@@ -167,7 +167,7 @@ if(PBL2_BUILD_RAYLIB)
         raylib
     )
     if(WIN32)
-        target_sources(pbl2_app PRIVATE apps/raylib/WindowsFolderPicker.cpp)
+        target_sources(pbl2_app PRIVATE apps/raylib/WindowsFolderPicker.cpp apps/raylib/WindowsMotion.cpp)
         target_link_libraries(pbl2_app PRIVATE ole32 shell32 uuid)
     endif()
     file(GENERATE OUTPUT "$<TARGET_FILE_DIR:pbl2_app>/pbl2-data-dir.txt"
@@ -175,11 +175,15 @@ if(PBL2_BUILD_RAYLIB)
 
     add_custom_command(TARGET pbl2_app POST_BUILD
         COMMAND ${CMAKE_COMMAND} -E make_directory "$<TARGET_FILE_DIR:pbl2_app>/assets/fonts"
+        COMMAND ${CMAKE_COMMAND} -E make_directory "$<TARGET_FILE_DIR:pbl2_app>/assets/art"
         COMMAND ${CMAKE_COMMAND} -E copy_if_different
             "${CMAKE_CURRENT_SOURCE_DIR}/assets/fonts/NotoSansJP-Medium.ttf"
             "${CMAKE_CURRENT_SOURCE_DIR}/assets/fonts/OFL.txt"
             "$<TARGET_FILE_DIR:pbl2_app>/assets/fonts"
-        COMMENT "Copying UI font assets beside pbl2_app"
+        COMMAND ${CMAKE_COMMAND} -E copy_if_different
+            "${CMAKE_CURRENT_SOURCE_DIR}/assets/art/sakura-railway.png"
+            "$<TARGET_FILE_DIR:pbl2_app>/assets/art"
+        COMMENT "Copying UI assets beside pbl2_app"
     )
 
     if(MSVC)
@@ -209,7 +213,7 @@ if(PBL2_BUILD_RAYLIB)
         target_include_directories(test_raylib_state PRIVATE apps/raylib src tests/support)
         target_link_libraries(test_raylib_state PRIVATE pbl2_backend raylib)
         if(WIN32)
-            target_sources(test_raylib_state PRIVATE apps/raylib/WindowsFolderPicker.cpp)
+            target_sources(test_raylib_state PRIVATE apps/raylib/WindowsFolderPicker.cpp apps/raylib/WindowsMotion.cpp)
             target_link_libraries(test_raylib_state PRIVATE ole32 shell32 uuid)
         endif()
         foreach(input GetScreenWidth GetScreenHeight GetMousePosition IsMouseButtonPressed IsKeyPressed

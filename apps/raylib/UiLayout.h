@@ -30,4 +30,19 @@ inline Rectangle centeredDialog(float preferredWidth, float preferredHeight, flo
 inline float margin() {
     return std::clamp(static_cast<float>(GetScreenWidth()) * 0.018f, 16.0f, 28.0f);
 }
+
+struct Login {
+    const float width = static_cast<float>(GetScreenWidth());
+    const float height = static_cast<float>(GetScreenHeight());
+    const float frame = std::clamp(width * 0.026f, 18.0f, 48.0f);
+    const float panelWidth = std::clamp(width * 0.41f, 350.0f, 640.0f);
+    const float formWidth = std::min(panelWidth - 92.0f, 415.0f);
+    const Rectangle panel{frame, frame, panelWidth, height - frame * 2};
+    const Rectangle artwork{panel.x + panel.width, frame, width - panelWidth - frame * 2, panel.height};
+    const Rectangle username{panel.x + (panelWidth - formWidth) * 0.5f, height * 0.5f - 77.0f, formWidth, 46};
+    const Rectangle password{username.x, username.y + 80, username.width - 78, 46};
+    const Rectangle visibility{password.x + password.width + 8, password.y, 70, password.height};
+    const Rectangle submit{username.x, username.y + 200, username.width, 50};
+    const Rectangle close{width - frame - 104, frame + 16, 88, 38};
+};
 }

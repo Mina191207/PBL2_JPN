@@ -1,0 +1,542 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T06:50:05Z",
+  "title": "Design System: PBL2 Japanese Learning",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Deep rose",
+        "tonalRamp": [
+          "oklch(15% 0.0375 3.8)",
+          "oklch(27% 0.0750 3.8)",
+          "oklch(39% 0.1125 3.8)",
+          "oklch(51% 0.1469 3.8)",
+          "oklch(63% 0.1469 3.8)",
+          "oklch(75% 0.1125 3.8)",
+          "oklch(86% 0.0750 3.8)",
+          "oklch(95% 0.0375 3.8)"
+        ]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Deep rose hover",
+        "tonalRamp": [
+          "oklch(15% 0.0354 7.6)",
+          "oklch(27% 0.0708 7.6)",
+          "oklch(39% 0.1062 7.6)",
+          "oklch(51% 0.1386 7.6)",
+          "oklch(63% 0.1386 7.6)",
+          "oklch(75% 0.1062 7.6)",
+          "oklch(86% 0.0708 7.6)",
+          "oklch(95% 0.0354 7.6)"
+        ]
+      },
+      "primary-pressed": {
+        "role": "primary",
+        "displayName": "Deep rose pressed",
+        "tonalRamp": [
+          "oklch(15% 0.0302 3.6)",
+          "oklch(27% 0.0605 3.6)",
+          "oklch(39% 0.0907 3.6)",
+          "oklch(51% 0.1184 3.6)",
+          "oklch(63% 0.1184 3.6)",
+          "oklch(75% 0.0907 3.6)",
+          "oklch(86% 0.0605 3.6)",
+          "oklch(95% 0.0302 3.6)"
+        ]
+      },
+      "rose-ink": {
+        "role": "primary",
+        "displayName": "Rose ink",
+        "tonalRamp": [
+          "oklch(15% 0.0362 4.3)",
+          "oklch(27% 0.0724 4.3)",
+          "oklch(39% 0.1086 4.3)",
+          "oklch(51% 0.1418 4.3)",
+          "oklch(63% 0.1418 4.3)",
+          "oklch(75% 0.1086 4.3)",
+          "oklch(86% 0.0724 4.3)",
+          "oklch(95% 0.0362 4.3)"
+        ]
+      },
+      "rose-paper": {
+        "role": "primary",
+        "displayName": "Rose paper",
+        "tonalRamp": [
+          "oklch(15% 0.0068 355.4)",
+          "oklch(27% 0.0135 355.4)",
+          "oklch(39% 0.0203 355.4)",
+          "oklch(51% 0.0265 355.4)",
+          "oklch(63% 0.0265 355.4)",
+          "oklch(75% 0.0203 355.4)",
+          "oklch(86% 0.0135 355.4)",
+          "oklch(95% 0.0068 355.4)"
+        ]
+      },
+      "sakura": {
+        "role": "primary",
+        "displayName": "Sakura pink",
+        "tonalRamp": [
+          "oklch(15% 0.0333 0.7)",
+          "oklch(27% 0.0667 0.7)",
+          "oklch(39% 0.1000 0.7)",
+          "oklch(51% 0.1306 0.7)",
+          "oklch(63% 0.1306 0.7)",
+          "oklch(75% 0.1000 0.7)",
+          "oklch(86% 0.0667 0.7)",
+          "oklch(95% 0.0333 0.7)"
+        ]
+      },
+      "selected": {
+        "role": "primary",
+        "displayName": "Selected blush",
+        "tonalRamp": [
+          "oklch(15% 0.0071 353.9)",
+          "oklch(27% 0.0143 353.9)",
+          "oklch(39% 0.0214 353.9)",
+          "oklch(51% 0.0279 353.9)",
+          "oklch(63% 0.0279 353.9)",
+          "oklch(75% 0.0214 353.9)",
+          "oklch(86% 0.0143 353.9)",
+          "oklch(95% 0.0071 353.9)"
+        ]
+      },
+      "pressed": {
+        "role": "primary",
+        "displayName": "Pressed blush",
+        "tonalRamp": [
+          "oklch(15% 0.0102 353.6)",
+          "oklch(27% 0.0204 353.6)",
+          "oklch(39% 0.0305 353.6)",
+          "oklch(51% 0.0399 353.6)",
+          "oklch(63% 0.0399 353.6)",
+          "oklch(75% 0.0305 353.6)",
+          "oklch(86% 0.0204 353.6)",
+          "oklch(95% 0.0102 353.6)"
+        ]
+      },
+      "focus": {
+        "role": "primary",
+        "displayName": "Focus rose",
+        "tonalRamp": [
+          "oklch(15% 0.0376 5.8)",
+          "oklch(27% 0.0752 5.8)",
+          "oklch(39% 0.1128 5.8)",
+          "oklch(51% 0.1472 5.8)",
+          "oklch(63% 0.1472 5.8)",
+          "oklch(75% 0.1128 5.8)",
+          "oklch(86% 0.0752 5.8)",
+          "oklch(95% 0.0376 5.8)"
+        ]
+      },
+      "background": {
+        "role": "neutral",
+        "displayName": "Cream canvas",
+        "tonalRamp": [
+          "oklch(15% 0.0034 84.6)",
+          "oklch(27% 0.0069 84.6)",
+          "oklch(39% 0.0103 84.6)",
+          "oklch(51% 0.0134 84.6)",
+          "oklch(63% 0.0134 84.6)",
+          "oklch(75% 0.0103 84.6)",
+          "oklch(86% 0.0069 84.6)",
+          "oklch(95% 0.0034 84.6)"
+        ]
+      },
+      "parchment": {
+        "role": "neutral",
+        "displayName": "Blush parchment",
+        "tonalRamp": [
+          "oklch(15% 0.0042 355.1)",
+          "oklch(27% 0.0084 355.1)",
+          "oklch(39% 0.0125 355.1)",
+          "oklch(51% 0.0164 355.1)",
+          "oklch(63% 0.0164 355.1)",
+          "oklch(75% 0.0125 355.1)",
+          "oklch(86% 0.0084 355.1)",
+          "oklch(95% 0.0042 355.1)"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Card paper",
+        "tonalRamp": [
+          "oklch(15% 0.0014 84.6)",
+          "oklch(27% 0.0027 84.6)",
+          "oklch(39% 0.0041 84.6)",
+          "oklch(51% 0.0054 84.6)",
+          "oklch(63% 0.0054 84.6)",
+          "oklch(75% 0.0041 84.6)",
+          "oklch(86% 0.0027 84.6)",
+          "oklch(95% 0.0014 84.6)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Mauve outline",
+        "tonalRamp": [
+          "oklch(15% 0.0171 352.3)",
+          "oklch(27% 0.0342 352.3)",
+          "oklch(39% 0.0514 352.3)",
+          "oklch(51% 0.0671 352.3)",
+          "oklch(63% 0.0671 352.3)",
+          "oklch(75% 0.0514 352.3)",
+          "oklch(86% 0.0342 352.3)",
+          "oklch(95% 0.0171 352.3)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Pale paper rule",
+        "tonalRamp": [
+          "oklch(15% 0.0099 350.5)",
+          "oklch(27% 0.0198 350.5)",
+          "oklch(39% 0.0297 350.5)",
+          "oklch(51% 0.0388 350.5)",
+          "oklch(63% 0.0388 350.5)",
+          "oklch(75% 0.0297 350.5)",
+          "oklch(86% 0.0198 350.5)",
+          "oklch(95% 0.0099 350.5)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Body ink",
+        "tonalRamp": [
+          "oklch(15% 0.0093 350.2)",
+          "oklch(27% 0.0186 350.2)",
+          "oklch(39% 0.0278 350.2)",
+          "oklch(51% 0.0363 350.2)",
+          "oklch(63% 0.0363 350.2)",
+          "oklch(75% 0.0278 350.2)",
+          "oklch(86% 0.0186 350.2)",
+          "oklch(95% 0.0093 350.2)"
+        ]
+      },
+      "strong-text": {
+        "role": "neutral",
+        "displayName": "Heading ink",
+        "tonalRamp": [
+          "oklch(15% 0.0084 348.2)",
+          "oklch(27% 0.0167 348.2)",
+          "oklch(39% 0.0251 348.2)",
+          "oklch(51% 0.0327 348.2)",
+          "oklch(63% 0.0327 348.2)",
+          "oklch(75% 0.0251 348.2)",
+          "oklch(86% 0.0167 348.2)",
+          "oklch(95% 0.0084 348.2)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted ink",
+        "tonalRamp": [
+          "oklch(15% 0.0114 351.1)",
+          "oklch(27% 0.0227 351.1)",
+          "oklch(39% 0.0341 351.1)",
+          "oklch(51% 0.0445 351.1)",
+          "oklch(63% 0.0445 351.1)",
+          "oklch(75% 0.0341 351.1)",
+          "oklch(86% 0.0227 351.1)",
+          "oklch(95% 0.0114 351.1)"
+        ]
+      },
+      "disabled": {
+        "role": "neutral",
+        "displayName": "Disabled paper",
+        "tonalRamp": [
+          "oklch(15% 0.0025 48.6)",
+          "oklch(27% 0.0049 48.6)",
+          "oklch(39% 0.0074 48.6)",
+          "oklch(51% 0.0096 48.6)",
+          "oklch(63% 0.0096 48.6)",
+          "oklch(75% 0.0074 48.6)",
+          "oklch(86% 0.0049 48.6)",
+          "oklch(95% 0.0025 48.6)"
+        ]
+      },
+      "plum": {
+        "role": "neutral",
+        "displayName": "Dark plum",
+        "tonalRamp": [
+          "oklch(15% 0.0118 343.0)",
+          "oklch(27% 0.0235 343.0)",
+          "oklch(39% 0.0353 343.0)",
+          "oklch(51% 0.0461 343.0)",
+          "oklch(63% 0.0461 343.0)",
+          "oklch(75% 0.0353 343.0)",
+          "oklch(86% 0.0235 343.0)",
+          "oklch(95% 0.0118 343.0)"
+        ]
+      },
+      "plum-raised": {
+        "role": "neutral",
+        "displayName": "Plum button",
+        "tonalRamp": [
+          "oklch(15% 0.0172 355.3)",
+          "oklch(27% 0.0344 355.3)",
+          "oklch(39% 0.0516 355.3)",
+          "oklch(51% 0.0674 355.3)",
+          "oklch(63% 0.0674 355.3)",
+          "oklch(75% 0.0516 355.3)",
+          "oklch(86% 0.0344 355.3)",
+          "oklch(95% 0.0172 355.3)"
+        ]
+      },
+      "plum-hover": {
+        "role": "neutral",
+        "displayName": "Plum hover",
+        "tonalRamp": [
+          "oklch(15% 0.0189 353.2)",
+          "oklch(27% 0.0379 353.2)",
+          "oklch(39% 0.0568 353.2)",
+          "oklch(51% 0.0741 353.2)",
+          "oklch(63% 0.0741 353.2)",
+          "oklch(75% 0.0568 353.2)",
+          "oklch(86% 0.0379 353.2)",
+          "oklch(95% 0.0189 353.2)"
+        ]
+      },
+      "plum-rule": {
+        "role": "neutral",
+        "displayName": "Plum outline",
+        "tonalRamp": [
+          "oklch(15% 0.0151 350.5)",
+          "oklch(27% 0.0302 350.5)",
+          "oklch(39% 0.0454 350.5)",
+          "oklch(51% 0.0592 350.5)",
+          "oklch(63% 0.0592 350.5)",
+          "oklch(75% 0.0454 350.5)",
+          "oklch(86% 0.0302 350.5)",
+          "oklch(95% 0.0151 350.5)"
+        ]
+      },
+      "light-ink": {
+        "role": "neutral",
+        "displayName": "Light ink",
+        "tonalRamp": [
+          "oklch(15% 0.0026 63.4)",
+          "oklch(27% 0.0053 63.4)",
+          "oklch(39% 0.0079 63.4)",
+          "oklch(51% 0.0103 63.4)",
+          "oklch(63% 0.0103 63.4)",
+          "oklch(75% 0.0079 63.4)",
+          "oklch(86% 0.0053 63.4)",
+          "oklch(95% 0.0026 63.4)"
+        ]
+      },
+      "error": {
+        "role": "neutral",
+        "displayName": "Error ink",
+        "tonalRamp": [
+          "oklch(15% 0.0333 6.6)",
+          "oklch(27% 0.0667 6.6)",
+          "oklch(39% 0.1000 6.6)",
+          "oklch(51% 0.1306 6.6)",
+          "oklch(63% 0.1306 6.6)",
+          "oklch(75% 0.1000 6.6)",
+          "oklch(86% 0.0667 6.6)",
+          "oklch(95% 0.0333 6.6)"
+        ]
+      },
+      "error-surface": {
+        "role": "neutral",
+        "displayName": "Error paper",
+        "tonalRamp": [
+          "oklch(15% 0.0058 11.3)",
+          "oklch(27% 0.0116 11.3)",
+          "oklch(39% 0.0174 11.3)",
+          "oklch(51% 0.0228 11.3)",
+          "oklch(63% 0.0228 11.3)",
+          "oklch(75% 0.0174 11.3)",
+          "oklch(86% 0.0116 11.3)",
+          "oklch(95% 0.0058 11.3)"
+        ]
+      },
+      "success": {
+        "role": "neutral",
+        "displayName": "Success ink",
+        "tonalRamp": [
+          "oklch(15% 0.0147 154.2)",
+          "oklch(27% 0.0294 154.2)",
+          "oklch(39% 0.0441 154.2)",
+          "oklch(51% 0.0576 154.2)",
+          "oklch(63% 0.0576 154.2)",
+          "oklch(75% 0.0441 154.2)",
+          "oklch(86% 0.0294 154.2)",
+          "oklch(95% 0.0147 154.2)"
+        ]
+      },
+      "success-surface": {
+        "role": "neutral",
+        "displayName": "Success paper",
+        "tonalRamp": [
+          "oklch(15% 0.0043 134.9)",
+          "oklch(27% 0.0087 134.9)",
+          "oklch(39% 0.0130 134.9)",
+          "oklch(51% 0.0169 134.9)",
+          "oklch(63% 0.0169 134.9)",
+          "oklch(75% 0.0130 134.9)",
+          "oklch(86% 0.0087 134.9)",
+          "oklch(95% 0.0043 134.9)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Sign-in display",
+        "purpose": "Reduced to 45 px below 640 px window height."
+      },
+      "headline": {
+        "displayName": "Page headline",
+        "purpose": "Main notebook section heading."
+      },
+      "title": {
+        "displayName": "Panel title",
+        "purpose": "Calendar and catalog headings."
+      },
+      "body": {
+        "displayName": "Field value",
+        "purpose": "Editable values and study prose."
+      },
+      "control": {
+        "displayName": "Control text",
+        "purpose": "Buttons, navigation and quiz choices."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels and supporting copy."
+      }
+    },
+    "shadows": [
+      {
+        "name": "dialog-paper",
+        "value": "7 px down; 3, 6, 9 and 12 px spread; 10% plum per layer",
+        "purpose": "Shadow behind modal paper on the plum scrim."
+      }
+    ],
+    "motion": [
+      {
+        "name": "illustration-opening",
+        "value": "760 ms, cubic ease-out",
+        "purpose": "Paper-edge sweep and petals."
+      },
+      {
+        "name": "kana-detail-and-tab",
+        "value": "190 ms, cubic ease-out",
+        "purpose": "Learner kana tab indicator and detail entrance."
+      },
+      {
+        "name": "review-ticket-turn",
+        "value": "420 ms, cosine width with smoothstep progress",
+        "purpose": "Compress the prompt face, switch sides halfway, and open the revealed face."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "Windows client animation preference; PBL2_REDUCE_MOTION=1",
+        "purpose": "Show the settled artwork, kana state and revealed ticket immediately."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "minimum-window-width",
+        "value": "800px"
+      },
+      {
+        "name": "minimum-window-height",
+        "value": "560px"
+      },
+      {
+        "name": "wide-dashboard-content-width",
+        "value": "820px"
+      },
+      {
+        "name": "wide-dashboard-content-height",
+        "value": "490px"
+      },
+      {
+        "name": "compact-sign-in-window-height",
+        "value": "640px"
+      },
+      {
+        "name": "compact-caption-artwork-width",
+        "value": "500px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Solid rose with paper-colored labels and darker pointer states."
+    },
+    {
+      "name": "Secondary button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Paper fill with a mauve outline and tinted interaction states."
+    },
+    {
+      "name": "Dark button",
+      "kind": "button",
+      "refersTo": "button-dark",
+      "description": "Plum buttons for the illustrated startup screen."
+    },
+    {
+      "name": "Text field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Paper field with a mauve border at rest and two-pixel focus outline."
+    },
+    {
+      "name": "Station navigation",
+      "kind": "nav",
+      "refersTo": "navigation-active",
+      "description": "Washi rail with outlined station dots and filled active marker."
+    },
+    {
+      "name": "Paper panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Rounded paper with a pale rule around the edge."
+    },
+    {
+      "name": "Paper dialog",
+      "kind": "card",
+      "refersTo": "dialog",
+      "description": "Rounded paper with layered plum shadow and scrim."
+    },
+    {
+      "name": "Review ticket",
+      "kind": "custom",
+      "refersTo": "review-ticket",
+      "description": "Perforated pink prompt face turns to a darker revealed face above scrollable details."
+    },
+    {
+      "name": "Quiz choice",
+      "kind": "custom",
+      "refersTo": "quiz-choice",
+      "description": "Full-width paper choice row with a blush fill and stronger outline when chosen."
+    }
+  ],
+  "narrative": {
+    "northStar": "Sakura study notebook",
+    "overview": "Warm paper, rose ink and a pink railway illustration give the Windows study app the feel of a stationery notebook. Light sheets keep the reading surface calm. Postcards, station markers and the review ticket carry the railway motif.\n\nThe raylib theme and screen drawing code define the runtime appearance. The tokens above describe that implementation in canvas pixels.",
+    "keyCharacteristics": [
+      "Cream paper, blush accents and dark plum text.",
+      "Dotted washi, angled tape and ticket perforations.",
+      "Brief native motion at illustration entry and answer reveal."
+    ],
+    "rules": [
+      {
+        "name": "The Outline Rule",
+        "body": "Give interactive controls a stronger boundary than paper dividers and show keyboard focus with a two-pixel rose outline.",
+        "section": "colors"
+      }
+    ],
+    "dos": [],
+    "donts": []
+  }
+}

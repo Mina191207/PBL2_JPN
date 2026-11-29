@@ -103,9 +103,8 @@ void ChangePasswordDialog::showResult(const Status& status) {
 
 void ChangePasswordDialog::draw() const {
     const auto box = panel();
-    DrawRectangle(0, 0, GetScreenWidth(), GetScreenHeight(), Color{46, 31, 38, 150});
-    DrawRectangleRounded(box, 0.04f, 10, RAYWHITE);
-    DrawRectangleRoundedLinesEx(box, 0.04f, 10, 1.5f, UITheme::border);
+    DrawRectangle(0, 0, GetScreenWidth(), GetScreenHeight(), UITheme::scrim);
+    UITheme::drawDialog(box);
     UITheme::drawText("Change password", static_cast<int>(box.x + 24), static_cast<int>(box.y + 22), 22, UITheme::text);
     if (editing()) {
         constexpr const char* labels[] = {"Current password", "New password", "Confirm new password"};

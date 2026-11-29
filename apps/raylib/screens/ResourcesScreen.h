@@ -87,7 +87,8 @@ class ResourcesScreen {
     void drawPanelHeaders(const ResourceUiLayout& ui) const;
     void drawResourceList(const ResourceUiLayout& ui, const std::vector<SearchRow>& rows,
                           const std::vector<Level>& levels, bool searchError) const;
-    void drawResourceDetails(const ResourceUiLayout& ui, const std::optional<ResourceDetail>& detail) const;
+    void drawResourceDetails(const ResourceUiLayout& ui, const std::optional<ResourceDetail>& detail,
+                             const std::vector<Level>& levels) const;
     void drawResourceActions(const ResourceUiLayout& ui, const AccountSummary& account,
                              const std::optional<bool>& selectedFavorited) const;
     void drawResultRange(const ResourceUiLayout& ui, const std::vector<SearchRow>& rows, bool searchError) const;

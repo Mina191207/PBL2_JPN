@@ -128,9 +128,8 @@ BackendScreenEvent BackendScreen::updateForm() {
 
 void BackendScreen::drawForm(Section section, const std::string& error) const {
     const auto panel = dialog();
-    DrawRectangle(0, 0, GetScreenWidth(), GetScreenHeight(), Color{46,31,38,150});
-    DrawRectangleRounded(panel, 0.04f, 10, RAYWHITE);
-    DrawRectangleRoundedLinesEx(panel, 0.04f, 10, 1.5f, UITheme::border);
+    DrawRectangle(0, 0, GetScreenWidth(), GetScreenHeight(), UITheme::scrim);
+    UITheme::drawDialog(panel);
     const std::string title = resetPasswordForm_ ? "Reset password" :
         std::string(editing_ ? "Edit " : "Create ") + sectionTitle(UserRole::ADMIN, section);
     UITheme::drawText(title.c_str(), static_cast<int>(panel.x+24), static_cast<int>(panel.y+22), 22, UITheme::text);

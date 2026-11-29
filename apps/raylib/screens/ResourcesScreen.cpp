@@ -8,6 +8,7 @@
 #include <type_traits>
 
 struct ResourceUiLayout {
+    bool admin;
     Rectangle content;
     Rectangle query;
     Rectangle search;
@@ -51,10 +52,12 @@ const char* favoriteLabel(const std::optional<bool>& selected) {
     return *selected ? "In Favorites" : "Add to Favorites";
 }
 
-ResourceUiLayout layout(bool hasSelected, const std::optional<bool>& favorite = {},
+ResourceUiLayout layout(UserRole role, bool hasSelected, const std::optional<bool>& favorite = {},
                         const std::string& message = {}) {
     ResourceUiLayout result{};
+    result.admin = role == UserRole::ADMIN;
     result.content = UiLayout::content();
+    result.content.width = std::min(1160.0f, result.content.width);
     const float pad = std::min(24.0f, std::max(16.0f, result.content.width * 0.025f));
     const float x = result.content.x + pad;
     const float innerW = result.content.width - pad * 2.0f;
@@ -62,18 +65,20 @@ ResourceUiLayout layout(bool hasSelected, const std::optional<bool>& favorite = 
     result.query = {x, y + 60.0f, std::max(120.0f, innerW - 104.0f), 38.0f};
     result.search = {result.query.x + result.query.width + 10.0f, y + 60.0f, 94.0f, 38.0f};
     const float filterGap = 8.0f;
-    const float filterW = (innerW - filterGap * 3.0f) / 4.0f;
-    result.mode = {x, y + 106.0f, filterW, 36.0f};
-    result.type = {x + filterW + filterGap, y + 106.0f, filterW, 36.0f};
-    result.level = {x + (filterW + filterGap) * 2.0f, y + 106.0f, filterW, 36.0f};
-    result.sort = {x + (filterW + filterGap) * 3.0f, y + 106.0f, filterW, 36.0f};
+    const float filterCount = result.admin ? 4.0f : 3.0f;
+    const float filterW = std::min(156.0f, (innerW - filterGap * (filterCount - 1)) / filterCount);
+    const float step = filterW + filterGap;
+    if (result.admin) result.mode = {x, y + 106.0f, filterW, 36.0f};
+    result.type = {x + (result.admin ? step : 0), y + 106.0f, filterW, 36.0f};
+    result.level = {result.type.x + step, result.type.y, filterW, 36.0f};
+    result.sort = {result.level.x + step, result.type.y, filterW, 36.0f};
     const float bottom = result.content.y + result.content.height;
     const float bodySpace = bottom - 46.0f - (y + 164.0f);
     result.banner = {x, y + 150.0f, innerW, std::min(UITheme::bannerHeight(innerW, message), bodySpace - 141.0f)};
     const float bodyY = y + 164.0f + result.banner.height;
     const float bodyH = bodySpace - result.banner.height;
-    const float gap = 14.0f;
-    const float listW = (innerW - gap) * 0.44f;
+    const float gap = 20.0f;
+    const float listW = (innerW - gap) * 0.46f;
     result.list = {x, bodyY, listW, bodyH};
     result.detail = {x + listW + gap, bodyY, innerW - listW - gap, bodyH};
     result.detailClip = {result.detail.x + 8.0f, bodyY + 38.0f, result.detail.width - 16.0f, bodyH - 46.0f};
@@ -149,49 +154,68 @@ std::string detailTitle(const ResourceDetail& detail) {
 
 struct DetailField { std::string label; std::string value;  };
 
-std::vector<DetailField> detailLines(const ResourceDetail& detail) {
-    return std::visit([](const auto& item) -> std::vector<DetailField> {
+std::vector<DetailField> detailLines(const ResourceDetail& detail, bool admin) {
+    return std::visit([admin](const auto& item) -> std::vector<DetailField> {
         using T = std::decay_t<decltype(item)>;
         if constexpr (std::is_same_v<T, Vocabulary>) {
-            return {{"Reading", item.getReading()}, {"Meaning", item.getMeaning()},
-                    {"Part of speech", partOfSpeechToken(item.getPartOfSpeech())},
-                    {"Example", item.getExample()}};
+            std::vector<DetailField> fields{{"Reading", item.getReading()}, {"Meaning", item.getMeaning()},
+                {"Part of speech", partOfSpeechToken(item.getPartOfSpeech())}, {"Example", item.getExample()}};
+            if (!admin) std::swap(fields[0], fields[1]);
+            return fields;
         } else if constexpr (std::is_same_v<T, Grammar>) {
             return {{"Meaning", item.getMeaning()}, {"Structure", item.getStructure()},
                     {"Usage", item.getUsage()}, {"Example", item.getExample()}, {"Note", item.getNote()}};
         } else {
-            return {{"Meaning", item.getMeaning()}, {"Strokes", std::to_string(item.getStrokeCount())},
-                    {"Onyomi", item.getOnyomi()}, {"Kunyomi", item.getKunyomi()},
-                    {"Examples", item.getExamples()}};
+            const DetailField strokes{"Strokes", std::to_string(item.getStrokeCount())};
+            std::vector<DetailField> fields{{"Meaning", item.getMeaning()}};
+            if (admin) fields.push_back(strokes);
+            fields.push_back({u8"On’yomi", item.getOnyomi()});
+            fields.push_back({u8"Kun’yomi", item.getKunyomi()});
+            if (!admin) fields.push_back(strokes);
+            fields.push_back({"Examples", item.getExamples()});
+            return fields;
         }
     }, detail);
 }
 
-std::string levelLabel(const LevelId& id, const std::vector<Level>& levels) {
+std::string levelLabel(const LevelId& id, const std::vector<Level>& levels, bool admin) {
     const auto found = std::find_if(levels.begin(), levels.end(), [&](const Level& level) { return level.getId() == id; });
-    return found == levels.end() ? id.getId() : found->getName();
+    return found == levels.end() ? (admin ? id.getId() : "") : found->getName();
+}
+
+std::string learnerMetadata(ResourceType type, const LevelId& id, const std::vector<Level>& levels) {
+    const auto level = levelLabel(id, levels, false);
+    return level.empty() ? typeName(type) : typeName(type) + std::string(u8" · ") + level;
 }
 
 struct DetailBlock {
     std::string label;
     UITheme::WrappedText text;
+    float height() const {
+        const int lines = static_cast<int>(text.lines.size());
+        return lines == 0 ? 0 : (lines - 1) * text.lineHeight() + text.fontSize + (label.empty() ? 8 : 27);
+    }
 };
 
-std::vector<DetailBlock> detailBlocks(const ResourceDetail& detail, float width) {
-    const auto id = std::visit([](const auto& item) { return item.getId(); }, detail);
+std::vector<DetailBlock> detailBlocks(const ResourceDetail& detail, float width,
+                                      const std::vector<Level>& levels, bool admin) {
     const auto type = std::visit([](const auto& item) { return item.getType(); }, detail);
+    const auto metadata = std::visit([&](const auto& item) {
+        return admin ? item.getId().getId() + "  /  " + typeName(type)
+                     : learnerMetadata(type, item.getLevelId(), levels);
+    }, detail);
     std::vector<DetailBlock> blocks{
-        {{}, UITheme::wrap(id.getId() + " | " + typeName(type), width, 15)},
-        {{}, UITheme::wrap(detailTitle(detail), width, 30)}
+        {{}, UITheme::wrap(detailTitle(detail), width, type == ResourceType::KANJI ? 64 : 33)},
+        {{}, UITheme::wrap(metadata, width, 15)}
     };
-    for (const auto& field : detailLines(detail))
+    for (const auto& field : detailLines(detail, admin))
         if (!field.value.empty()) blocks.push_back({field.label, UITheme::wrap(field.value, width, 18)});
     return blocks;
 }
 
 float detailHeight(const std::vector<DetailBlock>& blocks) {
     float height = 0;
-    for (const auto& block : blocks) height += block.text.height() + (block.label.empty() ? 6.0f : 28.0f);
+    for (const auto& block : blocks) height += block.height();
     return height;
 }
 
@@ -212,9 +236,11 @@ void ResourcesScreen::controlButton(int control, Rectangle r, const char* label,
 
 bool ResourcesScreen::tab(UserRole role, std::size_t count, const std::optional<bool>& selectedFavorited,
                           const std::string& message) {
-    const auto ui = layout(hasSelected_, selectedFavorited, message);
+    const auto ui = layout(role, hasSelected_, selectedFavorited, message);
     rowOffset_ = std::min(rowOffset_, count > ui.visibleRows ? count - ui.visibleRows : 0);
-    std::vector<int> order{Query, Search, Mode, Type, LevelFilter, Sort};
+    std::vector<int> order{Query, Search};
+    if (ui.admin) order.push_back(Mode);
+    order.insert(order.end(), {Type, LevelFilter, Sort});
     if (count) order.push_back(Results);
     else order.push_back(Browse);
     if (count > ui.visibleRows) {
@@ -237,7 +263,7 @@ ResourcesEvent ResourcesScreen::update(const std::vector<SearchRow>& rows,
                                        const std::optional<ResourceDetail>& detail, const std::string& message) {
     if (confirmDelete_) return updateDeleteConfirmation();
     if (formOpen_) return updateResourceForm(levels);
-    const ResourceUiLayout ui = layout(hasSelected_, selectedFavorited, message);
+    const ResourceUiLayout ui = layout(account.role, hasSelected_, selectedFavorited, message);
     const float bannerHeight = UITheme::bannerHeight(ui.banner.width, message);
     bannerOffset_ = bannerHeight > ui.banner.height
         ? UiInput::scroll(ui.banner, bannerHeight, bannerOffset_, false) : 0.0f;
@@ -250,7 +276,7 @@ ResourcesEvent ResourcesScreen::update(const std::vector<SearchRow>& rows,
     if (const auto event = updateResourceSelection(rows, ui)) return *event;
     if (detail) {
         if (click(ui.detailClip)) focus_.id = Details;
-        const auto blocks = detailBlocks(*detail, ui.detailClip.width - 18.0f);
+        const auto blocks = detailBlocks(*detail, ui.detailClip.width - 18.0f, levels, ui.admin);
         detailOffset_ = UiInput::scroll(ui.detailClip, detailHeight(blocks), detailOffset_, focus_.on(Details));
     }
     return updateResourceActions(account, levels, selectedFavorited, ui);
@@ -333,7 +359,11 @@ std::optional<ResourcesEvent> ResourcesScreen::updateSearchControls(const std::v
         focus_.id = Query;
         return ResourcesEvent{Event::PREVIEW_SEARCH, search_};
     }
-    if (UiInput::click(ui.query)) focus_.id = Query;
+    if (UiInput::click(ui.query)) {
+        focus_.id = Query;
+        queryCursor_.offset = UITheme::fieldCaretAt(ui.query, search_.query, queryCursor_.at(search_.query),
+                                                   GetMousePosition().x);
+    }
     if (focus_.activate(Search, ui.search)) return ResourcesEvent{Event::SUBMIT_SEARCH, search_};
     if (focus_.on(Query)) {
         if (IsKeyPressed(KEY_ESCAPE)) {
@@ -348,7 +378,7 @@ std::optional<ResourcesEvent> ResourcesScreen::updateSearchControls(const std::v
         if (UiInput::enter()) return ResourcesEvent{Event::SUBMIT_SEARCH, search_};
         if (edit.changed) return ResourcesEvent{Event::EDITED};
     }
-    if (focus_.activate(Mode, ui.mode)) {
+    if (ui.admin && focus_.activate(Mode, ui.mode)) {
         search_.exactId = !search_.exactId;
         return ResourcesEvent{Event::PREVIEW_SEARCH, search_};
     }
@@ -368,6 +398,7 @@ std::optional<ResourcesEvent> ResourcesScreen::updateSearchControls(const std::v
     }
     if (focus_.activate(Sort, ui.sort)) {
         search_.sort = static_cast<SearchSort>((static_cast<int>(search_.sort) + 1) % 6);
+        if (!ui.admin && search_.sort == SearchSort::ID) search_.sort = SearchSort::LEVEL_ASC;
         return ResourcesEvent{Event::PREVIEW_SEARCH, search_};
     }
 
@@ -444,28 +475,34 @@ ResourcesEvent ResourcesScreen::updateResourceActions(const AccountSummary& acco
 }
 
 void ResourcesScreen::drawSearchSection(const ResourceUiLayout& ui, const std::vector<Level>& levels) const {
-    const float pad = std::min(24.0f, std::max(16.0f, ui.content.width * 0.025f));
-    const int x = static_cast<int>(ui.content.x + pad);
-    UITheme::drawText("Find learning resources", x, static_cast<int>(ui.content.y + 10), 22, kText);
-    UITheme::drawField(ui.query, search_.exactId ? "Resource ID (e.g. R001)" : "Search term",
-                       search_.query, !modalOpen() && focus_.on(Query), queryCursor_.at(search_.query));
+    const Rectangle filters{ui.content.x, ui.query.y - 36, ui.content.width, ui.type.y + ui.type.height - ui.query.y + 47};
+    UITheme::drawPanel(filters, UITheme::parchment, 14, false);
+    UITheme::drawField(ui.query, ui.admin && search_.exactId ? "Resource ID (e.g. R001)" : "Search term",
+                       search_.query, !modalOpen() && focus_.on(Query), queryCursor_.at(search_.query),
+                       ui.admin ? (search_.exactId ? "R003" : u8"Japanese or English, e.g. 日") :
+                                  "Word, reading, or meaning");
     controlButton(Search, ui.search, "Search", true);
-    controlButton(Mode, ui.mode, search_.exactId ? "ID" : "Nội dung");
+    const auto filter = [&](int control, Rectangle bounds, const char* label, bool active) {
+        UITheme::drawButton(bounds, label, false, true, false, !modalOpen() && focus_.on(control), active);
+    };
+    if (ui.admin) filter(Mode, ui.mode, search_.exactId ? "ID" : "Content", search_.exactId);
     const char* typeLabel = search_.type ? typeName(*search_.type) : "All types";
-    const std::string selectedLevelLabel = search_.levelId ? levelLabel(*search_.levelId, levels) : "All levels";
-    controlButton(Type, ui.type, typeLabel);
-    controlButton(LevelFilter, ui.level, selectedLevelLabel.c_str());
-    static const char* sorts[] = {"Relevant", "ID", "Level +", "Level -", "Term A-Z", "Term Z-A"};
-    controlButton(Sort, ui.sort, sorts[static_cast<int>(search_.sort)]);
+    const auto level = search_.levelId ? levelLabel(*search_.levelId, levels, ui.admin) : std::string{};
+    const std::string selectedLevelLabel = !search_.levelId ? "All levels" :
+        level.empty() ? "Level unavailable" : level;
+    filter(Type, ui.type, typeLabel, search_.type.has_value());
+    filter(LevelFilter, ui.level, selectedLevelLabel.c_str(), search_.levelId.has_value());
+    static const char* adminSorts[] = {"Relevant", "ID", "Level +", "Level -", "Term A-Z", "Term Z-A"};
+    static const char* learnerSorts[] = {"Relevance", "Saved order", "Level ascending", "Level descending", "Term A-Z", "Term Z-A"};
+    const auto* sorts = ui.admin ? adminSorts : learnerSorts;
+    filter(Sort, ui.sort, sorts[static_cast<int>(search_.sort)], search_.sort != SearchSort::RELEVANCE);
 }
 
 void ResourcesScreen::drawPanelHeaders(const ResourceUiLayout& ui) const {
-    DrawRectangleRounded(ui.list, 0.04f, 8, Color{255, 252, 253, 255});
-    DrawRectangleRoundedLinesEx(ui.list, 0.04f, 8, 1.0f, kBorder);
-    DrawRectangleRounded(ui.detail, 0.04f, 8, Color{255, 252, 253, 255});
-    DrawRectangleRoundedLinesEx(ui.detail, 0.04f, 8, 1.0f, kBorder);
-    UITheme::drawText("Results", static_cast<int>(ui.list.x + 14), static_cast<int>(ui.list.y + 10), 22, kText);
-
+    UITheme::drawPanel(ui.detail);
+    UITheme::drawPanel(ui.list);
+    DrawLineEx({ui.list.x + 12, ui.list.y + 34}, {ui.list.x + ui.list.width - 12, ui.list.y + 34}, 1, UITheme::rule);
+    UITheme::drawText("Results", static_cast<int>(ui.list.x + 14), static_cast<int>(ui.list.y + 7), 22, kText);
 }
 
 void ResourcesScreen::drawResourceList(const ResourceUiLayout& ui, const std::vector<SearchRow>& rows,
@@ -476,21 +513,37 @@ void ResourcesScreen::drawResourceList(const ResourceUiLayout& ui, const std::ve
         const Rectangle r = resultRow(ui, i - first);
         const auto& row = rows[i];
         const bool selected = hasSelected_ && row.id == selectedId_;
-        if (selected || CheckCollisionPointRec(GetMousePosition(), r)) DrawRectangleRounded(r, 0.12f, 5, kHover);
-        const int x = static_cast<int>(r.x + 6);
+        const bool hovered = CheckCollisionPointRec(GetMousePosition(), r) && !modalOpen();
+        if (selected || hovered) UITheme::drawPanel(r, selected ? UITheme::selected :
+            IsMouseButtonDown(MOUSE_BUTTON_LEFT) ? UITheme::pressed : kHover, 8, false);
+        DrawLineEx({r.x, r.y + r.height}, {r.x + r.width, r.y + r.height}, 1, UITheme::rule);
+        if (selected && !modalOpen() && focus_.on(Results)) UITheme::drawFocus(r);
+        const int x = static_cast<int>(r.x + 9);
         const auto drawLine = [&](const std::string& value, int y, int size, Color color) {
-            const auto label = UITheme::ellipsize(value, r.width - 12, size);
+            const auto label = UITheme::ellipsize(value, r.width - 18, size);
             UITheme::drawText(label.c_str(), x, static_cast<int>(r.y) + y, size, color);
         };
-        drawLine(row.term, 2, 18, kText);
-        drawLine(row.reading.empty() ? row.meaning : row.reading + " | " + row.meaning, 25, 15, kText);
-        drawLine(std::string(typeName(row.type)) + " | " + levelLabel(row.levelId, levels) + " | " + row.id.getId(),
-                 45, 13, kMuted);
+        if (ui.admin) {
+            drawLine(row.term, 0, 22, selected ? UITheme::primary : kText);
+            drawLine(row.reading.empty() ? row.meaning : row.reading + "  /  " + row.meaning, 25, 16, kText);
+            drawLine(std::string(typeName(row.type)) + "  /  " + levelLabel(row.levelId, levels, true) + "  /  " + row.id.getId(),
+                     45, 13, kMuted);
+        } else {
+            const float available = r.width - 18;
+            const int termWidth = UITheme::measureText(row.term.c_str(), 22);
+            drawLine(row.term, 0, 22, selected ? UITheme::primary : kText);
+            if (!row.reading.empty() && row.reading != row.term && available - termWidth >= 48) {
+                const auto reading = UITheme::ellipsize(row.reading, available - termWidth - 8, 14);
+                UITheme::drawText(reading.c_str(), x + termWidth + 8, static_cast<int>(r.y) + 6, 14, kMuted);
+            }
+            drawLine(row.meaning, 25, 16, kText);
+            drawLine(learnerMetadata(row.type, row.levelId, levels), 45, 13, kMuted);
+        }
     }
     EndScissorMode();
     if (rows.size() > ui.visibleRows && ui.rowsClip.height > 0.0f) {
         const Rectangle track{ui.list.x + ui.list.width - 8.0f, ui.rowsClip.y, 3.0f, ui.rowsClip.height};
-        DrawRectangleRounded(track, 0.5f, 4, Color{239, 224, 230, 255});
+        DrawRectangleRounded(track, 0.5f, 4, UITheme::parchment);
         const float ratio = static_cast<float>(ui.visibleRows) / static_cast<float>(rows.size());
         const float thumbHeight = std::max(20.0f, track.height * ratio);
         const float maxOffset = static_cast<float>(rows.size() - ui.visibleRows);
@@ -503,27 +556,34 @@ void ResourcesScreen::drawResourceList(const ResourceUiLayout& ui, const std::ve
 }
 
 void ResourcesScreen::drawResourceDetails(const ResourceUiLayout& ui,
-                                          const std::optional<ResourceDetail>& detail) const {
+                                          const std::optional<ResourceDetail>& detail,
+                                          const std::vector<Level>& levels) const {
     const Rectangle viewport = ui.detailClip;
     const int x = static_cast<int>(viewport.x + 6.0f);
-    UITheme::drawText("Resource details", x, static_cast<int>(ui.detail.y + 10), 22, kText);
+    UITheme::drawText("Dictionary entry", x, static_cast<int>(ui.detail.y + 8), 20, kText);
     if (!detail) {
         UITheme::drawWrapped("Select a result to see its full details.", x, static_cast<int>(viewport.y),
                              static_cast<int>(viewport.width - 18.0f), 16, kMuted);
         return;
     }
-    const auto blocks = detailBlocks(*detail, viewport.width - 18.0f);
+    const auto blocks = detailBlocks(*detail, viewport.width - 18.0f, levels, ui.admin);
     const float height = detailHeight(blocks);
     const float offset = std::min(detailOffset_, std::max(0.0f, height - viewport.height));
     UITheme::beginClip(viewport);
+    const float titleHeight = blocks[0].height() + blocks[1].height();
+    const Rectangle title{viewport.x, viewport.y - offset, viewport.width - 5, titleHeight};
+    UITheme::drawPanel(title, UITheme::rosePaper, 10, false);
     float y = viewport.y - offset;
-    for (const auto& block : blocks) {
+    for (std::size_t index = 0; index < blocks.size(); ++index) {
+        const auto& block = blocks[index];
+        float valueY = y;
         if (!block.label.empty()) {
-            UITheme::drawText(block.label.c_str(), x, static_cast<int>(y), 15, kMuted);
-            y += 20.0f;
+            UITheme::drawText(block.label.c_str(), x, static_cast<int>(y + 4), 15, UITheme::primary);
+            valueY += 19.0f;
         }
-        block.text.draw(x, static_cast<int>(y), kText);
-        y += block.text.height() + (block.label.empty() ? 6.0f : 8.0f);
+        const Color ink = index < 2 ? UITheme::roseInk : kText;
+        block.text.draw(x, static_cast<int>(valueY + 3), ink);
+        y += block.height();
     }
     EndScissorMode();
     UITheme::drawScrollbar(viewport, height, offset);
@@ -546,7 +606,7 @@ void ResourcesScreen::drawResultRange(const ResourceUiLayout& ui, const std::vec
     const std::size_t first = std::min(rowOffset_, rows.size() > ui.visibleRows ? rows.size() - ui.visibleRows : 0);
     const std::size_t last = std::min(first + ui.visibleRows, rows.size());
     const std::string range = rows.empty() ? (searchError ? "Check search" : "0 results") :
-        std::to_string(first + 1) + "-" + std::to_string(last) + "/" + std::to_string(rows.size());
+        std::to_string(first + 1) + "-" + std::to_string(last) + (ui.admin ? "/" : " of ") + std::to_string(rows.size());
     UITheme::drawText(range.c_str(), static_cast<int>(ui.list.x + 14), static_cast<int>(ui.list.y + ui.list.height - 24), 15, kMuted);
     if (rows.empty()) controlButton(Browse, ui.browse, "Browse all");
     else if (rows.size() > ui.visibleRows) {
@@ -556,10 +616,9 @@ void ResourcesScreen::drawResultRange(const ResourceUiLayout& ui, const std::vec
 }
 
 void ResourcesScreen::drawResourceForm(const std::vector<Level>& levels, const std::string& error) const {
-    DrawRectangle(0, 0, GetScreenWidth(), GetScreenHeight(), Color{46,31,38,150});
+    DrawRectangle(0, 0, GetScreenWidth(), GetScreenHeight(), UITheme::scrim);
     const auto dialog = formDialog();
-    DrawRectangleRounded(dialog, 0.04f, 10, RAYWHITE);
-    DrawRectangleRoundedLinesEx(dialog, 0.04f, 10, 1.5f, kBorder);
+    UITheme::drawDialog(dialog);
     UITheme::drawText(editing_ ? "Edit resource" : "Add resource", static_cast<int>(dialog.x+24),
                       static_cast<int>(dialog.y+22), 22, kText);
     UITheme::drawButton(formTypeButton(), typeName(form_.type), false, !editing_, false, modalFocus_.on(FormType));
@@ -587,10 +646,9 @@ void ResourcesScreen::drawResourceForm(const std::vector<Level>& levels, const s
 }
 
 void ResourcesScreen::drawDeleteConfirmation() const {
-    DrawRectangle(0, 0, GetScreenWidth(), GetScreenHeight(), Color{46,31,38,150});
+    DrawRectangle(0, 0, GetScreenWidth(), GetScreenHeight(), UITheme::scrim);
     const Rectangle d = UiLayout::centeredDialog(460.0f, 220.0f, 20.0f);
-    DrawRectangleRounded(d, 0.05f, 10, RAYWHITE);
-    DrawRectangleRoundedLinesEx(d, 0.05f, 10, 1.5f, kBorder);
+    UITheme::drawDialog(d);
     UITheme::drawText("Delete this resource?", static_cast<int>(d.x + 24), static_cast<int>(d.y + 24), 20, kText);
     UITheme::drawWrapped("This action cannot be undone.", static_cast<int>(d.x + 24), static_cast<int>(d.y + 66), static_cast<int>(d.width - 48), 15, kMuted, 2);
     UITheme::drawButton({d.x + d.width - 236, d.y + d.height - 58, 104, 38}, "Delete", true, true, false, modalFocus_.on(0));
@@ -601,12 +659,12 @@ void ResourcesScreen::draw(const std::vector<SearchRow>& rows, const std::vector
                            const std::optional<ResourceDetail>& detail, const AccountSummary& account,
                            const std::string& message, bool messageError,
                            const std::optional<bool>& selectedFavorited) const {
-    const ResourceUiLayout ui = layout(hasSelected_, selectedFavorited, message);
+    const ResourceUiLayout ui = layout(account.role, hasSelected_, selectedFavorited, message);
     drawSearchSection(ui, levels);
     drawPanelHeaders(ui);
     drawResourceList(ui, rows, levels, messageError);
-    if (!modalOpen() && focus_.on(Results)) UITheme::drawFocus(ui.rowsClip);
-    drawResourceDetails(ui, detail);
+    if (!modalOpen() && focus_.on(Results) && !hasSelected_) UITheme::drawFocus(ui.rowsClip);
+    drawResourceDetails(ui, detail, levels);
     drawResourceActions(ui, account, selectedFavorited);
     if (!formOpen_) UITheme::drawStatusBanner(ui.banner, message, messageError, bannerOffset_);
     drawResultRange(ui, rows, messageError);

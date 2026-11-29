@@ -13,29 +13,71 @@ std::string formatUtcTimestamp(const std::string& timestamp) {
     const int month = (timestamp[5] - '0') * 10 + (timestamp[6] - '0') - 1;
     if (month < 0 || month >= 12) return "Date unavailable";
     return timestamp.substr(8, 2) + " " + months[month] + " " + timestamp.substr(0, 4) +
-           ", " + timestamp.substr(11, 8) + " UTC";
-}}
+           ", " + timestamp.substr(11, 5);
+}
+
+const char* typeName(ResourceType type) {
+    switch (type) {
+    case ResourceType::VOCABULARY: return "Vocabulary";
+    case ResourceType::GRAMMAR: return "Grammar";
+    case ResourceType::KANJI: return "Kanji";
+    }
+    return "Resource";
+}
+
+std::string joinMetadata(std::string left, const std::string& right) {
+    if (right.empty()) return left;
+    if (!left.empty()) left += u8" · ";
+    return left + right;
+}
+}
+
 void AppController::refreshLearnerBackendSection(Section section) {
     auto fail = [&](const Status& status) { if (!status.ok()) { backendMessage_ = status.message; backendMessageError_ = true; } };
+    const auto levelName = [&](const LevelId& id) -> std::string {
+        const auto level = std::find_if(resourceLevels_.begin(), resourceLevels_.end(),
+                                        [&](const Level& item) { return item.getId() == id; });
+        return level == resourceLevels_.end() ? "" : level->getName();
+    };
     if (section == Section::Favorites) {
         const auto result = application_.favorites();
         fail(result.status);
-        backendTable_.headers = {"ID", "Item", "Meaning", "Type", "Level"};
+        backendTable_.headers = {"Saved item", "Meaning"};
         if (result.value) for (const auto& detail : *result.value) std::visit([&](const auto& resource) {
             using T = std::decay_t<decltype(resource)>;
-            const auto levelId = resource.getLevelId();
-            std::string levelName = levelId.getId();
-            for (const auto& level : resourceLevels_) if (level.getId() == levelId) { levelName = level.getName(); break; }
-            const std::string type = std::is_same_v<T, Vocabulary> ? "Vocabulary" :
-                                     std::is_same_v<T, Grammar> ? "Grammar" : "Kanji";
-            backendTable_.rows.push_back({resource.getId(), {resource.getId().getId(), resource.getTerm(), resource.getMeaning(), type, levelName}});
+            const auto metadata = joinMetadata(typeName(resource.getType()), levelName(resource.getLevelId()));
+            std::string reading;
+            if constexpr (std::is_same_v<T, Vocabulary>) reading = resource.getReading();
+            else if constexpr (std::is_same_v<T, Kanji>)
+                reading = resource.getKunyomi().empty() ? resource.getOnyomi() : resource.getKunyomi();
+            backendTable_.rows.push_back({resource.getId(),
+                {resource.getTerm(), resource.getMeaning(), std::move(reading), metadata}});
         }, detail);
     } else if (section == Section::History) {
         const auto result = application_.history();
         fail(result.status);
-        backendTable_.headers = {"ID", "Query", "Searched at (UTC)"};
-        if (result.value) for (const auto& entry : *result.value)
-            backendTable_.rows.push_back({entry.getId(), {entry.getId().getId(), entry.getQuery(), formatUtcTimestamp(entry.getSearchedAt())}});
+        backendTable_.headers = {"Search term", "Searched (UTC)"};
+        if (result.value) for (const auto& entry : *result.value) {
+            std::string query = entry.getQuery();
+            const std::string key(trimSearchQuery(query));
+            const bool resourceId = ResourceId::isValid(key);
+            const auto& options = entry.getOptions();
+            const bool savedLookup = options.exactId || (!entry.hasSearchOptions() && resourceId);
+            if (savedLookup) {
+                query = "Saved item lookup";
+                if (resourceId) {
+                    const auto item = application_.resource(ResourceId(key));
+                    if (item.value) query = std::visit([](const auto& resource) -> std::string {
+                        return resource.getTerm();
+                    }, *item.value);
+                }
+            }
+            if (query.empty()) query = "All entries";
+            std::string filters = options.type ? typeName(*options.type) : "";
+            if (options.levelId) filters = joinMetadata(std::move(filters), levelName(*options.levelId));
+            backendTable_.rows.push_back({entry.getId(),
+                {std::move(query), formatUtcTimestamp(entry.getSearchedAt()), std::move(filters)}});
+        }
     } else if (section == Section::Review) {
         backendActivity_.review.reset();
         backendActivity_.reviewResource.reset();
@@ -79,12 +121,12 @@ void AppController::refreshLearnerBackendSection(Section section) {
         if (stats.value) backendActivity_.resourceStats = *stats.value;
         const auto attempts = application_.attempts();
         fail(attempts.status);
-        backendTable_.headers = {"Attempt ID", "Level", "Score", "Date (UTC)"};
+        backendTable_.headers = {"Score", "Level", "Submitted (UTC)"};
         if (attempts.value) for (const auto& attempt : *attempts.value) {
-            std::string levelName = "Level unavailable";
-            for (const auto& level : resourceLevels_) if (level.getId() == attempt.getLevelId()) { levelName = level.getName(); break; }
-            backendTable_.rows.push_back({attempt.getId(), {attempt.getId().getId(), levelName,
+            const auto level = levelName(attempt.getLevelId());
+            backendTable_.rows.push_back({attempt.getId(), {
                 std::to_string(attempt.getCorrectAnswers()) + " / " + std::to_string(attempt.getTotalQuestions()),
+                level.empty() ? "Level unavailable" : level,
                 formatUtcTimestamp(attempt.getSubmittedAt())}});
         }
     }
@@ -123,6 +165,11 @@ bool AppController::handleBackendLearningEvent(const BackendScreenEvent& event) 
         auto result = application_.searchAgain(*id);
         if (!result.ok() || !result.value) { reportBackend(result.status, ""); return true; }
         resourceSearch_ = std::move(result.value->options);
+        if (resourceSearch_.exactId) {
+            resourceSearch_.exactId = false;
+            resourceSearch_.query = result.value->rows.empty() ? "" : result.value->rows.front().term;
+            resourceSearch_.sort = SearchSort::RELEVANCE;
+        }
         navigate(Section::Resources, false);
         resourcesScreen_.setSearch(resourceSearch_);
         showResourceResults({std::move(result.status), std::move(result.value->rows)});

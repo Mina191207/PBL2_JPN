@@ -78,6 +78,8 @@ struct RaylibStateTest {
     bool exitDialogOpen() const { return controller.exitDialog_; }
     const auto& table() const { return controller.backendTable_; }
     const auto& selection() const { return backend().selected_; }
+    const auto& kanaDetail() const { return backend().alphabetDetail_; }
+    float kanaScroll() const { return backend().alphabetScrollOffset_; }
     std::string prompt() const {
         const auto& dialog = backend().confirmation_;
         return dialog ? dialog->event.text + "\n" + dialog->message : "";
@@ -273,12 +275,12 @@ void searchAndScroll() {
     CHECK(update(press(KEY_BACKSPACE)).type == Event::EDITED);
     const auto search = update(press(KEY_ENTER));
     CHECK(search.type == Event::SUBMIT_SEARCH && search.search.query == "学校");
-    auto filter = update(click(x + 126, y + 114));
+    auto filter = update(click(x + 30, y + 114));
     CHECK(filter.type == Event::PREVIEW_SEARCH && filter.search.type == ResourceType::VOCABULARY);
-    filter = update(click(x + 251, y + 114));
+    filter = update(click(x + 180, y + 114));
     CHECK(filter.type == Event::PREVIEW_SEARCH && filter.search.levelId == LevelId("L001"));
     filter = update(click(x + 377, y + 114));
-    CHECK(filter.type == Event::PREVIEW_SEARCH && filter.search.sort == SearchSort::ID);
+    CHECK(filter.type == Event::PREVIEW_SEARCH && filter.search.sort == SearchSort::LEVEL_ASC);
     CHECK(filter.search.query == search.search.query);
     screen.setSearch(filter.search);
 
@@ -299,6 +301,7 @@ void searchHistoryReplay() {
     const LevelId n4("L002");
     data.vocabularies.emplace_back(ResourceId("R004"), n4, "学校", "がっこう", "trường học", PartOfSpeech::NOUN, "");
     data.vocabularies.emplace_back(ResourceId("R005"), n4, "学校生活", "", "school life", PartOfSpeech::NOUN, "");
+    data.histories.pushBack(SearchHistory(HistoryId("H002"), UserId("U002"), "R004", "2026-11-12T01:02:00Z"));
     data.rebuildIndexes();
     saveFixture(temp.path, data);
     const auto historyFile = temp.path / "search_history.txt";
@@ -322,9 +325,9 @@ void searchHistoryReplay() {
         ui.frame(paste("学校"));
         ui.frame(search);
         CHECK(ids(ui) == std::vector<std::string>({"R004", "R001", "R003", "R005"}));
-        ui.frame(click(x + 126, y + 114));
-        ui.frame(click(x + 251, y + 114));
-        for (int i = 0; i < 5; ++i) ui.frame(click(x + 377, y + 114));
+        ui.frame(click(x + 30, y + 114));
+        ui.frame(click(x + 180, y + 114));
+        for (int i = 0; i < 4; ++i) ui.frame(click(x + 377, y + 114));
         ui.frame(search);
         first = ids(ui);
         CHECK(first == std::vector<std::string>({"R005", "R004"}));
@@ -336,8 +339,9 @@ void searchHistoryReplay() {
     login(ui, "learner1");
     ui.frame(click(60, 267));
     CHECK(ui.section() == Section::History);
+    CHECK(ui.table().rows.front().cells.back() == u8"Vocabulary · N4");
     ui.frame(click(x + 28, y + 128));
-    ui.frame(click(content.x + content.width - 180, y + 80));
+    ui.frame(click(content.x + 32, y + 22));
     CHECK(ui.section() == Section::Resources && ids(ui) == first);
     const auto replayedFile = readBytes(historyFile);
     CHECK(replayedFile.compare(0, legacyRows.size(), legacyRows) == 0);
@@ -368,6 +372,24 @@ void searchHistoryReplay() {
     CHECK(ui.app().history().value->size() == count);
     replaceQuery("がっこう");
     CHECK(ids(ui) == std::vector<std::string>{"R004"});
+    CHECK(ui.app().submitSearch({"R004", true, {}, {}, SearchSort::ID}).ok());
+    ui.navigate(Section::History);
+    const auto& historyRows = ui.table();
+    CHECK(historyRows.headers == std::vector<std::string>({"Search term", "Searched (UTC)"}));
+    CHECK(historyRows.rows.front().cells.front() == "学校");
+    const auto legacy = std::find_if(historyRows.rows.begin(), historyRows.rows.end(),
+        [](const auto& row) { return row.id == BackendId(HistoryId("H002")); });
+    CHECK(legacy != historyRows.rows.end() && legacy->cells.front() == "学校");
+    ui.frame(click(x + 28, y + 128));
+    ui.frame(click(content.x + 32, y + 22));
+    CHECK(ui.section() == Section::Resources && ids(ui) == std::vector<std::string>{"R004"});
+    ui.frame(search);
+    CHECK(ui.app().history().value->front().getQuery() == "学校");
+    CHECK(!ui.app().history().value->front().getOptions().exactId && ids(ui).size() > 1);
+
+    ui.frame(click(49, 520));
+    login(ui, "Admin");
+    ui.navigate(Section::Resources);
     ui.frame(click(x + 10, y + 114));
     replaceQuery("R004\r\n");
     CHECK(ids(ui) == std::vector<std::string>{"R004"});
@@ -382,7 +404,10 @@ void quizResizeAndCloseKeys() {
     activity.quiz = QuizState{{question, question}, {'-', '-'}, false};
     const auto content = UiLayout::content();
     const float listY = content.y + 72.0f;
-    const float nextY = content.y + content.height - 8.0f - 40.0f - 8.0f - 44.0f;
+    const float promptHeight = UITheme::wrap(question.prompt, content.width - 60, 20).height();
+    const float optionHeight = UITheme::wrap("A. a", content.width - 84, 17).height() + 22;
+    const float nextY = std::min(content.y + content.height - 100,
+                                 listY + 48 + promptHeight + 10 + 4 * optionHeight + 5);
     input = click(content.x + content.width - 70.0f, nextY + 8.0f);
     CHECK(screen.update(Section::Quiz, UserRole::LEARNER, {}, {}, activity).type == Event::NONE);
     input = click(content.x + 30.0f, listY + 92.0f);
@@ -444,8 +469,7 @@ void controllerInput() {
 
     ui.frame(click(95, 146));
     CHECK(ui.section() == Section::Dashboard);
-    ui.frame(backTab());
-    ui.frame(backTab());
+    for (int i = 0; i < 4; ++i) ui.frame(backTab());
     ui.frame(press(KEY_SPACE));
     CHECK(!ui.authenticated());
 }
@@ -683,7 +707,7 @@ void learningConfirmations() {
     RaylibStateTest ui(temp.path);
     login(ui, "learner1");
     const auto content = UiLayout::content();
-    const auto historyClear = click(content.x + content.width - 180, content.y + 128);
+    const auto historyClear = click(content.x + 180, content.y + 22);
     const auto quizActionY = [&] {
         const float banner = UITheme::bannerHeight(content.width - 24, ui.backendMessage());
         return content.y + content.height - 48.0f - (banner > 0 ? banner + 8.0f : 0.0f);
@@ -864,9 +888,15 @@ void workspaceSmoke() {
     action(48);
     fill({"", u8"い", "i", "A", "2"});
     CHECK(ui.app().alphabet().value->size() == 3);
-    ui.frame(click(content.x + 73, content.y + 156));
+    ui.frame(click(content.x + 62, content.y + 32));
+    ui.frame(press(KEY_TAB));
+    ui.frame(press(KEY_TAB));
     ui.frame(press(KEY_END));
     CHECK(ui.selection() == BackendId(AlphabetId("A003")));
+    ui.frame(press(KEY_ENTER));
+    CHECK(ui.kanaDetail() == AlphabetId("A003"));
+    ui.frame(press(KEY_ESCAPE));
+    CHECK(!ui.kanaDetail() && ui.selection() == BackendId(AlphabetId("A003")));
     action(96);
     for (int i = 0; i < 5; ++i) ui.frame(press(KEY_TAB));
     ui.frame(paste("fixture note")); ui.frame(press(KEY_ENTER));
@@ -897,12 +927,17 @@ void workspaceSmoke() {
     for (int i = 0; i < 8; ++i) nav(UserRole::LEARNER, i);
     CHECK(ui.activity().resourceStats && ui.table().rows.size() == 1);
     nav(UserRole::LEARNER, 6);
-    ui.frame(click(content.x + 182, content.y + 91));
-    ui.frame(click(content.x + 73, content.y + 156));
+    ui.frame(click(content.x + 182, content.y + 32));
+    ui.frame(press(KEY_TAB));
+    ui.frame(press(KEY_ENTER));
     CHECK(ui.selection() == BackendId(AlphabetId("A002")));
-    ui.frame(click(content.x + 45, content.y + 91));
-    ui.frame(click(content.x + 73, content.y + 156));
+    ui.frame(press(KEY_ESCAPE));
+    ui.frame(click(content.x + 45, content.y + 32));
+    ui.frame(press(KEY_TAB));
+    ui.frame(press(KEY_TAB));
+    ui.frame(press(KEY_ENTER));
     CHECK(ui.selection() == BackendId(AlphabetId("A001")));
+    ui.frame(press(KEY_ESCAPE));
     nav(UserRole::LEARNER, 4);
     action(0);
     CHECK(ui.activity().review && ui.activity().review->current && !ui.activity().review->current->back);
@@ -916,7 +951,10 @@ void workspaceSmoke() {
     action(0); action(144);
     CHECK(ui.activity().reviewStopped);
     nav(UserRole::LEARNER, 2);
-    firstRow(); action(0);
+    CHECK(ui.table().headers == std::vector<std::string>({"Saved item", "Meaning"}));
+    CHECK(ui.table().rows.front().cells.front() == "学校");
+    firstRow();
+    ui.frame(click(content.x + 32, content.y + 22));
     CHECK(ui.table().rows.empty() && ui.app().favorites().value->empty());
     nav(UserRole::LEARNER, 4);
     action(0);
@@ -1036,6 +1074,9 @@ void firstFrameGlyphs() {
     SetConfigFlags(FLAG_WINDOW_HIDDEN);
     InitWindow(800, 560, "PBL2 font check");
     CHECK(IsWindowReady() && UiText::initialize());
+    const Rectangle field{50, 40, 300, 42};
+    const auto firstGlyph = UITheme::fieldView(u8"日あ", 3, 278, 18);
+    CHECK(UITheme::fieldCaretAt(field, u8"日あ", 6, 60 + firstGlyph.caretX) == 3);
     {
         LoginScreen login;
         input = press(KEY_TAB);
@@ -1048,7 +1089,9 @@ void firstFrameGlyphs() {
         input = press(KEY_ENTER);
         login.update(false);
         const CapturedFrame revealed([&] { login.draw(false, {}); });
-        CHECK(revealed.changedFrom(masked, 150, 330, 70, 30) > 30);
+        const auto password = UiLayout::Login{}.password;
+        const int passwordTextY = static_cast<int>(password.y + (password.height - 18) * 0.5f);
+        CHECK(revealed.changedFrom(masked, static_cast<int>(password.x + 10), passwordTextY, 70, 22) > 30);
         CHECK(!UiText::hasGlyph(0x0111));
         UiText::PrivateFont privateFont;
         const Font* font = privateFont.prepare(login.password());
@@ -1097,11 +1140,189 @@ void resizeFrame(int width, int height) {
     SetWindowSize(width, height);
 }
 
+void reviewFrames(const fs::path& evidence, const fs::path& database) {
+    SetConfigFlags(FLAG_WINDOW_HIDDEN | FLAG_WINDOW_RESIZABLE);
+    InitWindow(800, 560, "PBL2 UI review");
+    CHECK(IsWindowReady() && UiText::initialize());
+    CHECK(UITheme::loadArtwork());
+    fs::create_directories(evidence);
+    const auto capture = [&](RaylibStateTest& ui, const std::string& name) {
+        const CapturedFrame frame([&] { ui.render(); });
+        CHECK(frame.image.width == frameWidth && frame.image.height == frameHeight);
+        const auto path = evidence / (name + "-" + std::to_string(frameWidth) + "x" +
+                                     std::to_string(frameHeight) + ".png");
+        CHECK(ExportImage(frame.image, path.string().c_str()));
+    };
+    for (const auto& size : {Vector2{1366, 768}, Vector2{1920, 1080}}) {
+        resizeFrame(static_cast<int>(size.x), static_cast<int>(size.y));
+        TempDirectory temp;
+        saveFixture(temp.path, fixture());
+        for (const auto* name : {"alphabet.txt", "grammar.txt", "kanji.txt", "learning_resource.txt",
+                                 "question.txt", "vocabulary.txt", "resource_levels.txt"})
+            fs::copy_file(database / name, temp.path / name, fs::copy_options::overwrite_existing);
+        for (const auto* name : {"favorites.txt", "quiz_attempt.txt", "search_history.txt"})
+            std::ofstream(temp.path / name, std::ios::trunc);
+        const auto content = UiLayout::content();
+        RaylibStateTest ui(temp.path);
+        if (UITheme::motionEnabled()) {
+            const CapturedFrame opening([&] { ui.render(); });
+            WaitTime(0.88);
+            const CapturedFrame settled([&] { ui.render(); });
+            const auto art = UiLayout::Login{}.artwork;
+            CHECK(settled.changedFrom(opening, static_cast<int>(art.x) + 8, static_cast<int>(art.y) + 8,
+                static_cast<int>(art.width) - 16, static_cast<int>(art.height) - 16) > 1000);
+            CHECK(settled.changedFrom(opening, 0, 0, static_cast<int>(art.x) - 4, frameHeight) == 0);
+            if (size.x == 1366)
+                CHECK(ExportImage(opening.image, (evidence / "login-opening-1366x768.png").string().c_str()));
+        }
+        capture(ui, "login");
+        if (size.x == 1366) {
+            resizeFrame(800, 560);
+            capture(ui, "login");
+            resizeFrame(1366, 768);
+        }
+        login(ui, "learner1");
+        capture(ui, "dashboard");
+        ui.navigate(Section::Alphabet);
+        ui.frame(click(content.x + 282, content.y + 3));
+        capture(ui, "hiragana");
+        ui.frame(click(content.x + 182, content.y + 32));
+        WaitTime(0.16);
+        capture(ui, "katakana");
+        ui.frame(press(KEY_TAB));
+        ui.frame(press(KEY_ENTER));
+        CHECK(ui.kanaDetail() == AlphabetId("A047"));
+        WaitTime(0.16);
+        capture(ui, "kana-detail");
+        for (const auto script : {Script::KATAKANA, Script::HIRAGANA}) {
+            if (script == Script::HIRAGANA) {
+                ui.frame(click(content.x + 62, content.y + 32));
+                ui.frame(press(KEY_TAB));
+                ui.frame(press(KEY_TAB));
+                ui.frame(press(KEY_ENTER));
+            }
+            const auto alphabet = ui.app().alphabet();
+            CHECK(alphabet.ok());
+            std::vector<AlphabetId> expected, reached;
+            for (const auto& entry : *alphabet.value)
+                if (entry.getScript() == script) expected.push_back(entry.getId());
+            const auto start = ui.kanaDetail();
+            const auto scroll = ui.kanaScroll();
+            for (std::size_t i = 0; i < expected.size(); ++i) {
+                CHECK(ui.kanaDetail());
+                reached.push_back(*ui.kanaDetail());
+                ui.frame(press(KEY_RIGHT));
+            }
+            CHECK(reached.back() == ui.kanaDetail());
+            if (script == Script::HIRAGANA) {
+                CHECK(reached.at(95) == AlphabetId("A142"));
+                CHECK(std::find(reached.begin() + 104, reached.end(), AlphabetId("A145")) != reached.end());
+            }
+            const auto byId = [](const AlphabetId& a, const AlphabetId& b) { return a.getId() < b.getId(); };
+            std::sort(reached.begin(), reached.end(), byId);
+            std::sort(expected.begin(), expected.end(), byId);
+            CHECK(reached == expected);
+            ui.frame(press(KEY_ESCAPE));
+            CHECK(!ui.kanaDetail() && ui.selection() == BackendId(*start) && ui.kanaScroll() == scroll);
+            if (script == Script::KATAKANA && size.x == 1366) {
+                ui.frame(wheelAt(content.x + content.width * 0.5f, content.y + 160, -1000));
+                const float offset = ui.kanaScroll();
+                CHECK(offset > 0);
+                ui.frame(click(content.x + content.width * 0.25f, content.y + content.height - 42));
+                CHECK(ui.kanaDetail() == AlphabetId("A270"));
+                ui.frame(press(KEY_ESCAPE));
+                CHECK(ui.kanaScroll() == offset);
+                capture(ui, "kana-supplement");
+            }
+        }
+        ui.navigate(Section::Resources);
+        ui.frame(click(content.x + 100, content.y + 78));
+        ui.frame(paste(u8"日"));
+        ui.frame(press(KEY_ENTER));
+        const auto& rows = ui.resourceRows();
+        const auto found = std::find_if(rows.begin(), rows.end(), [](const SearchRow& row) {
+            return row.id == ResourceId("R003");
+        });
+        CHECK(found != rows.end() && found->meaning == "day; sun");
+        capture(ui, "search");
+        ui.frame(click(content.x + 40, content.y + 220));
+        for (auto row = rows.begin(); row != found; ++row) ui.frame(press(KEY_DOWN));
+        CHECK(ui.selectedResource() && std::get<Kanji>(*ui.selectedResource()).getId() == ResourceId("R003"));
+        CHECK(std::get<Kanji>(*ui.selectedResource()).getMeaning() == "day; sun");
+        capture(ui, "search-R003");
+
+        CHECK(ui.app().addFavorite(ResourceId("R003")).ok());
+        ui.navigate(Section::Favorites);
+        capture(ui, "favorites");
+        CHECK(ui.app().submitSearch({u8"日", false, ResourceType::KANJI}).ok());
+        ui.navigate(Section::History);
+        capture(ui, "history");
+        ui.navigate(Section::Review);
+        capture(ui, "review-ready");
+        const float studyActionX = content.x + content.width - 144;
+        ui.frame(click(studyActionX, content.y + 92));
+        CHECK(ui.activity().review && ui.activity().review->current && !ui.activity().review->current->back);
+        capture(ui, "review-front");
+        ui.frame(click(studyActionX, content.y + 140));
+        CHECK(ui.activity().review->current->back);
+        if (UITheme::motionEnabled()) {
+            const CapturedFrame turnStart([&] { ui.render(); });
+            WaitTime(0.14);
+            capture(ui, "review-turn");
+            WaitTime(0.42);
+        }
+        capture(ui, "review-answer");
+
+        ui.navigate(Section::Quiz);
+        capture(ui, "quiz-ready");
+        ui.frame(click(content.x + 52, content.y + content.height - 25));
+        CHECK(ui.activity().quiz && !ui.activity().quiz->questions.empty());
+        capture(ui, "quiz-question");
+        CHECK(ui.app().submitQuiz().ok());
+        ui.navigate(Section::Statistics);
+        capture(ui, "statistics");
+        ui.frame(click(content.x + 34, content.y + 202));
+        ui.frame(press(KEY_ENTER));
+        CHECK(ui.backend().modalOpen());
+        capture(ui, "statistics-details");
+        ui.frame(press(KEY_ESCAPE));
+
+        if (size.x == 1366) {
+            resizeFrame(800, 560);
+            ui.navigate(Section::Favorites);
+            capture(ui, "favorites");
+            ui.navigate(Section::History);
+            capture(ui, "history");
+            ui.navigate(Section::Dashboard);
+            capture(ui, "dashboard");
+            const auto content = UiLayout::content();
+            ui.frame(click(content.x + content.width - 72, content.y + 40));
+            CHECK(ui.section() == Section::Review);
+            ui.navigate(Section::Alphabet);
+            const auto narrow = UiLayout::content();
+            ui.frame(click(narrow.x + 282, narrow.y + 3));
+            capture(ui, "kana-narrow");
+            ui.frame(wheelAt(narrow.x + narrow.width * 0.5f, narrow.y + 150, -15));
+            capture(ui, "kana-narrow-voiced");
+            resizeFrame(1366, 768);
+        }
+        ui.frame(click(48, frameHeight - 42));
+        login(ui, "admin");
+        capture(ui, "admin-dashboard");
+        ui.navigate(Section::Accounts);
+        capture(ui, "admin-accounts");
+    }
+    UiText::shutdown();
+    UITheme::unloadArtwork();
+    CloseWindow();
+}
+
 void layoutFrames(const fs::path& evidence) {
     SetConfigFlags(FLAG_WINDOW_HIDDEN | FLAG_WINDOW_RESIZABLE);
     InitWindow(800, 560, "PBL2 layout check");
     SetWindowMinSize(800, 560);
     CHECK(IsWindowReady() && UiText::initialize());
+    CHECK(UITheme::loadArtwork());
     if (!evidence.empty()) fs::create_directories(evidence);
     const auto capture = [&](RaylibStateTest& ui, const std::string& name) {
         const CapturedFrame frame([&] { ui.render(); });
@@ -1119,13 +1340,13 @@ void layoutFrames(const fs::path& evidence) {
         login(ui, "learner1");
         const auto content = UiLayout::content();
         const auto initial = CapturedFrame([&] { ui.render(); });
-        ui.frame(click(content.x + content.width - 98, content.y + 198));
+        ui.frame(click(content.x + std::min(730.0f, content.width) - 68, content.y + 136));
         const auto previous = CapturedFrame([&] { ui.render(); });
-        const int monthLeft = static_cast<int>(content.x + 45);
-        const int monthTop = static_cast<int>(content.y + 217);
+        const int monthLeft = static_cast<int>(content.x + 18);
+        const int monthTop = static_cast<int>(content.y + 116);
         CHECK(previous.changedFrom(initial, monthLeft, monthTop, 150, 24) > 30);
         capture(ui, "learner-dashboard-previous-month");
-        ui.frame(click(content.x + content.width - 58, content.y + 198));
+        ui.frame(click(content.x + std::min(730.0f, content.width) - 28, content.y + 136));
         const auto restored = CapturedFrame([&] { ui.render(); });
         CHECK(restored.changedFrom(initial, monthLeft, monthTop, 150, 24) == 0);
         capture(ui, "learner-password-entry");
@@ -1222,7 +1443,7 @@ void layoutFrames(const fs::path& evidence) {
             const auto area = UiLayout::content();
             const float pad = std::clamp(area.width * 0.025f, 16.0f, 24.0f);
             const float width = area.width - pad * 2;
-            const float detailWidth = (width - 14) * 0.56f;
+            const float detailWidth = (width - 20) * 0.54f;
             const float banner = UITheme::bannerHeight(width, ui.resourcesMessage());
             const float y = area.y + 164 + banner + 44;
             const float x = area.x + area.width * 0.78f;
@@ -1230,18 +1451,24 @@ void layoutFrames(const fs::path& evidence) {
             const auto step = [&](float offset) { ui.frame(wheelAt(x, y, -offset / 48.0f)); };
             ui.frame(wheelAt(x, y, 100));
             capture(ui, role + "-resource-" + state + "-top");
-            const float title = UITheme::wrap("R001 | Vocabulary", wrapWidth, 15).height() + 6 +
-                                UITheme::wrap(u8"学校", wrapWidth, 30).height() + 6;
-            step(title);
+            const auto blockHeight = [&](const std::string& value, int size, int spacing) {
+                const auto wrapped = UITheme::wrap(value, wrapWidth, size);
+                return wrapped.height() - wrapped.lineHeight() + size + spacing;
+            };
+            const float title = blockHeight(u8"学校", 33, 8) +
+                blockHeight(admin ? "R001  /  Vocabulary" : u8"Vocabulary · JLPT N5", 15, 8);
+            const float readingHeight = blockHeight(reading, 18, 27);
+            const float meaningHeight = blockHeight(meaning, 18, 0);
+            step(title + (admin ? 0 : meaningHeight + 27));
             capture(ui, role + "-resource-" + state + "-reading");
-            step(UITheme::wrap(reading, wrapWidth, 18).height() + 28);
+            ui.frame(wheelAt(x, y, 100));
+            step(title + (admin ? readingHeight : 0));
             capture(ui, role + "-resource-" + state + "-meaning-start");
-            const float meaningHeight = UITheme::wrap(meaning, wrapWidth, 18).height();
             const float viewportHeight = area.height - 164 - banner - 46 - 46;
             const float meaningTail = std::max(0.0f, meaningHeight + 25 - viewportHeight);
             step(meaningTail);
             capture(ui, role + "-resource-" + state + "-meaning");
-            step(meaningHeight + 28 + UITheme::wrap("NOUN", wrapWidth, 18).height() + 28 - meaningTail);
+            step(meaningHeight + 27 + blockHeight("NOUN", 18, 27) - meaningTail + (admin ? 0 : readingHeight));
             capture(ui, role + "-resource-" + state + "-example-start");
             ui.frame(wheelAt(x, y, -100));
             capture(ui, role + "-resource-" + state + "-example");
@@ -1333,6 +1560,9 @@ void layoutFrames(const fs::path& evidence) {
             resizeFrame(size, size == 800 ? 560 : 760);
             const auto area = UiLayout::content();
             ui.navigate(Section::Statistics);
+            CHECK(ui.table().headers == std::vector<std::string>({"Score", "Level", "Submitted (UTC)"}));
+            CHECK(ui.table().rows.front().id == BackendId(AttemptId("T12345")));
+            CHECK(ui.table().rows.front().cells == std::vector<std::string>({"7 / 10", "JLPT N5", "28 Nov 2026, 23:59"}));
             ui.frame(click(area.x + 34, area.y + 202));
             capture(ui, "learner-statistics");
             ui.frame(press(KEY_ENTER));
@@ -1452,13 +1682,16 @@ void layoutFrames(const fs::path& evidence) {
     }
     resizeFrame(800, 560);
     UiText::shutdown();
+    UITheme::unloadArtwork();
     CloseWindow();
 }
 }
 
 int main(int argc, char** argv) {
     try {
-        if (argc >= 2 && std::string_view(argv[1]) == "--draw") {
+        if (argc == 4 && std::string_view(argv[1]) == "--ui-review") {
+            reviewFrames(argv[2], argv[3]);
+        } else if (argc >= 2 && std::string_view(argv[1]) == "--draw") {
             firstFrameGlyphs();
             layoutFrames(argc == 3 ? fs::path(argv[2]) : fs::path{});
         }

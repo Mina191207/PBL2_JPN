@@ -34,10 +34,11 @@ class MainScreen {
     bool tab(UserRole role, Section section);
     bool hasFocus() const { return focus_.id != UiInput::Focus::none; }
     void clearFocus() { focus_.id = UiInput::Focus::none; }
-    void resetDashboardMonth() noexcept { calendarMonthOffset_ = 0; focus_.id = 0; }
+    void resetDashboardMonth() noexcept { calendarMonthOffset_ = calendarDay_ = 0; focus_.id = 0; }
 
   private:
     int calendarMonthOffset_ = 0;
-    enum Control { SignOut = 100, Close, PreviousMonth, NextMonth, ChangePassword };
+    int calendarDay_ = 0;
+    enum Control { SignOut = 100, Close, PreviousMonth, NextMonth, ChangePassword, CalendarDays, DeskSearch, DeskStudy };
     UiInput::Focus focus_{0};
 };

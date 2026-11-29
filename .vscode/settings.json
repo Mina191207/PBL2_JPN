@@ -1,4 +1,6 @@
 {
-    "cmake.buildDirectory": "${workspaceFolder}/build/debug",
-    "clangd.arguments": ["--compile-commands-dir=build/debug"]
+    "cmake.buildDirectory": "${workspaceFolder}/build-raylib",
+    "clangd.arguments": [
+        "--compile-commands-dir=build-raylib"
+    ]
 }

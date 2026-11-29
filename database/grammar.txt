@@ -1,18 +1,18 @@
-R002|〜は〜です|A là B|N1 は N2 です|Giới thiệu hoặc xác định sự vật, con người|私は学生です。|Câu khẳng định lịch sự.
-R035|〜は〜じゃありません|A không phải là B|N1 は N2 じゃありません|Phủ định danh từ|私は先生じゃありません。|Dạng lịch sự phủ định.
-R036|〜か|Trợ từ nghi vấn|Câu hỏi + か|Đặt câu hỏi dạng lịch sự|田中さんは学生ですか。|Thường dùng dấu ? trong văn phong hiện đại.
-R037|〜の|Của; bổ nghĩa danh từ|N1 の N2|Thể hiện sở hữu hoặc quan hệ|これは私の本です。|N の N.
-R038|〜も|Cũng|N1 も|Diễn tả đối tượng có đặc điểm tương tự|私も学生です。|Thay は bằng も trong trường hợp phù hợp.
-R039|〜を|Trợ từ chỉ đối tượng tác động|N を V|Đánh dấu đối tượng của ngoại động từ|水を飲みます。|Đọc là お.
-R040|〜に行きます|Đi để làm gì|Vます bỏ ます + に行きます|Nêu mục đích đi|本を買いに行きます。|Động từ chỉ mục đích dùng dạng bỏ ます.
-R041|〜ません|Không làm|Vます → Vません|Diễn tả hành động không xảy ra|今日は学校へ行きません。|Phủ định lịch sự hiện tại/tương lai.
-R042|〜ました|Đã làm|Vます → Vました|Diễn tả hành động đã xảy ra|昨日、映画を見ました。|Quá khứ lịch sự.
-R043|〜てください|Xin hãy làm|Vて + ください|Yêu cầu hoặc nhờ vả lịch sự|ここに名前を書いてください。|Dùng với động từ thể て.
-R044|〜と思います|Tôi nghĩ rằng|普通形 + と思います|Nêu suy nghĩ hoặc ý kiến|明日は雨が降ると思います。|Trước と思います dùng thể thông thường.
-R045|〜たことがあります|Đã từng|Vた + ことがあります|Nói về trải nghiệm đã có|日本へ行ったことがあります。|Không dùng để kể một thời điểm cụ thể.
-R046|〜ながら|Vừa... vừa...|Vます bỏ ます + ながら|Hai hành động do cùng chủ thể thực hiện|音楽を聞きながら勉強します。|Hành động sau ながら là trọng tâm.
-R047|〜なければなりません|Phải làm|Vない bỏ い + ければなりません|Diễn tả nghĩa vụ|薬を飲まなければなりません。|Có thể gặp dạng rút gọn trong hội thoại.
-R048|〜でしょう|Có lẽ; chắc là|普通形 + でしょう|Dự đoán hoặc xác nhận nhẹ|明日は晴れるでしょう。|Mức độ chắc chắn tùy ngữ cảnh.
+R002|〜は〜です|A is B|N1 は N2 です|Introduces or identifies a person or thing.|私は学生です。|Polite affirmative statement.
+R035|〜は〜じゃありません|A is not B|N1 は N2 じゃありません|Negates a noun predicate.|私は先生じゃありません。|Polite negative form.
+R036|〜か|Question particle|Question + か|Forms a polite question.|田中さんは学生ですか。|A question mark is often used in modern writing.
+R037|〜の|of; modifies a noun|N1 の N2|Shows possession or a relationship.|これは私の本です。|N の N.
+R038|〜も|also; too|N1 も|Indicates that the same description applies to another subject.|私も学生です。|Use も in place of は when appropriate.
+R039|〜を|Direct object particle|N を V|Marks the direct object of a transitive verb.|水を飲みます。|Pronounced お.
+R040|〜に行きます|to go in order to do something|Vます without ます + に行きます|States the purpose of going somewhere.|本を買いに行きます。|Use the verb stem without ます to express the purpose.
+R041|〜ません|do not; will not do|Vます → Vません|Indicates that an action does not or will not take place.|今日は学校へ行きません。|Polite nonpast negative.
+R042|〜ました|did|Vます → Vました|Describes a completed past action.|昨日、映画を見ました。|Polite past form.
+R043|〜てください|please do|Vて + ください|Makes a polite request.|ここに名前を書いてください。|Use the verb’s て form.
+R044|〜と思います|I think that|普通形 + と思います|Expresses a thought or opinion.|明日は雨が降ると思います。|Use the plain form before と思います.
+R045|〜たことがあります|have done before|Vた + ことがあります|Describes a past experience.|日本へ行ったことがあります。|Use it for experience in general, without specifying when it occurred.
+R046|〜ながら|do one thing while doing another|Vます without ます + ながら|Links two simultaneous actions by the same subject.|音楽を聞きながら勉強します。|The action after ながら is the main one.
+R047|〜なければなりません|must do|Vない without い + ければなりません|Expresses an obligation.|薬を飲まなければなりません。|Shortened forms occur in conversation.
+R048|〜でしょう|probably; likely|普通形 + でしょう|Makes a prediction or gently seeks agreement.|明日は晴れるでしょう。|The degree of certainty depends on context.
 R789|〜は|as for; marks the topic of the sentence|Noun + は||私は学生です。；今日は天気がいいです。；この本はおもしろいです。|Written は but pronounced 'wa'. It sets up what the sentence is about; the key information comes after it.
 R790|〜が（subject）|marks the subject; points out new or focused information|Noun + が||雨が降っています。；だれが窓を開けましたか。；私が行きます。|Question words such as だれ and 何 take が, never は, when they are the subject. が is also used with 好き, ほしい, 上手 and わかる for the thing liked, wanted or understood.
 R791|〜に（time）|at; on; in (a specific point in time)|Noun + に||毎朝7時に起きます。；日曜日に友達と会います。；8月に国へ帰ります。|Used with clock times, dates, days of the week and months. Relative words such as 今日, 明日, 毎日 and 来週 take no に.

@@ -9,7 +9,7 @@
 namespace UiText {
 bool initialize();
 void shutdown();
-void prepare(std::string_view text);
+void prepare(std::string_view text, int fontSize);
 void draw(std::string_view text, int x, int y, int fontSize, Color tint, const Font* privateFont = nullptr);
 float glyphAdvance(int codepoint, int fontSize, const Font* privateFont = nullptr);
 int measure(const char* text, int fontSize);

@@ -4,13 +4,10 @@
 #include "pbl2/InputLimits.h"
 
 namespace {
-constexpr Color kBackground = UITheme::background;
-constexpr Color kCard = UITheme::card;
-constexpr Color kBorder = UITheme::border;
 constexpr Color kText = UITheme::text;
 constexpr Color kMuted = UITheme::muted;
 constexpr Color kError = UITheme::error;
-constexpr Color kOverlay = {46, 31, 38, 150};
+constexpr Color kOverlay = UITheme::scrim;
 
 struct StartupLayout {
     Rectangle card = UiLayout::centeredDialog(820, 436, 20);
@@ -117,15 +114,13 @@ void StartupScreen::waitForSave() {
 }
 
 void StartupScreen::draw(const std::string& startupMessage) const {
-    ClearBackground(kBackground);
-
-    DrawCircle(GetScreenWidth() - 90, GetScreenHeight() - 80, 150.0f, Color{255, 229, 237, 130});
-    DrawCircle(90, 110, 82.0f, Color{228, 217, 250, 125});
+    ClearBackground(UITheme::plum);
+    UITheme::drawArtwork({0, 0, static_cast<float>(GetScreenWidth()), static_cast<float>(GetScreenHeight())}, 0.82f);
+    DrawRectangle(0, 0, GetScreenWidth(), GetScreenHeight(), Fade(UITheme::plum, 0.35f));
 
     const StartupLayout ui;
     const Rectangle card = ui.card;
-    DrawRectangleRounded(card, 0.08f, 16, kCard);
-    DrawRectangleRoundedLinesEx(card, 0.08f, 16, 2.0f, kBorder);
+    UITheme::drawDialog(card);
 
     const int x = static_cast<int>(ui.folder.x);
     UITheme::drawText(creating_ ? "Set up the first Admin" : "Open a database", x,
@@ -144,14 +139,13 @@ void StartupScreen::draw(const std::string& startupMessage) const {
     }
     UITheme::drawWrapped(startupMessage, x, static_cast<int>(card.y + (creating_ ? 314.0f : 176.0f)),
                          static_cast<int>(ui.folder.width), 16, kError, creating_ ? 2 : 8);
-    UITheme::drawButton(closeButton(), "Close", false, true, false, focus_.on(Close));
+    UITheme::drawDarkButton(closeButton(), "Close", focus_.on(Close));
 }
 
 void StartupScreen::drawExitDialog(const std::string& exitMessage) const {
     DrawRectangle(0, 0, GetScreenWidth(), GetScreenHeight(), kOverlay);
     const Rectangle dialog = UiLayout::centeredDialog(720.0f, 300.0f, 20.0f);
-    DrawRectangleRounded(dialog, 0.08f, 16, kCard);
-    DrawRectangleRoundedLinesEx(dialog, 0.08f, 16, 2.0f, kBorder);
+    UITheme::drawDialog(dialog);
     UITheme::drawText("Close application?", static_cast<int>(dialog.x + 34), static_cast<int>(dialog.y + 34), 27, kText);
     UITheme::drawText("Choose how to handle pending backend data.",
              static_cast<int>(dialog.x + 34), static_cast<int>(dialog.y + 82), 18, kMuted);

@@ -10,12 +10,16 @@ build/
 /build-*/
 cmake-build-*/
 
-# Local snapshots and generated resource packages
+# Local data copies and generated output
 /database copy/
-/outputs/resource-package/
+/local-data/
+/outputs/
 
 # Local Codex/tool state and personal databases
-/outputs/.deeptutor/
+/.agents/skills/impeccable/
+/.impeccable/mocks/
+/.impeccable/questions/
+/.impeccable/review/
 *.db
 *.sqlite3
 
