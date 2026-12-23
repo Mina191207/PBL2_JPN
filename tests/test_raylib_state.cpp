@@ -939,6 +939,7 @@ void workspaceSmoke() {
     CHECK(ui.selection() == BackendId(AlphabetId("A001")));
     ui.frame(press(KEY_ESCAPE));
     nav(UserRole::LEARNER, 4);
+    action(96); // Free practice retains the original two ratings
     action(0);
     CHECK(ui.activity().review && ui.activity().review->current && !ui.activity().review->current->back);
     action(48);
@@ -1143,6 +1144,9 @@ void resizeFrame(int width, int height) {
 void reviewFrames(const fs::path& evidence, const fs::path& database) {
     SetConfigFlags(FLAG_WINDOW_HIDDEN | FLAG_WINDOW_RESIZABLE);
     InitWindow(800, 560, "PBL2 UI review");
+    const auto scale = GetWindowScaleDPI();
+    std::cout << "Review DPI scale " << scale.x << " x " << scale.y << " framebuffer "
+              << GetRenderWidth() << " x " << GetRenderHeight() << '\n';
     CHECK(IsWindowReady() && UiText::initialize());
     CHECK(UITheme::loadArtwork());
     fs::create_directories(evidence);
@@ -1263,15 +1267,33 @@ void reviewFrames(const fs::path& evidence, const fs::path& database) {
         ui.frame(click(studyActionX, content.y + 92));
         CHECK(ui.activity().review && ui.activity().review->current && !ui.activity().review->current->back);
         capture(ui, "review-front");
-        ui.frame(click(studyActionX, content.y + 140));
+        ui.frame(press(KEY_FOUR));
+        CHECK(!ui.activity().review->current->back);
+        if (size.x == 1366) ui.frame(press(KEY_SPACE));
+        else ui.frame(click(studyActionX, content.y + 140));
         CHECK(ui.activity().review->current->back);
         if (UITheme::motionEnabled()) {
             const CapturedFrame turnStart([&] { ui.render(); });
+            ui.frame(press(KEY_ONE));
+            CHECK(ui.activity().review->ratingCount == 0);
             WaitTime(0.14);
             capture(ui, "review-turn");
             WaitTime(0.42);
         }
         capture(ui, "review-answer");
+        CHECK(ui.activity().review->scheduled);
+        CHECK(ui.activity().review->intervals[1] == 330);
+        if (size.x == 1366) {
+            resizeFrame(800,560);
+            capture(ui,"review-small");
+            resizeFrame(1366,768);
+        }
+        if (size.x == 1366) ui.frame(press(KEY_THREE));
+        else ui.frame(click(content.x+48,content.y+content.height-100));
+        CHECK(ui.activity().review->finished && ui.activity().review->ratingCount == 1);
+        ui.frame(press(KEY_THREE));
+        CHECK(ui.activity().review->ratingCount == 1 && ui.activity().summary.next);
+        capture(ui,"review-complete");
 
         ui.navigate(Section::Quiz);
         capture(ui, "quiz-ready");
@@ -1332,6 +1354,42 @@ void layoutFrames(const fs::path& evidence) {
             CHECK(ExportImage(frame.image, path.string().c_str()));
         }
     };
+    {
+        TempDirectory temp;
+        auto data = fixture();
+        std::string example;
+        for (int i=0;i<60;++i) example += u8"図書館の中で話をしてはいけない。";
+        data.vocabularies[0] = Vocabulary(ResourceId("R001"),LevelId("L001"),u8"図書館",u8"としょかん",
+            "library",PartOfSpeech::NOUN,example);
+        saveFixture(temp.path,data);
+        RaylibStateTest ui(temp.path);
+        login(ui,"learner1");
+        ui.navigate(Section::Review);
+        const auto content = UiLayout::content();
+        const float x = content.x+content.width-144;
+        ui.frame(click(x,content.y+92));
+        ui.frame(press(KEY_SPACE));
+        capture(ui,"review-start-turn");
+        if (UITheme::motionEnabled()) WaitTime(.45);
+        const CapturedFrame top([&]{ui.render();});
+        for (int i=0;i<5;++i) ui.frame(press(KEY_DOWN));
+        const CapturedFrame scrolled([&]{ui.render();});
+        CHECK(scrolled.changedFrom(top,280,290,260,78)>100);
+        CHECK(scrolled.changedFrom(top,280,405,275,54)==0);
+        capture(ui,"review-long");
+        const auto file = temp.path/"review_state.txt";
+        CHECK(fs::remove(file) && fs::create_directory(file));
+        ui.frame(press(KEY_ONE));
+        CHECK(ui.activity().review->saving && ui.app().dirty());
+        ui.frame(press(KEY_FOUR));
+        CHECK(ui.activity().review->ratingCount==0);
+        capture(ui,"review-pending");
+        CHECK(fs::remove(file));
+        ui.frame(click(x,content.y+92));
+        CHECK(ui.activity().review->finished && ui.activity().review->ratingCount==1 && !ui.app().dirty());
+        ui.frame(click(x,content.y+236));
+        CHECK(ui.section()==Section::Dashboard);
+    }
     {
         TempDirectory temp;
         saveFixture(temp.path, fixture());

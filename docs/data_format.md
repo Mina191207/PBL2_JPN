@@ -1,6 +1,20 @@
 # Hợp đồng TXT — backend 3.0
 
-Hợp đồng gồm 11 file. Phiên bản V2 áp dụng riêng cho bảng tài khoản.
+Kho mới gồm 12 file. Kho cũ vẫn dùng được với 11 file bắt buộc. Phiên bản V2 áp dụng riêng cho bảng tài khoản.
+
+## Lịch ôn cá nhân
+
+`review_state.txt` là bảng thứ 12, UTF-8, không header. Chỉ khi đường dẫn không tồn tại mới coi kho cũ chưa có lịch. File rỗng hợp lệ. Lỗi mở, đường dẫn là thư mục, dòng hỏng hoặc khóa trùng làm hủy lần nạp. Ví dụ một dòng gồm tám cột
+
+```text
+U002|R479|Review||5|8|2026-01-01T00:00:00Z|2026-01-09T00:00:00Z
+```
+
+- Khóa ghép `user_id|resource_id` tham chiếu hai thực thể đang tồn tại. Không yêu cầu Favorite còn tồn tại. Bỏ yêu thích tạm dừng đưa vào lượt mới. Xóa Resource xóa cả lịch của mọi user trong giao dịch. Khóa tài khoản giữ lịch. Hiện API không xóa hẳn User.
+- `state|step` nhận `Learning|0`, `Learning|1`, `Review|` (step rỗng), `Relearning|0`. Thẻ mới chưa có dòng.
+- `difficulty|stability` là double hữu hạn, D trong [1,10], S từ 0.001 ngày. Dùng from_chars/to_chars với dấu chấm và độ chính xác đọc lại đúng giá trị. R tính theo thời gian, không ghi.
+- `last_review_at|due_at` là UTC Gregorian YYYY-MM-DDTHH:MM:SSZ, năm 1970–3000 theo giới hạn CRT Windows. Hạn sau lần chấm và cách tối đa 36500 ngày. UI đổi sang giờ địa phương.
+- Bảng nằm ngoài gói học liệu. Lưu một lượt thay cả file bằng bản đã ghi xong trong staging. Nhiều bảng dùng journal chung. Khi đang PENDING chỉ retrySave, không phát lại lệnh chấm.
 
 ## 11 file bắt buộc
 
@@ -45,7 +59,7 @@ V1 thiếu marker. Load yêu cầu chạy `pbl2_migrate_users`. Chỉ công cụ
 
 Mỗi header Resource có đúng một detail đúng loại, không header/detail mồ côi hoặc ID trùng giữa loại. LevelId phải tồn tại. Favorite có User/Resource tồn tại và cặp duy nhất. History/Attempt có User tồn tại. Kho hoạt động phải có ít nhất một admin ACTIVE; file collection có thể rỗng khi các quan hệ còn lại hợp lệ. Bootstrap kho mới bằng Application.initialize; load 11 file hoàn toàn rỗng bị từ chối vì thiếu admin.
 
-Load staged rồi swap khi toàn bộ hợp lệ. Lỗi parse có file, dòng và nguyên nhân. Manager kiểm quan hệ trước khi nhận mutation và đánh dấu bảng bị ảnh hưởng. Bootstrap đánh dấu đủ 11 bảng. Writer serialize các bảng dirty, ghi và đóng file tạm trước khi replace từng file. Search chỉ đọc ghi 0 file. Submit từ trạng thái sạch chỉ ghi history. Tạo, reset, đổi trạng thái và rehash từ trạng thái sạch chỉ ghi user. Lượt ghi nhiều bảng có thể để lại phiên bản cũ và mới xen kẽ nếu replace lỗi. Retry chỉ ghi lại các bảng chưa replace thành công và không chạy lại command.
+Load staged rồi swap khi toàn bộ hợp lệ. Lỗi parse có file, dòng và nguyên nhân. Manager kiểm quan hệ trước khi nhận mutation và đánh dấu bảng bị ảnh hưởng. Bootstrap đánh dấu đủ 12 bảng. Writer serialize các bảng dirty, ghi và đóng file tạm trước khi replace từng file. Search chỉ đọc ghi 0 file. Submit từ trạng thái sạch chỉ ghi history. Tạo, reset, đổi trạng thái và rehash từ trạng thái sạch chỉ ghi user. Nếu thay nhiều bảng bị ngắt, journal giữ dữ liệu để khôi phục trước khi nạp hoặc thử ghi tiếp. Retry ghi các bảng dirty từ RAM và không chạy lại command.
 
 Gói học liệu gồm learning_resource, vocabulary, grammar, kanji và resource_levels, với đủ Level cho mọi Resource. Import chỉ thêm mới và giữ ID. ResourceId trùng bị từ chối. LevelId trùng chỉ dùng lại khi toàn bộ nội dung khớp. Kiểm cả gói trước swap. Export xuất toàn bộ levels và từ chối thư mục dữ liệu hoạt động kể cả alias tương đương. File tạm có sẵn trong thư mục gói làm export báo lỗi để tránh ghi qua liên kết. Gói chỉ chứa học liệu.
 
@@ -58,4 +72,4 @@ resource_levels.txt: L001|JLPT|N5|5|
 question.txt: Q001|L001||意味は何ですか|a|b|c|d|A||ACTIVE
 ```
 
-Tên trước dấu `: ` chú thích tên file. Fixture đủ 11 file được dựng ở `tests/support/Fixture.h`. Round-trip và ca lỗi nằm ở `tests/test_storage.cpp`.
+Tên trước dấu `: ` chú thích tên file. Fixture đủ 12 file được dựng ở `tests/support/Fixture.h`. Round-trip và ca lỗi nằm ở `tests/test_storage.cpp`.

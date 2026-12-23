@@ -1,0 +1,200 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/domain/vocabulary.cpp",
+      "type": "file",
+      "name": "vocabulary.cpp",
+      "filePath": "src/domain/vocabulary.cpp",
+      "summary": "partOfSpeechToken ánh xạ các giá trị hợp lệ sang NOUN, VERB, I_ADJ, NA_ADJ, ADV, OTHER và báo lỗi trên enum khác. Constructor Vocabulary kiểm từ bắt buộc, cách đọc và ví dụ tùy chọn, bản ghi TXT và dựng cache từ/cách đọc. getWord, getReading, getPartOfSpeech, getExample đọc các trường tương ứng. getType trả VOCABULARY, getTerm trả từ, makeReviewCard đưa từ ra mặt trước và ghép nghĩa với cách đọc/ví dụ nếu có.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/domain/vocabulary.cpp:partOfSpeechToken@7:13",
+      "type": "function",
+      "name": "partOfSpeechToken",
+      "filePath": "src/domain/vocabulary.cpp",
+      "lineRange": [
+        7,
+        17
+      ],
+      "summary": "partOfSpeechToken ánh xạ các giá trị hợp lệ sang NOUN, VERB, I_ADJ, NA_ADJ, ADV, OTHER và báo lỗi trên enum khác. Constructor Vocabulary kiểm từ bắt buộc, cách đọc và ví dụ tùy chọn, bản ghi TXT và dựng cache từ/cách đọc. getWord, getReading, getPartOfSpeech, getExample đọc các trường tương ứng. getType trả VOCABULARY, getTerm trả từ, makeReviewCard đưa từ ra mặt trước và ghép nghĩa với cách đọc/ví dụ nếu có.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "char * partOfSpeechToken(PartOfSpeech value)"
+    },
+    {
+      "id": "function:src/domain/vocabulary.cpp:Vocabulary::Vocabulary@19:1",
+      "type": "function",
+      "name": "Vocabulary::Vocabulary",
+      "filePath": "src/domain/vocabulary.cpp",
+      "lineRange": [
+        19,
+        36
+      ],
+      "summary": "partOfSpeechToken ánh xạ các giá trị hợp lệ sang NOUN, VERB, I_ADJ, NA_ADJ, ADV, OTHER và báo lỗi trên enum khác. Constructor Vocabulary kiểm từ bắt buộc, cách đọc và ví dụ tùy chọn, bản ghi TXT và dựng cache từ/cách đọc. getWord, getReading, getPartOfSpeech, getExample đọc các trường tương ứng. getType trả VOCABULARY, getTerm trả từ, makeReviewCard đưa từ ra mặt trước và ghép nghĩa với cách đọc/ví dụ nếu có.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Vocabulary::Vocabulary(const ResourceId& id, const LevelId& levelId, std::string word, std::string reading, std::string meaning, PartOfSpeech partOfSpeech, std::string example)"
+    },
+    {
+      "id": "function:src/domain/vocabulary.cpp:Vocabulary::getWord@37:20",
+      "type": "function",
+      "name": "Vocabulary::getWord",
+      "filePath": "src/domain/vocabulary.cpp",
+      "lineRange": [
+        37,
+        39
+      ],
+      "summary": "Trả trực tiếp biểu thức word_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Vocabulary::getWord() const noexcept"
+    },
+    {
+      "id": "function:src/domain/vocabulary.cpp:Vocabulary::getReading@41:20",
+      "type": "function",
+      "name": "Vocabulary::getReading",
+      "filePath": "src/domain/vocabulary.cpp",
+      "lineRange": [
+        41,
+        43
+      ],
+      "summary": "Trả trực tiếp biểu thức reading_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Vocabulary::getReading() const noexcept"
+    },
+    {
+      "id": "function:src/domain/vocabulary.cpp:Vocabulary::getPartOfSpeech@45:14",
+      "type": "function",
+      "name": "Vocabulary::getPartOfSpeech",
+      "filePath": "src/domain/vocabulary.cpp",
+      "lineRange": [
+        45,
+        47
+      ],
+      "summary": "Trả trực tiếp biểu thức partOfSpeech_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "PartOfSpeech Vocabulary::getPartOfSpeech() const noexcept"
+    },
+    {
+      "id": "function:src/domain/vocabulary.cpp:Vocabulary::getExample@49:20",
+      "type": "function",
+      "name": "Vocabulary::getExample",
+      "filePath": "src/domain/vocabulary.cpp",
+      "lineRange": [
+        49,
+        51
+      ],
+      "summary": "Trả trực tiếp biểu thức example_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Vocabulary::getExample() const noexcept"
+    },
+    {
+      "id": "function:src/domain/vocabulary.cpp:Vocabulary::getType@52:14",
+      "type": "function",
+      "name": "Vocabulary::getType",
+      "filePath": "src/domain/vocabulary.cpp",
+      "lineRange": [
+        52,
+        54
+      ],
+      "summary": "Trả trực tiếp biểu thức ResourceType::VOCABULARY.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ResourceType Vocabulary::getType() const noexcept"
+    },
+    {
+      "id": "function:src/domain/vocabulary.cpp:Vocabulary::getTerm@55:13",
+      "type": "function",
+      "name": "Vocabulary::getTerm",
+      "filePath": "src/domain/vocabulary.cpp",
+      "lineRange": [
+        55,
+        57
+      ],
+      "summary": "Trả trực tiếp biểu thức word_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string Vocabulary::getTerm() const"
+    },
+    {
+      "id": "function:src/domain/vocabulary.cpp:Vocabulary::makeReviewCard@58:12",
+      "type": "function",
+      "name": "Vocabulary::makeReviewCard",
+      "filePath": "src/domain/vocabulary.cpp",
+      "lineRange": [
+        58,
+        67
+      ],
+      "summary": "partOfSpeechToken ánh xạ các giá trị hợp lệ sang NOUN, VERB, I_ADJ, NA_ADJ, ADV, OTHER và báo lỗi trên enum khác. Constructor Vocabulary kiểm từ bắt buộc, cách đọc và ví dụ tùy chọn, bản ghi TXT và dựng cache từ/cách đọc. getWord, getReading, getPartOfSpeech, getExample đọc các trường tương ứng. getType trả VOCABULARY, getTerm trả từ, makeReviewCard đưa từ ra mặt trước và ghép nghĩa với cách đọc/ví dụ nếu có.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ReviewCard Vocabulary::makeReviewCard() const"
+    },
+    {
+      "id": "file:src/search/SearchText.cpp",
+      "type": "file",
+      "name": "SearchText.cpp",
+      "filePath": "src/search/SearchText.cpp",
+      "summary": "trimSearchQuery dùng danh sách chuỗi UTF-8 biểu diễn whitespace và điều chỉnh hai biên của string_view tùy cờ. normalizeSearchText đi đường nhanh lowercase ASCII hoặc chuyển chữ Unicode với Windows API/ICU, chuẩn hóa NFC và trả UTF-8.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/search/SearchText.cpp:trimSearchQuery@13:18",
+      "type": "function",
+      "name": "trimSearchQuery",
+      "filePath": "src/search/SearchText.cpp",
+      "lineRange": [
+        13,
+        33
+      ],
+      "summary": "trimSearchQuery dùng danh sách chuỗi UTF-8 biểu diễn whitespace và điều chỉnh hai biên của string_view tùy cờ. normalizeSearchText đi đường nhanh lowercase ASCII hoặc chuyển chữ Unicode với Windows API/ICU, chuẩn hóa NFC và trả UTF-8.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string_view trimSearchQuery(std::string_view query, bool trimStart, bool trimEnd)"
+    },
+    {
+      "id": "function:src/search/SearchText.cpp:normalizeSearchText@35:13",
+      "type": "function",
+      "name": "normalizeSearchText",
+      "filePath": "src/search/SearchText.cpp",
+      "lineRange": [
+        35,
+        84
+      ],
+      "summary": "trimSearchQuery dùng danh sách chuỗi UTF-8 biểu diễn whitespace và điều chỉnh hai biên của string_view tùy cờ. normalizeSearchText đi đường nhanh lowercase ASCII hoặc chuyển chữ Unicode với Windows API/ICU, chuẩn hóa NFC và trả UTF-8.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "std::string normalizeSearchText(std::string_view text)"
+    },
+    {
+      "id": "file:src/search/SearchText.h",
+      "type": "file",
+      "name": "SearchText.h",
+      "filePath": "src/search/SearchText.h",
+      "summary": "Khai báo normalizeSearchText ở phần nội bộ. Hợp đồng công khai của trimSearchQuery nằm trong include/pbl2/Search.h.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/search/SearchText.h:normalizeSearchText@6:13",
+      "type": "function",
+      "name": "normalizeSearchText",
+      "filePath": "src/search/SearchText.h",
+      "lineRange": [
+        6,
+        6
+      ],
+      "summary": "Khai báo normalizeSearchText ở phần nội bộ. Hợp đồng công khai của trimSearchQuery nằm trong include/pbl2/Search.h.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string normalizeSearchText(std::string_view text)"
+    }
+  ],
+  "edges": []
+}

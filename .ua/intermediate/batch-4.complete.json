@@ -1,0 +1,20 @@
+{
+  "runId": "9f132cac-b8e1-41ff-8f9c-a7aeec8e9aaf",
+  "batchIndex": 4,
+  "partCount": 3,
+  "parts": [
+    {
+      "name": "batch-4-part-1.json",
+      "sha256": "c2f849478d3aa436d95b4d9b3363624c5ad359bec27fb65182c2f31a6d81ac6a"
+    },
+    {
+      "name": "batch-4-part-2.json",
+      "sha256": "5cb4657b4a0981243d12162dd46f2f4bdd41975552ed112b74b4f2a4b76951af"
+    },
+    {
+      "name": "batch-4-part-3.json",
+      "sha256": "29f24891696e5d162ddc598e2e07dda5e8378f120df5c0ee8ec42e75405a4bbb"
+    }
+  ],
+  "failures": []
+}

@@ -13,6 +13,7 @@ struct DashboardData {
     ResourceStats resources{};
     std::size_t accountCount = 0;
     std::size_t questionCount = 0;
+    std::size_t dueCount = 0;
     std::size_t favoriteCount = 0;
     std::size_t quizAttemptCount = 0;
     std::size_t learningStreak = 0;

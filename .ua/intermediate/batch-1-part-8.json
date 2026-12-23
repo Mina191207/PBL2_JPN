@@ -1,0 +1,1742 @@
+{
+  "nodes": [
+    {
+      "id": "class:apps/raylib/screens/LoginScreen.h:LoginEvent@9:0",
+      "type": "class",
+      "name": "LoginEvent",
+      "filePath": "apps/raylib/screens/LoginScreen.h",
+      "lineRange": [
+        9,
+        11
+      ],
+      "summary": "LoginEvent biểu diễn trạng thái sửa, thiếu trường, quá giới hạn mật khẩu, gửi và đóng. LoginScreen sở hữu tên đăng nhập, PasswordInput, focus, caret, thời điểm mở artwork và UiText::PrivateFont khi lộ chữ. Control phân biệt Username, Password, Visibility, Submit, Close. username và password trao giá trị cho controller. update, draw, clearPassword và reset cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct LoginEvent"
+    },
+    {
+      "id": "class:apps/raylib/screens/LoginScreen.h:LoginEvent::Type@10:0",
+      "type": "class",
+      "name": "LoginEvent::Type",
+      "filePath": "apps/raylib/screens/LoginScreen.h",
+      "lineRange": [
+        10,
+        10
+      ],
+      "summary": "Tập giá trị có tên của kiểu liệt kê.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "enum class Type"
+    },
+    {
+      "id": "class:apps/raylib/screens/LoginScreen.h:LoginScreen@13:0",
+      "type": "class",
+      "name": "LoginScreen",
+      "filePath": "apps/raylib/screens/LoginScreen.h",
+      "lineRange": [
+        13,
+        31
+      ],
+      "summary": "LoginEvent biểu diễn trạng thái sửa, thiếu trường, quá giới hạn mật khẩu, gửi và đóng. LoginScreen sở hữu tên đăng nhập, PasswordInput, focus, caret, thời điểm mở artwork và UiText::PrivateFont khi lộ chữ. Control phân biệt Username, Password, Visibility, Submit, Close. username và password trao giá trị cho controller. update, draw, clearPassword và reset cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "class LoginScreen"
+    },
+    {
+      "id": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::update@15:16",
+      "type": "function",
+      "name": "LoginScreen::update",
+      "filePath": "apps/raylib/screens/LoginScreen.h",
+      "lineRange": [
+        15,
+        15
+      ],
+      "summary": "LoginEvent biểu diễn trạng thái sửa, thiếu trường, quá giới hạn mật khẩu, gửi và đóng. LoginScreen sở hữu tên đăng nhập, PasswordInput, focus, caret, thời điểm mở artwork và UiText::PrivateFont khi lộ chữ. Control phân biệt Username, Password, Visibility, Submit, Close. username và password trao giá trị cho controller. update, draw, clearPassword và reset cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "LoginEvent update(bool submitting)"
+    },
+    {
+      "id": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::draw@16:10",
+      "type": "function",
+      "name": "LoginScreen::draw",
+      "filePath": "apps/raylib/screens/LoginScreen.h",
+      "lineRange": [
+        16,
+        16
+      ],
+      "summary": "LoginEvent biểu diễn trạng thái sửa, thiếu trường, quá giới hạn mật khẩu, gửi và đóng. LoginScreen sở hữu tên đăng nhập, PasswordInput, focus, caret, thời điểm mở artwork và UiText::PrivateFont khi lộ chữ. Control phân biệt Username, Password, Visibility, Submit, Close. username và password trao giá trị cho controller. update, draw, clearPassword và reset cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void draw(bool submitting, const std::string& message) const"
+    },
+    {
+      "id": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::clearPassword@17:10",
+      "type": "function",
+      "name": "LoginScreen::clearPassword",
+      "filePath": "apps/raylib/screens/LoginScreen.h",
+      "lineRange": [
+        17,
+        17
+      ],
+      "summary": "LoginEvent biểu diễn trạng thái sửa, thiếu trường, quá giới hạn mật khẩu, gửi và đóng. LoginScreen sở hữu tên đăng nhập, PasswordInput, focus, caret, thời điểm mở artwork và UiText::PrivateFont khi lộ chữ. Control phân biệt Username, Password, Visibility, Submit, Close. username và password trao giá trị cho controller. update, draw, clearPassword và reset cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void clearPassword() noexcept"
+    },
+    {
+      "id": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::username@18:24",
+      "type": "function",
+      "name": "LoginScreen::username",
+      "filePath": "apps/raylib/screens/LoginScreen.h",
+      "lineRange": [
+        18,
+        18
+      ],
+      "summary": "Trả trực tiếp biểu thức username_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & username() const noexcept"
+    },
+    {
+      "id": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::password@19:24",
+      "type": "function",
+      "name": "LoginScreen::password",
+      "filePath": "apps/raylib/screens/LoginScreen.h",
+      "lineRange": [
+        19,
+        19
+      ],
+      "summary": "Trả trực tiếp biểu thức password_.value().",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & password() const noexcept"
+    },
+    {
+      "id": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::reset@20:10",
+      "type": "function",
+      "name": "LoginScreen::reset",
+      "filePath": "apps/raylib/screens/LoginScreen.h",
+      "lineRange": [
+        20,
+        20
+      ],
+      "summary": "LoginEvent biểu diễn trạng thái sửa, thiếu trường, quá giới hạn mật khẩu, gửi và đóng. LoginScreen sở hữu tên đăng nhập, PasswordInput, focus, caret, thời điểm mở artwork và UiText::PrivateFont khi lộ chữ. Control phân biệt Username, Password, Visibility, Submit, Close. username và password trao giá trị cho controller. update, draw, clearPassword và reset cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void reset() noexcept"
+    },
+    {
+      "id": "class:apps/raylib/screens/LoginScreen.h:LoginScreen::Control@25:0",
+      "type": "class",
+      "name": "LoginScreen::Control",
+      "filePath": "apps/raylib/screens/LoginScreen.h",
+      "lineRange": [
+        25,
+        25
+      ],
+      "summary": "LoginEvent biểu diễn trạng thái sửa, thiếu trường, quá giới hạn mật khẩu, gửi và đóng. LoginScreen sở hữu tên đăng nhập, PasswordInput, focus, caret, thời điểm mở artwork và UiText::PrivateFont khi lộ chữ. Control phân biệt Username, Password, Visibility, Submit, Close. username và password trao giá trị cho controller. update, draw, clearPassword và reset cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "enum Control"
+    },
+    {
+      "id": "file:apps/raylib/screens/MainScreen.cpp",
+      "type": "file",
+      "name": "MainScreen.cpp",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "summary": "Cài khung trang đã đăng nhập, sidebar và Dashboard. Phụ thuộc Sections, UiInput, layout và theme.",
+      "tags": [],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:sectionBounds@18:11",
+      "type": "function",
+      "name": "sectionBounds",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        18,
+        32
+      ],
+      "summary": "sectionBounds, logoutBounds, changePasswordBounds và closeBounds xác định vùng bấm khung chính. drawText bọc helper theme để nhận tọa độ float. drawSectionIcon vẽ biểu tượng vector theo section, dùng các lambda line và box để đặt nét/vuông theo tâm chung.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle sectionBounds(std::size_t index, std::size_t count)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:logoutBounds@33:11",
+      "type": "function",
+      "name": "logoutBounds",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        33,
+        37
+      ],
+      "summary": "Trả trực tiếp biểu thức {14.0f, static_cast<float>(GetScreenHeight()) - 64.0f, role == UserRole::LEARNER ? 72.0f : UiLayout::sidebarWidth() - 28.0f, role == UserRole::LEARNER ? 48.0f : 42.0f}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle logoutBounds(UserRole role)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:changePasswordBounds@38:11",
+      "type": "function",
+      "name": "changePasswordBounds",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        38,
+        40
+      ],
+      "summary": "Trả trực tiếp biểu thức {94.0f, static_cast<float>(GetScreenHeight()) - 64.0f, UiLayout::sidebarWidth() - 108.0f, 48.0f}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle changePasswordBounds()"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:closeBounds@41:11",
+      "type": "function",
+      "name": "closeBounds",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        41,
+        43
+      ],
+      "summary": "Trả trực tiếp biểu thức {static_cast<float>(GetScreenWidth() - 176), 28.0f, 144.0f, 46.0f}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle closeBounds()"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:drawText@44:6",
+      "type": "function",
+      "name": "drawText",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        44,
+        46
+      ],
+      "summary": "sectionBounds, logoutBounds, changePasswordBounds và closeBounds xác định vùng bấm khung chính. drawText bọc helper theme để nhận tọa độ float. drawSectionIcon vẽ biểu tượng vector theo section, dùng các lambda line và box để đặt nét/vuông theo tâm chung.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void drawText(const char* text, float x, float y, float size, Color color)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:drawSectionIcon@48:6",
+      "type": "function",
+      "name": "drawSectionIcon",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        48,
+        97
+      ],
+      "summary": "sectionBounds, logoutBounds, changePasswordBounds và closeBounds xác định vùng bấm khung chính. drawText bọc helper theme để nhận tọa độ float. drawSectionIcon vẽ biểu tượng vector theo section, dùng các lambda line và box để đặt nét/vuông theo tâm chung.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void drawSectionIcon(Section section, Vector2 center, Color ink)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:line@49:16",
+      "type": "function",
+      "name": "line",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        49,
+        51
+      ],
+      "summary": "sectionBounds, logoutBounds, changePasswordBounds và closeBounds xác định vùng bấm khung chính. drawText bọc helper theme để nhận tọa độ float. drawSectionIcon vẽ biểu tượng vector theo section, dùng các lambda line và box để đặt nét/vuông theo tâm chung.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(float x1, float y1, float x2, float y2)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:box@52:16",
+      "type": "function",
+      "name": "box",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        52,
+        54
+      ],
+      "summary": "sectionBounds, logoutBounds, changePasswordBounds và closeBounds xác định vùng bấm khung chính. drawText bọc helper theme để nhận tọa độ float. drawSectionIcon vẽ biểu tượng vector theo section, dùng các lambda line và box để đặt nét/vuông theo tâm chung.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(float x, float y, float w, float h)"
+    },
+    {
+      "id": "class:apps/raylib/screens/MainScreen.cpp:CalendarMonth@99:0",
+      "type": "class",
+      "name": "CalendarMonth",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        99,
+        99
+      ],
+      "summary": "CalendarMonth giữ năm/tháng. currentUtcMonth cộng offset tháng lên thời điểm UTC. daysInMonth tính số ngày có quy tắc năm nhuận. weekdaySundayFirst tính thứ trong tuần với Chủ nhật ở cột đầu. calendarWeeks tính số hàng. calendarPreviousButton và calendarNextButton định vị hai nút tháng. currentUtcDay lấy ngày UTC hiện tại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct CalendarMonth"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:currentUtcMonth@101:15",
+      "type": "function",
+      "name": "currentUtcMonth",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        101,
+        110
+      ],
+      "summary": "CalendarMonth giữ năm/tháng. currentUtcMonth cộng offset tháng lên thời điểm UTC. daysInMonth tính số ngày có quy tắc năm nhuận. weekdaySundayFirst tính thứ trong tuần với Chủ nhật ở cột đầu. calendarWeeks tính số hàng. calendarPreviousButton và calendarNextButton định vị hai nút tháng. currentUtcDay lấy ngày UTC hiện tại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "CalendarMonth currentUtcMonth(int offset)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:daysInMonth@112:5",
+      "type": "function",
+      "name": "daysInMonth",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        112,
+        116
+      ],
+      "summary": "CalendarMonth giữ năm/tháng. currentUtcMonth cộng offset tháng lên thời điểm UTC. daysInMonth tính số ngày có quy tắc năm nhuận. weekdaySundayFirst tính thứ trong tuần với Chủ nhật ở cột đầu. calendarWeeks tính số hàng. calendarPreviousButton và calendarNextButton định vị hai nút tháng. currentUtcDay lấy ngày UTC hiện tại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int daysInMonth(int year, int month)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:weekdaySundayFirst@118:5",
+      "type": "function",
+      "name": "weekdaySundayFirst",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        118,
+        127
+      ],
+      "summary": "CalendarMonth giữ năm/tháng. currentUtcMonth cộng offset tháng lên thời điểm UTC. daysInMonth tính số ngày có quy tắc năm nhuận. weekdaySundayFirst tính thứ trong tuần với Chủ nhật ở cột đầu. calendarWeeks tính số hàng. calendarPreviousButton và calendarNextButton định vị hai nút tháng. currentUtcDay lấy ngày UTC hiện tại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int weekdaySundayFirst(int year, int month, int day)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:calendarPreviousButton@129:11",
+      "type": "function",
+      "name": "calendarPreviousButton",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        129,
+        131
+      ],
+      "summary": "Trả trực tiếp biểu thức {panel.x + panel.width - 86.0f, panel.y + 18.0f, 32.0f, 32.0f}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle calendarPreviousButton(const Rectangle& panel)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:calendarNextButton@132:11",
+      "type": "function",
+      "name": "calendarNextButton",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        132,
+        134
+      ],
+      "summary": "Trả trực tiếp biểu thức {panel.x + panel.width - 46.0f, panel.y + 18.0f, 32.0f, 32.0f}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle calendarNextButton(const Rectangle& panel)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:calendarWeeks@136:5",
+      "type": "function",
+      "name": "calendarWeeks",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        136,
+        138
+      ],
+      "summary": "Trả trực tiếp biểu thức (weekdaySundayFirst(month.year, month.month, 1) + daysInMonth(month.year, month.month) + 6) / 7.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int calendarWeeks(CalendarMonth month)"
+    },
+    {
+      "id": "class:apps/raylib/screens/MainScreen.cpp:DeskLayout@140:0",
+      "type": "class",
+      "name": "DeskLayout",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        140,
+        145
+      ],
+      "summary": "DeskLayout giữ bố cục cover, lịch, số liệu và chế độ rộng. deskLayout chọn bố cục theo kích thước, vai trò và chiều cao lịch. deskAction xác định vùng bấm hai lối tắt. CalendarGrid giữ hình học lưới, CalendarGrid::day đặt ô theo hàng/cột và calendarGrid khởi tạo lưới.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct DeskLayout"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:deskLayout@147:12",
+      "type": "function",
+      "name": "deskLayout",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        147,
+        167
+      ],
+      "summary": "DeskLayout giữ bố cục cover, lịch, số liệu và chế độ rộng. deskLayout chọn bố cục theo kích thước, vai trò và chiều cao lịch. deskAction xác định vùng bấm hai lối tắt. CalendarGrid giữ hình học lưới, CalendarGrid::day đặt ô theo hàng/cột và calendarGrid khởi tạo lưới.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "DeskLayout deskLayout(Rectangle content, CalendarMonth month, UserRole role)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:deskAction@169:11",
+      "type": "function",
+      "name": "deskAction",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        169,
+        176
+      ],
+      "summary": "DeskLayout giữ bố cục cover, lịch, số liệu và chế độ rộng. deskLayout chọn bố cục theo kích thước, vai trò và chiều cao lịch. deskAction xác định vùng bấm hai lối tắt. CalendarGrid giữ hình học lưới, CalendarGrid::day đặt ô theo hàng/cột và calendarGrid khởi tạo lưới.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle deskAction(const DeskLayout& desk, bool secondary)"
+    },
+    {
+      "id": "class:apps/raylib/screens/MainScreen.cpp:CalendarGrid@178:0",
+      "type": "class",
+      "name": "CalendarGrid",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        178,
+        186
+      ],
+      "summary": "DeskLayout giữ bố cục cover, lịch, số liệu và chế độ rộng. deskLayout chọn bố cục theo kích thước, vai trò và chiều cao lịch. deskAction xác định vùng bấm hai lối tắt. CalendarGrid giữ hình học lưới, CalendarGrid::day đặt ô theo hàng/cột và calendarGrid khởi tạo lưới.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct CalendarGrid"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:CalendarGrid::day@181:15",
+      "type": "function",
+      "name": "CalendarGrid::day",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        181,
+        185
+      ],
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle day(int date) const"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:calendarGrid@188:14",
+      "type": "function",
+      "name": "calendarGrid",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        188,
+        193
+      ],
+      "summary": "DeskLayout giữ bố cục cover, lịch, số liệu và chế độ rộng. deskLayout chọn bố cục theo kích thước, vai trò và chiều cao lịch. deskAction xác định vùng bấm hai lối tắt. CalendarGrid giữ hình học lưới, CalendarGrid::day đặt ô theo hàng/cột và calendarGrid khởi tạo lưới.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "CalendarGrid calendarGrid(Rectangle panel, CalendarMonth month)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:currentUtcDay@195:5",
+      "type": "function",
+      "name": "currentUtcDay",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        195,
+        199
+      ],
+      "summary": "CalendarMonth giữ năm/tháng. currentUtcMonth cộng offset tháng lên thời điểm UTC. daysInMonth tính số ngày có quy tắc năm nhuận. weekdaySundayFirst tính thứ trong tuần với Chủ nhật ở cột đầu. calendarWeeks tính số hàng. calendarPreviousButton và calendarNextButton định vị hai nút tháng. currentUtcDay lấy ngày UTC hiện tại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int currentUtcDay()"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:drawMetricRow@201:6",
+      "type": "function",
+      "name": "drawMetricRow",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        201,
+        210
+      ],
+      "summary": "drawMetricRow vẽ từng dòng số liệu. drawCover vẽ bìa Dashboard và thao tác nhanh. drawDashboard chọn nội dung Admin/Learner, vẽ chỉ số, lịch, ngày đã nộp quiz và ngày đang focus.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void drawMetricRow(Rectangle bounds, const char* label, const std::string& value, bool last)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:drawCover@212:6",
+      "type": "function",
+      "name": "drawCover",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        212,
+        233
+      ],
+      "summary": "drawMetricRow vẽ từng dòng số liệu. drawCover vẽ bìa Dashboard và thao tác nhanh. drawDashboard chọn nội dung Admin/Learner, vẽ chỉ số, lịch, ngày đã nộp quiz và ngày đang focus.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void drawCover(const DeskLayout& desk, bool admin, bool searchFocus, bool studyFocus)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "type": "function",
+      "name": "drawDashboard",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        235,
+        339
+      ],
+      "summary": "drawMetricRow vẽ từng dòng số liệu. drawCover vẽ bìa Dashboard và thao tác nhanh. drawDashboard chọn nội dung Admin/Learner, vẽ chỉ số, lịch, ngày đã nộp quiz và ngày đang focus.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void drawDashboard(const AccountSummary& account, const DashboardData& dashboard, const Rectangle& content, int monthOffset, bool previousFocused, bool nextFocused, int focusedDay, bool searchFocus, bool studyFocus)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:MainScreen::tab@342:6",
+      "type": "function",
+      "name": "MainScreen::tab",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        342,
+        358
+      ],
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool MainScreen::tab(UserRole role, Section section)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:MainScreen::update@360:17",
+      "type": "function",
+      "name": "MainScreen::update",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        360,
+        409
+      ],
+      "summary": "MainScreen::tab dựng thứ tự focus theo vai trò và section. update phát sự kiện cho menu, thoát, đăng xuất, đổi mật khẩu và lối tắt, đồng thời xử lý chọn ngày/tháng trong Dashboard. draw dựng sidebar, tên tài khoản/vai trò, tiêu đề trang và Dashboard khi được chọn.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "MainScreenEvent MainScreen::update(UserRole role, Section selectedSection)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.cpp:MainScreen::draw@411:6",
+      "type": "function",
+      "name": "MainScreen::draw",
+      "filePath": "apps/raylib/screens/MainScreen.cpp",
+      "lineRange": [
+        411,
+        476
+      ],
+      "summary": "MainScreen::tab dựng thứ tự focus theo vai trò và section. update phát sự kiện cho menu, thoát, đăng xuất, đổi mật khẩu và lối tắt, đồng thời xử lý chọn ngày/tháng trong Dashboard. draw dựng sidebar, tên tài khoản/vai trò, tiêu đề trang và Dashboard khi được chọn.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void MainScreen::draw(const AccountSummary& account, Section selectedSection, const DashboardData& dashboard, bool showFocus) const"
+    },
+    {
+      "id": "file:apps/raylib/screens/MainScreen.h",
+      "type": "file",
+      "name": "MainScreen.h",
+      "filePath": "apps/raylib/screens/MainScreen.h",
+      "summary": "DashboardData nhận các bộ đếm học liệu, người dùng, câu hỏi, Favorites, quiz, chuỗi học và ngày hoạt động UTC. MainScreenEvent chuyển ý định chọn section, đăng xuất, đóng hoặc đổi mật khẩu. MainScreen giữ focus và trạng thái lịch, dùng Section và DTO công khai. Control đặt ID cho các nút. hasFocus và clearFocus phối hợp điều hướng Tab liên vùng. resetDashboardMonth trở về tháng hiện tại và bỏ chọn ngày. update, draw, tab cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:apps/raylib/screens/MainScreen.h:DashboardData@12:0",
+      "type": "class",
+      "name": "DashboardData",
+      "filePath": "apps/raylib/screens/MainScreen.h",
+      "lineRange": [
+        12,
+        22
+      ],
+      "summary": "DashboardData nhận các bộ đếm học liệu, người dùng, câu hỏi, Favorites, quiz, chuỗi học và ngày hoạt động UTC. MainScreenEvent chuyển ý định chọn section, đăng xuất, đóng hoặc đổi mật khẩu. MainScreen giữ focus và trạng thái lịch, dùng Section và DTO công khai. Control đặt ID cho các nút. hasFocus và clearFocus phối hợp điều hướng Tab liên vùng. resetDashboardMonth trở về tháng hiện tại và bỏ chọn ngày. update, draw, tab cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct DashboardData"
+    },
+    {
+      "id": "class:apps/raylib/screens/MainScreen.h:MainScreenEvent@24:0",
+      "type": "class",
+      "name": "MainScreenEvent",
+      "filePath": "apps/raylib/screens/MainScreen.h",
+      "lineRange": [
+        24,
+        27
+      ],
+      "summary": "DashboardData nhận các bộ đếm học liệu, người dùng, câu hỏi, Favorites, quiz, chuỗi học và ngày hoạt động UTC. MainScreenEvent chuyển ý định chọn section, đăng xuất, đóng hoặc đổi mật khẩu. MainScreen giữ focus và trạng thái lịch, dùng Section và DTO công khai. Control đặt ID cho các nút. hasFocus và clearFocus phối hợp điều hướng Tab liên vùng. resetDashboardMonth trở về tháng hiện tại và bỏ chọn ngày. update, draw, tab cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct MainScreenEvent"
+    },
+    {
+      "id": "class:apps/raylib/screens/MainScreen.h:MainScreenEvent::Type@25:0",
+      "type": "class",
+      "name": "MainScreenEvent::Type",
+      "filePath": "apps/raylib/screens/MainScreen.h",
+      "lineRange": [
+        25,
+        25
+      ],
+      "summary": "Tập giá trị có tên của kiểu liệt kê.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "enum class Type"
+    },
+    {
+      "id": "class:apps/raylib/screens/MainScreen.h:MainScreen@29:0",
+      "type": "class",
+      "name": "MainScreen",
+      "filePath": "apps/raylib/screens/MainScreen.h",
+      "lineRange": [
+        29,
+        44
+      ],
+      "summary": "DashboardData nhận các bộ đếm học liệu, người dùng, câu hỏi, Favorites, quiz, chuỗi học và ngày hoạt động UTC. MainScreenEvent chuyển ý định chọn section, đăng xuất, đóng hoặc đổi mật khẩu. MainScreen giữ focus và trạng thái lịch, dùng Section và DTO công khai. Control đặt ID cho các nút. hasFocus và clearFocus phối hợp điều hướng Tab liên vùng. resetDashboardMonth trở về tháng hiện tại và bỏ chọn ngày. update, draw, tab cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "class MainScreen"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.h:MainScreen::update@31:21",
+      "type": "function",
+      "name": "MainScreen::update",
+      "filePath": "apps/raylib/screens/MainScreen.h",
+      "lineRange": [
+        31,
+        31
+      ],
+      "summary": "DashboardData nhận các bộ đếm học liệu, người dùng, câu hỏi, Favorites, quiz, chuỗi học và ngày hoạt động UTC. MainScreenEvent chuyển ý định chọn section, đăng xuất, đóng hoặc đổi mật khẩu. MainScreen giữ focus và trạng thái lịch, dùng Section và DTO công khai. Control đặt ID cho các nút. hasFocus và clearFocus phối hợp điều hướng Tab liên vùng. resetDashboardMonth trở về tháng hiện tại và bỏ chọn ngày. update, draw, tab cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "MainScreenEvent update(UserRole role, Section selectedSection)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.h:MainScreen::draw@32:10",
+      "type": "function",
+      "name": "MainScreen::draw",
+      "filePath": "apps/raylib/screens/MainScreen.h",
+      "lineRange": [
+        32,
+        33
+      ],
+      "summary": "DashboardData nhận các bộ đếm học liệu, người dùng, câu hỏi, Favorites, quiz, chuỗi học và ngày hoạt động UTC. MainScreenEvent chuyển ý định chọn section, đăng xuất, đóng hoặc đổi mật khẩu. MainScreen giữ focus và trạng thái lịch, dùng Section và DTO công khai. Control đặt ID cho các nút. hasFocus và clearFocus phối hợp điều hướng Tab liên vùng. resetDashboardMonth trở về tháng hiện tại và bỏ chọn ngày. update, draw, tab cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void draw(const AccountSummary& account, Section selectedSection, const DashboardData& dashboard, bool showFocus = true) const"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.h:MainScreen::tab@34:10",
+      "type": "function",
+      "name": "MainScreen::tab",
+      "filePath": "apps/raylib/screens/MainScreen.h",
+      "lineRange": [
+        34,
+        34
+      ],
+      "summary": "DashboardData nhận các bộ đếm học liệu, người dùng, câu hỏi, Favorites, quiz, chuỗi học và ngày hoạt động UTC. MainScreenEvent chuyển ý định chọn section, đăng xuất, đóng hoặc đổi mật khẩu. MainScreen giữ focus và trạng thái lịch, dùng Section và DTO công khai. Control đặt ID cho các nút. hasFocus và clearFocus phối hợp điều hướng Tab liên vùng. resetDashboardMonth trở về tháng hiện tại và bỏ chọn ngày. update, draw, tab cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool tab(UserRole role, Section section)"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.h:MainScreen::hasFocus@35:10",
+      "type": "function",
+      "name": "MainScreen::hasFocus",
+      "filePath": "apps/raylib/screens/MainScreen.h",
+      "lineRange": [
+        35,
+        35
+      ],
+      "summary": "Trả trực tiếp biểu thức focus_.id != UiInput::Focus::none.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool hasFocus() const"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.h:MainScreen::clearFocus@36:10",
+      "type": "function",
+      "name": "MainScreen::clearFocus",
+      "filePath": "apps/raylib/screens/MainScreen.h",
+      "lineRange": [
+        36,
+        36
+      ],
+      "summary": "DashboardData nhận các bộ đếm học liệu, người dùng, câu hỏi, Favorites, quiz, chuỗi học và ngày hoạt động UTC. MainScreenEvent chuyển ý định chọn section, đăng xuất, đóng hoặc đổi mật khẩu. MainScreen giữ focus và trạng thái lịch, dùng Section và DTO công khai. Control đặt ID cho các nút. hasFocus và clearFocus phối hợp điều hướng Tab liên vùng. resetDashboardMonth trở về tháng hiện tại và bỏ chọn ngày. update, draw, tab cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void clearFocus()"
+    },
+    {
+      "id": "function:apps/raylib/screens/MainScreen.h:MainScreen::resetDashboardMonth@37:10",
+      "type": "function",
+      "name": "MainScreen::resetDashboardMonth",
+      "filePath": "apps/raylib/screens/MainScreen.h",
+      "lineRange": [
+        37,
+        37
+      ],
+      "summary": "DashboardData nhận các bộ đếm học liệu, người dùng, câu hỏi, Favorites, quiz, chuỗi học và ngày hoạt động UTC. MainScreenEvent chuyển ý định chọn section, đăng xuất, đóng hoặc đổi mật khẩu. MainScreen giữ focus và trạng thái lịch, dùng Section và DTO công khai. Control đặt ID cho các nút. hasFocus và clearFocus phối hợp điều hướng Tab liên vùng. resetDashboardMonth trở về tháng hiện tại và bỏ chọn ngày. update, draw, tab cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void resetDashboardMonth() noexcept"
+    },
+    {
+      "id": "class:apps/raylib/screens/MainScreen.h:MainScreen::Control@42:0",
+      "type": "class",
+      "name": "MainScreen::Control",
+      "filePath": "apps/raylib/screens/MainScreen.h",
+      "lineRange": [
+        42,
+        42
+      ],
+      "summary": "DashboardData nhận các bộ đếm học liệu, người dùng, câu hỏi, Favorites, quiz, chuỗi học và ngày hoạt động UTC. MainScreenEvent chuyển ý định chọn section, đăng xuất, đóng hoặc đổi mật khẩu. MainScreen giữ focus và trạng thái lịch, dùng Section và DTO công khai. Control đặt ID cho các nút. hasFocus và clearFocus phối hợp điều hướng Tab liên vùng. resetDashboardMonth trở về tháng hiện tại và bỏ chọn ngày. update, draw, tab cài ở file tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "enum Control"
+    },
+    {
+      "id": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "type": "file",
+      "name": "ResourcesScreen.cpp",
+      "filePath": "apps/raylib/screens/ResourcesScreen.cpp",
+      "summary": "Cài màn tra cứu, xem chi tiết, Favorites và form học liệu. Màn nhận dữ liệu đã lấy từ backend và sử dụng UITheme, UiLayout, helper nhập và model API công khai.",
+      "tags": [],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:apps/raylib/screens/ResourcesScreen.cpp:ResourceUiLayout@10:0",
+      "type": "class",
+      "name": "ResourceUiLayout",
+      "filePath": "apps/raylib/screens/ResourcesScreen.cpp",
+      "lineRange": [
+        10,
+        30
+      ],
+      "summary": "ResourceUiLayout gom tọa độ các bộ lọc, danh sách, vùng chi tiết, phân trang, banner và nút theo vai trò. layout tính hình học, số hàng nhìn thấy và vùng hành động từ kích thước cửa sổ, selection và thông báo. typeName đổi loại học liệu sang nhãn hiển thị. favoriteLabel chọn nhãn tương ứng trạng thái đã lưu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct ResourceUiLayout"
+    },
+    {
+      "id": "function:apps/raylib/screens/ResourcesScreen.cpp:typeName@39:13",
+      "type": "function",
+      "name": "typeName",
+      "filePath": "apps/raylib/screens/ResourcesScreen.cpp",
+      "lineRange": [
+        39,
+        46
+      ],
+      "summary": "ResourceUiLayout gom tọa độ các bộ lọc, danh sách, vùng chi tiết, phân trang, banner và nút theo vai trò. layout tính hình học, số hàng nhìn thấy và vùng hành động từ kích thước cửa sổ, selection và thông báo. typeName đổi loại học liệu sang nhãn hiển thị. favoriteLabel chọn nhãn tương ứng trạng thái đã lưu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "char * typeName(ResourceType type)"
+    },
+    {
+      "id": "function:apps/raylib/screens/ResourcesScreen.cpp:favoriteLabel@50:13",
+      "type": "function",
+      "name": "favoriteLabel",
+      "filePath": "apps/raylib/screens/ResourcesScreen.cpp",
+      "lineRange": [
+        50,
+        53
+      ],
+      "summary": "ResourceUiLayout gom tọa độ các bộ lọc, danh sách, vùng chi tiết, phân trang, banner và nút theo vai trò. layout tính hình học, số hàng nhìn thấy và vùng hành động từ kích thước cửa sổ, selection và thông báo. typeName đổi loại học liệu sang nhãn hiển thị. favoriteLabel chọn nhãn tương ứng trạng thái đã lưu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "char * favoriteLabel(const std::optional<bool>& selected)"
+    },
+    {
+      "id": "function:apps/raylib/screens/ResourcesScreen.cpp:layout@55:18",
+      "type": "function",
+      "name": "layout",
+      "filePath": "apps/raylib/screens/ResourcesScreen.cpp",
+      "lineRange": [
+        55,
+        107
+      ],
+      "summary": "ResourceUiLayout gom tọa độ các bộ lọc, danh sách, vùng chi tiết, phân trang, banner và nút theo vai trò. layout tính hình học, số hàng nhìn thấy và vùng hành động từ kích thước cửa sổ, selection và thông báo. typeName đổi loại học liệu sang nhãn hiển thị. favoriteLabel chọn nhãn tương ứng trạng thái đã lưu.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "ResourceUiLayout layout(UserRole role, bool hasSelected, const std::optional<bool>& favorite = {}, const std::string& message = {})"
+    },
+    {
+      "id": "function:apps/raylib/screens/ResourcesScreen.cpp:formDialog@109:11",
+      "type": "function",
+      "name": "formDialog",
+      "filePath": "apps/raylib/screens/ResourcesScreen.cpp",
+      "lineRange": [
+        109,
+        109
+      ],
+      "summary": "Trả trực tiếp biểu thức UiLayout::centeredDialog(760.0f, 580.0f, 20.0f).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle formDialog()"
+    },
+    {
+      "id": "function:apps/raylib/screens/ResourcesScreen.cpp:formTypeButton@110:11",
+      "type": "function",
+      "name": "formTypeButton",
+      "filePath": "apps/raylib/screens/ResourcesScreen.cpp",
+      "lineRange": [
+        110,
+        110
+      ],
+      "summary": "formDialog, formTypeButton, formLevelButton, formField, formSaveButton và formCancelButton đặt khung, cột trường và nút. resourceFields tạo bộ trường riêng cho Vocabulary, Grammar, Kanji. cyclePartOfSpeech quay vòng token từ loại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle formTypeButton()"
+    },
+    {
+      "id": "function:apps/raylib/screens/ResourcesScreen.cpp:formLevelButton@111:11",
+      "type": "function",
+      "name": "formLevelButton",
+      "filePath": "apps/raylib/screens/ResourcesScreen.cpp",
+      "lineRange": [
+        111,
+        111
+      ],
+      "summary": "formDialog, formTypeButton, formLevelButton, formField, formSaveButton và formCancelButton đặt khung, cột trường và nút. resourceFields tạo bộ trường riêng cho Vocabulary, Grammar, Kanji. cyclePartOfSpeech quay vòng token từ loại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle formLevelButton()"
+    },
+    {
+      "id": "function:apps/raylib/screens/ResourcesScreen.cpp:formField@112:11",
+      "type": "function",
+      "name": "formField",
+      "filePath": "apps/raylib/screens/ResourcesScreen.cpp",
+      "lineRange": [
+        112,
+        123
+      ],
+      "summary": "formDialog, formTypeButton, formLevelButton, formField, formSaveButton và formCancelButton đặt khung, cột trường và nút. resourceFields tạo bộ trường riêng cho Vocabulary, Grammar, Kanji. cyclePartOfSpeech quay vòng token từ loại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle formField(std::size_t index, std::size_t count)"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "class:apps/raylib/screens/BackendScreen.cpp:BackendUiLayout@20:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:isCollection@25:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:sectionHelp@29:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:layout@41:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:layout@41:17",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 43.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:layout@41:17",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:isCollection@25:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi isCollection tại dòng 44.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:layout@41:17",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::bannerHeight@327:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::bannerHeight tại dòng 51.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:supportsRowDetails@75:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsButton@79:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsButton@79:11",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::buttonWidth@165:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::buttonWidth tại dòng 80.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsDialog@83:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsDialog@83:11",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::centeredDialog@23:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::centeredDialog tại dòng 84.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsDialog@83:11",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::centeredDialog@23:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::centeredDialog tại dòng 85.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsViewport@87:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsClose@90:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:rowDetails@94:35",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:rowDetails@94:35",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::wrap@271:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::wrap tại dòng 101.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsHeight@106:7",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:accountRoleFilterBounds@112:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:accountRows@116:26",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:action@124:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "class:apps/raylib/screens/BackendScreen.cpp:KanaCell@126:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "class:apps/raylib/screens/BackendScreen.cpp:KanaHeading@130:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "class:apps/raylib/screens/BackendScreen.cpp:KanaChart@134:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:kanaTab@141:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:kanaGroup@145:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:kanaChart@154:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:kanaChart@154:11",
+      "target": "function:apps/raylib/Utf8.h:Utf8::encode@43:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::encode tại dòng 186.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:kanaChart@154:11",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:kanaGroup@145:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi kanaGroup tại dòng 217.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:kanaChart@154:11",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:add@182:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:kanaChart@154:11",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:code@186:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:kanaChart@154:11",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:addGlyph@187:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:kanaChart@154:11",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:addTable@191:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:kanaOnScreen@236:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "class:apps/raylib/screens/BackendScreen.cpp:KanaDialog@241:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:kanaDialog@244:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:kanaDialog@244:12",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::centeredDialog@23:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::centeredDialog tại dòng 245.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:kanaMotion@251:7",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:kanaMotion@251:7",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::motionEnabled@54:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::motionEnabled tại dòng 252.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:kanaMotion@251:7",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::easeOut@56:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::easeOut tại dòng 253.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:centeredKanaText@256:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:centeredKanaText@256:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::ellipsize@304:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::ellipsize tại dòng 257.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:centeredKanaText@256:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::measureText@157:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::measureText tại dòng 258.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:centeredKanaText@256:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 259.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:isTableSection@262:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "class:apps/raylib/screens/BackendScreen.cpp:Event@267:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "class:apps/raylib/screens/BackendScreen.cpp:TableAction@268:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:tableActions@270:43",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:tableActionBounds@295:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:tableActionBounds@295:11",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:isCollection@25:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi isCollection tại dòng 296.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:tableActionBounds@295:11",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:action@124:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi action tại dòng 296.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:tableActionBounds@295:11",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:action@124:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi action tại dòng 298.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "class:apps/raylib/screens/BackendScreen.cpp:BackendTableLayout@301:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:tableLayout@309:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:tableLayout@309:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:supportsRowDetails@75:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi supportsRowDetails tại dòng 311.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:tableLayout@309:20",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::measureText@157:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::measureText tại dòng 318.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:tableLayout@309:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:column@318:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:tableRowBounds@343:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:confirmDialog@348:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:confirmDialog@348:11",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::centeredDialog@23:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::centeredDialog tại dòng 349.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:confirmYes@351:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:confirmNo@352:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::click@356:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::click@356:6",
+      "target": "function:apps/raylib/UiInput.h:UiInput::click@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::click tại dòng 357.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::button@359:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::controlButton@362:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::controlButton@362:6",
+      "target": "function:apps/raylib/screens/BackendScreen.h:BackendScreen::modalOpen@78:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi modalOpen tại dòng 363.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::tab@366:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::tab@366:6",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:isTableSection@262:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi isTableSection tại dòng 377.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::tab@366:6",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:accountRows@116:26",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accountRows tại dòng 378.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::tab@366:6",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:supportsRowDetails@75:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi supportsRowDetails tại dòng 385.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::tab@366:6",
+      "target": "function:apps/raylib/screens/BackendScreen.h:BackendScreen::hasSelection@122:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi hasSelection tại dòng 385.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::tab@366:6",
+      "target": "function:apps/raylib/screens/StudyScreen.cpp:BackendScreen::addStudyControls@205:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi addStudyControls tại dòng 386.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::tab@366:6",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:tableActions@270:43",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi tableActions tại dòng 387.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::tab@366:6",
+      "target": "function:apps/raylib/screens/BackendScreen.h:BackendScreen::hasSelection@122:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi hasSelection tại dòng 388.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::tab@366:6",
+      "target": "function:apps/raylib/screens/BackendScreen.h:BackendScreen::actionControl@87:16",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi actionControl tại dòng 388.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::tab@366:6",
+      "target": "function:apps/raylib/screens/StudyScreen.cpp:BackendScreen::revealQuizOption@261:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi revealQuizOption tại dòng 390.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::tab@366:6",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:layout@41:17",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi layout tại dòng 390.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::navigate@394:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::navigate@394:6",
+      "target": "function:apps/raylib/screens/AdminForm.cpp:BackendScreen::closeForm@52:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi closeForm tại dòng 396.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::navigate@394:6",
+      "target": "function:apps/raylib/screens/BackendScreen.h:BackendScreen::clearFocus@82:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi clearFocus tại dòng 400.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::revalidate@408:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::revalidate@408:6",
+      "target": "function:apps/raylib/screens/BackendScreen.h:BackendScreen::hasSelection@122:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi hasSelection tại dòng 409.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::reset@424:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::reset@424:6",
+      "target": "function:apps/raylib/screens/AdminForm.cpp:BackendScreen::closeForm@52:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi closeForm tại dòng 425.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::reset@424:6",
+      "target": "function:apps/raylib/screens/BackendScreen.h:BackendScreen::clearFocus@82:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi clearFocus tại dòng 439.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/BackendScreen.cpp",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:layout@41:17",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi layout tại dòng 445.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::updateAlphabet@678:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi updateAlphabet tại dòng 447.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsDialog@83:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi rowDetailsDialog tại dòng 451.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsViewport@87:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi rowDetailsViewport tại dòng 452.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsClose@90:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi rowDetailsClose tại dòng 453.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/UiInput.h:UiInput::scroll@66:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::scroll tại dòng 454.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsHeight@106:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi rowDetailsHeight tại dòng 454.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:rowDetails@94:35",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi rowDetails tại dòng 454.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::updateConfirmation@541:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi updateConfirmation tại dòng 458.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/AdminForm.cpp:BackendScreen::updateForm@81:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi updateForm tại dòng 460.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/AdminForm.cpp:BackendScreen::closeForm@52:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi closeForm tại dòng 461.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::bannerHeight@327:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::bannerHeight tại dòng 463.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/UiInput.h:UiInput::scroll@66:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::scroll tại dòng 465.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::confirm@536:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi confirm tại dòng 476.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/StudyScreen.cpp:BackendScreen::updateReview@236:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi updateReview tại dòng 483.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/StudyScreen.cpp:BackendScreen::updateQuiz@275:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi updateQuiz tại dòng 484.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:accountRoleFilterBounds@112:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accountRoleFilterBounds tại dòng 486.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::revalidate@408:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi revalidate tại dòng 489.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:isTableSection@262:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi isTableSection tại dòng 492.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:supportsRowDetails@75:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi supportsRowDetails tại dòng 493.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsButton@79:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi rowDetailsButton tại dòng 494.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.h:BackendScreen::hasSelection@122:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi hasSelection tại dòng 494.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.h:BackendScreen::hasSelection@122:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi hasSelection tại dòng 495.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/UiInput.h:UiInput::confirm@18:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::confirm tại dòng 495.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:accountRows@116:26",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accountRows tại dòng 502.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:tableLayout@309:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi tableLayout tại dòng 504.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::click@356:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 514.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:tableRowBounds@343:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi tableRowBounds tại dòng 514.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/UiInput.h:UiInput::rowKey@49:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::rowKey tại dòng 519.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.h:BackendScreen::hasSelection@122:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi hasSelection tại dòng 521.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/UiInput.h:UiInput::row@51:35",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::row tại dòng 523.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/UiInput.h:UiInput::revealRow@61:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::revealRow tại dòng 525.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::updateAlphabet@678:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi updateAlphabet tại dòng 530.",
+      "weight": 0.8
+    }
+  ]
+}

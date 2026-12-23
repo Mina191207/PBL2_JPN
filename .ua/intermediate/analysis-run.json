@@ -1,0 +1,37 @@
+{
+  "runId": "9f132cac-b8e1-41ff-8f9c-a7aeec8e9aaf",
+  "projectRoot": "D:\\Truong Le\\PBL 2",
+  "inputIdentity": "4219659ab73a56328a72f7cf7ac784b763da8860086fc5f7b161df925f7bf32d",
+  "configuration": {
+    "outputLanguage": "vi",
+    "exclude": [
+      "/build/",
+      "/build-*/",
+      "/cmake-build-*/",
+      "**/third_party/",
+      "**/third-party/",
+      "**/vendor/",
+      "**/external/",
+      "/assets/",
+      "/.agents/",
+      "/.impeccable/",
+      "/docs/report/",
+      "/outputs/",
+      "/skills-lock.json",
+      "/PBL2_Prompt_Codex_Bao_Cao (1).md",
+      "/*.docx",
+      "/database/user.txt",
+      "/database/favorites.txt",
+      "/database/question.txt",
+      "/database/search_history.txt"
+    ],
+    "review": false,
+    "mode": "full"
+  },
+  "context": {
+    "configurationFile": "D:\\Truong Le\\PBL 2\\.ua\\intermediate\\analysis-config.json"
+  },
+  "selectionDigest": "5e5ffa46fe07ba4a1fcb20ae3130933863d0a7eb3b6d276c89cdaa5b23a6e0ad",
+  "manifestFile": "batches.json",
+  "manifestDigest": "9cf62fdc29df0e756c98bd979bb4706b0740f37c4134f8c295e4a008973a1bb4"
+}

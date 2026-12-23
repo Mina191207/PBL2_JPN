@@ -1,0 +1,1214 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/storage/DataStore.cpp",
+      "type": "file",
+      "name": "DataStore.cpp",
+      "filePath": "src/storage/DataStore.cpp",
+      "summary": "File hỗ trợ của dự án.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/storage/DataStore.cpp:DataStore::lowerAscii@6:13",
+      "type": "function",
+      "name": "DataStore::lowerAscii",
+      "filePath": "src/storage/DataStore.cpp",
+      "lineRange": [
+        6,
+        11
+      ],
+      "summary": "lowerAscii · Hạ A–Z trong bản sao chuỗi, phục vụ khóa tên tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string DataStore::lowerAscii(std::string value)"
+    },
+    {
+      "id": "function:src/storage/DataStore.cpp:DataStore::rebuildIndexes@12:6",
+      "type": "function",
+      "name": "DataStore::rebuildIndexes",
+      "filePath": "src/storage/DataStore.cpp",
+      "lineRange": [
+        12,
+        47
+      ],
+      "summary": "rebuildIndexes · Xây bằng map tạm cho học liệu, người theo ID/tên, cấp và câu hỏi. Ném lỗi nếu trùng khóa và chỉ swap chỉ mục khi xây thành công cả nhóm. Độ phức tạp kỳ vọng tuyến tính theo tổng số bản ghi được lập chỉ mục.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void DataStore::rebuildIndexes()"
+    },
+    {
+      "id": "function:src/storage/DataStore.cpp:DataStore::findResource@48:17",
+      "type": "function",
+      "name": "DataStore::findResource",
+      "filePath": "src/storage/DataStore.cpp",
+      "lineRange": [
+        48,
+        62
+      ],
+      "summary": "findResource · Tra resourceById, dùng cặp loại–vị trí để trả con trỏ lớp cơ sở.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Resource * DataStore::findResource(const ResourceId& id) const noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "function",
+      "name": "DataStore::findLevel",
+      "filePath": "src/storage/DataStore.cpp",
+      "lineRange": [
+        63,
+        66
+      ],
+      "summary": "findLevel, findUser · Tra map và trả con trỏ vào vector tương ứng, hoặc nullptr.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Level * DataStore::findLevel(const LevelId& id) const noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.cpp:DataStore::findUser@67:13",
+      "type": "function",
+      "name": "DataStore::findUser",
+      "filePath": "src/storage/DataStore.cpp",
+      "lineRange": [
+        67,
+        70
+      ],
+      "summary": "findLevel, findUser · Tra map và trả con trỏ vào vector tương ứng, hoặc nullptr.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "User * DataStore::findUser(const UserId& id) const noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "type": "function",
+      "name": "DataStore::validateRelations",
+      "filePath": "src/storage/DataStore.cpp",
+      "lineRange": [
+        71,
+        136
+      ],
+      "summary": "validateRelations · Kiểm tra cặp nhóm–tên cấp, yêu cầu có Admin ACTIVE khi bật cờ, cấp tham chiếu của học liệu, uniqueness và liên kết Favorites, owner lịch sử, ID và ký tự bảng chữ, cấp JLPT của câu hỏi/lần làm quiz, học liệu cùng cấp với Question và owner của Attempt. Dùng unordered_set để bắt trùng.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void DataStore::validateRelations(bool requireAdmin) const"
+    },
+    {
+      "id": "function:src/storage/DataStore.cpp:DataStore::swap@137:6",
+      "type": "function",
+      "name": "DataStore::swap",
+      "filePath": "src/storage/DataStore.cpp",
+      "lineRange": [
+        137,
+        155
+      ],
+      "summary": "swap · Hoán đổi đồng thời tất cả vector, danh sách, bit dirty và map, giữ sự tương ứng giữa vị trí phần tử và chỉ mục.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void DataStore::swap(DataStore& other) noexcept"
+    },
+    {
+      "id": "file:src/storage/DataStore.h",
+      "type": "file",
+      "name": "DataStore.h",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "ResourceLocation cặp loại học liệu và chỉ số phần tử trong vector tương ứng. StoreTable biểu diễn 11 bảng bằng bitmask, PACKAGE gộp metadata Resource, ba bảng chi tiết và Level, còn ALL gộp đủ 11 bit. operator| gộp nhóm, operator& lấy giao, operator~ đảo các bit của kiểu nền và operator|= cập nhật toán hạng trái bằng phép gộp.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/storage/DataStore.h:ResourceLocation@18:0",
+      "type": "class",
+      "name": "ResourceLocation",
+      "filePath": "src/storage/DataStore.h",
+      "lineRange": [
+        18,
+        21
+      ],
+      "summary": "ResourceLocation cặp loại học liệu và chỉ số phần tử trong vector tương ứng. StoreTable biểu diễn 11 bảng bằng bitmask, PACKAGE gộp metadata Resource, ba bảng chi tiết và Level, còn ALL gộp đủ 11 bit. operator| gộp nhóm, operator& lấy giao, operator~ đảo các bit của kiểu nền và operator|= cập nhật toán hạng trái bằng phép gộp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct ResourceLocation"
+    },
+    {
+      "id": "class:src/storage/DataStore.h:StoreTable@23:0",
+      "type": "class",
+      "name": "StoreTable",
+      "filePath": "src/storage/DataStore.h",
+      "lineRange": [
+        23,
+        29
+      ],
+      "summary": "ResourceLocation cặp loại học liệu và chỉ số phần tử trong vector tương ứng. StoreTable biểu diễn 11 bảng bằng bitmask, PACKAGE gộp metadata Resource, ba bảng chi tiết và Level, còn ALL gộp đủ 11 bit. operator| gộp nhóm, operator& lấy giao, operator~ đảo các bit của kiểu nền và operator|= cập nhật toán hạng trái bằng phép gộp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "enum class StoreTable : unsigned"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:operator|@30:22",
+      "type": "function",
+      "name": "operator|",
+      "filePath": "src/storage/DataStore.h",
+      "lineRange": [
+        30,
+        32
+      ],
+      "summary": "Trả trực tiếp biểu thức static_cast<StoreTable>(static_cast<unsigned>(a) | static_cast<unsigned>(b)).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "StoreTable operator|(StoreTable a, StoreTable b) noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:operator&@33:22",
+      "type": "function",
+      "name": "operator&",
+      "filePath": "src/storage/DataStore.h",
+      "lineRange": [
+        33,
+        35
+      ],
+      "summary": "Trả trực tiếp biểu thức static_cast<StoreTable>(static_cast<unsigned>(a) & static_cast<unsigned>(b)).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "StoreTable operator&(StoreTable a, StoreTable b) noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:operator~@36:22",
+      "type": "function",
+      "name": "operator~",
+      "filePath": "src/storage/DataStore.h",
+      "lineRange": [
+        36,
+        38
+      ],
+      "summary": "Trả trực tiếp biểu thức static_cast<StoreTable>(~static_cast<unsigned>(tables)).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "StoreTable operator~(StoreTable tables) noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:operator|=@39:20",
+      "type": "function",
+      "name": "operator|=",
+      "filePath": "src/storage/DataStore.h",
+      "lineRange": [
+        39,
+        39
+      ],
+      "summary": "Trả trực tiếp biểu thức a = a | b.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "StoreTable & operator|=(StoreTable& a, StoreTable b) noexcept"
+    },
+    {
+      "id": "class:src/storage/DataStore.h:DataStore@41:0",
+      "type": "class",
+      "name": "DataStore",
+      "filePath": "src/storage/DataStore.h",
+      "lineRange": [
+        41,
+        66
+      ],
+      "summary": "DataStore sở hữu vector của hầu hết bản ghi, DoublyLinkedList<SearchHistory> cho lịch sử, các chỉ mục unordered_map và dirtyTables. dirty() kiểm tra mặt nạ khác NONE. Header khai báo rebuildIndexes, validateRelations, swap, findResource, findLevel, findUser, lowerAscii và tập hợp các kiểu miền, danh sách liên kết, tiện ích phát ID.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "class DataStore"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:DataStore::dirty@54:10",
+      "type": "function",
+      "name": "DataStore::dirty",
+      "filePath": "src/storage/DataStore.h",
+      "lineRange": [
+        54,
+        54
+      ],
+      "summary": "Trả trực tiếp biểu thức dirtyTables != StoreTable::NONE.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool dirty() const noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:DataStore::rebuildIndexes@59:10",
+      "type": "function",
+      "name": "DataStore::rebuildIndexes",
+      "filePath": "src/storage/DataStore.h",
+      "lineRange": [
+        59,
+        59
+      ],
+      "summary": "DataStore sở hữu vector của hầu hết bản ghi, DoublyLinkedList<SearchHistory> cho lịch sử, các chỉ mục unordered_map và dirtyTables. dirty() kiểm tra mặt nạ khác NONE. Header khai báo rebuildIndexes, validateRelations, swap, findResource, findLevel, findUser, lowerAscii và tập hợp các kiểu miền, danh sách liên kết, tiện ích phát ID.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void rebuildIndexes()"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:DataStore::validateRelations@60:10",
+      "type": "function",
+      "name": "DataStore::validateRelations",
+      "filePath": "src/storage/DataStore.h",
+      "lineRange": [
+        60,
+        60
+      ],
+      "summary": "DataStore sở hữu vector của hầu hết bản ghi, DoublyLinkedList<SearchHistory> cho lịch sử, các chỉ mục unordered_map và dirtyTables. dirty() kiểm tra mặt nạ khác NONE. Header khai báo rebuildIndexes, validateRelations, swap, findResource, findLevel, findUser, lowerAscii và tập hợp các kiểu miền, danh sách liên kết, tiện ích phát ID.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void validateRelations(bool requireAdmin = false) const"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:DataStore::swap@61:10",
+      "type": "function",
+      "name": "DataStore::swap",
+      "filePath": "src/storage/DataStore.h",
+      "lineRange": [
+        61,
+        61
+      ],
+      "summary": "DataStore sở hữu vector của hầu hết bản ghi, DoublyLinkedList<SearchHistory> cho lịch sử, các chỉ mục unordered_map và dirtyTables. dirty() kiểm tra mặt nạ khác NONE. Header khai báo rebuildIndexes, validateRelations, swap, findResource, findLevel, findUser, lowerAscii và tập hợp các kiểu miền, danh sách liên kết, tiện ích phát ID.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void swap(DataStore& other) noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:DataStore::findResource@62:21",
+      "type": "function",
+      "name": "DataStore::findResource",
+      "filePath": "src/storage/DataStore.h",
+      "lineRange": [
+        62,
+        62
+      ],
+      "summary": "DataStore sở hữu vector của hầu hết bản ghi, DoublyLinkedList<SearchHistory> cho lịch sử, các chỉ mục unordered_map và dirtyTables. dirty() kiểm tra mặt nạ khác NONE. Header khai báo rebuildIndexes, validateRelations, swap, findResource, findLevel, findUser, lowerAscii và tập hợp các kiểu miền, danh sách liên kết, tiện ích phát ID.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Resource * findResource(const ResourceId& id) const noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:DataStore::findLevel@63:18",
+      "type": "function",
+      "name": "DataStore::findLevel",
+      "filePath": "src/storage/DataStore.h",
+      "lineRange": [
+        63,
+        63
+      ],
+      "summary": "DataStore sở hữu vector của hầu hết bản ghi, DoublyLinkedList<SearchHistory> cho lịch sử, các chỉ mục unordered_map và dirtyTables. dirty() kiểm tra mặt nạ khác NONE. Header khai báo rebuildIndexes, validateRelations, swap, findResource, findLevel, findUser, lowerAscii và tập hợp các kiểu miền, danh sách liên kết, tiện ích phát ID.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Level * findLevel(const LevelId& id) const noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:DataStore::findUser@64:17",
+      "type": "function",
+      "name": "DataStore::findUser",
+      "filePath": "src/storage/DataStore.h",
+      "lineRange": [
+        64,
+        64
+      ],
+      "summary": "DataStore sở hữu vector của hầu hết bản ghi, DoublyLinkedList<SearchHistory> cho lịch sử, các chỉ mục unordered_map và dirtyTables. dirty() kiểm tra mặt nạ khác NONE. Header khai báo rebuildIndexes, validateRelations, swap, findResource, findLevel, findUser, lowerAscii và tập hợp các kiểu miền, danh sách liên kết, tiện ích phát ID.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "User * findUser(const UserId& id) const noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:DataStore::lowerAscii@65:24",
+      "type": "function",
+      "name": "DataStore::lowerAscii",
+      "filePath": "src/storage/DataStore.h",
+      "lineRange": [
+        65,
+        65
+      ],
+      "summary": "DataStore sở hữu vector của hầu hết bản ghi, DoublyLinkedList<SearchHistory> cho lịch sử, các chỉ mục unordered_map và dirtyTables. dirty() kiểm tra mặt nạ khác NONE. Header khai báo rebuildIndexes, validateRelations, swap, findResource, findLevel, findUser, lowerAscii và tập hợp các kiểu miền, danh sách liên kết, tiện ích phát ID.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string lowerAscii(std::string value)"
+    },
+    {
+      "id": "file:tests/support/Fixture.h",
+      "type": "file",
+      "name": "Fixture.h",
+      "filePath": "tests/support/Fixture.h",
+      "summary": "fixture dựng một DataStore có admin, hai learner, JLPT N5/N4, ba kiểu học liệu, kana, favorite, lịch sử, câu hỏi active và inactive, cùng một attempt. Hàm tạo chỉ mục và kiểm tra liên kết với yêu cầu có admin trước khi trả giá trị.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tests/support/Fixture.h:fixture@6:18",
+      "type": "function",
+      "name": "fixture",
+      "filePath": "tests/support/Fixture.h",
+      "lineRange": [
+        6,
+        28
+      ],
+      "summary": "fixture dựng một DataStore có admin, hai learner, JLPT N5/N4, ba kiểu học liệu, kana, favorite, lịch sử, câu hỏi active và inactive, cùng một attempt. Hàm tạo chỉ mục và kiểm tra liên kết với yêu cầu có admin trước khi trả giá trị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "DataStore fixture()"
+    },
+    {
+      "id": "function:tests/support/Fixture.h:saveFixture@29:13",
+      "type": "function",
+      "name": "saveFixture",
+      "filePath": "tests/support/Fixture.h",
+      "lineRange": [
+        29,
+        32
+      ],
+      "summary": "saveFixture gọi FileStorage::saveAll và dùng CHECK để dừng test nếu fixture chưa ghi được.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void saveFixture(const std::filesystem::path& folder, const DataStore& data)"
+    },
+    {
+      "id": "file:tests/support/ReplacedFiles.h",
+      "type": "file",
+      "name": "ReplacedFiles.h",
+      "filePath": "tests/support/ReplacedFiles.h",
+      "summary": "Constructor ReplacedFiles(path) tạo hard link trong một TempDirectory cho từng file TXT thường. Hard link giữ danh tính file cũ để đối chiếu sau thao tác ghi.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:tests/support/ReplacedFiles.h:ReplacedFiles@7:0",
+      "type": "class",
+      "name": "ReplacedFiles",
+      "filePath": "tests/support/ReplacedFiles.h",
+      "lineRange": [
+        7,
+        26
+      ],
+      "summary": "Constructor ReplacedFiles(path) tạo hard link trong một TempDirectory cho từng file TXT thường. Hard link giữ danh tính file cũ để đối chiếu sau thao tác ghi.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct ReplacedFiles"
+    },
+    {
+      "id": "function:tests/support/ReplacedFiles.h:ReplacedFiles::ReplacedFiles@11:14",
+      "type": "function",
+      "name": "ReplacedFiles::ReplacedFiles",
+      "filePath": "tests/support/ReplacedFiles.h",
+      "lineRange": [
+        11,
+        16
+      ],
+      "summary": "Constructor ReplacedFiles(path) tạo hard link trong một TempDirectory cho từng file TXT thường. Hard link giữ danh tính file cũ để đối chiếu sau thao tác ghi.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ReplacedFiles(const std::filesystem::path& path)"
+    },
+    {
+      "id": "function:tests/support/ReplacedFiles.h:ReplacedFiles::names@18:27",
+      "type": "function",
+      "name": "ReplacedFiles::names",
+      "filePath": "tests/support/ReplacedFiles.h",
+      "lineRange": [
+        18,
+        25
+      ],
+      "summary": "names so sánh mỗi link với file hiện tại bằng std::filesystem::equivalent, trả tập tên các file đã bị thay thế. test_search, test_storage và benchmark dùng kết quả để kiểm chứng phạm vi ghi thực tế.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::set<std::string> names() const"
+    },
+    {
+      "id": "file:tests/support/TestSupport.h",
+      "type": "file",
+      "name": "TestSupport.h",
+      "filePath": "tests/support/TestSupport.h",
+      "summary": "CHECK là macro đánh giá biểu thức cả khi có NDEBUG. Khi điều kiện sai, macro ném std::runtime_error chứa tên file, số dòng và biểu thức.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tests/support/TestSupport.h:throws@15:24",
+      "type": "function",
+      "name": "throws",
+      "filePath": "tests/support/TestSupport.h",
+      "lineRange": [
+        15,
+        19
+      ],
+      "summary": "throws<F> chạy callable, đánh dấu khi bắt được std::exception, rồi kiểm tra có ngoại lệ bằng CHECK.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void throws(F action)"
+    },
+    {
+      "id": "class:tests/support/TestSupport.h:TempDirectory@20:0",
+      "type": "class",
+      "name": "TempDirectory",
+      "filePath": "tests/support/TestSupport.h",
+      "lineRange": [
+        20,
+        35
+      ],
+      "summary": "TempDirectory sở hữu đường dẫn fixture. Constructor thử tạo thư mục ngẫu nhiên tối đa mười lần trong thư mục tạm, destructor dọn cây thư mục qua overload nhận std::error_code. Copy constructor và copy assignment bị xóa để chỉ một đối tượng thực hiện dọn dẹp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct TempDirectory"
+    },
+    {
+      "id": "function:tests/support/TestSupport.h:TempDirectory::TempDirectory@22:5",
+      "type": "function",
+      "name": "TempDirectory::TempDirectory",
+      "filePath": "tests/support/TestSupport.h",
+      "lineRange": [
+        22,
+        28
+      ],
+      "summary": "TempDirectory sở hữu đường dẫn fixture. Constructor thử tạo thư mục ngẫu nhiên tối đa mười lần trong thư mục tạm, destructor dọn cây thư mục qua overload nhận std::error_code. Copy constructor và copy assignment bị xóa để chỉ một đối tượng thực hiện dọn dẹp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "TempDirectory()"
+    },
+    {
+      "id": "function:tests/support/TestSupport.h:TempDirectory::TempDirectory@29:5",
+      "type": "function",
+      "name": "TempDirectory::TempDirectory",
+      "filePath": "tests/support/TestSupport.h",
+      "lineRange": [
+        29,
+        29
+      ],
+      "summary": "Khai báo C++ đánh dấu thao tác theo quy tắc của lớp (delete).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "TempDirectory(const TempDirectory&)"
+    },
+    {
+      "id": "function:tests/support/TestSupport.h:TempDirectory::operator=@30:20",
+      "type": "function",
+      "name": "TempDirectory::operator=",
+      "filePath": "tests/support/TestSupport.h",
+      "lineRange": [
+        30,
+        30
+      ],
+      "summary": "Khai báo C++ đánh dấu thao tác theo quy tắc của lớp (delete).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "TempDirectory & operator=(const TempDirectory&)"
+    },
+    {
+      "id": "function:tests/support/TestSupport.h:TempDirectory::~TempDirectory@31:5",
+      "type": "function",
+      "name": "TempDirectory::~TempDirectory",
+      "filePath": "tests/support/TestSupport.h",
+      "lineRange": [
+        31,
+        34
+      ],
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "~TempDirectory()"
+    },
+    {
+      "id": "function:tests/support/TestSupport.h:writeFile@36:13",
+      "type": "function",
+      "name": "writeFile",
+      "filePath": "tests/support/TestSupport.h",
+      "lineRange": [
+        36,
+        41
+      ],
+      "summary": "writeFile ghi byte ở chế độ nhị phân, thay toàn bộ nội dung và kiểm tra trạng thái sau khi đóng stream.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void writeFile(const std::filesystem::path& path, const std::string& bytes)"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/application/managers/UserManager.cpp",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::replacePassword@126:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/managers/UserManager.h",
+      "target": "file:src/storage/DataStore.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/UserManager.h",
+      "target": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::replacePassword@10:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::replacePassword@10:10",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::replacePassword@126:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::UserManager@13:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::UserManager@13:14",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::UserManager@4:1",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::login@14:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::login@14:10",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::login@22:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::logout@15:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::logout@15:10",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::logout@8:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::currentUser@16:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::currentUser@16:17",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::sessionEpoch@17:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::sessionEpoch@17:17",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::sessionEpoch@18:13",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::isAdmin@18:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::isAdmin@18:10",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::create@19:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::create@19:10",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::create@43:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::setStatus@20:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::setStatus@20:10",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::setStatus@64:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::resetPassword@21:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::resetPassword@21:10",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::resetPassword@99:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::changePassword@22:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::changePassword@22:10",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::changePassword@112:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/storage/DataStore.cpp",
+      "target": "file:src/storage/DataStore.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.cpp",
+      "target": "function:src/storage/DataStore.cpp:DataStore::lowerAscii@6:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.cpp",
+      "target": "function:src/storage/DataStore.cpp:DataStore::rebuildIndexes@12:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::rebuildIndexes@12:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::lowerAscii@6:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi lowerAscii tại dòng 33.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/storage/DataStore.cpp",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findResource@48:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.cpp",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.cpp",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findUser@67:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.cpp",
+      "target": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi findLevel tại dòng 85.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi findLevel tại dòng 88.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi findLevel tại dòng 91.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findUser@67:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi findUser tại dòng 98.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findResource@48:17",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi findResource tại dòng 98.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findUser@67:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi findUser tại dòng 106.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi findLevel tại dòng 120.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findResource@48:17",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi findResource tại dòng 124.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi findLevel tại dòng 132.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findUser@67:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi findUser tại dòng 133.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/storage/DataStore.cpp",
+      "target": "function:src/storage/DataStore.cpp:DataStore::swap@137:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/IdGenerator.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/pbl2/domain/AlphabetEntry.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/pbl2/domain/Question.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/pbl2/domain/QuizAttempt.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/pbl2/domain/grammar.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/pbl2/domain/kanji.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/pbl2/domain/level.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/pbl2/domain/search_his.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/pbl2/domain/vocabulary.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:src/domain/favorite.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:src/domain/user.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:src/dsa/LinkedList.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "class:src/storage/DataStore.h:ResourceLocation@18:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "class:src/storage/DataStore.h:StoreTable@23:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "function:src/storage/DataStore.h:operator|@30:22",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "function:src/storage/DataStore.h:operator&@33:22",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "function:src/storage/DataStore.h:operator~@36:22",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "function:src/storage/DataStore.h:operator|=@39:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "class:src/storage/DataStore.h:DataStore@41:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/storage/DataStore.h:DataStore@41:0",
+      "target": "function:src/storage/DataStore.h:DataStore::dirty@54:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/storage/DataStore.h:DataStore@41:0",
+      "target": "function:src/storage/DataStore.h:DataStore::rebuildIndexes@59:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.h:DataStore::rebuildIndexes@59:10",
+      "target": "function:src/storage/DataStore.cpp:DataStore::rebuildIndexes@12:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/storage/DataStore.h:DataStore@41:0",
+      "target": "function:src/storage/DataStore.h:DataStore::validateRelations@60:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.h:DataStore::validateRelations@60:10",
+      "target": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/storage/DataStore.h:DataStore@41:0",
+      "target": "function:src/storage/DataStore.h:DataStore::swap@61:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.h:DataStore::swap@61:10",
+      "target": "function:src/storage/DataStore.cpp:DataStore::swap@137:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/storage/DataStore.h:DataStore@41:0",
+      "target": "function:src/storage/DataStore.h:DataStore::findResource@62:21",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.h:DataStore::findResource@62:21",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findResource@48:17",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/storage/DataStore.h:DataStore@41:0",
+      "target": "function:src/storage/DataStore.h:DataStore::findLevel@63:18",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.h:DataStore::findLevel@63:18",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/storage/DataStore.h:DataStore@41:0",
+      "target": "function:src/storage/DataStore.h:DataStore::findUser@64:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.h:DataStore::findUser@64:17",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findUser@67:13",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/storage/DataStore.h:DataStore@41:0",
+      "target": "function:src/storage/DataStore.h:DataStore::lowerAscii@65:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.h:DataStore::lowerAscii@65:24",
+      "target": "function:src/storage/DataStore.cpp:DataStore::lowerAscii@6:13",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/support/Fixture.h",
+      "target": "file:src/storage/DataStore.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/support/Fixture.h",
+      "target": "file:src/storage/FileStorage.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/support/Fixture.h",
+      "target": "file:tests/support/TestSupport.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/support/Fixture.h",
+      "target": "function:tests/support/Fixture.h:fixture@6:18",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/support/Fixture.h",
+      "target": "function:tests/support/Fixture.h:saveFixture@29:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/support/ReplacedFiles.h",
+      "target": "file:tests/support/TestSupport.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/support/ReplacedFiles.h",
+      "target": "class:tests/support/ReplacedFiles.h:ReplacedFiles@7:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/support/ReplacedFiles.h:ReplacedFiles@7:0",
+      "target": "function:tests/support/ReplacedFiles.h:ReplacedFiles::ReplacedFiles@11:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/support/ReplacedFiles.h:ReplacedFiles@7:0",
+      "target": "function:tests/support/ReplacedFiles.h:ReplacedFiles::names@18:27",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/support/TestSupport.h",
+      "target": "function:tests/support/TestSupport.h:throws@15:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/support/TestSupport.h",
+      "target": "class:tests/support/TestSupport.h:TempDirectory@20:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/support/TestSupport.h:TempDirectory@20:0",
+      "target": "function:tests/support/TestSupport.h:TempDirectory::TempDirectory@22:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/support/TestSupport.h:TempDirectory@20:0",
+      "target": "function:tests/support/TestSupport.h:TempDirectory::TempDirectory@29:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/support/TestSupport.h:TempDirectory@20:0",
+      "target": "function:tests/support/TestSupport.h:TempDirectory::operator=@30:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/support/TestSupport.h:TempDirectory@20:0",
+      "target": "function:tests/support/TestSupport.h:TempDirectory::~TempDirectory@31:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/support/TestSupport.h",
+      "target": "function:tests/support/TestSupport.h:writeFile@36:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,1750 @@
+{
+  "nodes": [
+    {
+      "id": "file:apps/raylib/screens/ChangePasswordDialog.cpp",
+      "type": "file",
+      "name": "ChangePasswordDialog.cpp",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.cpp",
+      "summary": "Cài form đổi mật khẩu và các trạng thái kết quả trên raylib/theme/layout.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.cpp:panel@6:11",
+      "type": "function",
+      "name": "panel",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.cpp",
+      "lineRange": [
+        6,
+        6
+      ],
+      "summary": "Trả trực tiếp biểu thức UiLayout::centeredDialog(560, 435).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle panel()"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.cpp:field@7:11",
+      "type": "function",
+      "name": "field",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.cpp",
+      "lineRange": [
+        7,
+        10
+      ],
+      "summary": "panel tính hộp thoại giữa màn hình, field tính vị trí từng ô, button đặt nút trên hàng cuối. clearPasswords dọn cả ba chuỗi, caret và các font riêng. close đồng thời xóa thông báo và đặt trạng thái đóng. open đặt lại form và chọn ô hiện tại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle field(int index)"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.cpp:button@11:11",
+      "type": "function",
+      "name": "button",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.cpp",
+      "lineRange": [
+        11,
+        14
+      ],
+      "summary": "panel tính hộp thoại giữa màn hình, field tính vị trí từng ô, button đặt nút trên hàng cuối. clearPasswords dọn cả ba chuỗi, caret và các font riêng. close đồng thời xóa thông báo và đặt trạng thái đóng. open đặt lại form và chọn ô hiện tại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle button(float x, float width)"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::clearPasswords@17:6",
+      "type": "function",
+      "name": "ChangePasswordDialog::clearPasswords",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.cpp",
+      "lineRange": [
+        17,
+        22
+      ],
+      "summary": "panel tính hộp thoại giữa màn hình, field tính vị trí từng ô, button đặt nút trên hàng cuối. clearPasswords dọn cả ba chuỗi, caret và các font riêng. close đồng thời xóa thông báo và đặt trạng thái đóng. open đặt lại form và chọn ô hiện tại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void ChangePasswordDialog::clearPasswords() noexcept"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::close@24:6",
+      "type": "function",
+      "name": "ChangePasswordDialog::close",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.cpp",
+      "lineRange": [
+        24,
+        28
+      ],
+      "summary": "panel tính hộp thoại giữa màn hình, field tính vị trí từng ô, button đặt nút trên hàng cuối. clearPasswords dọn cả ba chuỗi, caret và các font riêng. close đồng thời xóa thông báo và đặt trạng thái đóng. open đặt lại form và chọn ô hiện tại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void ChangePasswordDialog::close() noexcept"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::open@30:6",
+      "type": "function",
+      "name": "ChangePasswordDialog::open",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.cpp",
+      "lineRange": [
+        30,
+        34
+      ],
+      "summary": "panel tính hộp thoại giữa màn hình, field tính vị trí từng ô, button đặt nút trên hàng cuối. clearPasswords dọn cả ba chuỗi, caret và các font riêng. close đồng thời xóa thông báo và đặt trạng thái đóng. open đặt lại form và chọn ô hiện tại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void ChangePasswordDialog::open()"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "type": "function",
+      "name": "ChangePasswordDialog::update",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.cpp",
+      "lineRange": [
+        36,
+        86
+      ],
+      "summary": "update nhận input theo pha. Lúc chỉnh, nó xử lý Tab, Toggle visibility, Cancel, kiểm tra cả ba ô và xác nhận khớp trước khi trả SUBMIT. Lúc chờ, nó có thể trả RETRY_SAVE hoặc REQUEST_CLOSE. Lúc đã lưu, nút Done và Escape đóng hộp.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "ChangePasswordDialog::Action ChangePasswordDialog::update()"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::showResult@88:6",
+      "type": "function",
+      "name": "ChangePasswordDialog::showResult",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.cpp",
+      "lineRange": [
+        88,
+        102
+      ],
+      "summary": "showResult hiển thị lỗi nghiệp vụ hoặc chuyển sang chờ ghi/đã ghi và dọn dữ liệu nhạy cảm. draw vẽ overlay cùng trường/nút theo pha và áp dụng font riêng hoặc dấu sao theo tùy chọn hiện chữ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void ChangePasswordDialog::showResult(const Status& status)"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "type": "function",
+      "name": "ChangePasswordDialog::draw",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.cpp",
+      "lineRange": [
+        104,
+        136
+      ],
+      "summary": "showResult hiển thị lỗi nghiệp vụ hoặc chuyển sang chờ ghi/đã ghi và dọn dữ liệu nhạy cảm. draw vẽ overlay cùng trường/nút theo pha và áp dụng font riêng hoặc dấu sao theo tùy chọn hiện chữ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void ChangePasswordDialog::draw() const"
+    },
+    {
+      "id": "file:apps/raylib/screens/ChangePasswordDialog.h",
+      "type": "file",
+      "name": "ChangePasswordDialog.h",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.h",
+      "summary": "ChangePasswordDialog giữ ba ô mật khẩu hiện tại, mới và xác nhận. Nó phụ thuộc helper input, font riêng và Status của backend. State mô tả đóng, chỉnh, chờ ghi và đã ghi. Action báo cho controller khi gửi, thử ghi hoặc yêu cầu đóng ứng dụng. Control đánh số các ô, nút hiển thị, hủy và gửi.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog@9:0",
+      "type": "class",
+      "name": "ChangePasswordDialog",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.h",
+      "lineRange": [
+        9,
+        36
+      ],
+      "summary": "ChangePasswordDialog giữ ba ô mật khẩu hiện tại, mới và xác nhận. Nó phụ thuộc helper input, font riêng và Status của backend. State mô tả đóng, chỉnh, chờ ghi và đã ghi. Action báo cho controller khi gửi, thử ghi hoặc yêu cầu đóng ứng dụng. Control đánh số các ô, nút hiển thị, hủy và gửi.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "class ChangePasswordDialog"
+    },
+    {
+      "id": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::Action@11:0",
+      "type": "class",
+      "name": "ChangePasswordDialog::Action",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.h",
+      "lineRange": [
+        11,
+        11
+      ],
+      "summary": "ChangePasswordDialog giữ ba ô mật khẩu hiện tại, mới và xác nhận. Nó phụ thuộc helper input, font riêng và Status của backend. State mô tả đóng, chỉnh, chờ ghi và đã ghi. Action báo cho controller khi gửi, thử ghi hoặc yêu cầu đóng ứng dụng. Control đánh số các ô, nút hiển thị, hủy và gửi.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "enum class Action"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::open@13:10",
+      "type": "function",
+      "name": "ChangePasswordDialog::open",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.h",
+      "lineRange": [
+        13,
+        13
+      ],
+      "summary": "isOpen và editing tra trạng thái. currentPassword và newPassword lấy đúng ô để controller gọi API. open, close, update, draw, showResult và clearPasswords có thân ở file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void open()"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::close@14:10",
+      "type": "function",
+      "name": "ChangePasswordDialog::close",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.h",
+      "lineRange": [
+        14,
+        14
+      ],
+      "summary": "isOpen và editing tra trạng thái. currentPassword và newPassword lấy đúng ô để controller gọi API. open, close, update, draw, showResult và clearPasswords có thân ở file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void close() noexcept"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::isOpen@15:10",
+      "type": "function",
+      "name": "ChangePasswordDialog::isOpen",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.h",
+      "lineRange": [
+        15,
+        15
+      ],
+      "summary": "Trả trực tiếp biểu thức state_ != State::CLOSED.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool isOpen() const"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::editing@16:10",
+      "type": "function",
+      "name": "ChangePasswordDialog::editing",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.h",
+      "lineRange": [
+        16,
+        16
+      ],
+      "summary": "Trả trực tiếp biểu thức state_ == State::EDITING.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool editing() const"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::currentPassword@17:24",
+      "type": "function",
+      "name": "ChangePasswordDialog::currentPassword",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.h",
+      "lineRange": [
+        17,
+        17
+      ],
+      "summary": "Trả trực tiếp biểu thức passwords_[Current].value().",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & currentPassword() const"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::newPassword@18:24",
+      "type": "function",
+      "name": "ChangePasswordDialog::newPassword",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.h",
+      "lineRange": [
+        18,
+        18
+      ],
+      "summary": "Trả trực tiếp biểu thức passwords_[New].value().",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & newPassword() const"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::update@19:12",
+      "type": "function",
+      "name": "ChangePasswordDialog::update",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.h",
+      "lineRange": [
+        19,
+        19
+      ],
+      "summary": "isOpen và editing tra trạng thái. currentPassword và newPassword lấy đúng ô để controller gọi API. open, close, update, draw, showResult và clearPasswords có thân ở file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Action update()"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::draw@20:10",
+      "type": "function",
+      "name": "ChangePasswordDialog::draw",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.h",
+      "lineRange": [
+        20,
+        20
+      ],
+      "summary": "isOpen và editing tra trạng thái. currentPassword và newPassword lấy đúng ô để controller gọi API. open, close, update, draw, showResult và clearPasswords có thân ở file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void draw() const"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::showResult@21:10",
+      "type": "function",
+      "name": "ChangePasswordDialog::showResult",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.h",
+      "lineRange": [
+        21,
+        21
+      ],
+      "summary": "isOpen và editing tra trạng thái. currentPassword và newPassword lấy đúng ô để controller gọi API. open, close, update, draw, showResult và clearPasswords có thân ở file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void showResult(const Status& status)"
+    },
+    {
+      "id": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::State@25:0",
+      "type": "class",
+      "name": "ChangePasswordDialog::State",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.h",
+      "lineRange": [
+        25,
+        25
+      ],
+      "summary": "ChangePasswordDialog giữ ba ô mật khẩu hiện tại, mới và xác nhận. Nó phụ thuộc helper input, font riêng và Status của backend. State mô tả đóng, chỉnh, chờ ghi và đã ghi. Action báo cho controller khi gửi, thử ghi hoặc yêu cầu đóng ứng dụng. Control đánh số các ô, nút hiển thị, hủy và gửi.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "enum class State"
+    },
+    {
+      "id": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::Control@26:0",
+      "type": "class",
+      "name": "ChangePasswordDialog::Control",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.h",
+      "lineRange": [
+        26,
+        26
+      ],
+      "summary": "ChangePasswordDialog giữ ba ô mật khẩu hiện tại, mới và xác nhận. Nó phụ thuộc helper input, font riêng và Status của backend. State mô tả đóng, chỉnh, chờ ghi và đã ghi. Action báo cho controller khi gửi, thử ghi hoặc yêu cầu đóng ứng dụng. Control đánh số các ô, nút hiển thị, hủy và gửi.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "enum Control"
+    },
+    {
+      "id": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::clearPasswords@35:10",
+      "type": "function",
+      "name": "ChangePasswordDialog::clearPasswords",
+      "filePath": "apps/raylib/screens/ChangePasswordDialog.h",
+      "lineRange": [
+        35,
+        35
+      ],
+      "summary": "isOpen và editing tra trạng thái. currentPassword và newPassword lấy đúng ô để controller gọi API. open, close, update, draw, showResult và clearPasswords có thân ở file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void clearPasswords() noexcept"
+    },
+    {
+      "id": "file:examples/backend_example.cpp",
+      "type": "file",
+      "name": "backend_example.cpp",
+      "filePath": "examples/backend_example.cpp",
+      "summary": "Consumer mẫu chỉ dùng header công khai pbl2/Application.h và thư viện chuẩn. CMake có thể đăng ký executable này dưới tên test workflow.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:examples/backend_example.cpp:accept@13:6",
+      "type": "function",
+      "name": "accept",
+      "filePath": "examples/backend_example.cpp",
+      "lineRange": [
+        13,
+        19
+      ],
+      "summary": "accept đổi Status lỗi thành ngoại lệ và gọi retrySave khi chờ ghi. value<T> áp dụng accept rồi lấy kết quả có giá trị. check biến điều kiện sai thành ngoại lệ có thông điệp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void accept(Application& app, const Status& status)"
+    },
+    {
+      "id": "function:examples/backend_example.cpp:value@20:21",
+      "type": "function",
+      "name": "value",
+      "filePath": "examples/backend_example.cpp",
+      "lineRange": [
+        20,
+        24
+      ],
+      "summary": "accept đổi Status lỗi thành ngoại lệ và gọi retrySave khi chờ ghi. value<T> áp dụng accept rồi lấy kết quả có giá trị. check biến điều kiện sai thành ngoại lệ có thông điệp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "T value(Application& app, Result<T> result)"
+    },
+    {
+      "id": "function:examples/backend_example.cpp:check@25:6",
+      "type": "function",
+      "name": "check",
+      "filePath": "examples/backend_example.cpp",
+      "lineRange": [
+        25,
+        27
+      ],
+      "summary": "accept đổi Status lỗi thành ngoại lệ và gọi retrySave khi chờ ghi. value<T> áp dụng accept rồi lấy kết quả có giá trị. check biến điều kiện sai thành ngoại lệ có thông điệp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void check(bool condition, const char* message)"
+    },
+    {
+      "id": "function:examples/backend_example.cpp:bootstrap@29:6",
+      "type": "function",
+      "name": "bootstrap",
+      "filePath": "examples/backend_example.cpp",
+      "lineRange": [
+        29,
+        47
+      ],
+      "summary": "bootstrap khởi tạo kho trống và đăng nhập admin, tạo hai learner, cấp độ, ba kiểu học liệu, bảng chữ, thêm các từ ví dụ và câu hỏi.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void bootstrap(Application& app, const fs::path& folder)"
+    },
+    {
+      "id": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "type": "function",
+      "name": "walkthrough",
+      "filePath": "examples/backend_example.cpp",
+      "lineRange": [
+        49,
+        106
+      ],
+      "summary": "walkthrough chạy export, learner tra cứu và chọn favorite, replay lịch sử, lật/rate thẻ, làm quiz sai rồi làm lại. Sau đó đóng/mở kho để xác nhận lịch sử/favorite/attempt tồn tại, phiên quiz đã hết, learner thứ hai không được xem dữ liệu cá nhân của learner đầu. Ca cuối khởi tạo kho độc lập và import gói đã xuất.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void walkthrough(const fs::path& root)"
+    },
+    {
+      "id": "function:examples/backend_example.cpp:run@108:5",
+      "type": "function",
+      "name": "run",
+      "filePath": "examples/backend_example.cpp",
+      "lineRange": [
+        108,
+        138
+      ],
+      "summary": "run có chế độ --fixture EMPTY_PATH để dựng fixture và trả 0. Khi chạy không đối số, tạo thư mục tạm, thực hiện walkthrough, dọn sau khi thành công và giữ lại nếu có ngoại lệ để kiểm tra. Sai cú pháp trả 2, ngoại lệ trả 1. wmain trên Windows và main trên nền tảng khác chuyển đối số thành std::filesystem::path rồi gọi chung run.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int run(int argc, const fs::path& option, const fs::path& folder)"
+    },
+    {
+      "id": "function:examples/backend_example.cpp:wmain@142:5",
+      "type": "function",
+      "name": "wmain",
+      "filePath": "examples/backend_example.cpp",
+      "lineRange": [
+        142,
+        147
+      ],
+      "summary": "Trả trực tiếp biểu thức run(argc, argc > 1 ? fs::path(argv[1]) : fs::path{}, argc > 2 ? fs::path(argv[2]) : fs::path{}).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int wmain(int argc, wchar_t** argv)"
+    },
+    {
+      "id": "function:examples/backend_example.cpp:main@144:5",
+      "type": "function",
+      "name": "main",
+      "filePath": "examples/backend_example.cpp",
+      "lineRange": [
+        144,
+        147
+      ],
+      "summary": "Trả trực tiếp biểu thức run(argc, argc > 1 ? fs::path(argv[1]) : fs::path{}, argc > 2 ? fs::path(argv[2]) : fs::path{}).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int main(int argc, char** argv)"
+    },
+    {
+      "id": "file:include/Application.h",
+      "type": "file",
+      "name": "Application.h",
+      "filePath": "include/Application.h",
+      "summary": "Header tương thích, gồm #pragma once và chuyển tiếp tới pbl2/Application.h. Client cũ có thể giữ đường dẫn include này và nhận cùng API.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:include/pbl2/Application.h",
+      "type": "file",
+      "name": "Application.h",
+      "filePath": "include/pbl2/Application.h",
+      "summary": "BackendError chỉ kết quả thao tác như lỗi đầu vào, quyền, trạng thái hoặc I/O. SaveState chỉ ghi đĩa ở trạng thái UNCHANGED, SAVED hoặc PENDING. UnsavedPolicy chọn từ chối mở kho khác hoặc chấp nhận bỏ thay đổi. Status::ok() kiểm tra error == NONE. Result<T>::ok() chuyển tiếp sang status.ok() và value chứa dữ liệu tùy chọn.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:BackendError@21:0",
+      "type": "class",
+      "name": "BackendError",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        21,
+        24
+      ],
+      "summary": "BackendError chỉ kết quả thao tác như lỗi đầu vào, quyền, trạng thái hoặc I/O. SaveState chỉ ghi đĩa ở trạng thái UNCHANGED, SAVED hoặc PENDING. UnsavedPolicy chọn từ chối mở kho khác hoặc chấp nhận bỏ thay đổi. Status::ok() kiểm tra error == NONE. Result<T>::ok() chuyển tiếp sang status.ok() và value chứa dữ liệu tùy chọn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "enum class BackendError"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:SaveState@25:0",
+      "type": "class",
+      "name": "SaveState",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        25,
+        25
+      ],
+      "summary": "BackendError chỉ kết quả thao tác như lỗi đầu vào, quyền, trạng thái hoặc I/O. SaveState chỉ ghi đĩa ở trạng thái UNCHANGED, SAVED hoặc PENDING. UnsavedPolicy chọn từ chối mở kho khác hoặc chấp nhận bỏ thay đổi. Status::ok() kiểm tra error == NONE. Result<T>::ok() chuyển tiếp sang status.ok() và value chứa dữ liệu tùy chọn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "enum class SaveState"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:UnsavedPolicy@26:0",
+      "type": "class",
+      "name": "UnsavedPolicy",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        26,
+        26
+      ],
+      "summary": "BackendError chỉ kết quả thao tác như lỗi đầu vào, quyền, trạng thái hoặc I/O. SaveState chỉ ghi đĩa ở trạng thái UNCHANGED, SAVED hoặc PENDING. UnsavedPolicy chọn từ chối mở kho khác hoặc chấp nhận bỏ thay đổi. Status::ok() kiểm tra error == NONE. Result<T>::ok() chuyển tiếp sang status.ok() và value chứa dữ liệu tùy chọn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "enum class UnsavedPolicy"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:Status@27:0",
+      "type": "class",
+      "name": "Status",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        27,
+        32
+      ],
+      "summary": "BackendError chỉ kết quả thao tác như lỗi đầu vào, quyền, trạng thái hoặc I/O. SaveState chỉ ghi đĩa ở trạng thái UNCHANGED, SAVED hoặc PENDING. UnsavedPolicy chọn từ chối mở kho khác hoặc chấp nhận bỏ thay đổi. Status::ok() kiểm tra error == NONE. Result<T>::ok() chuyển tiếp sang status.ok() và value chứa dữ liệu tùy chọn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct Status"
+    },
+    {
+      "id": "function:include/pbl2/Application.h:Status::ok@31:10",
+      "type": "function",
+      "name": "Status::ok",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        31,
+        31
+      ],
+      "summary": "Trả trực tiếp biểu thức error == BackendError::NONE.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool ok() const noexcept"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:PackageExportPlan@33:0",
+      "type": "class",
+      "name": "PackageExportPlan",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        33,
+        36
+      ],
+      "summary": "PackageExportPlan chứa thư mục đích và tên file đã tồn tại để UI xin xác nhận đè.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct PackageExportPlan"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:Result@37:0",
+      "type": "class",
+      "name": "Result",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        37,
+        41
+      ],
+      "summary": "BackendError chỉ kết quả thao tác như lỗi đầu vào, quyền, trạng thái hoặc I/O. SaveState chỉ ghi đĩa ở trạng thái UNCHANGED, SAVED hoặc PENDING. UnsavedPolicy chọn từ chối mở kho khác hoặc chấp nhận bỏ thay đổi. Status::ok() kiểm tra error == NONE. Result<T>::ok() chuyển tiếp sang status.ok() và value chứa dữ liệu tùy chọn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct Result"
+    },
+    {
+      "id": "function:include/pbl2/Application.h:Result::ok@40:10",
+      "type": "function",
+      "name": "Result::ok",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        40,
+        40
+      ],
+      "summary": "Trả trực tiếp biểu thức status.ok().",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool ok() const noexcept"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:VocabularyInput@44:0",
+      "type": "class",
+      "name": "VocabularyInput",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        44,
+        49
+      ],
+      "summary": "Các DTO tạo/cập nhật gồm VocabularyInput (từ, cách đọc, nghĩa, từ loại, ví dụ), GrammarInput (mẫu, nghĩa, cấu trúc, cách dùng, ví dụ, ghi chú), KanjiInput (chữ, nghĩa, số nét, âm và ví dụ), LevelInput (nhóm, tên, thứ tự, mô tả), AlphabetInput (hệ chữ, ký tự, romaji, nhóm, thứ tự và ghi chú) và QuestionInput (cấp, học liệu tùy chọn, câu hỏi, bốn lựa chọn, đáp án, giải thích và trạng thái). Các API cập nhật nhận ID riêng để giữ định danh.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct VocabularyInput"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:GrammarInput@50:0",
+      "type": "class",
+      "name": "GrammarInput",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        50,
+        53
+      ],
+      "summary": "Các DTO tạo/cập nhật gồm VocabularyInput (từ, cách đọc, nghĩa, từ loại, ví dụ), GrammarInput (mẫu, nghĩa, cấu trúc, cách dùng, ví dụ, ghi chú), KanjiInput (chữ, nghĩa, số nét, âm và ví dụ), LevelInput (nhóm, tên, thứ tự, mô tả), AlphabetInput (hệ chữ, ký tự, romaji, nhóm, thứ tự và ghi chú) và QuestionInput (cấp, học liệu tùy chọn, câu hỏi, bốn lựa chọn, đáp án, giải thích và trạng thái). Các API cập nhật nhận ID riêng để giữ định danh.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct GrammarInput"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:KanjiInput@54:0",
+      "type": "class",
+      "name": "KanjiInput",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        54,
+        59
+      ],
+      "summary": "Các DTO tạo/cập nhật gồm VocabularyInput (từ, cách đọc, nghĩa, từ loại, ví dụ), GrammarInput (mẫu, nghĩa, cấu trúc, cách dùng, ví dụ, ghi chú), KanjiInput (chữ, nghĩa, số nét, âm và ví dụ), LevelInput (nhóm, tên, thứ tự, mô tả), AlphabetInput (hệ chữ, ký tự, romaji, nhóm, thứ tự và ghi chú) và QuestionInput (cấp, học liệu tùy chọn, câu hỏi, bốn lựa chọn, đáp án, giải thích và trạng thái). Các API cập nhật nhận ID riêng để giữ định danh.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct KanjiInput"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:LevelInput@60:0",
+      "type": "class",
+      "name": "LevelInput",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        60,
+        60
+      ],
+      "summary": "Các DTO tạo/cập nhật gồm VocabularyInput (từ, cách đọc, nghĩa, từ loại, ví dụ), GrammarInput (mẫu, nghĩa, cấu trúc, cách dùng, ví dụ, ghi chú), KanjiInput (chữ, nghĩa, số nét, âm và ví dụ), LevelInput (nhóm, tên, thứ tự, mô tả), AlphabetInput (hệ chữ, ký tự, romaji, nhóm, thứ tự và ghi chú) và QuestionInput (cấp, học liệu tùy chọn, câu hỏi, bốn lựa chọn, đáp án, giải thích và trạng thái). Các API cập nhật nhận ID riêng để giữ định danh.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct LevelInput"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:AlphabetInput@61:0",
+      "type": "class",
+      "name": "AlphabetInput",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        61,
+        66
+      ],
+      "summary": "Các DTO tạo/cập nhật gồm VocabularyInput (từ, cách đọc, nghĩa, từ loại, ví dụ), GrammarInput (mẫu, nghĩa, cấu trúc, cách dùng, ví dụ, ghi chú), KanjiInput (chữ, nghĩa, số nét, âm và ví dụ), LevelInput (nhóm, tên, thứ tự, mô tả), AlphabetInput (hệ chữ, ký tự, romaji, nhóm, thứ tự và ghi chú) và QuestionInput (cấp, học liệu tùy chọn, câu hỏi, bốn lựa chọn, đáp án, giải thích và trạng thái). Các API cập nhật nhận ID riêng để giữ định danh.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct AlphabetInput"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:QuestionInput@67:0",
+      "type": "class",
+      "name": "QuestionInput",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        67,
+        75
+      ],
+      "summary": "Các DTO tạo/cập nhật gồm VocabularyInput (từ, cách đọc, nghĩa, từ loại, ví dụ), GrammarInput (mẫu, nghĩa, cấu trúc, cách dùng, ví dụ, ghi chú), KanjiInput (chữ, nghĩa, số nét, âm và ví dụ), LevelInput (nhóm, tên, thứ tự, mô tả), AlphabetInput (hệ chữ, ký tự, romaji, nhóm, thứ tự và ghi chú) và QuestionInput (cấp, học liệu tùy chọn, câu hỏi, bốn lựa chọn, đáp án, giải thích và trạng thái). Các API cập nhật nhận ID riêng để giữ định danh.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct QuestionInput"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:AccountSummary@76:0",
+      "type": "class",
+      "name": "AccountSummary",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        76,
+        76
+      ],
+      "summary": "AccountSummary cung cấp ID, tên, vai trò và trạng thái. ResourceDetail là variant<Vocabulary, Grammar, Kanji> để chuyển đúng kiểu học liệu theo giá trị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct AccountSummary"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:ResourceDetail@77:0",
+      "type": "class",
+      "name": "ResourceDetail",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        77,
+        77
+      ],
+      "summary": "AccountSummary cung cấp ID, tên, vai trò và trạng thái. ResourceDetail là variant<Vocabulary, Grammar, Kanji> để chuyển đúng kiểu học liệu theo giá trị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "using ResourceDetail = std::variant<Vocabulary, Grammar, Kanji>;"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:ReviewView@78:0",
+      "type": "class",
+      "name": "ReviewView",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        78,
+        83
+      ],
+      "summary": "ReviewView chứa ID, loại, mặt trước và mặt sau tùy chọn. ReviewState chứa thẻ hiện tại tùy chọn, số còn lại, số ban đầu, số lượt đánh giá và cờ hoàn thành.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct ReviewView"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:ReviewState@84:0",
+      "type": "class",
+      "name": "ReviewState",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        84,
+        88
+      ],
+      "summary": "ReviewView chứa ID, loại, mặt trước và mặt sau tùy chọn. ReviewState chứa thẻ hiện tại tùy chọn, số còn lại, số ban đầu, số lượt đánh giá và cờ hoàn thành.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct ReviewState"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:QuizQuestionView@89:0",
+      "type": "class",
+      "name": "QuizQuestionView",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        89,
+        92
+      ],
+      "summary": "QuizQuestionView chỉ chứa đề và bốn lựa chọn. QuizState thêm vector câu trả lời đã chọn và cờ đã nộp. QuizAnswerDetail đưa ID, lựa chọn đã chọn, đáp án và giải thích sau khi nộp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct QuizQuestionView"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:QuizState@93:0",
+      "type": "class",
+      "name": "QuizState",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        93,
+        97
+      ],
+      "summary": "QuizQuestionView chỉ chứa đề và bốn lựa chọn. QuizState thêm vector câu trả lời đã chọn và cờ đã nộp. QuizAnswerDetail đưa ID, lựa chọn đã chọn, đáp án và giải thích sau khi nộp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct QuizState"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:QuizAnswerDetail@98:0",
+      "type": "class",
+      "name": "QuizAnswerDetail",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        98,
+        102
+      ],
+      "summary": "QuizQuestionView chỉ chứa đề và bốn lựa chọn. QuizState thêm vector câu trả lời đã chọn và cờ đã nộp. QuizAnswerDetail đưa ID, lựa chọn đã chọn, đáp án và giải thích sau khi nộp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct QuizAnswerDetail"
+    },
+    {
+      "id": "class:include/pbl2/Application.h:Application@106:0",
+      "type": "class",
+      "name": "Application",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        106,
+        187
+      ],
+      "summary": "Application giấu Impl sau unique_ptr. API được thiết kế cho lời gọi tuần tự và mỗi ứng dụng đang mở sở hữu độc quyền kho dữ liệu. Cả constructor sao chép/di chuyển và hai overload gán tương ứng đều bị xóa. Constructor mặc định, constructor nhận seed, destructor và toàn bộ API vận hành được trình bày ở mục cài đặt ngay sau đây.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "class Application"
+    },
+    {
+      "id": "function:include/pbl2/Application.h:Application::Application@110:5",
+      "type": "function",
+      "name": "Application::Application",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        110,
+        110
+      ],
+      "summary": "Application giấu Impl sau unique_ptr. API được thiết kế cho lời gọi tuần tự và mỗi ứng dụng đang mở sở hữu độc quyền kho dữ liệu. Cả constructor sao chép/di chuyển và hai overload gán tương ứng đều bị xóa. Constructor mặc định, constructor nhận seed, destructor và toàn bộ API vận hành được trình bày ở mục cài đặt ngay sau đây.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Application()"
+    },
+    {
+      "id": "function:include/pbl2/Application.h:Application::Application@111:14",
+      "type": "function",
+      "name": "Application::Application",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        111,
+        111
+      ],
+      "summary": "Application giấu Impl sau unique_ptr. API được thiết kế cho lời gọi tuần tự và mỗi ứng dụng đang mở sở hữu độc quyền kho dữ liệu. Cả constructor sao chép/di chuyển và hai overload gán tương ứng đều bị xóa. Constructor mặc định, constructor nhận seed, destructor và toàn bộ API vận hành được trình bày ở mục cài đặt ngay sau đây.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Application(std::uint32_t quizSeed)"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:apps/raylib/screens/ChangePasswordDialog.cpp",
+      "target": "file:apps/raylib/screens/ChangePasswordDialog.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/screens/ChangePasswordDialog.cpp",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:panel@6:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:panel@6:11",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::centeredDialog@23:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::centeredDialog tại dòng 6.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ChangePasswordDialog.cpp",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:field@7:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:field@7:11",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:panel@6:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi panel tại dòng 8.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ChangePasswordDialog.cpp",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:button@11:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:button@11:11",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:panel@6:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi panel tại dòng 12.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ChangePasswordDialog.cpp",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::clearPasswords@17:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/ChangePasswordDialog.cpp",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::close@24:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::close@24:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::clearPasswords@17:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi clearPasswords tại dòng 25.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ChangePasswordDialog.cpp",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::open@30:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::open@30:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::close@24:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi close tại dòng 31.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ChangePasswordDialog.cpp",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "target": "function:apps/raylib/UiInput.h:UiInput::tab@16:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::tab tại dòng 39.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:button@11:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi button tại dòng 40.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:button@11:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi button tại dòng 41.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:button@11:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi button tại dòng 45.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::close@24:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi close tại dòng 45.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "target": "function:apps/raylib/UiInput.h:UiInput::tab@16:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::tab tại dòng 48.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:button@11:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi button tại dòng 52.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::close@24:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi close tại dòng 53.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:button@11:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi button tại dòng 56.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "target": "function:apps/raylib/UiInput.h:UiInput::click@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::click tại dòng 63.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:field@7:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi field tại dòng 63.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "target": "function:apps/raylib/UiInput.h:UiInput::password@152:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::password tại dòng 64.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:button@11:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi button tại dòng 66.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "target": "function:apps/raylib/UiInput.h:UiInput::enter@17:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::enter tại dòng 66.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::newPassword@18:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi newPassword tại dòng 80.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ChangePasswordDialog.cpp",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::showResult@88:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::showResult@88:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::clearPasswords@17:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi clearPasswords tại dòng 90.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::showResult@88:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::clearPasswords@17:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi clearPasswords tại dòng 97.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ChangePasswordDialog.cpp",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:panel@6:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi panel tại dòng 105.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawDialog@119:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawDialog tại dòng 107.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 108.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::editing@16:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi editing tại dòng 109.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawField@245:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawField tại dòng 116.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:field@7:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi field tại dòng 116.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:field@7:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi field tại dòng 119.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "target": "function:apps/raylib/Utf8.h:Utf8::countValid@90:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::countValid tại dòng 120.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:button@11:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi button tại dòng 123.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::editing@16:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi editing tại dòng 127.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawWrapped@322:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawWrapped tại dòng 128.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::editing@16:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi editing tại dòng 130.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:button@11:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi button tại dòng 133.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::editing@16:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi editing tại dòng 133.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:button@11:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi button tại dòng 134.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::editing@16:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi editing tại dòng 134.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ChangePasswordDialog.h",
+      "target": "file:include/pbl2/Application.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/screens/ChangePasswordDialog.h",
+      "target": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog@9:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog@9:0",
+      "target": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::Action@11:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog@9:0",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::open@13:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::open@13:10",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::open@30:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog@9:0",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::close@14:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::close@14:10",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::close@24:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog@9:0",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::isOpen@15:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog@9:0",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::editing@16:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog@9:0",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::currentPassword@17:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog@9:0",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::newPassword@18:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog@9:0",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::update@19:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::update@19:12",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog@9:0",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::draw@20:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::draw@20:10",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::draw@104:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog@9:0",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::showResult@21:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::showResult@21:10",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::showResult@88:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog@9:0",
+      "target": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::State@25:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog@9:0",
+      "target": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::Control@26:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog@9:0",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::clearPasswords@35:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::clearPasswords@35:10",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::clearPasswords@17:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:examples/backend_example.cpp",
+      "target": "file:include/pbl2/Application.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:examples/backend_example.cpp",
+      "target": "function:examples/backend_example.cpp:accept@13:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:examples/backend_example.cpp",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:examples/backend_example.cpp:value@20:21",
+      "target": "function:examples/backend_example.cpp:accept@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accept tại dòng 21.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:examples/backend_example.cpp",
+      "target": "function:examples/backend_example.cpp:check@25:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:examples/backend_example.cpp",
+      "target": "function:examples/backend_example.cpp:bootstrap@29:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:examples/backend_example.cpp:bootstrap@29:6",
+      "target": "function:examples/backend_example.cpp:accept@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accept tại dòng 30.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:bootstrap@29:6",
+      "target": "function:examples/backend_example.cpp:accept@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accept tại dòng 31.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:bootstrap@29:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 32.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:bootstrap@29:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 33.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:bootstrap@29:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 34.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:bootstrap@29:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 35.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:bootstrap@29:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 36.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:bootstrap@29:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 38.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:bootstrap@29:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 39.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:bootstrap@29:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 40.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:bootstrap@29:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 42.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:bootstrap@29:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 45.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:examples/backend_example.cpp",
+      "target": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:bootstrap@29:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi bootstrap tại dòng 52.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:accept@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accept tại dòng 53.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:accept@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accept tại dòng 56.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 59.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:check@25:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi check tại dòng 60.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 63.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:check@25:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi check tại dòng 64.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:accept@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accept tại dòng 65.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 66.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:check@25:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi check tại dòng 67.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 68.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:check@25:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi check tại dòng 69.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:accept@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accept tại dòng 71.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 72.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:check@25:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi check tại dòng 73.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:accept@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accept tại dòng 74.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 75.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:check@25:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi check tại dòng 76.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:accept@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accept tại dòng 77.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:check@25:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi check tại dòng 78.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 78.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:accept@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accept tại dòng 79.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:check@25:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi check tại dòng 80.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:accept@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accept tại dòng 81.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:check@25:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi check tại dòng 82.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 82.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:check@25:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi check tại dòng 83.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:accept@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accept tại dòng 84.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:accept@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accept tại dòng 85.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:check@25:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi check tại dòng 86.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:value@20:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi value tại dòng 86.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:examples/backend_example.cpp:walkthrough@49:6",
+      "target": "function:examples/backend_example.cpp:accept@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accept tại dòng 87.",
+      "weight": 0.8
+    }
+  ]
+}

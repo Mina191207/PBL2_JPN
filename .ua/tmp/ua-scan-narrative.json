@@ -1,0 +1,6 @@
+{
+  "name": "PBL2_JPN",
+  "description": "Ứng dụng desktop học tiếng Nhật ngoại tuyến, giúp người học tra cứu học liệu và ôn tập, đồng thời cung cấp công cụ quản lý dữ liệu cho quản trị viên. Toàn bộ mã nguồn trong phạm vi được quét để phục vụ ôn bảo vệ đồ án.",
+  "languages": ["C++17"],
+  "frameworks": ["raylib"]
+}

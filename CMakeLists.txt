@@ -33,6 +33,7 @@ add_library(pbl2_backend STATIC
     src/domain/QuizAttempt.cpp
     src/domain/Validation.cpp
     src/domain/EntityId.cpp
+    src/domain/FsrsScheduler.cpp
     src/domain/ReviewSession.cpp
     src/domain/QuizSession.cpp
     src/domain/Time.cpp
@@ -83,7 +84,7 @@ if(BUILD_TESTING)
         target_compile_options(test_backend PRIVATE -Wall -Wextra -Wpedantic)
     endif()
     add_test(NAME backend COMMAND test_backend)
-    foreach(group algorithms storage storage_recovery api search credentials)
+    foreach(group fsrs algorithms storage storage_recovery api search credentials)
         add_executable(test_${group} tests/test_${group}.cpp)
         target_include_directories(test_${group} PRIVATE src tests/support)
         target_link_libraries(test_${group} PRIVATE pbl2_backend)

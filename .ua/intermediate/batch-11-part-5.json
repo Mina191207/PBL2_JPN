@@ -1,0 +1,922 @@
+{
+  "nodes": [],
+  "edges": [
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1370.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resizeFrame tại dòng 1373.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 1376.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1380.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1383.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resizeFrame tại dòng 1421.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:login@129:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi login tại dòng 1425.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 1428.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 1429.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 1430.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 1431.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 1434.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 1435.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1439.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1440.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 1443.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::bannerHeight@327:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::bannerHeight tại dòng 1447.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:wheelAt@1130:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi wheelAt tại dòng 1451.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:wheelAt@1130:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi wheelAt tại dòng 1452.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::wrap@271:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::wrap tại dòng 1455.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:wheelAt@1130:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi wheelAt tại dòng 1464.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:wheelAt@1130:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi wheelAt tại dòng 1473.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resizeFrame tại dòng 1477.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 1484.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:wheelAt@1130:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi wheelAt tại dòng 1485.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 1489.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 1490.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 1492.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resizeFrame tại dòng 1497.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 1500.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::bannerHeight@327:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::bannerHeight tại dòng 1501.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:wheelAt@1130:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi wheelAt tại dòng 1502.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 1505.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:wheelAt@1130:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi wheelAt tại dòng 1507.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resizeFrame tại dòng 1517.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resizeFrame tại dòng 1520.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 1521.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1523.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resizeFrame tại dòng 1531.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 1532.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 1539.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1540.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1542.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1543.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resizeFrame tại dòng 1547.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resizeFrame tại dòng 1550.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1552.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resizeFrame tại dòng 1560.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 1561.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 1566.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1568.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1571.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resizeFrame tại dòng 1574.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 1577.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::bannerHeight@327:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::bannerHeight tại dòng 1578.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 1581.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 1581.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resizeFrame tại dòng 1586.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 1587.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:wheelAt@1130:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi wheelAt tại dòng 1592.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::wrap@271:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::wrap tại dòng 1594.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::wrap@271:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::wrap tại dòng 1599.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:wheelAt@1130:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi wheelAt tại dòng 1602.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 1607.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 1613.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 1615.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:backTab@117:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi backTab tại dòng 1626.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1627.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::bannerHeight@327:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::bannerHeight tại dòng 1632.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 1632.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resizeFrame tại dòng 1634.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 1635.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 1638.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1639.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::wrap@271:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::wrap tại dòng 1643.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1651.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:wheelAt@1130:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi wheelAt tại dòng 1652.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1662.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resizeFrame tại dòng 1668.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1669.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1670.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1673.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1674.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1675.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resizeFrame tại dòng 1677.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 1680.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resizeFrame tại dòng 1683.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UiText.cpp:UiText::shutdown@148:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiText::shutdown tại dòng 1684.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::unloadArtwork@49:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::unloadArtwork tại dòng 1685.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:capture@1327:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:select@1433:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:resourceScreens@1442:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:step@1451:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:blockHeight@1454:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:favorite@1488:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:actionY@1576:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:quizAction@1581:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:block@1642:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "target": "function:tests/test_raylib_state.cpp:scrollTo@1650:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_raylib_state.cpp",
+      "target": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "target": "function:tests/test_raylib_state.cpp:reviewFrames@1143:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reviewFrames tại dòng 1693.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "target": "function:tests/test_raylib_state.cpp:firstFrameGlyphs@1072:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi firstFrameGlyphs tại dòng 1695.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "target": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi layoutFrames tại dòng 1696.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "target": "function:tests/test_raylib_state.cpp:accountSelectionAndForm@192:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi accountSelectionAndForm tại dòng 1699.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "target": "function:tests/test_raylib_state.cpp:searchAndScroll@257:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi searchAndScroll tại dòng 1700.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "target": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi searchHistoryReplay tại dòng 1701.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "target": "function:tests/test_raylib_state.cpp:quizResizeAndCloseKeys@398:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi quizResizeAndCloseKeys tại dòng 1702.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "target": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi controllerInput tại dòng 1703.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "target": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi changePasswordFlow tại dòng 1704.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "target": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi packageClipboardAndRows tại dòng 1705.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "target": "function:tests/test_raylib_state.cpp:startupRecovery@143:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi startupRecovery tại dòng 1706.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "target": "function:tests/test_raylib_state.cpp:packageOverwrite@609:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi packageOverwrite tại dòng 1707.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "target": "function:tests/test_raylib_state.cpp:learningConfirmations@700:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi learningConfirmations tại dòng 1708.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "target": "function:tests/test_raylib_state.cpp:workspaceSmoke@777:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi workspaceSmoke tại dòng 1709.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "target": "function:tests/test_raylib_state.cpp:corpusSmoke@966:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi corpusSmoke tại dòng 1710.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:main@1690:5",
+      "target": "function:tests/test_raylib_state.cpp:longField@1010:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi longField tại dòng 1711.",
+      "weight": 0.8
+    }
+  ]
+}

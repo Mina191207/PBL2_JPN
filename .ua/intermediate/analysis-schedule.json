@@ -1,0 +1,84 @@
+{
+  "runId": "9f132cac-b8e1-41ff-8f9c-a7aeec8e9aaf",
+  "manifestDigest": "9cf62fdc29df0e756c98bd979bb4706b0740f37c4134f8c295e4a008973a1bb4",
+  "completedBatches": [],
+  "batches": [
+    {
+      "batchIndex": 1,
+      "structurePath": "structure-1.json",
+      "inputBytes": 356025,
+      "analysisStatus": "complete",
+      "filesAnalyzed": 29
+    },
+    {
+      "batchIndex": 2,
+      "structurePath": "structure-2.json",
+      "inputBytes": 325229,
+      "analysisStatus": "complete",
+      "filesAnalyzed": 22
+    },
+    {
+      "batchIndex": 11,
+      "structurePath": "structure-11.json",
+      "inputBytes": 168489,
+      "analysisStatus": "complete",
+      "filesAnalyzed": 4
+    },
+    {
+      "batchIndex": 4,
+      "structurePath": "structure-4.json",
+      "inputBytes": 66656,
+      "analysisStatus": "complete",
+      "filesAnalyzed": 17
+    },
+    {
+      "batchIndex": 5,
+      "structurePath": "structure-5.json",
+      "inputBytes": 49498,
+      "analysisStatus": "complete",
+      "filesAnalyzed": 14
+    },
+    {
+      "batchIndex": 6,
+      "structurePath": "structure-6.json",
+      "inputBytes": 44547,
+      "analysisStatus": "complete",
+      "filesAnalyzed": 13
+    },
+    {
+      "batchIndex": 3,
+      "structurePath": "structure-3.json",
+      "inputBytes": 36002,
+      "analysisStatus": "complete",
+      "filesAnalyzed": 18
+    },
+    {
+      "batchIndex": 7,
+      "structurePath": "structure-7.json",
+      "inputBytes": 12264,
+      "analysisStatus": "complete",
+      "filesAnalyzed": 4
+    },
+    {
+      "batchIndex": 10,
+      "structurePath": "structure-10.json",
+      "inputBytes": 9218,
+      "analysisStatus": "complete",
+      "filesAnalyzed": 9
+    },
+    {
+      "batchIndex": 8,
+      "structurePath": "structure-8.json",
+      "inputBytes": 2633,
+      "analysisStatus": "complete",
+      "filesAnalyzed": 3
+    },
+    {
+      "batchIndex": 9,
+      "structurePath": "structure-9.json",
+      "inputBytes": 1655,
+      "analysisStatus": "complete",
+      "filesAnalyzed": 1
+    }
+  ]
+}

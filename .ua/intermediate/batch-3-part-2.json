@@ -1,0 +1,1512 @@
+{
+  "nodes": [
+    {
+      "id": "function:include/pbl2/domain/resource.h:Resource::getId@27:23",
+      "type": "function",
+      "name": "Resource::getId",
+      "filePath": "include/pbl2/domain/resource.h",
+      "lineRange": [
+        27,
+        27
+      ],
+      "summary": "Resource là lớp cơ sở trừu tượng cho học liệu. Constructor Resource và buildSearchKeys thuộc phần triển khai dành cho lớp dẫn xuất. Copy constructor và operator= mặc định sao chép thành phần chung, gồm cache. getId, getLevelId và getMeaning đọc thuộc tính chung. Destructor ảo ~Resource hỗ trợ hủy qua lớp cơ sở. getType, getTerm và makeReviewCard là virtual thuần. SearchKeys giữ cache dữ liệu đã chuẩn hóa, được ResourceManager đọc qua quyền friend.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ResourceId & getId() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/resource.h:Resource::getLevelId@28:20",
+      "type": "function",
+      "name": "Resource::getLevelId",
+      "filePath": "include/pbl2/domain/resource.h",
+      "lineRange": [
+        28,
+        28
+      ],
+      "summary": "Resource là lớp cơ sở trừu tượng cho học liệu. Constructor Resource và buildSearchKeys thuộc phần triển khai dành cho lớp dẫn xuất. Copy constructor và operator= mặc định sao chép thành phần chung, gồm cache. getId, getLevelId và getMeaning đọc thuộc tính chung. Destructor ảo ~Resource hỗ trợ hủy qua lớp cơ sở. getType, getTerm và makeReviewCard là virtual thuần. SearchKeys giữ cache dữ liệu đã chuẩn hóa, được ResourceManager đọc qua quyền friend.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "LevelId & getLevelId() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/resource.h:Resource::getMeaning@29:24",
+      "type": "function",
+      "name": "Resource::getMeaning",
+      "filePath": "include/pbl2/domain/resource.h",
+      "lineRange": [
+        29,
+        29
+      ],
+      "summary": "Resource là lớp cơ sở trừu tượng cho học liệu. Constructor Resource và buildSearchKeys thuộc phần triển khai dành cho lớp dẫn xuất. Copy constructor và operator= mặc định sao chép thành phần chung, gồm cache. getId, getLevelId và getMeaning đọc thuộc tính chung. Destructor ảo ~Resource hỗ trợ hủy qua lớp cơ sở. getType, getTerm và makeReviewCard là virtual thuần. SearchKeys giữ cache dữ liệu đã chuẩn hóa, được ResourceManager đọc qua quyền friend.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & getMeaning() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/resource.h:Resource::getType@30:26",
+      "type": "function",
+      "name": "Resource::getType",
+      "filePath": "include/pbl2/domain/resource.h",
+      "lineRange": [
+        30,
+        30
+      ],
+      "summary": "Resource là lớp cơ sở trừu tượng cho học liệu. Constructor Resource và buildSearchKeys thuộc phần triển khai dành cho lớp dẫn xuất. Copy constructor và operator= mặc định sao chép thành phần chung, gồm cache. getId, getLevelId và getMeaning đọc thuộc tính chung. Destructor ảo ~Resource hỗ trợ hủy qua lớp cơ sở. getType, getTerm và makeReviewCard là virtual thuần. SearchKeys giữ cache dữ liệu đã chuẩn hóa, được ResourceManager đọc qua quyền friend.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ResourceType getType() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/resource.h:Resource::getTerm@31:25",
+      "type": "function",
+      "name": "Resource::getTerm",
+      "filePath": "include/pbl2/domain/resource.h",
+      "lineRange": [
+        31,
+        31
+      ],
+      "summary": "Resource là lớp cơ sở trừu tượng cho học liệu. Constructor Resource và buildSearchKeys thuộc phần triển khai dành cho lớp dẫn xuất. Copy constructor và operator= mặc định sao chép thành phần chung, gồm cache. getId, getLevelId và getMeaning đọc thuộc tính chung. Destructor ảo ~Resource hỗ trợ hủy qua lớp cơ sở. getType, getTerm và makeReviewCard là virtual thuần. SearchKeys giữ cache dữ liệu đã chuẩn hóa, được ResourceManager đọc qua quyền friend.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string getTerm() const"
+    },
+    {
+      "id": "function:include/pbl2/domain/resource.h:Resource::makeReviewCard@32:24",
+      "type": "function",
+      "name": "Resource::makeReviewCard",
+      "filePath": "include/pbl2/domain/resource.h",
+      "lineRange": [
+        32,
+        32
+      ],
+      "summary": "Resource là lớp cơ sở trừu tượng cho học liệu. Constructor Resource và buildSearchKeys thuộc phần triển khai dành cho lớp dẫn xuất. Copy constructor và operator= mặc định sao chép thành phần chung, gồm cache. getId, getLevelId và getMeaning đọc thuộc tính chung. Destructor ảo ~Resource hỗ trợ hủy qua lớp cơ sở. getType, getTerm và makeReviewCard là virtual thuần. SearchKeys giữ cache dữ liệu đã chuẩn hóa, được ResourceManager đọc qua quyền friend.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ReviewCard makeReviewCard() const"
+    },
+    {
+      "id": "file:include/pbl2/domain/vocabulary.h",
+      "type": "file",
+      "name": "vocabulary.h",
+      "filePath": "include/pbl2/domain/vocabulary.h",
+      "summary": "Vocabulary final kế thừa Resource. Constructor nhận từ, cách đọc, nghĩa, loại từ và ví dụ cùng hai ID. getWord, getReading, getPartOfSpeech và getExample công bố trường riêng. Ba override getType, getTerm, makeReviewCard trả loại, từ đại diện và thẻ học.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:include/pbl2/domain/vocabulary.h:Vocabulary@6:0",
+      "type": "class",
+      "name": "Vocabulary",
+      "filePath": "include/pbl2/domain/vocabulary.h",
+      "lineRange": [
+        6,
+        28
+      ],
+      "summary": "Vocabulary final kế thừa Resource. Constructor nhận từ, cách đọc, nghĩa, loại từ và ví dụ cùng hai ID. getWord, getReading, getPartOfSpeech và getExample công bố trường riêng. Ba override getType, getTerm, makeReviewCard trả loại, từ đại diện và thẻ học.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "class Vocabulary final : public Resource"
+    },
+    {
+      "id": "function:include/pbl2/domain/vocabulary.h:Vocabulary::Vocabulary@13:5",
+      "type": "function",
+      "name": "Vocabulary::Vocabulary",
+      "filePath": "include/pbl2/domain/vocabulary.h",
+      "lineRange": [
+        13,
+        19
+      ],
+      "summary": "Vocabulary final kế thừa Resource. Constructor nhận từ, cách đọc, nghĩa, loại từ và ví dụ cùng hai ID. getWord, getReading, getPartOfSpeech và getExample công bố trường riêng. Ba override getType, getTerm, makeReviewCard trả loại, từ đại diện và thẻ học.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Vocabulary(const ResourceId& id, const LevelId& levelId, std::string word, std::string reading, std::string meaning, PartOfSpeech partOfSpeech, std::string example)"
+    },
+    {
+      "id": "function:include/pbl2/domain/vocabulary.h:Vocabulary::getWord@20:24",
+      "type": "function",
+      "name": "Vocabulary::getWord",
+      "filePath": "include/pbl2/domain/vocabulary.h",
+      "lineRange": [
+        20,
+        20
+      ],
+      "summary": "Vocabulary final kế thừa Resource. Constructor nhận từ, cách đọc, nghĩa, loại từ và ví dụ cùng hai ID. getWord, getReading, getPartOfSpeech và getExample công bố trường riêng. Ba override getType, getTerm, makeReviewCard trả loại, từ đại diện và thẻ học.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & getWord() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/vocabulary.h:Vocabulary::getReading@21:24",
+      "type": "function",
+      "name": "Vocabulary::getReading",
+      "filePath": "include/pbl2/domain/vocabulary.h",
+      "lineRange": [
+        21,
+        21
+      ],
+      "summary": "Vocabulary final kế thừa Resource. Constructor nhận từ, cách đọc, nghĩa, loại từ và ví dụ cùng hai ID. getWord, getReading, getPartOfSpeech và getExample công bố trường riêng. Ba override getType, getTerm, makeReviewCard trả loại, từ đại diện và thẻ học.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & getReading() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/vocabulary.h:Vocabulary::getPartOfSpeech@22:18",
+      "type": "function",
+      "name": "Vocabulary::getPartOfSpeech",
+      "filePath": "include/pbl2/domain/vocabulary.h",
+      "lineRange": [
+        22,
+        22
+      ],
+      "summary": "Vocabulary final kế thừa Resource. Constructor nhận từ, cách đọc, nghĩa, loại từ và ví dụ cùng hai ID. getWord, getReading, getPartOfSpeech và getExample công bố trường riêng. Ba override getType, getTerm, makeReviewCard trả loại, từ đại diện và thẻ học.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "PartOfSpeech getPartOfSpeech() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/vocabulary.h:Vocabulary::getExample@23:24",
+      "type": "function",
+      "name": "Vocabulary::getExample",
+      "filePath": "include/pbl2/domain/vocabulary.h",
+      "lineRange": [
+        23,
+        23
+      ],
+      "summary": "Vocabulary final kế thừa Resource. Constructor nhận từ, cách đọc, nghĩa, loại từ và ví dụ cùng hai ID. getWord, getReading, getPartOfSpeech và getExample công bố trường riêng. Ba override getType, getTerm, makeReviewCard trả loại, từ đại diện và thẻ học.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & getExample() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/vocabulary.h:Vocabulary::getType@24:18",
+      "type": "function",
+      "name": "Vocabulary::getType",
+      "filePath": "include/pbl2/domain/vocabulary.h",
+      "lineRange": [
+        24,
+        24
+      ],
+      "summary": "Vocabulary final kế thừa Resource. Constructor nhận từ, cách đọc, nghĩa, loại từ và ví dụ cùng hai ID. getWord, getReading, getPartOfSpeech và getExample công bố trường riêng. Ba override getType, getTerm, makeReviewCard trả loại, từ đại diện và thẻ học.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ResourceType getType() const noexcept override"
+    },
+    {
+      "id": "function:include/pbl2/domain/vocabulary.h:Vocabulary::getTerm@25:17",
+      "type": "function",
+      "name": "Vocabulary::getTerm",
+      "filePath": "include/pbl2/domain/vocabulary.h",
+      "lineRange": [
+        25,
+        25
+      ],
+      "summary": "Vocabulary final kế thừa Resource. Constructor nhận từ, cách đọc, nghĩa, loại từ và ví dụ cùng hai ID. getWord, getReading, getPartOfSpeech và getExample công bố trường riêng. Ba override getType, getTerm, makeReviewCard trả loại, từ đại diện và thẻ học.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string getTerm() const override"
+    },
+    {
+      "id": "function:include/pbl2/domain/vocabulary.h:Vocabulary::makeReviewCard@27:16",
+      "type": "function",
+      "name": "Vocabulary::makeReviewCard",
+      "filePath": "include/pbl2/domain/vocabulary.h",
+      "lineRange": [
+        27,
+        27
+      ],
+      "summary": "Vocabulary final kế thừa Resource. Constructor nhận từ, cách đọc, nghĩa, loại từ và ví dụ cùng hai ID. getWord, getReading, getPartOfSpeech và getExample công bố trường riêng. Ba override getType, getTerm, makeReviewCard trả loại, từ đại diện và thẻ học.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ReviewCard makeReviewCard() const override"
+    },
+    {
+      "id": "file:src/domain/EntityId.cpp",
+      "type": "file",
+      "name": "EntityId.cpp",
+      "filePath": "src/domain/EntityId.cpp",
+      "summary": "isValid kiểm tiền tố, tối thiểu ba chữ số, quy tắc số 0 đầu, miền uint64_t và giá trị dương. Constructor chuyển quyền sở hữu chuỗi rồi gọi isValid, ném invalid_argument nếu sai. getId trả chuỗi nguyên dạng, number duyệt phần số để trả số nguyên, operator== so chuỗi và operator!= đảo phép bằng. Tám explicit instantiation tạo phần cài đặt cho tám alias công khai.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/domain/EntityId.cpp:EntityId<prefix>::isValid@6:29",
+      "type": "function",
+      "name": "EntityId<prefix>::isValid",
+      "filePath": "src/domain/EntityId.cpp",
+      "lineRange": [
+        6,
+        25
+      ],
+      "summary": "isValid kiểm tiền tố, tối thiểu ba chữ số, quy tắc số 0 đầu, miền uint64_t và giá trị dương. Constructor chuyển quyền sở hữu chuỗi rồi gọi isValid, ném invalid_argument nếu sai. getId trả chuỗi nguyên dạng, number duyệt phần số để trả số nguyên, operator== so chuỗi và operator!= đảo phép bằng. Tám explicit instantiation tạo phần cài đặt cho tám alias công khai.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool EntityId<prefix>::isValid(const std::string& value)"
+    },
+    {
+      "id": "function:src/domain/EntityId.cpp:EntityId<prefix>::EntityId@28:1",
+      "type": "function",
+      "name": "EntityId<prefix>::EntityId",
+      "filePath": "src/domain/EntityId.cpp",
+      "lineRange": [
+        28,
+        33
+      ],
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "EntityId<prefix>::EntityId(std::string value)"
+    },
+    {
+      "id": "function:src/domain/EntityId.cpp:EntityId<prefix>::getId@35:43",
+      "type": "function",
+      "name": "EntityId<prefix>::getId",
+      "filePath": "src/domain/EntityId.cpp",
+      "lineRange": [
+        35,
+        37
+      ],
+      "summary": "Trả trực tiếp biểu thức value_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & EntityId<prefix>::getId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/EntityId.cpp:EntityId<prefix>::number@39:38",
+      "type": "function",
+      "name": "EntityId<prefix>::number",
+      "filePath": "src/domain/EntityId.cpp",
+      "lineRange": [
+        39,
+        45
+      ],
+      "summary": "isValid kiểm tiền tố, tối thiểu ba chữ số, quy tắc số 0 đầu, miền uint64_t và giá trị dương. Constructor chuyển quyền sở hữu chuỗi rồi gọi isValid, ném invalid_argument nếu sai. getId trả chuỗi nguyên dạng, number duyệt phần số để trả số nguyên, operator== so chuỗi và operator!= đảo phép bằng. Tám explicit instantiation tạo phần cài đặt cho tám alias công khai.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::uint64_t EntityId<prefix>::number() const noexcept"
+    },
+    {
+      "id": "function:src/domain/EntityId.cpp:EntityId<prefix>::operator==@47:29",
+      "type": "function",
+      "name": "EntityId<prefix>::operator==",
+      "filePath": "src/domain/EntityId.cpp",
+      "lineRange": [
+        47,
+        49
+      ],
+      "summary": "Trả trực tiếp biểu thức value_ == other.value_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool EntityId<prefix>::operator==(const EntityId& other) const noexcept"
+    },
+    {
+      "id": "function:src/domain/EntityId.cpp:EntityId<prefix>::operator!=@51:29",
+      "type": "function",
+      "name": "EntityId<prefix>::operator!=",
+      "filePath": "src/domain/EntityId.cpp",
+      "lineRange": [
+        51,
+        53
+      ],
+      "summary": "Trả trực tiếp biểu thức !(*this == other).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool EntityId<prefix>::operator!=(const EntityId& other) const noexcept"
+    },
+    {
+      "id": "file:src/domain/favorite.cpp",
+      "type": "file",
+      "name": "favorite.cpp",
+      "filePath": "src/domain/favorite.cpp",
+      "summary": "Constructor Favorite chuyển ba ID vào trạng thái đối tượng. getId, getUserId, getResourceId đọc trực tiếp. Tính duy nhất của cặp và tham chiếu tồn tại được kiểm ở FavoriteManager và DataStore.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/domain/favorite.cpp:Favorite::Favorite@4:1",
+      "type": "function",
+      "name": "Favorite::Favorite",
+      "filePath": "src/domain/favorite.cpp",
+      "lineRange": [
+        4,
+        8
+      ],
+      "summary": "Constructor Favorite chuyển ba ID vào trạng thái đối tượng. getId, getUserId, getResourceId đọc trực tiếp. Tính duy nhất của cặp và tham chiếu tồn tại được kiểm ở FavoriteManager và DataStore.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Favorite::Favorite(FavoriteId id, UserId userId, ResourceId resourceId)"
+    },
+    {
+      "id": "function:src/domain/favorite.cpp:Favorite::getId@10:19",
+      "type": "function",
+      "name": "Favorite::getId",
+      "filePath": "src/domain/favorite.cpp",
+      "lineRange": [
+        10,
+        12
+      ],
+      "summary": "Trả trực tiếp biểu thức id_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "FavoriteId & Favorite::getId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/favorite.cpp:Favorite::getUserId@13:15",
+      "type": "function",
+      "name": "Favorite::getUserId",
+      "filePath": "src/domain/favorite.cpp",
+      "lineRange": [
+        13,
+        15
+      ],
+      "summary": "Trả trực tiếp biểu thức userId_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "UserId & Favorite::getUserId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/favorite.cpp:Favorite::getResourceId@16:19",
+      "type": "function",
+      "name": "Favorite::getResourceId",
+      "filePath": "src/domain/favorite.cpp",
+      "lineRange": [
+        16,
+        18
+      ],
+      "summary": "Trả trực tiếp biểu thức resourceId_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ResourceId & Favorite::getResourceId() const noexcept"
+    },
+    {
+      "id": "file:src/domain/favorite.h",
+      "type": "file",
+      "name": "favorite.h",
+      "filePath": "src/domain/favorite.h",
+      "summary": "Favorite biểu diễn quan hệ người dùng–học liệu dưới một ID riêng. Constructor nhận ID của cả ba giá trị, getId, getUserId, getResourceId công bố các tham chiếu const.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/domain/favorite.h:Favorite@4:0",
+      "type": "class",
+      "name": "Favorite",
+      "filePath": "src/domain/favorite.h",
+      "lineRange": [
+        4,
+        14
+      ],
+      "summary": "Favorite biểu diễn quan hệ người dùng–học liệu dưới một ID riêng. Constructor nhận ID của cả ba giá trị, getId, getUserId, getResourceId công bố các tham chiếu const.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "class Favorite"
+    },
+    {
+      "id": "function:src/domain/favorite.h:Favorite::Favorite@10:5",
+      "type": "function",
+      "name": "Favorite::Favorite",
+      "filePath": "src/domain/favorite.h",
+      "lineRange": [
+        10,
+        10
+      ],
+      "summary": "Favorite biểu diễn quan hệ người dùng–học liệu dưới một ID riêng. Constructor nhận ID của cả ba giá trị, getId, getUserId, getResourceId công bố các tham chiếu const.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Favorite(FavoriteId id, UserId userId, ResourceId resourceId)"
+    },
+    {
+      "id": "function:src/domain/favorite.h:Favorite::getId@11:23",
+      "type": "function",
+      "name": "Favorite::getId",
+      "filePath": "src/domain/favorite.h",
+      "lineRange": [
+        11,
+        11
+      ],
+      "summary": "Favorite biểu diễn quan hệ người dùng–học liệu dưới một ID riêng. Constructor nhận ID của cả ba giá trị, getId, getUserId, getResourceId công bố các tham chiếu const.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "FavoriteId & getId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/favorite.h:Favorite::getUserId@12:19",
+      "type": "function",
+      "name": "Favorite::getUserId",
+      "filePath": "src/domain/favorite.h",
+      "lineRange": [
+        12,
+        12
+      ],
+      "summary": "Favorite biểu diễn quan hệ người dùng–học liệu dưới một ID riêng. Constructor nhận ID của cả ba giá trị, getId, getUserId, getResourceId công bố các tham chiếu const.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "UserId & getUserId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/favorite.h:Favorite::getResourceId@13:23",
+      "type": "function",
+      "name": "Favorite::getResourceId",
+      "filePath": "src/domain/favorite.h",
+      "lineRange": [
+        13,
+        13
+      ],
+      "summary": "Favorite biểu diễn quan hệ người dùng–học liệu dưới một ID riêng. Constructor nhận ID của cả ba giá trị, getId, getUserId, getResourceId công bố các tham chiếu const.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ResourceId & getResourceId() const noexcept"
+    },
+    {
+      "id": "file:src/domain/grammar.cpp",
+      "type": "file",
+      "name": "grammar.cpp",
+      "filePath": "src/domain/grammar.cpp",
+      "summary": "Constructor Grammar yêu cầu pattern, kiểm các cột tùy chọn, độ dài bản ghi và dựng khóa từ pattern, structure, usage. getPattern, getStructure, getUsage, getExample, getNote trả năm chuỗi. getType trả GRAMMAR, getTerm trả pattern, makeReviewCard đặt pattern ở mặt trước và nghĩa, structure, usage, ví dụ ở mặt sau.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/domain/grammar.cpp:Grammar::Grammar@7:1",
+      "type": "function",
+      "name": "Grammar::Grammar",
+      "filePath": "src/domain/grammar.cpp",
+      "lineRange": [
+        7,
+        28
+      ],
+      "summary": "Constructor Grammar yêu cầu pattern, kiểm các cột tùy chọn, độ dài bản ghi và dựng khóa từ pattern, structure, usage. getPattern, getStructure, getUsage, getExample, getNote trả năm chuỗi. getType trả GRAMMAR, getTerm trả pattern, makeReviewCard đặt pattern ở mặt trước và nghĩa, structure, usage, ví dụ ở mặt sau.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Grammar::Grammar(const ResourceId& id, const LevelId& level, std::string pattern, std::string meaning, std::string structure, std::string usage, std::string example, std::string note)"
+    },
+    {
+      "id": "function:src/domain/grammar.cpp:Grammar::getPattern@29:20",
+      "type": "function",
+      "name": "Grammar::getPattern",
+      "filePath": "src/domain/grammar.cpp",
+      "lineRange": [
+        29,
+        31
+      ],
+      "summary": "Trả trực tiếp biểu thức pattern_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Grammar::getPattern() const noexcept"
+    },
+    {
+      "id": "function:src/domain/grammar.cpp:Grammar::getStructure@32:20",
+      "type": "function",
+      "name": "Grammar::getStructure",
+      "filePath": "src/domain/grammar.cpp",
+      "lineRange": [
+        32,
+        34
+      ],
+      "summary": "Trả trực tiếp biểu thức structure_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Grammar::getStructure() const noexcept"
+    },
+    {
+      "id": "function:src/domain/grammar.cpp:Grammar::getUsage@35:20",
+      "type": "function",
+      "name": "Grammar::getUsage",
+      "filePath": "src/domain/grammar.cpp",
+      "lineRange": [
+        35,
+        37
+      ],
+      "summary": "Trả trực tiếp biểu thức usage_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Grammar::getUsage() const noexcept"
+    },
+    {
+      "id": "function:src/domain/grammar.cpp:Grammar::getExample@38:20",
+      "type": "function",
+      "name": "Grammar::getExample",
+      "filePath": "src/domain/grammar.cpp",
+      "lineRange": [
+        38,
+        40
+      ],
+      "summary": "Trả trực tiếp biểu thức example_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Grammar::getExample() const noexcept"
+    },
+    {
+      "id": "function:src/domain/grammar.cpp:Grammar::getNote@41:20",
+      "type": "function",
+      "name": "Grammar::getNote",
+      "filePath": "src/domain/grammar.cpp",
+      "lineRange": [
+        41,
+        43
+      ],
+      "summary": "Trả trực tiếp biểu thức note_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Grammar::getNote() const noexcept"
+    },
+    {
+      "id": "function:src/domain/grammar.cpp:Grammar::getType@44:14",
+      "type": "function",
+      "name": "Grammar::getType",
+      "filePath": "src/domain/grammar.cpp",
+      "lineRange": [
+        44,
+        46
+      ],
+      "summary": "Trả trực tiếp biểu thức ResourceType::GRAMMAR.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ResourceType Grammar::getType() const noexcept"
+    },
+    {
+      "id": "function:src/domain/grammar.cpp:Grammar::getTerm@47:13",
+      "type": "function",
+      "name": "Grammar::getTerm",
+      "filePath": "src/domain/grammar.cpp",
+      "lineRange": [
+        47,
+        49
+      ],
+      "summary": "Trả trực tiếp biểu thức pattern_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string Grammar::getTerm() const"
+    },
+    {
+      "id": "function:src/domain/grammar.cpp:Grammar::makeReviewCard@50:12",
+      "type": "function",
+      "name": "Grammar::makeReviewCard",
+      "filePath": "src/domain/grammar.cpp",
+      "lineRange": [
+        50,
+        55
+      ],
+      "summary": "Constructor Grammar yêu cầu pattern, kiểm các cột tùy chọn, độ dài bản ghi và dựng khóa từ pattern, structure, usage. getPattern, getStructure, getUsage, getExample, getNote trả năm chuỗi. getType trả GRAMMAR, getTerm trả pattern, makeReviewCard đặt pattern ở mặt trước và nghĩa, structure, usage, ví dụ ở mặt sau.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ReviewCard Grammar::makeReviewCard() const"
+    },
+    {
+      "id": "file:src/domain/kanji.cpp",
+      "type": "file",
+      "name": "kanji.cpp",
+      "filePath": "src/domain/kanji.cpp",
+      "summary": "Constructor Kanji kiểm ký tự, số nét 1–255, ít nhất một cách đọc có dữ liệu và hợp đồng TXT. Cache lấy ký tự cùng hai cách đọc. getCharacter, getStrokeCount, getOnyomi, getKunyomi, getExamples đọc các trường tương ứng. getType trả KANJI, getTerm trả ký tự, makeReviewCard tạo mặt trước bằng ký tự và mặt sau bằng nghĩa, âm đọc, ví dụ có sẵn.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/domain/kanji.cpp:Kanji::Kanji@10:1",
+      "type": "function",
+      "name": "Kanji::Kanji",
+      "filePath": "src/domain/kanji.cpp",
+      "lineRange": [
+        10,
+        34
+      ],
+      "summary": "Constructor Kanji kiểm ký tự, số nét 1–255, ít nhất một cách đọc có dữ liệu và hợp đồng TXT. Cache lấy ký tự cùng hai cách đọc. getCharacter, getStrokeCount, getOnyomi, getKunyomi, getExamples đọc các trường tương ứng. getType trả KANJI, getTerm trả ký tự, makeReviewCard tạo mặt trước bằng ký tự và mặt sau bằng nghĩa, âm đọc, ví dụ có sẵn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Kanji::Kanji(const ResourceId& id, const LevelId& level, std::string character, std::string meaning, int strokeCount, std::string onyomi, std::string kunyomi, std::string examples)"
+    },
+    {
+      "id": "function:src/domain/kanji.cpp:Kanji::getCharacter@35:20",
+      "type": "function",
+      "name": "Kanji::getCharacter",
+      "filePath": "src/domain/kanji.cpp",
+      "lineRange": [
+        35,
+        37
+      ],
+      "summary": "Trả trực tiếp biểu thức character_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Kanji::getCharacter() const noexcept"
+    },
+    {
+      "id": "function:src/domain/kanji.cpp:Kanji::getStrokeCount@38:5",
+      "type": "function",
+      "name": "Kanji::getStrokeCount",
+      "filePath": "src/domain/kanji.cpp",
+      "lineRange": [
+        38,
+        40
+      ],
+      "summary": "Trả trực tiếp biểu thức strokeCount_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int Kanji::getStrokeCount() const noexcept"
+    },
+    {
+      "id": "function:src/domain/kanji.cpp:Kanji::getOnyomi@41:20",
+      "type": "function",
+      "name": "Kanji::getOnyomi",
+      "filePath": "src/domain/kanji.cpp",
+      "lineRange": [
+        41,
+        43
+      ],
+      "summary": "Trả trực tiếp biểu thức onyomi_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Kanji::getOnyomi() const noexcept"
+    },
+    {
+      "id": "function:src/domain/kanji.cpp:Kanji::getKunyomi@44:20",
+      "type": "function",
+      "name": "Kanji::getKunyomi",
+      "filePath": "src/domain/kanji.cpp",
+      "lineRange": [
+        44,
+        46
+      ],
+      "summary": "Trả trực tiếp biểu thức kunyomi_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Kanji::getKunyomi() const noexcept"
+    },
+    {
+      "id": "function:src/domain/kanji.cpp:Kanji::getExamples@47:20",
+      "type": "function",
+      "name": "Kanji::getExamples",
+      "filePath": "src/domain/kanji.cpp",
+      "lineRange": [
+        47,
+        49
+      ],
+      "summary": "Trả trực tiếp biểu thức examples_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Kanji::getExamples() const noexcept"
+    },
+    {
+      "id": "function:src/domain/kanji.cpp:Kanji::getType@50:14",
+      "type": "function",
+      "name": "Kanji::getType",
+      "filePath": "src/domain/kanji.cpp",
+      "lineRange": [
+        50,
+        52
+      ],
+      "summary": "Trả trực tiếp biểu thức ResourceType::KANJI.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ResourceType Kanji::getType() const noexcept"
+    },
+    {
+      "id": "function:src/domain/kanji.cpp:Kanji::getTerm@53:13",
+      "type": "function",
+      "name": "Kanji::getTerm",
+      "filePath": "src/domain/kanji.cpp",
+      "lineRange": [
+        53,
+        55
+      ],
+      "summary": "Trả trực tiếp biểu thức character_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string Kanji::getTerm() const"
+    },
+    {
+      "id": "function:src/domain/kanji.cpp:Kanji::makeReviewCard@56:12",
+      "type": "function",
+      "name": "Kanji::makeReviewCard",
+      "filePath": "src/domain/kanji.cpp",
+      "lineRange": [
+        56,
+        65
+      ],
+      "summary": "Constructor Kanji kiểm ký tự, số nét 1–255, ít nhất một cách đọc có dữ liệu và hợp đồng TXT. Cache lấy ký tự cùng hai cách đọc. getCharacter, getStrokeCount, getOnyomi, getKunyomi, getExamples đọc các trường tương ứng. getType trả KANJI, getTerm trả ký tự, makeReviewCard tạo mặt trước bằng ký tự và mặt sau bằng nghĩa, âm đọc, ví dụ có sẵn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ReviewCard Kanji::makeReviewCard() const"
+    },
+    {
+      "id": "file:src/domain/resource.cpp",
+      "type": "file",
+      "name": "resource.cpp",
+      "filePath": "src/domain/resource.cpp",
+      "summary": "Constructor Resource lưu ID, cấp và nghĩa, gọi validateTxtField cho nghĩa. buildSearchKeys gọi normalizeSearchText trên thuật ngữ, nghĩa và tối đa hai trường tìm phụ. getId, getLevelId, getMeaning trả tham chiếu const đến trạng thái của đối tượng.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/domain/resource.cpp:Resource::Resource@5:1",
+      "type": "function",
+      "name": "Resource::Resource",
+      "filePath": "src/domain/resource.cpp",
+      "lineRange": [
+        5,
+        10
+      ],
+      "summary": "Constructor Resource lưu ID, cấp và nghĩa, gọi validateTxtField cho nghĩa. buildSearchKeys gọi normalizeSearchText trên thuật ngữ, nghĩa và tối đa hai trường tìm phụ. getId, getLevelId, getMeaning trả tham chiếu const đến trạng thái của đối tượng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Resource::Resource(const ResourceId& id, const LevelId& levelId, const std::string& meaning)"
+    },
+    {
+      "id": "function:src/domain/resource.cpp:Resource::buildSearchKeys@11:6",
+      "type": "function",
+      "name": "Resource::buildSearchKeys",
+      "filePath": "src/domain/resource.cpp",
+      "lineRange": [
+        11,
+        14
+      ],
+      "summary": "Constructor Resource lưu ID, cấp và nghĩa, gọi validateTxtField cho nghĩa. buildSearchKeys gọi normalizeSearchText trên thuật ngữ, nghĩa và tối đa hai trường tìm phụ. getId, getLevelId, getMeaning trả tham chiếu const đến trạng thái của đối tượng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void Resource::buildSearchKeys(std::string_view term, std::string_view first, std::string_view second)"
+    },
+    {
+      "id": "function:src/domain/resource.cpp:Resource::getId@15:19",
+      "type": "function",
+      "name": "Resource::getId",
+      "filePath": "src/domain/resource.cpp",
+      "lineRange": [
+        15,
+        17
+      ],
+      "summary": "Trả trực tiếp biểu thức id_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ResourceId & Resource::getId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/resource.cpp:Resource::getLevelId@18:16",
+      "type": "function",
+      "name": "Resource::getLevelId",
+      "filePath": "src/domain/resource.cpp",
+      "lineRange": [
+        18,
+        20
+      ],
+      "summary": "Trả trực tiếp biểu thức levelId_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "LevelId & Resource::getLevelId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/resource.cpp:Resource::getMeaning@21:20",
+      "type": "function",
+      "name": "Resource::getMeaning",
+      "filePath": "src/domain/resource.cpp",
+      "lineRange": [
+        21,
+        23
+      ],
+      "summary": "Trả trực tiếp biểu thức meaning_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Resource::getMeaning() const noexcept"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/domain/EntityId.cpp",
+      "target": "file:include/pbl2/domain/EntityId.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/EntityId.cpp",
+      "target": "function:src/domain/EntityId.cpp:EntityId<prefix>::isValid@6:29",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/EntityId.cpp",
+      "target": "function:src/domain/EntityId.cpp:EntityId<prefix>::EntityId@28:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/EntityId.cpp:EntityId<prefix>::EntityId@28:1",
+      "target": "function:src/domain/EntityId.cpp:EntityId<prefix>::isValid@6:29",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi isValid tại dòng 30.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/EntityId.cpp",
+      "target": "function:src/domain/EntityId.cpp:EntityId<prefix>::getId@35:43",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/EntityId.cpp",
+      "target": "function:src/domain/EntityId.cpp:EntityId<prefix>::number@39:38",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/EntityId.cpp",
+      "target": "function:src/domain/EntityId.cpp:EntityId<prefix>::operator==@47:29",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/EntityId.cpp",
+      "target": "function:src/domain/EntityId.cpp:EntityId<prefix>::operator!=@51:29",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/favorite.cpp",
+      "target": "file:src/domain/favorite.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/favorite.cpp",
+      "target": "function:src/domain/favorite.cpp:Favorite::Favorite@4:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/favorite.cpp",
+      "target": "function:src/domain/favorite.cpp:Favorite::getId@10:19",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/favorite.cpp",
+      "target": "function:src/domain/favorite.cpp:Favorite::getUserId@13:15",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/favorite.cpp",
+      "target": "function:src/domain/favorite.cpp:Favorite::getResourceId@16:19",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/favorite.h",
+      "target": "file:include/pbl2/domain/EntityId.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/favorite.h",
+      "target": "class:src/domain/favorite.h:Favorite@4:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/domain/favorite.h:Favorite@4:0",
+      "target": "function:src/domain/favorite.h:Favorite::Favorite@10:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/favorite.h:Favorite::Favorite@10:5",
+      "target": "function:src/domain/favorite.cpp:Favorite::Favorite@4:1",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/domain/favorite.h:Favorite@4:0",
+      "target": "function:src/domain/favorite.h:Favorite::getId@11:23",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/favorite.h:Favorite::getId@11:23",
+      "target": "function:src/domain/favorite.cpp:Favorite::getId@10:19",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/domain/favorite.h:Favorite@4:0",
+      "target": "function:src/domain/favorite.h:Favorite::getUserId@12:19",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/favorite.h:Favorite::getUserId@12:19",
+      "target": "function:src/domain/favorite.cpp:Favorite::getUserId@13:15",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/domain/favorite.h:Favorite@4:0",
+      "target": "function:src/domain/favorite.h:Favorite::getResourceId@13:23",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/favorite.h:Favorite::getResourceId@13:23",
+      "target": "function:src/domain/favorite.cpp:Favorite::getResourceId@16:19",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/grammar.cpp",
+      "target": "file:include/pbl2/domain/ReviewCard.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/grammar.cpp",
+      "target": "file:include/pbl2/domain/grammar.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/grammar.cpp",
+      "target": "file:src/domain/Validation.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/grammar.cpp",
+      "target": "function:src/domain/grammar.cpp:Grammar::Grammar@7:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/grammar.cpp:Grammar::Grammar@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 21.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/grammar.cpp:Grammar::Grammar@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 22.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/grammar.cpp:Grammar::Grammar@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 23.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/grammar.cpp:Grammar::Grammar@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 24.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/grammar.cpp:Grammar::Grammar@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 25.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/grammar.cpp:Grammar::Grammar@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtRecord@50:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtRecord tại dòng 26.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/grammar.cpp",
+      "target": "function:src/domain/grammar.cpp:Grammar::getPattern@29:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/grammar.cpp",
+      "target": "function:src/domain/grammar.cpp:Grammar::getStructure@32:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/grammar.cpp",
+      "target": "function:src/domain/grammar.cpp:Grammar::getUsage@35:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/grammar.cpp",
+      "target": "function:src/domain/grammar.cpp:Grammar::getExample@38:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/grammar.cpp",
+      "target": "function:src/domain/grammar.cpp:Grammar::getNote@41:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/grammar.cpp",
+      "target": "function:src/domain/grammar.cpp:Grammar::getType@44:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/grammar.cpp",
+      "target": "function:src/domain/grammar.cpp:Grammar::getTerm@47:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/grammar.cpp",
+      "target": "function:src/domain/grammar.cpp:Grammar::makeReviewCard@50:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/grammar.cpp:Grammar::makeReviewCard@50:12",
+      "target": "function:src/domain/grammar.cpp:Grammar::getType@44:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi getType tại dòng 54.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/kanji.cpp",
+      "target": "file:include/pbl2/domain/ReviewCard.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/kanji.cpp",
+      "target": "file:include/pbl2/domain/kanji.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/kanji.cpp",
+      "target": "file:src/domain/Validation.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/kanji.cpp",
+      "target": "function:src/domain/kanji.cpp:Kanji::Kanji@10:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/kanji.cpp:Kanji::Kanji@10:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 24.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/kanji.cpp:Kanji::Kanji@10:1",
+      "target": "function:src/domain/Validation.cpp:validatePositive@60:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validatePositive tại dòng 25.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/kanji.cpp:Kanji::Kanji@10:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 29.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/kanji.cpp:Kanji::Kanji@10:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 30.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/kanji.cpp:Kanji::Kanji@10:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 31.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/kanji.cpp:Kanji::Kanji@10:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtRecord@50:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtRecord tại dòng 32.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/kanji.cpp",
+      "target": "function:src/domain/kanji.cpp:Kanji::getCharacter@35:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/kanji.cpp",
+      "target": "function:src/domain/kanji.cpp:Kanji::getStrokeCount@38:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/kanji.cpp",
+      "target": "function:src/domain/kanji.cpp:Kanji::getOnyomi@41:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/kanji.cpp",
+      "target": "function:src/domain/kanji.cpp:Kanji::getKunyomi@44:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/kanji.cpp",
+      "target": "function:src/domain/kanji.cpp:Kanji::getExamples@47:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/kanji.cpp",
+      "target": "function:src/domain/kanji.cpp:Kanji::getType@50:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/kanji.cpp",
+      "target": "function:src/domain/kanji.cpp:Kanji::getTerm@53:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/kanji.cpp",
+      "target": "function:src/domain/kanji.cpp:Kanji::makeReviewCard@56:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/kanji.cpp:Kanji::makeReviewCard@56:12",
+      "target": "function:src/domain/kanji.cpp:Kanji::getType@50:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi getType tại dòng 64.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/resource.cpp",
+      "target": "file:include/pbl2/domain/resource.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/resource.cpp",
+      "target": "file:src/domain/Validation.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/resource.cpp",
+      "target": "file:src/search/SearchText.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/resource.cpp",
+      "target": "function:src/domain/resource.cpp:Resource::Resource@5:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/resource.cpp:Resource::Resource@5:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 9.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/resource.cpp",
+      "target": "function:src/domain/resource.cpp:Resource::buildSearchKeys@11:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/resource.cpp:Resource::buildSearchKeys@11:6",
+      "target": "function:src/search/SearchText.cpp:normalizeSearchText@35:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi normalizeSearchText tại dòng 12.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/resource.cpp:Resource::buildSearchKeys@11:6",
+      "target": "function:src/search/SearchText.cpp:normalizeSearchText@35:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi normalizeSearchText tại dòng 13.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/resource.cpp",
+      "target": "function:src/domain/resource.cpp:Resource::getId@15:19",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/resource.cpp",
+      "target": "function:src/domain/resource.cpp:Resource::getLevelId@18:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/resource.cpp",
+      "target": "function:src/domain/resource.cpp:Resource::getMeaning@21:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/vocabulary.cpp",
+      "target": "file:include/pbl2/domain/ReviewCard.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/vocabulary.cpp",
+      "target": "file:include/pbl2/domain/vocabulary.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/vocabulary.cpp",
+      "target": "file:src/domain/Validation.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/vocabulary.cpp",
+      "target": "function:src/domain/vocabulary.cpp:partOfSpeechToken@7:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/vocabulary.cpp",
+      "target": "function:src/domain/vocabulary.cpp:Vocabulary::Vocabulary@19:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/vocabulary.cpp:Vocabulary::Vocabulary@19:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 31.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/vocabulary.cpp:Vocabulary::Vocabulary@19:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 32.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/vocabulary.cpp:Vocabulary::Vocabulary@19:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 33.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/vocabulary.cpp:Vocabulary::Vocabulary@19:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtRecord@50:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtRecord tại dòng 34.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/vocabulary.cpp:Vocabulary::Vocabulary@19:1",
+      "target": "function:src/domain/vocabulary.cpp:partOfSpeechToken@7:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi partOfSpeechToken tại dòng 34.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/vocabulary.cpp",
+      "target": "function:src/domain/vocabulary.cpp:Vocabulary::getWord@37:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/vocabulary.cpp",
+      "target": "function:src/domain/vocabulary.cpp:Vocabulary::getReading@41:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/vocabulary.cpp",
+      "target": "function:src/domain/vocabulary.cpp:Vocabulary::getPartOfSpeech@45:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/vocabulary.cpp",
+      "target": "function:src/domain/vocabulary.cpp:Vocabulary::getExample@49:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/vocabulary.cpp",
+      "target": "function:src/domain/vocabulary.cpp:Vocabulary::getType@52:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/vocabulary.cpp",
+      "target": "function:src/domain/vocabulary.cpp:Vocabulary::getTerm@55:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/vocabulary.cpp",
+      "target": "function:src/domain/vocabulary.cpp:Vocabulary::makeReviewCard@58:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/vocabulary.cpp:Vocabulary::makeReviewCard@58:12",
+      "target": "function:src/domain/vocabulary.cpp:Vocabulary::getType@52:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi getType tại dòng 66.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/search/SearchText.cpp",
+      "target": "file:include/pbl2/Search.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/search/SearchText.cpp",
+      "target": "file:src/search/SearchText.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/search/SearchText.cpp",
+      "target": "function:src/search/SearchText.cpp:trimSearchQuery@13:18",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/search/SearchText.cpp",
+      "target": "function:src/search/SearchText.cpp:normalizeSearchText@35:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/search/SearchText.h",
+      "target": "function:src/search/SearchText.h:normalizeSearchText@6:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/search/SearchText.h:normalizeSearchText@6:13",
+      "target": "function:src/search/SearchText.cpp:normalizeSearchText@35:13",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    }
+  ]
+}

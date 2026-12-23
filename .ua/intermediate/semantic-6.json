@@ -1,0 +1,2640 @@
+{
+  "nodes": [
+    {
+      "id": "file:include/pbl2/domain/AlphabetEntry.h",
+      "type": "file",
+      "name": "AlphabetEntry.h",
+      "filePath": "include/pbl2/domain/AlphabetEntry.h",
+      "summary": "Script phân loại HIRAGANA và KATAKANA. AlphabetEntry là một hàng bảng chữ, constructor nhận ID, script, glyph, romaji, nhóm, thứ tự và ghi chú. getId, getScript, getGlyph, getRomaji, getGroupName, getDisplayOrder, getNote cung cấp dữ liệu cho list, form và storage.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:include/pbl2/domain/AlphabetEntry.h:Script@5:0",
+      "type": "class",
+      "name": "Script",
+      "filePath": "include/pbl2/domain/AlphabetEntry.h",
+      "summary": "Script phân loại HIRAGANA và KATAKANA. AlphabetEntry là một hàng bảng chữ, constructor nhận ID, script, glyph, romaji, nhóm, thứ tự và ghi chú. getId, getScript, getGlyph, getRomaji, getGroupName, getDisplayOrder, getNote cung cấp dữ liệu cho list, form và storage.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        5,
+        8
+      ],
+      "languageNotes": "enum class Script"
+    },
+    {
+      "id": "class:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry@10:0",
+      "type": "class",
+      "name": "AlphabetEntry",
+      "filePath": "include/pbl2/domain/AlphabetEntry.h",
+      "summary": "Script phân loại HIRAGANA và KATAKANA. AlphabetEntry là một hàng bảng chữ, constructor nhận ID, script, glyph, romaji, nhóm, thứ tự và ghi chú. getId, getScript, getGlyph, getRomaji, getGroupName, getDisplayOrder, getNote cung cấp dữ liệu cho list, form và storage.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        10,
+        34
+      ],
+      "languageNotes": "class AlphabetEntry"
+    },
+    {
+      "id": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::AlphabetEntry@20:5",
+      "type": "function",
+      "name": "AlphabetEntry::AlphabetEntry",
+      "filePath": "include/pbl2/domain/AlphabetEntry.h",
+      "summary": "Script phân loại HIRAGANA và KATAKANA. AlphabetEntry là một hàng bảng chữ, constructor nhận ID, script, glyph, romaji, nhóm, thứ tự và ghi chú. getId, getScript, getGlyph, getRomaji, getGroupName, getDisplayOrder, getNote cung cấp dữ liệu cho list, form và storage.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        20,
+        26
+      ],
+      "languageNotes": "AlphabetEntry(AlphabetId id, Script script, std::string glyph, std::string romaji, std::string groupName, int displayOrder, std::string note)"
+    },
+    {
+      "id": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getId@27:23",
+      "type": "function",
+      "name": "AlphabetEntry::getId",
+      "filePath": "include/pbl2/domain/AlphabetEntry.h",
+      "summary": "Script phân loại HIRAGANA và KATAKANA. AlphabetEntry là một hàng bảng chữ, constructor nhận ID, script, glyph, romaji, nhóm, thứ tự và ghi chú. getId, getScript, getGlyph, getRomaji, getGroupName, getDisplayOrder, getNote cung cấp dữ liệu cho list, form và storage.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        27,
+        27
+      ],
+      "languageNotes": "AlphabetId & getId() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getScript@28:12",
+      "type": "function",
+      "name": "AlphabetEntry::getScript",
+      "filePath": "include/pbl2/domain/AlphabetEntry.h",
+      "summary": "Script phân loại HIRAGANA và KATAKANA. AlphabetEntry là một hàng bảng chữ, constructor nhận ID, script, glyph, romaji, nhóm, thứ tự và ghi chú. getId, getScript, getGlyph, getRomaji, getGroupName, getDisplayOrder, getNote cung cấp dữ liệu cho list, form và storage.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        28,
+        28
+      ],
+      "languageNotes": "Script getScript() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getGlyph@29:24",
+      "type": "function",
+      "name": "AlphabetEntry::getGlyph",
+      "filePath": "include/pbl2/domain/AlphabetEntry.h",
+      "summary": "Script phân loại HIRAGANA và KATAKANA. AlphabetEntry là một hàng bảng chữ, constructor nhận ID, script, glyph, romaji, nhóm, thứ tự và ghi chú. getId, getScript, getGlyph, getRomaji, getGroupName, getDisplayOrder, getNote cung cấp dữ liệu cho list, form và storage.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        29,
+        29
+      ],
+      "languageNotes": "std::string & getGlyph() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getRomaji@30:24",
+      "type": "function",
+      "name": "AlphabetEntry::getRomaji",
+      "filePath": "include/pbl2/domain/AlphabetEntry.h",
+      "summary": "Script phân loại HIRAGANA và KATAKANA. AlphabetEntry là một hàng bảng chữ, constructor nhận ID, script, glyph, romaji, nhóm, thứ tự và ghi chú. getId, getScript, getGlyph, getRomaji, getGroupName, getDisplayOrder, getNote cung cấp dữ liệu cho list, form và storage.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        30,
+        30
+      ],
+      "languageNotes": "std::string & getRomaji() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getGroupName@31:24",
+      "type": "function",
+      "name": "AlphabetEntry::getGroupName",
+      "filePath": "include/pbl2/domain/AlphabetEntry.h",
+      "summary": "Script phân loại HIRAGANA và KATAKANA. AlphabetEntry là một hàng bảng chữ, constructor nhận ID, script, glyph, romaji, nhóm, thứ tự và ghi chú. getId, getScript, getGlyph, getRomaji, getGroupName, getDisplayOrder, getNote cung cấp dữ liệu cho list, form và storage.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        31,
+        31
+      ],
+      "languageNotes": "std::string & getGroupName() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getDisplayOrder@32:9",
+      "type": "function",
+      "name": "AlphabetEntry::getDisplayOrder",
+      "filePath": "include/pbl2/domain/AlphabetEntry.h",
+      "summary": "Script phân loại HIRAGANA và KATAKANA. AlphabetEntry là một hàng bảng chữ, constructor nhận ID, script, glyph, romaji, nhóm, thứ tự và ghi chú. getId, getScript, getGlyph, getRomaji, getGroupName, getDisplayOrder, getNote cung cấp dữ liệu cho list, form và storage.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        32,
+        32
+      ],
+      "languageNotes": "int getDisplayOrder() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getNote@33:24",
+      "type": "function",
+      "name": "AlphabetEntry::getNote",
+      "filePath": "include/pbl2/domain/AlphabetEntry.h",
+      "summary": "Script phân loại HIRAGANA và KATAKANA. AlphabetEntry là một hàng bảng chữ, constructor nhận ID, script, glyph, romaji, nhóm, thứ tự và ghi chú. getId, getScript, getGlyph, getRomaji, getGroupName, getDisplayOrder, getNote cung cấp dữ liệu cho list, form và storage.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        33,
+        33
+      ],
+      "languageNotes": "std::string & getNote() const noexcept"
+    },
+    {
+      "id": "file:include/pbl2/domain/QuizAttempt.h",
+      "type": "file",
+      "name": "QuizAttempt.h",
+      "filePath": "include/pbl2/domain/QuizAttempt.h",
+      "summary": "QuizAttempt gói một lần nộp bài. Constructor nhận ID attempt, người dùng, cấp độ, tổng câu, số đúng và timestamp. getId, getUserId, getLevelId, getTotalQuestions, getCorrectAnswers, getSubmittedAt phục vụ lưu và hiển thị. percentage trả điểm phần trăm.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:include/pbl2/domain/QuizAttempt.h:QuizAttempt@5:0",
+      "type": "class",
+      "name": "QuizAttempt",
+      "filePath": "include/pbl2/domain/QuizAttempt.h",
+      "summary": "QuizAttempt gói một lần nộp bài. Constructor nhận ID attempt, người dùng, cấp độ, tổng câu, số đúng và timestamp. getId, getUserId, getLevelId, getTotalQuestions, getCorrectAnswers, getSubmittedAt phục vụ lưu và hiển thị. percentage trả điểm phần trăm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        5,
+        27
+      ],
+      "languageNotes": "class QuizAttempt"
+    },
+    {
+      "id": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::QuizAttempt@14:5",
+      "type": "function",
+      "name": "QuizAttempt::QuizAttempt",
+      "filePath": "include/pbl2/domain/QuizAttempt.h",
+      "summary": "QuizAttempt gói một lần nộp bài. Constructor nhận ID attempt, người dùng, cấp độ, tổng câu, số đúng và timestamp. getId, getUserId, getLevelId, getTotalQuestions, getCorrectAnswers, getSubmittedAt phục vụ lưu và hiển thị. percentage trả điểm phần trăm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        14,
+        19
+      ],
+      "languageNotes": "QuizAttempt(AttemptId id, UserId userId, LevelId levelId, int total, int correct, std::string submittedAt)"
+    },
+    {
+      "id": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getId@20:22",
+      "type": "function",
+      "name": "QuizAttempt::getId",
+      "filePath": "include/pbl2/domain/QuizAttempt.h",
+      "summary": "QuizAttempt gói một lần nộp bài. Constructor nhận ID attempt, người dùng, cấp độ, tổng câu, số đúng và timestamp. getId, getUserId, getLevelId, getTotalQuestions, getCorrectAnswers, getSubmittedAt phục vụ lưu và hiển thị. percentage trả điểm phần trăm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        20,
+        20
+      ],
+      "languageNotes": "AttemptId & getId() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getUserId@21:19",
+      "type": "function",
+      "name": "QuizAttempt::getUserId",
+      "filePath": "include/pbl2/domain/QuizAttempt.h",
+      "summary": "QuizAttempt gói một lần nộp bài. Constructor nhận ID attempt, người dùng, cấp độ, tổng câu, số đúng và timestamp. getId, getUserId, getLevelId, getTotalQuestions, getCorrectAnswers, getSubmittedAt phục vụ lưu và hiển thị. percentage trả điểm phần trăm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        21,
+        21
+      ],
+      "languageNotes": "UserId & getUserId() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getLevelId@22:20",
+      "type": "function",
+      "name": "QuizAttempt::getLevelId",
+      "filePath": "include/pbl2/domain/QuizAttempt.h",
+      "summary": "QuizAttempt gói một lần nộp bài. Constructor nhận ID attempt, người dùng, cấp độ, tổng câu, số đúng và timestamp. getId, getUserId, getLevelId, getTotalQuestions, getCorrectAnswers, getSubmittedAt phục vụ lưu và hiển thị. percentage trả điểm phần trăm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        22,
+        22
+      ],
+      "languageNotes": "LevelId & getLevelId() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getTotalQuestions@23:9",
+      "type": "function",
+      "name": "QuizAttempt::getTotalQuestions",
+      "filePath": "include/pbl2/domain/QuizAttempt.h",
+      "summary": "QuizAttempt gói một lần nộp bài. Constructor nhận ID attempt, người dùng, cấp độ, tổng câu, số đúng và timestamp. getId, getUserId, getLevelId, getTotalQuestions, getCorrectAnswers, getSubmittedAt phục vụ lưu và hiển thị. percentage trả điểm phần trăm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        23,
+        23
+      ],
+      "languageNotes": "int getTotalQuestions() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getCorrectAnswers@24:9",
+      "type": "function",
+      "name": "QuizAttempt::getCorrectAnswers",
+      "filePath": "include/pbl2/domain/QuizAttempt.h",
+      "summary": "QuizAttempt gói một lần nộp bài. Constructor nhận ID attempt, người dùng, cấp độ, tổng câu, số đúng và timestamp. getId, getUserId, getLevelId, getTotalQuestions, getCorrectAnswers, getSubmittedAt phục vụ lưu và hiển thị. percentage trả điểm phần trăm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        24,
+        24
+      ],
+      "languageNotes": "int getCorrectAnswers() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getSubmittedAt@25:24",
+      "type": "function",
+      "name": "QuizAttempt::getSubmittedAt",
+      "filePath": "include/pbl2/domain/QuizAttempt.h",
+      "summary": "QuizAttempt gói một lần nộp bài. Constructor nhận ID attempt, người dùng, cấp độ, tổng câu, số đúng và timestamp. getId, getUserId, getLevelId, getTotalQuestions, getCorrectAnswers, getSubmittedAt phục vụ lưu và hiển thị. percentage trả điểm phần trăm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        25,
+        25
+      ],
+      "languageNotes": "std::string & getSubmittedAt() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::percentage@26:12",
+      "type": "function",
+      "name": "QuizAttempt::percentage",
+      "filePath": "include/pbl2/domain/QuizAttempt.h",
+      "summary": "QuizAttempt gói một lần nộp bài. Constructor nhận ID attempt, người dùng, cấp độ, tổng câu, số đúng và timestamp. getId, getUserId, getLevelId, getTotalQuestions, getCorrectAnswers, getSubmittedAt phục vụ lưu và hiển thị. percentage trả điểm phần trăm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        26,
+        26
+      ],
+      "languageNotes": "double percentage() const noexcept"
+    },
+    {
+      "id": "file:include/pbl2/domain/level.h",
+      "type": "file",
+      "name": "level.h",
+      "filePath": "include/pbl2/domain/level.h",
+      "summary": "Level mô hình hóa cấp học với ID, nhóm cấp, tên, thứ tự và mô tả. Constructor và getId, getCategory, getName, getOrder, getDescription là giao diện tạo và đọc giá trị.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:include/pbl2/domain/level.h:Level@5:0",
+      "type": "class",
+      "name": "Level",
+      "filePath": "include/pbl2/domain/level.h",
+      "summary": "Level mô hình hóa cấp học với ID, nhóm cấp, tên, thứ tự và mô tả. Constructor và getId, getCategory, getName, getOrder, getDescription là giao diện tạo và đọc giá trị.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        5,
+        24
+      ],
+      "languageNotes": "class Level"
+    },
+    {
+      "id": "function:include/pbl2/domain/level.h:Level::Level@14:5",
+      "type": "function",
+      "name": "Level::Level",
+      "filePath": "include/pbl2/domain/level.h",
+      "summary": "Level mô hình hóa cấp học với ID, nhóm cấp, tên, thứ tự và mô tả. Constructor và getId, getCategory, getName, getOrder, getDescription là giao diện tạo và đọc giá trị.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        14,
+        18
+      ],
+      "languageNotes": "Level(const LevelId& id, std::string category, std::string name, int order, std::string description)"
+    },
+    {
+      "id": "function:include/pbl2/domain/level.h:Level::getId@19:20",
+      "type": "function",
+      "name": "Level::getId",
+      "filePath": "include/pbl2/domain/level.h",
+      "summary": "Level mô hình hóa cấp học với ID, nhóm cấp, tên, thứ tự và mô tả. Constructor và getId, getCategory, getName, getOrder, getDescription là giao diện tạo và đọc giá trị.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        19,
+        19
+      ],
+      "languageNotes": "LevelId & getId() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/level.h:Level::getCategory@20:24",
+      "type": "function",
+      "name": "Level::getCategory",
+      "filePath": "include/pbl2/domain/level.h",
+      "summary": "Level mô hình hóa cấp học với ID, nhóm cấp, tên, thứ tự và mô tả. Constructor và getId, getCategory, getName, getOrder, getDescription là giao diện tạo và đọc giá trị.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        20,
+        20
+      ],
+      "languageNotes": "std::string & getCategory() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/level.h:Level::getName@21:24",
+      "type": "function",
+      "name": "Level::getName",
+      "filePath": "include/pbl2/domain/level.h",
+      "summary": "Level mô hình hóa cấp học với ID, nhóm cấp, tên, thứ tự và mô tả. Constructor và getId, getCategory, getName, getOrder, getDescription là giao diện tạo và đọc giá trị.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        21,
+        21
+      ],
+      "languageNotes": "std::string & getName() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/level.h:Level::getOrder@22:9",
+      "type": "function",
+      "name": "Level::getOrder",
+      "filePath": "include/pbl2/domain/level.h",
+      "summary": "Level mô hình hóa cấp học với ID, nhóm cấp, tên, thứ tự và mô tả. Constructor và getId, getCategory, getName, getOrder, getDescription là giao diện tạo và đọc giá trị.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        22,
+        22
+      ],
+      "languageNotes": "int getOrder() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/level.h:Level::getDescription@23:24",
+      "type": "function",
+      "name": "Level::getDescription",
+      "filePath": "include/pbl2/domain/level.h",
+      "summary": "Level mô hình hóa cấp học với ID, nhóm cấp, tên, thứ tự và mô tả. Constructor và getId, getCategory, getName, getOrder, getDescription là giao diện tạo và đọc giá trị.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        23,
+        23
+      ],
+      "languageNotes": "std::string & getDescription() const noexcept"
+    },
+    {
+      "id": "file:include/pbl2/domain/search_his.h",
+      "type": "file",
+      "name": "search_his.h",
+      "filePath": "include/pbl2/domain/search_his.h",
+      "summary": "SearchHistory gói lịch sử cá nhân với hai overload tạo từ chuỗi truy vấn cũ hoặc SearchOptions đầy đủ. getId, getUserId, getQuery, getOptions, hasSearchOptions và getSearchedAt cho phép hiển thị và phục hồi lần tìm.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:include/pbl2/domain/search_his.h:SearchHistory@5:0",
+      "type": "class",
+      "name": "SearchHistory",
+      "filePath": "include/pbl2/domain/search_his.h",
+      "summary": "SearchHistory gói lịch sử cá nhân với hai overload tạo từ chuỗi truy vấn cũ hoặc SearchOptions đầy đủ. getId, getUserId, getQuery, getOptions, hasSearchOptions và getSearchedAt cho phép hiển thị và phục hồi lần tìm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        5,
+        21
+      ],
+      "languageNotes": "class SearchHistory"
+    },
+    {
+      "id": "function:include/pbl2/domain/search_his.h:SearchHistory::SearchHistory@13:5",
+      "type": "function",
+      "name": "SearchHistory::SearchHistory",
+      "filePath": "include/pbl2/domain/search_his.h",
+      "summary": "SearchHistory gói lịch sử cá nhân với hai overload tạo từ chuỗi truy vấn cũ hoặc SearchOptions đầy đủ. getId, getUserId, getQuery, getOptions, hasSearchOptions và getSearchedAt cho phép hiển thị và phục hồi lần tìm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        13,
+        13
+      ],
+      "languageNotes": "SearchHistory(HistoryId id, UserId userId, std::string query, std::string searchedAt)"
+    },
+    {
+      "id": "function:include/pbl2/domain/search_his.h:SearchHistory::SearchHistory@14:5",
+      "type": "function",
+      "name": "SearchHistory::SearchHistory",
+      "filePath": "include/pbl2/domain/search_his.h",
+      "summary": "SearchHistory gói lịch sử cá nhân với hai overload tạo từ chuỗi truy vấn cũ hoặc SearchOptions đầy đủ. getId, getUserId, getQuery, getOptions, hasSearchOptions và getSearchedAt cho phép hiển thị và phục hồi lần tìm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        14,
+        14
+      ],
+      "languageNotes": "SearchHistory(HistoryId id, UserId userId, SearchOptions options, std::string searchedAt)"
+    },
+    {
+      "id": "function:include/pbl2/domain/search_his.h:SearchHistory::getId@15:22",
+      "type": "function",
+      "name": "SearchHistory::getId",
+      "filePath": "include/pbl2/domain/search_his.h",
+      "summary": "SearchHistory gói lịch sử cá nhân với hai overload tạo từ chuỗi truy vấn cũ hoặc SearchOptions đầy đủ. getId, getUserId, getQuery, getOptions, hasSearchOptions và getSearchedAt cho phép hiển thị và phục hồi lần tìm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        15,
+        15
+      ],
+      "languageNotes": "HistoryId & getId() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/search_his.h:SearchHistory::getUserId@16:19",
+      "type": "function",
+      "name": "SearchHistory::getUserId",
+      "filePath": "include/pbl2/domain/search_his.h",
+      "summary": "SearchHistory gói lịch sử cá nhân với hai overload tạo từ chuỗi truy vấn cũ hoặc SearchOptions đầy đủ. getId, getUserId, getQuery, getOptions, hasSearchOptions và getSearchedAt cho phép hiển thị và phục hồi lần tìm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        16,
+        16
+      ],
+      "languageNotes": "UserId & getUserId() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/search_his.h:SearchHistory::getQuery@17:24",
+      "type": "function",
+      "name": "SearchHistory::getQuery",
+      "filePath": "include/pbl2/domain/search_his.h",
+      "summary": "SearchHistory gói lịch sử cá nhân với hai overload tạo từ chuỗi truy vấn cũ hoặc SearchOptions đầy đủ. getId, getUserId, getQuery, getOptions, hasSearchOptions và getSearchedAt cho phép hiển thị và phục hồi lần tìm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        17,
+        17
+      ],
+      "languageNotes": "std::string & getQuery() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/search_his.h:SearchHistory::getOptions@18:26",
+      "type": "function",
+      "name": "SearchHistory::getOptions",
+      "filePath": "include/pbl2/domain/search_his.h",
+      "summary": "SearchHistory gói lịch sử cá nhân với hai overload tạo từ chuỗi truy vấn cũ hoặc SearchOptions đầy đủ. getId, getUserId, getQuery, getOptions, hasSearchOptions và getSearchedAt cho phép hiển thị và phục hồi lần tìm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        18,
+        18
+      ],
+      "languageNotes": "SearchOptions & getOptions() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/search_his.h:SearchHistory::hasSearchOptions@19:10",
+      "type": "function",
+      "name": "SearchHistory::hasSearchOptions",
+      "filePath": "include/pbl2/domain/search_his.h",
+      "summary": "SearchHistory gói lịch sử cá nhân với hai overload tạo từ chuỗi truy vấn cũ hoặc SearchOptions đầy đủ. getId, getUserId, getQuery, getOptions, hasSearchOptions và getSearchedAt cho phép hiển thị và phục hồi lần tìm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        19,
+        19
+      ],
+      "languageNotes": "bool hasSearchOptions() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/search_his.h:SearchHistory::getSearchedAt@20:24",
+      "type": "function",
+      "name": "SearchHistory::getSearchedAt",
+      "filePath": "include/pbl2/domain/search_his.h",
+      "summary": "SearchHistory gói lịch sử cá nhân với hai overload tạo từ chuỗi truy vấn cũ hoặc SearchOptions đầy đủ. getId, getUserId, getQuery, getOptions, hasSearchOptions và getSearchedAt cho phép hiển thị và phục hồi lần tìm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        20,
+        20
+      ],
+      "languageNotes": "std::string & getSearchedAt() const noexcept"
+    },
+    {
+      "id": "file:src/domain/AlphabetEntry.cpp",
+      "type": "file",
+      "name": "AlphabetEntry.cpp",
+      "filePath": "src/domain/AlphabetEntry.cpp",
+      "summary": "Constructor AlphabetEntry kiểm glyph, romaji và nhóm bắt buộc, ghi chú tùy chọn, thứ tự dương, script hợp lệ và kích thước bản ghi với token dài nhất. getId, getScript, getGlyph, getRomaji, getGroupName, getDisplayOrder, getNote đọc dữ liệu tương ứng.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::AlphabetEntry@6:1",
+      "type": "function",
+      "name": "AlphabetEntry::AlphabetEntry",
+      "filePath": "src/domain/AlphabetEntry.cpp",
+      "summary": "Constructor AlphabetEntry kiểm glyph, romaji và nhóm bắt buộc, ghi chú tùy chọn, thứ tự dương, script hợp lệ và kích thước bản ghi với token dài nhất. getId, getScript, getGlyph, getRomaji, getGroupName, getDisplayOrder, getNote đọc dữ liệu tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        6,
+        28
+      ],
+      "languageNotes": "AlphabetEntry::AlphabetEntry(AlphabetId id, Script script, std::string glyph, std::string romaji, std::string groupName, int displayOrder, std::string note)"
+    },
+    {
+      "id": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getId@30:19",
+      "type": "function",
+      "name": "AlphabetEntry::getId",
+      "filePath": "src/domain/AlphabetEntry.cpp",
+      "summary": "Trả trực tiếp biểu thức id_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        30,
+        32
+      ],
+      "languageNotes": "AlphabetId & AlphabetEntry::getId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getScript@33:8",
+      "type": "function",
+      "name": "AlphabetEntry::getScript",
+      "filePath": "src/domain/AlphabetEntry.cpp",
+      "summary": "Trả trực tiếp biểu thức script_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        33,
+        35
+      ],
+      "languageNotes": "Script AlphabetEntry::getScript() const noexcept"
+    },
+    {
+      "id": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getGlyph@36:20",
+      "type": "function",
+      "name": "AlphabetEntry::getGlyph",
+      "filePath": "src/domain/AlphabetEntry.cpp",
+      "summary": "Trả trực tiếp biểu thức glyph_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        36,
+        38
+      ],
+      "languageNotes": "std::string & AlphabetEntry::getGlyph() const noexcept"
+    },
+    {
+      "id": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getRomaji@39:20",
+      "type": "function",
+      "name": "AlphabetEntry::getRomaji",
+      "filePath": "src/domain/AlphabetEntry.cpp",
+      "summary": "Trả trực tiếp biểu thức romaji_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        39,
+        41
+      ],
+      "languageNotes": "std::string & AlphabetEntry::getRomaji() const noexcept"
+    },
+    {
+      "id": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getGroupName@42:20",
+      "type": "function",
+      "name": "AlphabetEntry::getGroupName",
+      "filePath": "src/domain/AlphabetEntry.cpp",
+      "summary": "Trả trực tiếp biểu thức groupName_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        42,
+        44
+      ],
+      "languageNotes": "std::string & AlphabetEntry::getGroupName() const noexcept"
+    },
+    {
+      "id": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getDisplayOrder@45:5",
+      "type": "function",
+      "name": "AlphabetEntry::getDisplayOrder",
+      "filePath": "src/domain/AlphabetEntry.cpp",
+      "summary": "Trả trực tiếp biểu thức displayOrder_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        45,
+        47
+      ],
+      "languageNotes": "int AlphabetEntry::getDisplayOrder() const noexcept"
+    },
+    {
+      "id": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getNote@48:20",
+      "type": "function",
+      "name": "AlphabetEntry::getNote",
+      "filePath": "src/domain/AlphabetEntry.cpp",
+      "summary": "Trả trực tiếp biểu thức note_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        48,
+        50
+      ],
+      "languageNotes": "std::string & AlphabetEntry::getNote() const noexcept"
+    },
+    {
+      "id": "file:src/domain/QuizAttempt.cpp",
+      "type": "file",
+      "name": "QuizAttempt.cpp",
+      "filePath": "src/domain/QuizAttempt.cpp",
+      "summary": "Constructor QuizAttempt giới hạn tổng 1–50, số đúng từ 0 đến tổng, timestamp UTC hợp lệ và bản ghi vừa giới hạn. getId, getUserId, getLevelId, getTotalQuestions, getCorrectAnswers, getSubmittedAt trả giá trị được lưu. percentage dùng 100.0 * correctAnswers_ / totalQuestions_ để chia thực.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/domain/QuizAttempt.cpp:QuizAttempt::QuizAttempt@7:1",
+      "type": "function",
+      "name": "QuizAttempt::QuizAttempt",
+      "filePath": "src/domain/QuizAttempt.cpp",
+      "summary": "Constructor QuizAttempt giới hạn tổng 1–50, số đúng từ 0 đến tổng, timestamp UTC hợp lệ và bản ghi vừa giới hạn. getId, getUserId, getLevelId, getTotalQuestions, getCorrectAnswers, getSubmittedAt trả giá trị được lưu. percentage dùng 100.0 * correctAnswers_ / totalQuestions_ để chia thực.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        7,
+        26
+      ],
+      "languageNotes": "QuizAttempt::QuizAttempt( AttemptId id, UserId userId, LevelId levelId, int total, int correct, std::string submittedAt)"
+    },
+    {
+      "id": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getId@28:18",
+      "type": "function",
+      "name": "QuizAttempt::getId",
+      "filePath": "src/domain/QuizAttempt.cpp",
+      "summary": "Trả trực tiếp biểu thức id_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        28,
+        30
+      ],
+      "languageNotes": "AttemptId & QuizAttempt::getId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getUserId@31:15",
+      "type": "function",
+      "name": "QuizAttempt::getUserId",
+      "filePath": "src/domain/QuizAttempt.cpp",
+      "summary": "Trả trực tiếp biểu thức userId_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        31,
+        33
+      ],
+      "languageNotes": "UserId & QuizAttempt::getUserId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getLevelId@34:16",
+      "type": "function",
+      "name": "QuizAttempt::getLevelId",
+      "filePath": "src/domain/QuizAttempt.cpp",
+      "summary": "Trả trực tiếp biểu thức levelId_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        34,
+        36
+      ],
+      "languageNotes": "LevelId & QuizAttempt::getLevelId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getTotalQuestions@37:5",
+      "type": "function",
+      "name": "QuizAttempt::getTotalQuestions",
+      "filePath": "src/domain/QuizAttempt.cpp",
+      "summary": "Trả trực tiếp biểu thức totalQuestions_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        37,
+        39
+      ],
+      "languageNotes": "int QuizAttempt::getTotalQuestions() const noexcept"
+    },
+    {
+      "id": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getCorrectAnswers@40:5",
+      "type": "function",
+      "name": "QuizAttempt::getCorrectAnswers",
+      "filePath": "src/domain/QuizAttempt.cpp",
+      "summary": "Trả trực tiếp biểu thức correctAnswers_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        40,
+        42
+      ],
+      "languageNotes": "int QuizAttempt::getCorrectAnswers() const noexcept"
+    },
+    {
+      "id": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getSubmittedAt@43:20",
+      "type": "function",
+      "name": "QuizAttempt::getSubmittedAt",
+      "filePath": "src/domain/QuizAttempt.cpp",
+      "summary": "Trả trực tiếp biểu thức submittedAt_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        43,
+        45
+      ],
+      "languageNotes": "std::string & QuizAttempt::getSubmittedAt() const noexcept"
+    },
+    {
+      "id": "function:src/domain/QuizAttempt.cpp:QuizAttempt::percentage@46:8",
+      "type": "function",
+      "name": "QuizAttempt::percentage",
+      "filePath": "src/domain/QuizAttempt.cpp",
+      "summary": "Trả trực tiếp biểu thức 100.0 * correctAnswers_ / totalQuestions_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        46,
+        48
+      ],
+      "languageNotes": "double QuizAttempt::percentage() const noexcept"
+    },
+    {
+      "id": "file:src/domain/Time.cpp",
+      "type": "file",
+      "name": "Time.cpp",
+      "filePath": "src/domain/Time.cpp",
+      "summary": "utcNow lấy thời gian hệ thống, dùng gmtime_s trên Windows hoặc gmtime_r ở nhánh còn lại rồi định dạng YYYY-MM-DDTHH:MM:SSZ. validUtcTimestamp kiểm dấu phân cách, chữ số, năm, tháng, ngày, năm nhuận, giờ, phút và giây.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/domain/Time.cpp:utcNow@7:13",
+      "type": "function",
+      "name": "utcNow",
+      "filePath": "src/domain/Time.cpp",
+      "summary": "utcNow lấy thời gian hệ thống, dùng gmtime_s trên Windows hoặc gmtime_r ở nhánh còn lại rồi định dạng YYYY-MM-DDTHH:MM:SSZ. validUtcTimestamp kiểm dấu phân cách, chữ số, năm, tháng, ngày, năm nhuận, giờ, phút và giây.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        7,
+        19
+      ],
+      "languageNotes": "std::string utcNow()"
+    },
+    {
+      "id": "function:src/domain/Time.cpp:validUtcTimestamp@21:6",
+      "type": "function",
+      "name": "validUtcTimestamp",
+      "filePath": "src/domain/Time.cpp",
+      "summary": "utcNow lấy thời gian hệ thống, dùng gmtime_s trên Windows hoặc gmtime_r ở nhánh còn lại rồi định dạng YYYY-MM-DDTHH:MM:SSZ. validUtcTimestamp kiểm dấu phân cách, chữ số, năm, tháng, ngày, năm nhuận, giờ, phút và giây.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        21,
+        38
+      ],
+      "languageNotes": "bool validUtcTimestamp(const std::string& text)"
+    },
+    {
+      "id": "file:src/domain/Time.h",
+      "type": "file",
+      "name": "Time.h",
+      "filePath": "src/domain/Time.h",
+      "summary": "utcNow tạo timestamp UTC. validUtcTimestamp xác nhận timestamp do các entity lịch sử và quiz nhận được.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/domain/Time.h:utcNow@4:13",
+      "type": "function",
+      "name": "utcNow",
+      "filePath": "src/domain/Time.h",
+      "summary": "utcNow tạo timestamp UTC. validUtcTimestamp xác nhận timestamp do các entity lịch sử và quiz nhận được.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        4,
+        4
+      ],
+      "languageNotes": "std::string utcNow()"
+    },
+    {
+      "id": "function:src/domain/Time.h:validUtcTimestamp@5:6",
+      "type": "function",
+      "name": "validUtcTimestamp",
+      "filePath": "src/domain/Time.h",
+      "summary": "utcNow tạo timestamp UTC. validUtcTimestamp xác nhận timestamp do các entity lịch sử và quiz nhận được.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        5,
+        5
+      ],
+      "languageNotes": "bool validUtcTimestamp(const std::string& text)"
+    },
+    {
+      "id": "file:src/domain/Validation.cpp",
+      "type": "file",
+      "name": "Validation.cpp",
+      "filePath": "src/domain/Validation.cpp",
+      "summary": "trimBasic cắt space/tab ở hai đầu, isBlank kiểm kết quả rỗng. validUtf8 duyệt byte, kiểm byte đầu và byte tiếp, bác mã hóa thừa, surrogate, giá trị ngoài Unicode và BOM nhúng. validateTxtField kiểm kích thước, trường bắt buộc, dấu phân cách, ký tự xuống dòng, NUL và UTF-8. validateTxtRecord cộng độ dài cột và dấu phân cách, giới hạn 16.384 byte. validatePositive yêu cầu số dương.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/domain/Validation.cpp:isBlank@4:6",
+      "type": "function",
+      "name": "isBlank",
+      "filePath": "src/domain/Validation.cpp",
+      "summary": "Trả trực tiếp biểu thức trimBasic(text).empty().",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        4,
+        6
+      ],
+      "languageNotes": "bool isBlank(const std::string& text)"
+    },
+    {
+      "id": "function:src/domain/Validation.cpp:trimBasic@8:13",
+      "type": "function",
+      "name": "trimBasic",
+      "filePath": "src/domain/Validation.cpp",
+      "summary": "trimBasic cắt space/tab ở hai đầu, isBlank kiểm kết quả rỗng. validUtf8 duyệt byte, kiểm byte đầu và byte tiếp, bác mã hóa thừa, surrogate, giá trị ngoài Unicode và BOM nhúng. validateTxtField kiểm kích thước, trường bắt buộc, dấu phân cách, ký tự xuống dòng, NUL và UTF-8. validateTxtRecord cộng độ dài cột và dấu phân cách, giới hạn 16.384 byte. validatePositive yêu cầu số dương.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        8,
+        13
+      ],
+      "languageNotes": "std::string trimBasic(const std::string& text)"
+    },
+    {
+      "id": "function:src/domain/Validation.cpp:validUtf8@15:6",
+      "type": "function",
+      "name": "validUtf8",
+      "filePath": "src/domain/Validation.cpp",
+      "summary": "trimBasic cắt space/tab ở hai đầu, isBlank kiểm kết quả rỗng. validUtf8 duyệt byte, kiểm byte đầu và byte tiếp, bác mã hóa thừa, surrogate, giá trị ngoài Unicode và BOM nhúng. validateTxtField kiểm kích thước, trường bắt buộc, dấu phân cách, ký tự xuống dòng, NUL và UTF-8. validateTxtRecord cộng độ dài cột và dấu phân cách, giới hạn 16.384 byte. validatePositive yêu cầu số dương.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        15,
+        41
+      ],
+      "languageNotes": "bool validUtf8(const std::string& text)"
+    },
+    {
+      "id": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "function",
+      "name": "validateTxtField",
+      "filePath": "src/domain/Validation.cpp",
+      "summary": "trimBasic cắt space/tab ở hai đầu, isBlank kiểm kết quả rỗng. validUtf8 duyệt byte, kiểm byte đầu và byte tiếp, bác mã hóa thừa, surrogate, giá trị ngoài Unicode và BOM nhúng. validateTxtField kiểm kích thước, trường bắt buộc, dấu phân cách, ký tự xuống dòng, NUL và UTF-8. validateTxtRecord cộng độ dài cột và dấu phân cách, giới hạn 16.384 byte. validatePositive yêu cầu số dương.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        43,
+        48
+      ],
+      "languageNotes": "void validateTxtField(const std::string& text, const char* field, bool required)"
+    },
+    {
+      "id": "function:src/domain/Validation.cpp:validateTxtRecord@50:6",
+      "type": "function",
+      "name": "validateTxtRecord",
+      "filePath": "src/domain/Validation.cpp",
+      "summary": "trimBasic cắt space/tab ở hai đầu, isBlank kiểm kết quả rỗng. validUtf8 duyệt byte, kiểm byte đầu và byte tiếp, bác mã hóa thừa, surrogate, giá trị ngoài Unicode và BOM nhúng. validateTxtField kiểm kích thước, trường bắt buộc, dấu phân cách, ký tự xuống dòng, NUL và UTF-8. validateTxtRecord cộng độ dài cột và dấu phân cách, giới hạn 16.384 byte. validatePositive yêu cầu số dương.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        50,
+        58
+      ],
+      "languageNotes": "void validateTxtRecord(std::initializer_list<std::string> fields)"
+    },
+    {
+      "id": "function:src/domain/Validation.cpp:validatePositive@60:6",
+      "type": "function",
+      "name": "validatePositive",
+      "filePath": "src/domain/Validation.cpp",
+      "summary": "trimBasic cắt space/tab ở hai đầu, isBlank kiểm kết quả rỗng. validUtf8 duyệt byte, kiểm byte đầu và byte tiếp, bác mã hóa thừa, surrogate, giá trị ngoài Unicode và BOM nhúng. validateTxtField kiểm kích thước, trường bắt buộc, dấu phân cách, ký tự xuống dòng, NUL và UTF-8. validateTxtRecord cộng độ dài cột và dấu phân cách, giới hạn 16.384 byte. validatePositive yêu cầu số dương.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        60,
+        64
+      ],
+      "languageNotes": "void validatePositive(int value, const char* field)"
+    },
+    {
+      "id": "file:src/domain/Validation.h",
+      "type": "file",
+      "name": "Validation.h",
+      "filePath": "src/domain/Validation.h",
+      "summary": "Khai báo isBlank, trimBasic, validUtf8, validateTxtField, validateTxtRecord, validatePositive và nhập giới hạn dùng chung từ API. Cùng một quy tắc được gọi từ constructor miền và đọc TXT.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/domain/Validation.h:isBlank@6:6",
+      "type": "function",
+      "name": "isBlank",
+      "filePath": "src/domain/Validation.h",
+      "summary": "Khai báo isBlank, trimBasic, validUtf8, validateTxtField, validateTxtRecord, validatePositive và nhập giới hạn dùng chung từ API. Cùng một quy tắc được gọi từ constructor miền và đọc TXT.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        6,
+        6
+      ],
+      "languageNotes": "bool isBlank(const std::string& text)"
+    },
+    {
+      "id": "function:src/domain/Validation.h:trimBasic@7:13",
+      "type": "function",
+      "name": "trimBasic",
+      "filePath": "src/domain/Validation.h",
+      "summary": "Khai báo isBlank, trimBasic, validUtf8, validateTxtField, validateTxtRecord, validatePositive và nhập giới hạn dùng chung từ API. Cùng một quy tắc được gọi từ constructor miền và đọc TXT.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        7,
+        7
+      ],
+      "languageNotes": "std::string trimBasic(const std::string& text)"
+    },
+    {
+      "id": "function:src/domain/Validation.h:validUtf8@8:6",
+      "type": "function",
+      "name": "validUtf8",
+      "filePath": "src/domain/Validation.h",
+      "summary": "Khai báo isBlank, trimBasic, validUtf8, validateTxtField, validateTxtRecord, validatePositive và nhập giới hạn dùng chung từ API. Cùng một quy tắc được gọi từ constructor miền và đọc TXT.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        8,
+        8
+      ],
+      "languageNotes": "bool validUtf8(const std::string& text)"
+    },
+    {
+      "id": "function:src/domain/Validation.h:validateTxtField@9:6",
+      "type": "function",
+      "name": "validateTxtField",
+      "filePath": "src/domain/Validation.h",
+      "summary": "Khai báo isBlank, trimBasic, validUtf8, validateTxtField, validateTxtRecord, validatePositive và nhập giới hạn dùng chung từ API. Cùng một quy tắc được gọi từ constructor miền và đọc TXT.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        9,
+        9
+      ],
+      "languageNotes": "void validateTxtField(const std::string& text, const char* field, bool required = true)"
+    },
+    {
+      "id": "function:src/domain/Validation.h:validateTxtRecord@10:6",
+      "type": "function",
+      "name": "validateTxtRecord",
+      "filePath": "src/domain/Validation.h",
+      "summary": "Khai báo isBlank, trimBasic, validUtf8, validateTxtField, validateTxtRecord, validatePositive và nhập giới hạn dùng chung từ API. Cùng một quy tắc được gọi từ constructor miền và đọc TXT.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        10,
+        10
+      ],
+      "languageNotes": "void validateTxtRecord(std::initializer_list<std::string> fields)"
+    },
+    {
+      "id": "function:src/domain/Validation.h:validatePositive@11:6",
+      "type": "function",
+      "name": "validatePositive",
+      "filePath": "src/domain/Validation.h",
+      "summary": "Khai báo isBlank, trimBasic, validUtf8, validateTxtField, validateTxtRecord, validatePositive và nhập giới hạn dùng chung từ API. Cùng một quy tắc được gọi từ constructor miền và đọc TXT.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        11,
+        11
+      ],
+      "languageNotes": "void validatePositive(int value, const char* field)"
+    },
+    {
+      "id": "file:src/domain/level.cpp",
+      "type": "file",
+      "name": "level.cpp",
+      "filePath": "src/domain/level.cpp",
+      "summary": "Constructor Level kiểm trường bắt buộc và thứ tự dương, đổi chữ ASCII trong category sang in hoa rồi kiểm kích thước bản ghi. getId, getCategory, getName, getOrder, getDescription trả các thuộc tính tương ứng. getOrder được dùng trong sắp xếp kết quả.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/domain/level.cpp:Level::Level@7:1",
+      "type": "function",
+      "name": "Level::Level",
+      "filePath": "src/domain/level.cpp",
+      "summary": "Constructor Level kiểm trường bắt buộc và thứ tự dương, đổi chữ ASCII trong category sang in hoa rồi kiểm kích thước bản ghi. getId, getCategory, getName, getOrder, getDescription trả các thuộc tính tương ứng. getOrder được dùng trong sắp xếp kết quả.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        7,
+        25
+      ],
+      "languageNotes": "Level::Level( const LevelId& id, std::string category, std::string name, int order, std::string description)"
+    },
+    {
+      "id": "function:src/domain/level.cpp:Level::getId@26:16",
+      "type": "function",
+      "name": "Level::getId",
+      "filePath": "src/domain/level.cpp",
+      "summary": "Trả trực tiếp biểu thức id_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        26,
+        28
+      ],
+      "languageNotes": "LevelId & Level::getId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/level.cpp:Level::getCategory@29:20",
+      "type": "function",
+      "name": "Level::getCategory",
+      "filePath": "src/domain/level.cpp",
+      "summary": "Trả trực tiếp biểu thức category_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        29,
+        31
+      ],
+      "languageNotes": "std::string & Level::getCategory() const noexcept"
+    },
+    {
+      "id": "function:src/domain/level.cpp:Level::getName@32:20",
+      "type": "function",
+      "name": "Level::getName",
+      "filePath": "src/domain/level.cpp",
+      "summary": "Trả trực tiếp biểu thức name_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        32,
+        34
+      ],
+      "languageNotes": "std::string & Level::getName() const noexcept"
+    },
+    {
+      "id": "function:src/domain/level.cpp:Level::getOrder@35:5",
+      "type": "function",
+      "name": "Level::getOrder",
+      "filePath": "src/domain/level.cpp",
+      "summary": "Trả trực tiếp biểu thức order_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        35,
+        37
+      ],
+      "languageNotes": "int Level::getOrder() const noexcept"
+    },
+    {
+      "id": "function:src/domain/level.cpp:Level::getDescription@38:20",
+      "type": "function",
+      "name": "Level::getDescription",
+      "filePath": "src/domain/level.cpp",
+      "summary": "Trả trực tiếp biểu thức description_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        38,
+        40
+      ],
+      "languageNotes": "std::string & Level::getDescription() const noexcept"
+    },
+    {
+      "id": "file:src/domain/search_his.cpp",
+      "type": "file",
+      "name": "search_his.cpp",
+      "filePath": "src/domain/search_his.cpp",
+      "summary": "Overload SearchHistory(query) ủy quyền cho overload SearchHistory(options) rồi hạ hasOptions_. Overload nhận options kiểm query, UTC và miền hợp lệ của chế độ/bộ lọc/sắp xếp. getId và getUserId đọc ID lịch sử và chủ sở hữu. getQuery trích query từ options, getOptions trả cả options, hasSearchOptions đọc cờ định dạng và getSearchedAt trả thời điểm tìm.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/domain/search_his.cpp:SearchHistory::SearchHistory@7:1",
+      "type": "function",
+      "name": "SearchHistory::SearchHistory",
+      "filePath": "src/domain/search_his.cpp",
+      "summary": "Overload SearchHistory(query) ủy quyền cho overload SearchHistory(options) rồi hạ hasOptions_. Overload nhận options kiểm query, UTC và miền hợp lệ của chế độ/bộ lọc/sắp xếp. getId và getUserId đọc ID lịch sử và chủ sở hữu. getQuery trích query từ options, getOptions trả cả options, hasSearchOptions đọc cờ định dạng và getSearchedAt trả thời điểm tìm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        7,
+        11
+      ],
+      "languageNotes": "SearchHistory::SearchHistory(HistoryId id, UserId userId, std::string query, std::string searchedAt)"
+    },
+    {
+      "id": "function:src/domain/search_his.cpp:SearchHistory::SearchHistory@13:1",
+      "type": "function",
+      "name": "SearchHistory::SearchHistory",
+      "filePath": "src/domain/search_his.cpp",
+      "summary": "Overload SearchHistory(query) ủy quyền cho overload SearchHistory(options) rồi hạ hasOptions_. Overload nhận options kiểm query, UTC và miền hợp lệ của chế độ/bộ lọc/sắp xếp. getId và getUserId đọc ID lịch sử và chủ sở hữu. getQuery trích query từ options, getOptions trả cả options, hasSearchOptions đọc cờ định dạng và getSearchedAt trả thời điểm tìm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        13,
+        26
+      ],
+      "languageNotes": "SearchHistory::SearchHistory(HistoryId id, UserId userId, SearchOptions options, std::string searchedAt)"
+    },
+    {
+      "id": "function:src/domain/search_his.cpp:SearchHistory::getId@28:18",
+      "type": "function",
+      "name": "SearchHistory::getId",
+      "filePath": "src/domain/search_his.cpp",
+      "summary": "Trả trực tiếp biểu thức id_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        28,
+        30
+      ],
+      "languageNotes": "HistoryId & SearchHistory::getId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/search_his.cpp:SearchHistory::getUserId@31:15",
+      "type": "function",
+      "name": "SearchHistory::getUserId",
+      "filePath": "src/domain/search_his.cpp",
+      "summary": "Trả trực tiếp biểu thức userId_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        31,
+        33
+      ],
+      "languageNotes": "UserId & SearchHistory::getUserId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/search_his.cpp:SearchHistory::getQuery@34:20",
+      "type": "function",
+      "name": "SearchHistory::getQuery",
+      "filePath": "src/domain/search_his.cpp",
+      "summary": "Trả trực tiếp biểu thức options_.query.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        34,
+        36
+      ],
+      "languageNotes": "std::string & SearchHistory::getQuery() const noexcept"
+    },
+    {
+      "id": "function:src/domain/search_his.cpp:SearchHistory::getOptions@37:22",
+      "type": "function",
+      "name": "SearchHistory::getOptions",
+      "filePath": "src/domain/search_his.cpp",
+      "summary": "Trả trực tiếp biểu thức options_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        37,
+        39
+      ],
+      "languageNotes": "SearchOptions & SearchHistory::getOptions() const noexcept"
+    },
+    {
+      "id": "function:src/domain/search_his.cpp:SearchHistory::hasSearchOptions@40:6",
+      "type": "function",
+      "name": "SearchHistory::hasSearchOptions",
+      "filePath": "src/domain/search_his.cpp",
+      "summary": "Trả trực tiếp biểu thức hasOptions_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        40,
+        42
+      ],
+      "languageNotes": "bool SearchHistory::hasSearchOptions() const noexcept"
+    },
+    {
+      "id": "function:src/domain/search_his.cpp:SearchHistory::getSearchedAt@43:20",
+      "type": "function",
+      "name": "SearchHistory::getSearchedAt",
+      "filePath": "src/domain/search_his.cpp",
+      "summary": "Trả trực tiếp biểu thức searchedAt_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        43,
+        45
+      ],
+      "languageNotes": "std::string & SearchHistory::getSearchedAt() const noexcept"
+    },
+    {
+      "id": "file:tests/test_storage.cpp",
+      "type": "file",
+      "name": "test_storage.cpp",
+      "filePath": "tests/test_storage.cpp",
+      "summary": "File liên kết fixture, lớp kiểm tra dữ liệu, thời gian và tiện ích theo dõi đổi file. Phần fault injection cấp hệ điều hành dành cho nền tảng có RLIMIT_FSIZE.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:tests/test_storage.cpp:malformedTests@12:6",
+      "type": "function",
+      "name": "malformedTests",
+      "filePath": "tests/test_storage.cpp",
+      "summary": "main chạy malformedTests → roundTripTests → writerFailureTests, bắt ngoại lệ và trả 1.",
+      "tags": [],
+      "complexity": "moderate",
+      "lineRange": [
+        12,
+        69
+      ],
+      "languageNotes": "void malformedTests()"
+    },
+    {
+      "id": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "type": "function",
+      "name": "roundTripTests",
+      "filePath": "tests/test_storage.cpp",
+      "summary": "main chạy malformedTests → roundTripTests → writerFailureTests, bắt ngoại lệ và trả 1.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        71,
+        119
+      ],
+      "languageNotes": "void roundTripTests()"
+    },
+    {
+      "id": "function:tests/test_storage.cpp:writerFailureTests@121:6",
+      "type": "function",
+      "name": "writerFailureTests",
+      "filePath": "tests/test_storage.cpp",
+      "summary": "main chạy malformedTests → roundTripTests → writerFailureTests, bắt ngoại lệ và trả 1.",
+      "tags": [],
+      "complexity": "moderate",
+      "lineRange": [
+        121,
+        176
+      ],
+      "languageNotes": "void writerFailureTests()"
+    },
+    {
+      "id": "class:tests/test_storage.cpp:FileLimit@141:0",
+      "type": "class",
+      "name": "FileLimit",
+      "filePath": "tests/test_storage.cpp",
+      "summary": "writerFailureTests mô phỏng staging không mở được, đích thay thế sai loại và lỗi flush. FileLimit là guard cục bộ lưu rồi khôi phục giới hạn kích thước file và signal handler trên POSIX. ReplacedFiles::names kiểm tra sự cố trước rename giữ các file gốc, còn ghi quá giới hạn 32 MiB bị từ chối trước khi xuất gói.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        141,
+        156
+      ],
+      "languageNotes": "struct FileLimit"
+    },
+    {
+      "id": "function:tests/test_storage.cpp:FileLimit::FileLimit@144:13",
+      "type": "function",
+      "name": "FileLimit::FileLimit",
+      "filePath": "tests/test_storage.cpp",
+      "summary": "writerFailureTests mô phỏng staging không mở được, đích thay thế sai loại và lỗi flush. FileLimit là guard cục bộ lưu rồi khôi phục giới hạn kích thước file và signal handler trên POSIX. ReplacedFiles::names kiểm tra sự cố trước rename giữ các file gốc, còn ghi quá giới hạn 32 MiB bị từ chối trước khi xuất gói.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        144,
+        154
+      ],
+      "languageNotes": "FileLimit()"
+    },
+    {
+      "id": "function:tests/test_storage.cpp:FileLimit::~FileLimit@155:13",
+      "type": "function",
+      "name": "FileLimit::~FileLimit",
+      "filePath": "tests/test_storage.cpp",
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        155,
+        155
+      ],
+      "languageNotes": "~FileLimit()"
+    },
+    {
+      "id": "function:tests/test_storage.cpp:main@177:5",
+      "type": "function",
+      "name": "main",
+      "filePath": "tests/test_storage.cpp",
+      "summary": "main chạy malformedTests → roundTripTests → writerFailureTests, bắt ngoại lệ và trả 1.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        177,
+        180
+      ],
+      "languageNotes": "int main()"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:include/pbl2/domain/AlphabetEntry.h",
+      "target": "file:include/pbl2/domain/EntityId.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:include/pbl2/domain/AlphabetEntry.h",
+      "target": "class:include/pbl2/domain/AlphabetEntry.h:Script@5:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:include/pbl2/domain/AlphabetEntry.h",
+      "target": "class:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry@10:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry@10:0",
+      "target": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::AlphabetEntry@20:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::AlphabetEntry@20:5",
+      "target": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::AlphabetEntry@6:1",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry@10:0",
+      "target": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getId@27:23",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getId@27:23",
+      "target": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getId@30:19",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry@10:0",
+      "target": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getScript@28:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getScript@28:12",
+      "target": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getScript@33:8",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry@10:0",
+      "target": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getGlyph@29:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getGlyph@29:24",
+      "target": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getGlyph@36:20",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry@10:0",
+      "target": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getRomaji@30:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getRomaji@30:24",
+      "target": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getRomaji@39:20",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry@10:0",
+      "target": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getGroupName@31:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getGroupName@31:24",
+      "target": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getGroupName@42:20",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry@10:0",
+      "target": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getDisplayOrder@32:9",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getDisplayOrder@32:9",
+      "target": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getDisplayOrder@45:5",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry@10:0",
+      "target": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getNote@33:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/AlphabetEntry.h:AlphabetEntry::getNote@33:24",
+      "target": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getNote@48:20",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:include/pbl2/domain/QuizAttempt.h",
+      "target": "file:include/pbl2/domain/EntityId.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:include/pbl2/domain/QuizAttempt.h",
+      "target": "class:include/pbl2/domain/QuizAttempt.h:QuizAttempt@5:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:include/pbl2/domain/QuizAttempt.h:QuizAttempt@5:0",
+      "target": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::QuizAttempt@14:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::QuizAttempt@14:5",
+      "target": "function:src/domain/QuizAttempt.cpp:QuizAttempt::QuizAttempt@7:1",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/QuizAttempt.h:QuizAttempt@5:0",
+      "target": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getId@20:22",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getId@20:22",
+      "target": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getId@28:18",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/QuizAttempt.h:QuizAttempt@5:0",
+      "target": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getUserId@21:19",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getUserId@21:19",
+      "target": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getUserId@31:15",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/QuizAttempt.h:QuizAttempt@5:0",
+      "target": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getLevelId@22:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getLevelId@22:20",
+      "target": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getLevelId@34:16",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/QuizAttempt.h:QuizAttempt@5:0",
+      "target": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getTotalQuestions@23:9",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getTotalQuestions@23:9",
+      "target": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getTotalQuestions@37:5",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/QuizAttempt.h:QuizAttempt@5:0",
+      "target": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getCorrectAnswers@24:9",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getCorrectAnswers@24:9",
+      "target": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getCorrectAnswers@40:5",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/QuizAttempt.h:QuizAttempt@5:0",
+      "target": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getSubmittedAt@25:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::getSubmittedAt@25:24",
+      "target": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getSubmittedAt@43:20",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/QuizAttempt.h:QuizAttempt@5:0",
+      "target": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::percentage@26:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/QuizAttempt.h:QuizAttempt::percentage@26:12",
+      "target": "function:src/domain/QuizAttempt.cpp:QuizAttempt::percentage@46:8",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:include/pbl2/domain/level.h",
+      "target": "file:include/pbl2/domain/EntityId.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:include/pbl2/domain/level.h",
+      "target": "class:include/pbl2/domain/level.h:Level@5:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:include/pbl2/domain/level.h:Level@5:0",
+      "target": "function:include/pbl2/domain/level.h:Level::Level@14:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/level.h:Level::Level@14:5",
+      "target": "function:src/domain/level.cpp:Level::Level@7:1",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/level.h:Level@5:0",
+      "target": "function:include/pbl2/domain/level.h:Level::getId@19:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/level.h:Level::getId@19:20",
+      "target": "function:src/domain/level.cpp:Level::getId@26:16",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/level.h:Level@5:0",
+      "target": "function:include/pbl2/domain/level.h:Level::getCategory@20:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/level.h:Level::getCategory@20:24",
+      "target": "function:src/domain/level.cpp:Level::getCategory@29:20",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/level.h:Level@5:0",
+      "target": "function:include/pbl2/domain/level.h:Level::getName@21:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/level.h:Level::getName@21:24",
+      "target": "function:src/domain/level.cpp:Level::getName@32:20",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/level.h:Level@5:0",
+      "target": "function:include/pbl2/domain/level.h:Level::getOrder@22:9",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/level.h:Level::getOrder@22:9",
+      "target": "function:src/domain/level.cpp:Level::getOrder@35:5",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/level.h:Level@5:0",
+      "target": "function:include/pbl2/domain/level.h:Level::getDescription@23:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/level.h:Level::getDescription@23:24",
+      "target": "function:src/domain/level.cpp:Level::getDescription@38:20",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:include/pbl2/domain/search_his.h",
+      "target": "file:include/pbl2/Search.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:include/pbl2/domain/search_his.h",
+      "target": "class:include/pbl2/domain/search_his.h:SearchHistory@5:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:include/pbl2/domain/search_his.h:SearchHistory@5:0",
+      "target": "function:include/pbl2/domain/search_his.h:SearchHistory::SearchHistory@13:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:include/pbl2/domain/search_his.h:SearchHistory@5:0",
+      "target": "function:include/pbl2/domain/search_his.h:SearchHistory::SearchHistory@14:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:include/pbl2/domain/search_his.h:SearchHistory@5:0",
+      "target": "function:include/pbl2/domain/search_his.h:SearchHistory::getId@15:22",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/search_his.h:SearchHistory::getId@15:22",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::getId@28:18",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/search_his.h:SearchHistory@5:0",
+      "target": "function:include/pbl2/domain/search_his.h:SearchHistory::getUserId@16:19",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/search_his.h:SearchHistory::getUserId@16:19",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::getUserId@31:15",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/search_his.h:SearchHistory@5:0",
+      "target": "function:include/pbl2/domain/search_his.h:SearchHistory::getQuery@17:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/search_his.h:SearchHistory::getQuery@17:24",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::getQuery@34:20",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/search_his.h:SearchHistory@5:0",
+      "target": "function:include/pbl2/domain/search_his.h:SearchHistory::getOptions@18:26",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/search_his.h:SearchHistory::getOptions@18:26",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::getOptions@37:22",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/search_his.h:SearchHistory@5:0",
+      "target": "function:include/pbl2/domain/search_his.h:SearchHistory::hasSearchOptions@19:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/search_his.h:SearchHistory::hasSearchOptions@19:10",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::hasSearchOptions@40:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:include/pbl2/domain/search_his.h:SearchHistory@5:0",
+      "target": "function:include/pbl2/domain/search_his.h:SearchHistory::getSearchedAt@20:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/search_his.h:SearchHistory::getSearchedAt@20:24",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::getSearchedAt@43:20",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:src/domain/AlphabetEntry.cpp",
+      "target": "file:include/pbl2/domain/AlphabetEntry.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/AlphabetEntry.cpp",
+      "target": "file:src/domain/Validation.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/AlphabetEntry.cpp",
+      "target": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::AlphabetEntry@6:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::AlphabetEntry@6:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtField tại dòng 20."
+    },
+    {
+      "source": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::AlphabetEntry@6:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtField tại dòng 21."
+    },
+    {
+      "source": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::AlphabetEntry@6:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtField tại dòng 22."
+    },
+    {
+      "source": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::AlphabetEntry@6:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtField tại dòng 23."
+    },
+    {
+      "source": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::AlphabetEntry@6:1",
+      "target": "function:src/domain/Validation.cpp:validatePositive@60:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validatePositive tại dòng 24."
+    },
+    {
+      "source": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::AlphabetEntry@6:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtRecord@50:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtRecord tại dòng 25."
+    },
+    {
+      "source": "file:src/domain/AlphabetEntry.cpp",
+      "target": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getId@30:19",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/AlphabetEntry.cpp",
+      "target": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getScript@33:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/AlphabetEntry.cpp",
+      "target": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getGlyph@36:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/AlphabetEntry.cpp",
+      "target": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getRomaji@39:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/AlphabetEntry.cpp",
+      "target": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getGroupName@42:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/AlphabetEntry.cpp",
+      "target": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getDisplayOrder@45:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/AlphabetEntry.cpp",
+      "target": "function:src/domain/AlphabetEntry.cpp:AlphabetEntry::getNote@48:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/QuizAttempt.cpp",
+      "target": "file:include/pbl2/domain/QuizAttempt.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/QuizAttempt.cpp",
+      "target": "file:src/domain/Time.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/QuizAttempt.cpp",
+      "target": "file:src/domain/Validation.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/QuizAttempt.cpp",
+      "target": "function:src/domain/QuizAttempt.cpp:QuizAttempt::QuizAttempt@7:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/QuizAttempt.cpp:QuizAttempt::QuizAttempt@7:1",
+      "target": "function:src/domain/Validation.cpp:validatePositive@60:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validatePositive tại dòng 15."
+    },
+    {
+      "source": "function:src/domain/QuizAttempt.cpp:QuizAttempt::QuizAttempt@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtField tại dòng 22."
+    },
+    {
+      "source": "function:src/domain/QuizAttempt.cpp:QuizAttempt::QuizAttempt@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtRecord@50:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtRecord tại dòng 23."
+    },
+    {
+      "source": "function:src/domain/QuizAttempt.cpp:QuizAttempt::QuizAttempt@7:1",
+      "target": "function:src/domain/Time.cpp:validUtcTimestamp@21:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validUtcTimestamp tại dòng 24."
+    },
+    {
+      "source": "file:src/domain/QuizAttempt.cpp",
+      "target": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getId@28:18",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/QuizAttempt.cpp",
+      "target": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getUserId@31:15",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/QuizAttempt.cpp",
+      "target": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getLevelId@34:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/QuizAttempt.cpp",
+      "target": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getTotalQuestions@37:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/QuizAttempt.cpp",
+      "target": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getCorrectAnswers@40:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/QuizAttempt.cpp",
+      "target": "function:src/domain/QuizAttempt.cpp:QuizAttempt::getSubmittedAt@43:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/QuizAttempt.cpp",
+      "target": "function:src/domain/QuizAttempt.cpp:QuizAttempt::percentage@46:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/Time.cpp",
+      "target": "file:src/domain/Time.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/Time.cpp",
+      "target": "function:src/domain/Time.cpp:utcNow@7:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/Time.cpp",
+      "target": "function:src/domain/Time.cpp:validUtcTimestamp@21:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/Time.h",
+      "target": "function:src/domain/Time.h:utcNow@4:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/Time.h:utcNow@4:13",
+      "target": "function:src/domain/Time.cpp:utcNow@7:13",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:src/domain/Time.h",
+      "target": "function:src/domain/Time.h:validUtcTimestamp@5:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/Time.h:validUtcTimestamp@5:6",
+      "target": "function:src/domain/Time.cpp:validUtcTimestamp@21:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:src/domain/Validation.cpp",
+      "target": "file:src/domain/Validation.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/Validation.cpp",
+      "target": "function:src/domain/Validation.cpp:isBlank@4:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/Validation.cpp:isBlank@4:6",
+      "target": "function:src/domain/Validation.cpp:trimBasic@8:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi trimBasic tại dòng 5."
+    },
+    {
+      "source": "file:src/domain/Validation.cpp",
+      "target": "function:src/domain/Validation.cpp:trimBasic@8:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/Validation.cpp",
+      "target": "function:src/domain/Validation.cpp:validUtf8@15:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/Validation.cpp",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "target": "function:src/domain/Validation.cpp:isBlank@4:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi isBlank tại dòng 44."
+    },
+    {
+      "source": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "target": "function:src/domain/Validation.cpp:validUtf8@15:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validUtf8 tại dòng 45."
+    },
+    {
+      "source": "file:src/domain/Validation.cpp",
+      "target": "function:src/domain/Validation.cpp:validateTxtRecord@50:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/Validation.cpp:validateTxtRecord@50:6",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtField tại dòng 53."
+    },
+    {
+      "source": "file:src/domain/Validation.cpp",
+      "target": "function:src/domain/Validation.cpp:validatePositive@60:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/Validation.h",
+      "target": "file:include/pbl2/InputLimits.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/Validation.h",
+      "target": "function:src/domain/Validation.h:isBlank@6:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/Validation.h:isBlank@6:6",
+      "target": "function:src/domain/Validation.cpp:isBlank@4:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:src/domain/Validation.h",
+      "target": "function:src/domain/Validation.h:trimBasic@7:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/Validation.h:trimBasic@7:13",
+      "target": "function:src/domain/Validation.cpp:trimBasic@8:13",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:src/domain/Validation.h",
+      "target": "function:src/domain/Validation.h:validUtf8@8:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/Validation.h:validUtf8@8:6",
+      "target": "function:src/domain/Validation.cpp:validUtf8@15:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:src/domain/Validation.h",
+      "target": "function:src/domain/Validation.h:validateTxtField@9:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/Validation.h:validateTxtField@9:6",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:src/domain/Validation.h",
+      "target": "function:src/domain/Validation.h:validateTxtRecord@10:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/Validation.h:validateTxtRecord@10:6",
+      "target": "function:src/domain/Validation.cpp:validateTxtRecord@50:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:src/domain/Validation.h",
+      "target": "function:src/domain/Validation.h:validatePositive@11:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/Validation.h:validatePositive@11:6",
+      "target": "function:src/domain/Validation.cpp:validatePositive@60:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:src/domain/level.cpp",
+      "target": "file:include/pbl2/domain/level.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/level.cpp",
+      "target": "file:src/domain/Validation.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/level.cpp",
+      "target": "function:src/domain/level.cpp:Level::Level@7:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/level.cpp:Level::Level@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtField tại dòng 14."
+    },
+    {
+      "source": "function:src/domain/level.cpp:Level::Level@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtField tại dòng 15."
+    },
+    {
+      "source": "function:src/domain/level.cpp:Level::Level@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtField tại dòng 16."
+    },
+    {
+      "source": "function:src/domain/level.cpp:Level::Level@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtRecord@50:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtRecord tại dòng 24."
+    },
+    {
+      "source": "file:src/domain/level.cpp",
+      "target": "function:src/domain/level.cpp:Level::getId@26:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/level.cpp",
+      "target": "function:src/domain/level.cpp:Level::getCategory@29:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/level.cpp",
+      "target": "function:src/domain/level.cpp:Level::getName@32:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/level.cpp",
+      "target": "function:src/domain/level.cpp:Level::getOrder@35:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/level.cpp",
+      "target": "function:src/domain/level.cpp:Level::getDescription@38:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "file:include/pbl2/domain/search_his.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "file:src/domain/Time.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "file:src/domain/Validation.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::SearchHistory@7:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::SearchHistory@13:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/search_his.cpp:SearchHistory::SearchHistory@13:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtField tại dòng 18."
+    },
+    {
+      "source": "function:src/domain/search_his.cpp:SearchHistory::SearchHistory@13:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtField tại dòng 19."
+    },
+    {
+      "source": "function:src/domain/search_his.cpp:SearchHistory::SearchHistory@13:1",
+      "target": "function:src/domain/Time.cpp:validUtcTimestamp@21:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validUtcTimestamp tại dòng 20."
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::getId@28:18",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::getUserId@31:15",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::getQuery@34:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::getOptions@37:22",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::hasSearchOptions@40:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::getSearchedAt@43:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_storage.cpp",
+      "target": "file:src/domain/Time.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/test_storage.cpp",
+      "target": "file:src/domain/Validation.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/test_storage.cpp",
+      "target": "function:tests/test_storage.cpp:malformedTests@12:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_storage.cpp",
+      "target": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "target": "function:src/domain/Time.cpp:validUtcTimestamp@21:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validUtcTimestamp tại dòng 107."
+    },
+    {
+      "source": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "target": "function:src/domain/Time.cpp:validUtcTimestamp@21:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validUtcTimestamp tại dòng 108."
+    },
+    {
+      "source": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "target": "function:src/domain/Time.cpp:validUtcTimestamp@21:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validUtcTimestamp tại dòng 109."
+    },
+    {
+      "source": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "target": "function:src/domain/Time.cpp:validUtcTimestamp@21:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validUtcTimestamp tại dòng 110."
+    },
+    {
+      "source": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "target": "function:src/domain/Time.cpp:utcNow@7:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi utcNow tại dòng 110."
+    },
+    {
+      "source": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtField tại dòng 117."
+    },
+    {
+      "source": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtField tại dòng 118."
+    },
+    {
+      "source": "file:tests/test_storage.cpp",
+      "target": "function:tests/test_storage.cpp:writerFailureTests@121:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_storage.cpp",
+      "target": "class:tests/test_storage.cpp:FileLimit@141:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/test_storage.cpp:FileLimit@141:0",
+      "target": "function:tests/test_storage.cpp:FileLimit::FileLimit@144:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/test_storage.cpp:FileLimit@141:0",
+      "target": "function:tests/test_storage.cpp:FileLimit::~FileLimit@155:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_storage.cpp",
+      "target": "function:tests/test_storage.cpp:main@177:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_storage.cpp:main@177:5",
+      "target": "function:tests/test_storage.cpp:malformedTests@12:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi malformedTests tại dòng 178."
+    },
+    {
+      "source": "function:tests/test_storage.cpp:main@177:5",
+      "target": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi roundTripTests tại dòng 178."
+    },
+    {
+      "source": "function:tests/test_storage.cpp:main@177:5",
+      "target": "function:tests/test_storage.cpp:writerFailureTests@121:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi writerFailureTests tại dòng 178."
+    }
+  ]
+}

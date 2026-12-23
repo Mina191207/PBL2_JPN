@@ -33,8 +33,8 @@ Command chấp nhận nhưng save lỗi vẫn trả `error=NONE`, `save=PENDING`
 
 ## Vòng đời
 
-- `initialize(emptyFolder, adminName, password)` tạo admin ACTIVE đầu tiên và đủ 11 file khi backend chưa loaded và thư mục chưa tồn tại hoặc rỗng. Phiên bắt đầu ở trạng thái khách. Nếu save lỗi, backend vẫn loaded và dirty để retry.
-- `load(folder, UnsavedPolicy::REJECT)`: nạp đủ 11 file vào staged, chỉ đổi kho khi hợp lệ. Lỗi giữ kho, dirty, tài khoản và phiên cũ. Thành công logout/hủy phiên và chuyển thư mục hoạt động.
+- `initialize(emptyFolder, adminName, password)` tạo admin ACTIVE đầu tiên và đủ 12 file khi backend chưa loaded và thư mục chưa tồn tại hoặc rỗng. Phiên bắt đầu ở trạng thái khách. Nếu save lỗi, backend vẫn loaded và dirty để retry.
+- `load(folder, UnsavedPolicy::REJECT)`: nạp 11 file bắt buộc và review_state.txt nếu có vào staged, chỉ đổi kho khi hợp lệ. Lỗi giữ kho, dirty, tài khoản và phiên cũ. Thành công logout/hủy phiên và chuyển thư mục hoạt động.
 - `load(folder, UnsavedPolicy::DISCARD)`: cho phép bỏ dirty **chỉ sau khi kho mới đã nạp thành công**.
 - `loaded()`, `dirty()` báo trạng thái. `retrySave()` hoạt động cả sau logout và trả UNCHANGED khi kho đã sạch.
 - `login(name,password)` tìm username theo lowercase ASCII và xác thực nguyên byte mật khẩu. Tài khoản LOCKED, username sai và mật khẩu sai nhận cùng lỗi credentials. Mọi lần login hủy tài khoản, review và quiz cũ. Đăng nhập đúng có thể trả SAVED hoặc PENDING nếu hash cần nâng cấp. Logout giữ lại thay đổi đã áp dụng trong RAM.
@@ -57,7 +57,8 @@ Mọi query nghiệp vụ cần phiên ACTIVE. Mọi command quản trị kiểm
 | Resource | create/updateVocabulary, create/updateGrammar, create/updateKanji, removeResource | ADMIN, request theo loại; ID chung; xóa dọn Favorite, chặn cả Question INACTIVE |
 | Detail/search | resource, search, submitSearch, statistics | ResourceDetail là variant 3 entity. SearchRow theo giá trị có ID, term, reading nếu có, meaning và score |
 | Cá nhân | addFavorite, removeFavorite, favorites, history, searchAgain, clearHistory | Chủ sở hữu luôn từ phiên; favorites trả ResourceDetail, history mới nhất trước |
-| Review | startReview, review, revealReview, rateReview, stopReview | ReviewState đếm cả current; back optional chỉ có sau reveal |
+| Scheduled (Learner) | reviewSummary, startScheduledReview, review, revealReview, rateScheduled, stopReview | Due trước New. Lưu từng lượt, chỉ tiến sau SAVED |
+| Free practice | startReview, review, revealReview, rateReview, stopReview | ReviewState đếm cả current; back optional chỉ có sau reveal |
 | Alphabet | alphabet(script?,group?), create/update/removeAlphabet | List theo displayOrder rồi số ID; CRUD ADMIN |
 | Question | questions(level?,status?), question, create/update/removeQuestion, setQuestionStatus | ADMIN, vì entity chứa đáp án; list/detail theo giá trị |
 | Quiz | startQuiz, quiz, selectAnswer, submitQuiz, quizAnswers, retryWrong, stopQuiz, attempts, activeQuestionCount | Mỗi câu trong QuizState có prompt và options. QuizState giữ lựa chọn của chính actor theo cùng thứ tự. quizAnswers trả đáp án và lời giải theo thứ tự đề sau khi nộp |
@@ -72,6 +73,14 @@ Các input struct và kiểu trả cụ thể nằm trong Application.h. Usernam
 | currentAccount, levels, resource, search, statistics, alphabet, activeQuestionCount | LOGIN_REQUIRED | Được gọi | Được gọi | Được gọi | LOGIN_REQUIRED |
 | Favorite, history, submitSearch, searchAgain, review, quiz, attempts | LOGIN_REQUIRED | Chỉ của A | Chỉ của B | Chỉ của admin | LOGIN_REQUIRED |
 | accounts, quản trị user, CRUD level/học liệu/alphabet/câu hỏi, questions, question, importPackage, exportPackage | LOGIN_REQUIRED | FORBIDDEN | FORBIDDEN | Được gọi, theo invariant | LOGIN_REQUIRED |
+
+### Review theo lịch
+
+Learner dùng `reviewSummary()` để đọc due, fresh, next (giây UTC, 0 khi không còn hạn tương lai). `startScheduledReview()` chụp danh sách Favorites, chỉ lấy thẻ đến hạn và mới. Khi danh sách trống, phân biệt chưa có Favorites và đang chờ qua next. Mỗi thẻ trong lượt được chấm một lần. Bắt đầu lượt khác để lấy các thẻ vừa đến hạn.
+
+`review()` trả scheduled, saving, remaining, initialCount, ratingCount và current. Sau `revealReview()`, back và bốn intervals theo giây mới khả dụng. `rateScheduled(Rating::Good)` hoặc Again, Hard, Easy dùng thời điểm chấm. Nếu khoảng chọn thay đổi từ khi xem, lệnh bị từ chối và làm mới preview. Đọc lại review trước khi chọn lại. Không dùng rateReview(bool) trong Scheduled và ngược lại.
+
+Kiểm tra cả status.save. PENDING nghĩa là RAM đã đổi, thẻ đang bị khóa. Dùng retrySave đến SAVED, đọc lại review. Đóng cưỡng bức trước khi ghi xong có thể mất lượt chưa lưu. stopReview giữ các lượt đã lưu. Constructor Application(seed, clock) nhận đồng hồ giây Unix để test.
 
 `stopReview` và `stopQuiz` là no-op khi không có phiên hiện hành. Quyền đọc/sửa file TXT trực tiếp do hệ điều hành quản lý.
 
@@ -98,7 +107,7 @@ options.query = "学校";
 auto preview = take(app.search(options));
 auto rows = take(app.submitSearch(options));
 require(app.addFavorite(rows.front().id));
-require(app.startReview());
+require(app.startReview()); // Free practice
 auto front = take(app.review());         // chưa có current->back
 require(app.revealReview());
 auto revealed = take(app.review());      // có back

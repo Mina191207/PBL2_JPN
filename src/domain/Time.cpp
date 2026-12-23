@@ -5,7 +5,27 @@
 #include <stdexcept>
 
 std::string utcNow() {
-    const std::time_t now = std::time(nullptr);
+    return utcText(std::time(nullptr));
+}
+
+std::int64_t utcSeconds(const std::string& text) {
+    if (!validUtcTimestamp(text)) throw std::invalid_argument("invalid UTC timestamp");
+    std::tm t{};
+    t.tm_year = std::stoi(text.substr(0,4))-1900;
+    t.tm_mon = std::stoi(text.substr(5,2))-1;
+    t.tm_mday = std::stoi(text.substr(8,2));
+    t.tm_hour = std::stoi(text.substr(11,2));
+    t.tm_min = std::stoi(text.substr(14,2));
+    t.tm_sec = std::stoi(text.substr(17,2));
+#ifdef _WIN32
+    return _mkgmtime64(&t);
+#else
+    return timegm(&t);
+#endif
+}
+
+std::string utcText(std::int64_t seconds) {
+    const std::time_t now = seconds;
     std::tm value{};
 #ifdef _WIN32
     if (gmtime_s(&value, &now) != 0)
@@ -14,6 +34,7 @@ std::string utcNow() {
 #endif
         throw std::runtime_error("cannot obtain UTC time");
     std::ostringstream out;
+    out.imbue(std::locale::classic());
     out << std::put_time(&value, "%Y-%m-%dT%H:%M:%SZ");
     return out.str();
 }

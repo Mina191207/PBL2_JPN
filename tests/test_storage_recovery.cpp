@@ -245,7 +245,16 @@ void childMode(const std::string& mode, const fs::path& root) {
         saveSearch(app, "learner1", "before-process-exit");
         waitToBeKilled(root);
     }
-    if (mode == "partial-initialize") {
+    if (mode == "review-commit") {
+        CHECK(app.load(root.u8string()).ok() && app.login("learner1","demo123").ok());
+        CHECK(app.startScheduledReview().ok() && app.revealReview().ok());
+        dieAt(StorageTestPoint::COMMITTED);
+        app.rateScheduled(Rating::Easy);
+    } else if (mode == "review-delete") {
+        openAdmin(app,root);
+        dieAt(StorageTestPoint::REPLACED,4);
+        app.removeResource(ResourceId("R002"));
+    } else if (mode == "partial-initialize") {
         dieAt(StorageTestPoint::REPLACED);
         app.initialize(root.u8string(), "admin", "demo123");
     } else if (mode == "recover-crash") {
@@ -310,6 +319,32 @@ void verifyWordCrash(const fs::path& exe, const wchar_t* mode, bool committed) {
         CHECK(snapshot(fixture.root) == old);
     }
     CHECK(!fs::exists(fixture.root / ".pbl2-rollback") && !fs::exists(fixture.root / ".pbl2-stage"));
+}
+
+void reviewRecovery(const fs::path& exe) {
+    ProcessFixture dir;
+    auto data = fixture();
+    data.favorites.emplace_back(FavoriteId("F002"),UserId("U002"),ResourceId("R002"));
+    data.reviews.emplace(ReviewKey{UserId("U002"),ResourceId("R002")},
+                         MemoryState{Phase::Review,-1,4,2,100,172900});
+    saveFixture(dir.root,data);
+    const auto original = snapshot(dir.root);
+    Child(exe,L"review-delete",dir.root).awaitExit(crashExit);
+    Application app;
+    openAdmin(app,dir.root);
+    CHECK(snapshot(dir.root)==original && app.close().ok());
+    Child(exe,L"review-commit",dir.root).awaitExit(crashExit);
+    DataStore restored;
+    std::string error;
+    CHECK(FileStorage{}.loadAll(dir.root.u8string(),restored,error));
+    CHECK(restored.reviews.size()==1);
+    const auto& x = restored.reviews.at({UserId("U002"),ResourceId("R002")});
+    CHECK(x.last>100 && x.due>x.last);
+    auto committed = snapshot(dir.root);
+    CHECK(app.load(dir.root.u8string()).ok() && app.login("learner1","demo123").ok());
+    CHECK(app.reviewSummary().value->due==0 && app.reviewSummary().value->fresh==1);
+    CHECK(app.retrySave().save==SaveState::UNCHANGED && committed==snapshot(dir.root));
+    std::cout << "OK interrupted review deletion and crash after rating commit\n";
 }
 
 void interruptedRecovery(const fs::path& exe) {
@@ -403,6 +438,7 @@ int wmain(int argc, wchar_t** argv) {
         verifyWordCrash(exe, L"partial-add", false);
         verifyWordCrash(exe, L"after-commit", true);
         std::cout << "OK forced exit after blocked write, after first replacement and after commit\n";
+        reviewRecovery(exe);
         interruptedRecovery(exe);
         interruptedInitialize(exe);
         exportRecovery();

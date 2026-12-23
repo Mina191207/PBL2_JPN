@@ -1,0 +1,86 @@
+{
+  "nodes": [
+    {
+      "id": "document:docs/backend_api.md",
+      "type": "document",
+      "name": "backend_api.md",
+      "filePath": "docs/backend_api.md",
+      "summary": "Hợp đồng API C++ công khai cho client desktop và ví dụ.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/backend_architecture.md",
+      "type": "document",
+      "name": "backend_architecture.md",
+      "filePath": "docs/backend_architecture.md",
+      "summary": "Kiến trúc backend, ranh giới giữa giao diện API, nghiệp vụ và lưu trữ.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/backend_audit.md",
+      "type": "document",
+      "name": "backend_audit.md",
+      "filePath": "docs/backend_audit.md",
+      "summary": "Tài liệu rà soát kỹ thuật backend trong repo.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/backend_completion.md",
+      "type": "document",
+      "name": "backend_completion.md",
+      "filePath": "docs/backend_completion.md",
+      "summary": "Ghi nhận phạm vi hoàn thành và các điểm kiểm chứng của backend.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/backend_design_3.md",
+      "type": "document",
+      "name": "backend_design_3.md",
+      "filePath": "docs/backend_design_3.md",
+      "summary": "Thiết kế backend phiên bản 3, các mô hình và ràng buộc.",
+      "tags": [],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/backend_learning_guide.md",
+      "type": "document",
+      "name": "backend_learning_guide.md",
+      "filePath": "docs/backend_learning_guide.md",
+      "summary": "Tài liệu trong repo hướng dẫn đọc source backend.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/backend_review.md",
+      "type": "document",
+      "name": "backend_review.md",
+      "filePath": "docs/backend_review.md",
+      "summary": "Ghi nhận quá trình review backend.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/data_format.md",
+      "type": "document",
+      "name": "data_format.md",
+      "filePath": "docs/data_format.md",
+      "summary": "Hợp đồng 11 bảng TXT, các cột, định dạng và quan hệ tham chiếu.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/search_benchmark.md",
+      "type": "document",
+      "name": "search_benchmark.md",
+      "filePath": "docs/search_benchmark.md",
+      "summary": "Cách chạy benchmark tìm kiếm với dữ liệu tổng hợp và hiểu các phép đo.",
+      "tags": [],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": []
+}

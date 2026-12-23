@@ -1,10 +1,24 @@
 #include "domain/ReviewSession.h"
 
-ReviewSession::ReviewSession(const std::vector<ReviewCard>& cards)
-    : initial_(cards.size()) {
+ReviewSession::ReviewSession(const std::vector<ReviewCard>& cards, bool scheduled)
+    : scheduled_(scheduled), initial_(cards.size()) {
     for (const auto& card : cards) {
         pending_.pushBack(card);
     }
+    advance();
+}
+
+void ReviewSession::preview(std::optional<MemoryState> old, std::int64_t now) {
+    auto choices = options_;
+    for (int i=0; i<4; ++i)
+        choices[i] = FsrsScheduler::schedule(old,static_cast<Rating>(i+1),now);
+    options_ = choices;
+}
+
+void ReviewSession::saved() {
+    if (!saving_) return;
+    saving_ = false;
+    ++ratings_;
     advance();
 }
 
@@ -34,7 +48,7 @@ bool ReviewSession::revealed() const noexcept {
 }
 
 bool ReviewSession::rate(bool remembered) {
-    if (!current_ || !revealed_) {
+    if (scheduled_ || !current_ || !revealed_) {
         return false;
     }
     if (!remembered) {
@@ -62,6 +76,7 @@ std::size_t ReviewSession::ratingCount() const noexcept {
 }
 
 void ReviewSession::stop() noexcept {
+    if (saving_) return;
     pending_.clear();
     current_.reset();
     revealed_ = false;

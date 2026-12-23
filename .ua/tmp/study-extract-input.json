@@ -1,0 +1,1308 @@
+{
+    "projectRoot":  "D:\\Truong Le\\PBL 2",
+    "batchImportData":  {
+                            ".clang-format":  [
+
+                                              ],
+                            ".clangd":  [
+
+                                        ],
+                            "CMakeLists.txt":  [
+
+                                               ],
+                            "DESIGN.md":  [
+
+                                          ],
+                            "PRODUCT.md":  [
+
+                                           ],
+                            "README.md":  [
+
+                                          ],
+                            "apps/raylib/FolderField.cpp":  [
+                                                                "apps/raylib/FolderField.h"
+                                                            ],
+                            "apps/raylib/FolderField.h":  [
+                                                              "apps/raylib/UITheme.h",
+                                                              "apps/raylib/UiInput.h"
+                                                          ],
+                            "apps/raylib/Forms.h":  [
+
+                                                    ],
+                            "apps/raylib/PasswordInput.h":  [
+                                                                "apps/raylib/Utf8.h",
+                                                                "include/pbl2/InputLimits.h"
+                                                            ],
+                            "apps/raylib/Sections.h":  [
+                                                           "include/pbl2/UserRole.h"
+                                                       ],
+                            "apps/raylib/UITheme.cpp":  [
+                                                            "apps/raylib/UITheme.h",
+                                                            "apps/raylib/UiText.h",
+                                                            "apps/raylib/Utf8.h"
+                                                        ],
+                            "apps/raylib/UITheme.h":  [
+
+                                                      ],
+                            "apps/raylib/UiInput.h":  [
+                                                          "apps/raylib/PasswordInput.h"
+                                                      ],
+                            "apps/raylib/UiLayout.h":  [
+
+                                                       ],
+                            "apps/raylib/UiText.cpp":  [
+                                                           "apps/raylib/UiText.h",
+                                                           "apps/raylib/Utf8.h"
+                                                       ],
+                            "apps/raylib/UiText.h":  [
+
+                                                     ],
+                            "apps/raylib/Utf8.h":  [
+
+                                                   ],
+                            "apps/raylib/WindowsFolderPicker.cpp":  [
+
+                                                                    ],
+                            "apps/raylib/WindowsMotion.cpp":  [
+
+                                                              ],
+                            "apps/raylib/app/AdminActions.cpp":  [
+                                                                     "apps/raylib/app/AppController.h",
+                                                                     "include/pbl2/InputLimits.h"
+                                                                 ],
+                            "apps/raylib/app/AppController.cpp":  [
+                                                                      "apps/raylib/UITheme.h",
+                                                                      "apps/raylib/UiLayout.h",
+                                                                      "apps/raylib/UiText.h",
+                                                                      "apps/raylib/app/AppController.h",
+                                                                      "include/pbl2/InputLimits.h"
+                                                                  ],
+                            "apps/raylib/app/AppController.h":  [
+                                                                    "apps/raylib/screens/BackendScreen.h",
+                                                                    "apps/raylib/screens/ChangePasswordDialog.h",
+                                                                    "apps/raylib/screens/LoginScreen.h",
+                                                                    "apps/raylib/screens/MainScreen.h",
+                                                                    "apps/raylib/screens/ResourcesScreen.h",
+                                                                    "apps/raylib/screens/StartupScreen.h",
+                                                                    "include/pbl2/Application.h"
+                                                                ],
+                            "apps/raylib/app/ResourceActions.cpp":  [
+                                                                        "apps/raylib/app/AppController.h",
+                                                                        "include/pbl2/InputLimits.h"
+                                                                    ],
+                            "apps/raylib/app/StudyActions.cpp":  [
+                                                                     "apps/raylib/app/AppController.h"
+                                                                 ],
+                            "apps/raylib/main.cpp":  [
+                                                         "apps/raylib/app/AppController.h"
+                                                     ],
+                            "apps/raylib/screens/AdminForm.cpp":  [
+                                                                      "apps/raylib/screens/BackendScreen.h",
+                                                                      "include/pbl2/InputLimits.h"
+                                                                  ],
+                            "apps/raylib/screens/BackendScreen.cpp":  [
+                                                                          "apps/raylib/UITheme.h",
+                                                                          "apps/raylib/UiLayout.h",
+                                                                          "apps/raylib/Utf8.h",
+                                                                          "apps/raylib/screens/BackendScreen.h"
+                                                                      ],
+                            "apps/raylib/screens/BackendScreen.h":  [
+                                                                        "include/pbl2/Application.h"
+                                                                    ],
+                            "apps/raylib/screens/ChangePasswordDialog.cpp":  [
+                                                                                 "apps/raylib/screens/ChangePasswordDialog.h"
+                                                                             ],
+                            "apps/raylib/screens/ChangePasswordDialog.h":  [
+                                                                               "include/pbl2/Application.h"
+                                                                           ],
+                            "apps/raylib/screens/LoginScreen.cpp":  [
+                                                                        "apps/raylib/UITheme.h",
+                                                                        "apps/raylib/UiLayout.h",
+                                                                        "apps/raylib/Utf8.h",
+                                                                        "apps/raylib/screens/LoginScreen.h"
+                                                                    ],
+                            "apps/raylib/screens/LoginScreen.h":  [
+                                                                      "apps/raylib/UiInput.h",
+                                                                      "apps/raylib/UiText.h"
+                                                                  ],
+                            "apps/raylib/screens/MainScreen.cpp":  [
+                                                                       "apps/raylib/UITheme.h",
+                                                                       "apps/raylib/UiLayout.h",
+                                                                       "apps/raylib/screens/MainScreen.h"
+                                                                   ],
+                            "apps/raylib/screens/MainScreen.h":  [
+                                                                     "include/pbl2/Application.h"
+                                                                 ],
+                            "apps/raylib/screens/ResourcesScreen.cpp":  [
+                                                                            "apps/raylib/UITheme.h",
+                                                                            "apps/raylib/UiLayout.h",
+                                                                            "apps/raylib/Utf8.h",
+                                                                            "apps/raylib/screens/ResourcesScreen.h",
+                                                                            "include/pbl2/InputLimits.h"
+                                                                        ],
+                            "apps/raylib/screens/ResourcesScreen.h":  [
+                                                                          "include/pbl2/Application.h"
+                                                                      ],
+                            "apps/raylib/screens/StartupScreen.cpp":  [
+                                                                          "apps/raylib/UITheme.h",
+                                                                          "apps/raylib/UiLayout.h",
+                                                                          "apps/raylib/screens/StartupScreen.h",
+                                                                          "include/pbl2/InputLimits.h"
+                                                                      ],
+                            "apps/raylib/screens/StartupScreen.h":  [
+
+                                                                    ],
+                            "apps/raylib/screens/StudyScreen.cpp":  [
+                                                                        "apps/raylib/screens/BackendScreen.h"
+                                                                    ],
+                            "database/NGUON_DU_LIEU.md":  [
+
+                                                          ],
+                            "database/alphabet.txt":  [
+
+                                                      ],
+                            "database/grammar.txt":  [
+
+                                                     ],
+                            "database/kanji.txt":  [
+
+                                                   ],
+                            "database/learning_resource.txt":  [
+
+                                                               ],
+                            "database/quiz_attempt.txt":  [
+
+                                                          ],
+                            "database/resource_levels.txt":  [
+
+                                                             ],
+                            "database/vocabulary.txt":  [
+
+                                                        ],
+                            "docs/backend_api.md":  [
+
+                                                    ],
+                            "docs/backend_architecture.md":  [
+
+                                                             ],
+                            "docs/backend_audit.md":  [
+
+                                                      ],
+                            "docs/backend_completion.md":  [
+
+                                                           ],
+                            "docs/backend_design_3.md":  [
+
+                                                         ],
+                            "docs/backend_learning_guide.md":  [
+
+                                                               ],
+                            "docs/backend_review.md":  [
+
+                                                       ],
+                            "docs/data_format.md":  [
+
+                                                    ],
+                            "docs/search_benchmark.md":  [
+
+                                                         ],
+                            "examples/backend_example.cpp":  [
+                                                                 "include/pbl2/Application.h"
+                                                             ],
+                            "include/Application.h":  [
+                                                          "include/pbl2/Application.h"
+                                                      ],
+                            "include/IdGenerator.h":  [
+
+                                                      ],
+                            "include/pbl2/Application.h":  [
+                                                               "include/pbl2/Search.h",
+                                                               "include/pbl2/UserRole.h",
+                                                               "include/pbl2/domain/AlphabetEntry.h",
+                                                               "include/pbl2/domain/Question.h",
+                                                               "include/pbl2/domain/QuizAttempt.h",
+                                                               "include/pbl2/domain/grammar.h",
+                                                               "include/pbl2/domain/kanji.h",
+                                                               "include/pbl2/domain/level.h",
+                                                               "include/pbl2/domain/search_his.h",
+                                                               "include/pbl2/domain/vocabulary.h"
+                                                           ],
+                            "include/pbl2/InputLimits.h":  [
+
+                                                           ],
+                            "include/pbl2/Search.h":  [
+                                                          "include/pbl2/domain/EntityId.h",
+                                                          "include/pbl2/domain/ResourceType.h"
+                                                      ],
+                            "include/pbl2/UserRole.h":  [
+
+                                                        ],
+                            "include/pbl2/domain/AlphabetEntry.h":  [
+                                                                        "include/pbl2/domain/EntityId.h"
+                                                                    ],
+                            "include/pbl2/domain/EntityId.h":  [
+
+                                                               ],
+                            "include/pbl2/domain/PartOfSpeech.h":  [
+
+                                                                   ],
+                            "include/pbl2/domain/Question.h":  [
+                                                                   "include/pbl2/domain/EntityId.h"
+                                                               ],
+                            "include/pbl2/domain/QuizAttempt.h":  [
+                                                                      "include/pbl2/domain/EntityId.h"
+                                                                  ],
+                            "include/pbl2/domain/ResourceType.h":  [
+
+                                                                   ],
+                            "include/pbl2/domain/ReviewCard.h":  [
+                                                                     "include/pbl2/domain/EntityId.h",
+                                                                     "include/pbl2/domain/ResourceType.h"
+                                                                 ],
+                            "include/pbl2/domain/grammar.h":  [
+                                                                  "include/pbl2/domain/resource.h"
+                                                              ],
+                            "include/pbl2/domain/kanji.h":  [
+                                                                "include/pbl2/domain/resource.h"
+                                                            ],
+                            "include/pbl2/domain/level.h":  [
+                                                                "include/pbl2/domain/EntityId.h"
+                                                            ],
+                            "include/pbl2/domain/resource.h":  [
+                                                                   "include/pbl2/domain/EntityId.h",
+                                                                   "include/pbl2/domain/ResourceType.h",
+                                                                   "include/pbl2/domain/ReviewCard.h"
+                                                               ],
+                            "include/pbl2/domain/search_his.h":  [
+                                                                     "include/pbl2/Search.h"
+                                                                 ],
+                            "include/pbl2/domain/vocabulary.h":  [
+                                                                     "include/pbl2/domain/EntityId.h",
+                                                                     "include/pbl2/domain/PartOfSpeech.h",
+                                                                     "include/pbl2/domain/resource.h"
+                                                                 ],
+                            "src/algorithms/KmpMatcher.cpp":  [
+                                                                  "src/algorithms/KmpMatcher.h"
+                                                              ],
+                            "src/algorithms/KmpMatcher.h":  [
+
+                                                            ],
+                            "src/algorithms/MergeSort.h":  [
+                                                               "src/algorithms/MergeSort.tpp"
+                                                           ],
+                            "src/algorithms/MergeSort.tpp":  [
+
+                                                             ],
+                            "src/application/Application.cpp":  [
+                                                                    "include/pbl2/Application.h",
+                                                                    "src/algorithms/MergeSort.h",
+                                                                    "src/application/ApplicationService.h",
+                                                                    "src/application/managers/LevelManager.h",
+                                                                    "src/application/managers/ResourceManager.h",
+                                                                    "src/domain/Validation.h",
+                                                                    "src/storage/Paths.h"
+                                                                ],
+                            "src/application/ApplicationService.cpp":  [
+                                                                           "src/application/ApplicationService.h",
+                                                                           "src/storage/Paths.h"
+                                                                       ],
+                            "src/application/ApplicationService.h":  [
+                                                                         "src/application/managers/AlphabetManager.h",
+                                                                         "src/application/managers/PersonalManagers.h",
+                                                                         "src/application/managers/QuestionManager.h",
+                                                                         "src/application/managers/QuizManager.h",
+                                                                         "src/domain/ReviewSession.h",
+                                                                         "src/storage/DataStore.h",
+                                                                         "src/storage/FileStorage.h"
+                                                                     ],
+                            "src/application/managers/AlphabetManager.cpp":  [
+                                                                                 "src/algorithms/MergeSort.h",
+                                                                                 "src/application/managers/AlphabetManager.h"
+                                                                             ],
+                            "src/application/managers/AlphabetManager.h":  [
+                                                                               "src/application/managers/UserManager.h",
+                                                                               "src/storage/DataStore.h"
+                                                                           ],
+                            "src/application/managers/LevelManager.cpp":  [
+                                                                              "src/application/managers/LevelManager.h"
+                                                                          ],
+                            "src/application/managers/LevelManager.h":  [
+                                                                            "src/application/managers/UserManager.h",
+                                                                            "src/storage/DataStore.h"
+                                                                        ],
+                            "src/application/managers/PersonalManagers.cpp":  [
+                                                                                  "src/application/managers/PersonalManagers.h",
+                                                                                  "src/domain/Time.h"
+                                                                              ],
+                            "src/application/managers/PersonalManagers.h":  [
+                                                                                "src/application/managers/UserManager.h",
+                                                                                "src/storage/DataStore.h"
+                                                                            ],
+                            "src/application/managers/QuestionManager.cpp":  [
+                                                                                 "src/application/managers/QuestionManager.h"
+                                                                             ],
+                            "src/application/managers/QuestionManager.h":  [
+                                                                               "src/application/managers/UserManager.h",
+                                                                               "src/storage/DataStore.h"
+                                                                           ],
+                            "src/application/managers/QuizManager.cpp":  [
+                                                                             "src/application/managers/QuizManager.h",
+                                                                             "src/domain/Time.h"
+                                                                         ],
+                            "src/application/managers/QuizManager.h":  [
+                                                                           "src/application/managers/UserManager.h",
+                                                                           "src/domain/QuizSession.h",
+                                                                           "src/storage/DataStore.h"
+                                                                       ],
+                            "src/application/managers/ResourceManager.cpp":  [
+                                                                                 "src/application/managers/ResourceManager.h"
+                                                                             ],
+                            "src/application/managers/ResourceManager.h":  [
+                                                                               "include/pbl2/Search.h",
+                                                                               "src/application/managers/UserManager.h",
+                                                                               "src/storage/DataStore.h"
+                                                                           ],
+                            "src/application/managers/UserManager.cpp":  [
+                                                                             "src/application/managers/UserManager.h"
+                                                                         ],
+                            "src/application/managers/UserManager.h":  [
+                                                                           "src/storage/DataStore.h"
+                                                                       ],
+                            "src/domain/AlphabetEntry.cpp":  [
+                                                                 "include/pbl2/domain/AlphabetEntry.h",
+                                                                 "src/domain/Validation.h"
+                                                             ],
+                            "src/domain/EntityId.cpp":  [
+                                                            "include/pbl2/domain/EntityId.h"
+                                                        ],
+                            "src/domain/Question.cpp":  [
+                                                            "include/pbl2/domain/Question.h",
+                                                            "src/domain/Validation.h"
+                                                        ],
+                            "src/domain/QuizAttempt.cpp":  [
+                                                               "include/pbl2/domain/QuizAttempt.h",
+                                                               "src/domain/Time.h",
+                                                               "src/domain/Validation.h"
+                                                           ],
+                            "src/domain/QuizSession.cpp":  [
+                                                               "src/domain/QuizSession.h"
+                                                           ],
+                            "src/domain/QuizSession.h":  [
+                                                             "include/pbl2/domain/Question.h"
+                                                         ],
+                            "src/domain/ReviewSession.cpp":  [
+                                                                 "src/domain/ReviewSession.h"
+                                                             ],
+                            "src/domain/ReviewSession.h":  [
+                                                               "include/pbl2/domain/ReviewCard.h",
+                                                               "src/dsa/LinkedList.h"
+                                                           ],
+                            "src/domain/Time.cpp":  [
+                                                        "src/domain/Time.h"
+                                                    ],
+                            "src/domain/Time.h":  [
+
+                                                  ],
+                            "src/domain/Validation.cpp":  [
+                                                              "src/domain/Validation.h"
+                                                          ],
+                            "src/domain/Validation.h":  [
+                                                            "include/pbl2/InputLimits.h"
+                                                        ],
+                            "src/domain/favorite.cpp":  [
+                                                            "src/domain/favorite.h"
+                                                        ],
+                            "src/domain/favorite.h":  [
+                                                          "include/pbl2/domain/EntityId.h"
+                                                      ],
+                            "src/domain/grammar.cpp":  [
+                                                           "include/pbl2/domain/ReviewCard.h",
+                                                           "include/pbl2/domain/grammar.h",
+                                                           "src/domain/Validation.h"
+                                                       ],
+                            "src/domain/kanji.cpp":  [
+                                                         "include/pbl2/domain/ReviewCard.h",
+                                                         "include/pbl2/domain/kanji.h",
+                                                         "src/domain/Validation.h"
+                                                     ],
+                            "src/domain/level.cpp":  [
+                                                         "include/pbl2/domain/level.h",
+                                                         "src/domain/Validation.h"
+                                                     ],
+                            "src/domain/resource.cpp":  [
+                                                            "include/pbl2/domain/resource.h",
+                                                            "src/domain/Validation.h",
+                                                            "src/search/SearchText.h"
+                                                        ],
+                            "src/domain/search_his.cpp":  [
+                                                              "include/pbl2/domain/search_his.h",
+                                                              "src/domain/Time.h",
+                                                              "src/domain/Validation.h"
+                                                          ],
+                            "src/domain/user.cpp":  [
+                                                        "src/domain/Validation.h",
+                                                        "src/domain/user.h"
+                                                    ],
+                            "src/domain/user.h":  [
+                                                      "include/pbl2/UserRole.h",
+                                                      "include/pbl2/domain/EntityId.h"
+                                                  ],
+                            "src/domain/vocabulary.cpp":  [
+                                                              "include/pbl2/domain/ReviewCard.h",
+                                                              "include/pbl2/domain/vocabulary.h",
+                                                              "src/domain/Validation.h"
+                                                          ],
+                            "src/dsa/LinkedList.h":  [
+                                                         "src/dsa/LinkedList.tpp"
+                                                     ],
+                            "src/dsa/LinkedList.tpp":  [
+
+                                                       ],
+                            "src/search/ResourceSearch.cpp":  [
+                                                                  "src/algorithms/KmpMatcher.h",
+                                                                  "src/algorithms/MergeSort.h",
+                                                                  "src/application/managers/ResourceManager.h",
+                                                                  "src/search/SearchText.h"
+                                                              ],
+                            "src/search/SearchText.cpp":  [
+                                                              "include/pbl2/Search.h",
+                                                              "src/search/SearchText.h"
+                                                          ],
+                            "src/search/SearchText.h":  [
+
+                                                        ],
+                            "src/storage/DataStore.cpp":  [
+                                                              "src/storage/DataStore.h"
+                                                          ],
+                            "src/storage/DataStore.h":  [
+                                                            "include/IdGenerator.h",
+                                                            "include/pbl2/domain/AlphabetEntry.h",
+                                                            "include/pbl2/domain/Question.h",
+                                                            "include/pbl2/domain/QuizAttempt.h",
+                                                            "include/pbl2/domain/grammar.h",
+                                                            "include/pbl2/domain/kanji.h",
+                                                            "include/pbl2/domain/level.h",
+                                                            "include/pbl2/domain/search_his.h",
+                                                            "include/pbl2/domain/vocabulary.h",
+                                                            "src/domain/favorite.h",
+                                                            "src/domain/user.h",
+                                                            "src/dsa/LinkedList.h"
+                                                        ],
+                            "src/storage/FileStorage.cpp":  [
+                                                                "src/domain/Time.h",
+                                                                "src/domain/Validation.h",
+                                                                "src/storage/FileStorage.h",
+                                                                "src/storage/Paths.h"
+                                                            ],
+                            "src/storage/FileStorage.h":  [
+                                                              "src/storage/DataStore.h"
+                                                          ],
+                            "src/storage/Paths.cpp":  [
+                                                          "src/storage/Paths.h"
+                                                      ],
+                            "src/storage/Paths.h":  [
+
+                                                    ],
+                            "src/storage/migrate_users.cpp":  [
+                                                                  "src/storage/FileStorage.h"
+                                                              ],
+                            "tests/search_benchmark.cpp":  [
+                                                               "include/pbl2/Application.h",
+                                                               "src/application/managers/ResourceManager.h",
+                                                               "src/storage/FileStorage.h"
+                                                           ],
+                            "tests/support/Fixture.h":  [
+                                                            "src/storage/DataStore.h",
+                                                            "src/storage/FileStorage.h",
+                                                            "tests/support/TestSupport.h"
+                                                        ],
+                            "tests/support/InternalApplication.cpp":  [
+                                                                          "tests/support/InternalApplication.h"
+                                                                      ],
+                            "tests/support/InternalApplication.h":  [
+                                                                        "src/application/ApplicationService.h",
+                                                                        "src/application/managers/LevelManager.h",
+                                                                        "src/application/managers/ResourceManager.h"
+                                                                    ],
+                            "tests/support/ReplacedFiles.h":  [
+                                                                  "tests/support/TestSupport.h"
+                                                              ],
+                            "tests/support/TestSupport.h":  [
+
+                                                            ],
+                            "tests/test_algorithms.cpp":  [
+                                                              "include/IdGenerator.h",
+                                                              "include/pbl2/domain/EntityId.h",
+                                                              "src/algorithms/MergeSort.h",
+                                                              "src/domain/QuizSession.h",
+                                                              "src/dsa/LinkedList.h"
+                                                          ],
+                            "tests/test_api.cpp":  [
+                                                       "include/pbl2/Application.h",
+                                                       "src/storage/Paths.h"
+                                                   ],
+                            "tests/test_backend.cpp":  [
+                                                           "src/algorithms/MergeSort.h"
+                                                       ],
+                            "tests/test_credentials.cpp":  [
+                                                               "include/pbl2/Application.h",
+                                                               "src/storage/Paths.h"
+                                                           ],
+                            "tests/test_raylib_state.cpp":  [
+
+                                                            ],
+                            "tests/test_search.cpp":  [
+                                                          "include/pbl2/Application.h",
+                                                          "src/application/managers/LevelManager.h",
+                                                          "src/application/managers/ResourceManager.h",
+                                                          "src/domain/Validation.h"
+                                                      ],
+                            "tests/test_storage.cpp":  [
+                                                           "src/domain/Time.h",
+                                                           "src/domain/Validation.h"
+                                                       ],
+                            "tests/test_storage_recovery.cpp":  [
+                                                                    "include/pbl2/Application.h"
+                                                                ]
+                        },
+    "batchFiles":  [
+                       {
+                           "path":  "apps/raylib/FolderField.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  76,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/FolderField.h",
+                           "language":  "cpp",
+                           "sizeLines":  25,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/Forms.h",
+                           "language":  "cpp",
+                           "sizeLines":  36,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/PasswordInput.h",
+                           "language":  "cpp",
+                           "sizeLines":  56,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/Sections.h",
+                           "language":  "cpp",
+                           "sizeLines":  34,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/UITheme.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  360,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/UITheme.h",
+                           "language":  "cpp",
+                           "sizeLines":  81,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/UiInput.h",
+                           "language":  "cpp",
+                           "sizeLines":  160,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/UiLayout.h",
+                           "language":  "cpp",
+                           "sizeLines":  48,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/UiText.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  245,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/UiText.h",
+                           "language":  "cpp",
+                           "sizeLines":  31,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/Utf8.h",
+                           "language":  "cpp",
+                           "sizeLines":  96,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/WindowsFolderPicker.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  37,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/WindowsMotion.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  7,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/app/AdminActions.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  197,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/app/AppController.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  534,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/app/AppController.h",
+                           "language":  "cpp",
+                           "sizeLines":  93,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/app/ResourceActions.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  172,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/app/StudyActions.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  257,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/main.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  45,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/AdminForm.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  163,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/BackendScreen.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  956,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/BackendScreen.h",
+                           "language":  "cpp",
+                           "sizeLines":  150,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/ChangePasswordDialog.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  136,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/ChangePasswordDialog.h",
+                           "language":  "cpp",
+                           "sizeLines":  36,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/LoginScreen.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  130,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/LoginScreen.h",
+                           "language":  "cpp",
+                           "sizeLines":  31,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/MainScreen.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  476,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/MainScreen.h",
+                           "language":  "cpp",
+                           "sizeLines":  44,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/ResourcesScreen.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  727,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/ResourcesScreen.h",
+                           "language":  "cpp",
+                           "sizeLines":  97,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/StartupScreen.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  157,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/StartupScreen.h",
+                           "language":  "cpp",
+                           "sizeLines":  45,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/StudyScreen.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  612,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "examples/backend_example.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  147,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/Application.h",
+                           "language":  "cpp",
+                           "sizeLines":  2,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/IdGenerator.h",
+                           "language":  "cpp",
+                           "sizeLines":  26,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/Application.h",
+                           "language":  "cpp",
+                           "sizeLines":  187,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/InputLimits.h",
+                           "language":  "cpp",
+                           "sizeLines":  6,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/Search.h",
+                           "language":  "cpp",
+                           "sizeLines":  42,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/UserRole.h",
+                           "language":  "cpp",
+                           "sizeLines":  4,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/domain/AlphabetEntry.h",
+                           "language":  "cpp",
+                           "sizeLines":  34,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/domain/EntityId.h",
+                           "language":  "cpp",
+                           "sizeLines":  25,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/domain/PartOfSpeech.h",
+                           "language":  "cpp",
+                           "sizeLines":  12,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/domain/Question.h",
+                           "language":  "cpp",
+                           "sizeLines":  41,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/domain/QuizAttempt.h",
+                           "language":  "cpp",
+                           "sizeLines":  27,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/domain/ResourceType.h",
+                           "language":  "cpp",
+                           "sizeLines":  6,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/domain/ReviewCard.h",
+                           "language":  "cpp",
+                           "sizeLines":  13,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/domain/grammar.h",
+                           "language":  "cpp",
+                           "sizeLines":  25,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/domain/kanji.h",
+                           "language":  "cpp",
+                           "sizeLines":  26,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/domain/level.h",
+                           "language":  "cpp",
+                           "sizeLines":  23,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/domain/resource.h",
+                           "language":  "cpp",
+                           "sizeLines":  33,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/domain/search_his.h",
+                           "language":  "cpp",
+                           "sizeLines":  21,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "include/pbl2/domain/vocabulary.h",
+                           "language":  "cpp",
+                           "sizeLines":  28,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/algorithms/KmpMatcher.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  38,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/algorithms/KmpMatcher.h",
+                           "language":  "cpp",
+                           "sizeLines":  15,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/algorithms/MergeSort.h",
+                           "language":  "cpp",
+                           "sizeLines":  6,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/algorithms/MergeSort.tpp",
+                           "language":  "cpp",
+                           "sizeLines":  30,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/Application.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  569,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/ApplicationService.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  201,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/ApplicationService.h",
+                           "language":  "cpp",
+                           "sizeLines":  41,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/managers/AlphabetManager.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  82,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/managers/AlphabetManager.h",
+                           "language":  "cpp",
+                           "sizeLines":  19,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/managers/LevelManager.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  98,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/managers/LevelManager.h",
+                           "language":  "cpp",
+                           "sizeLines":  15,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/managers/PersonalManagers.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  109,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/managers/PersonalManagers.h",
+                           "language":  "cpp",
+                           "sizeLines":  28,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/managers/QuestionManager.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  93,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/managers/QuestionManager.h",
+                           "language":  "cpp",
+                           "sizeLines":  19,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/managers/QuizManager.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  111,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/managers/QuizManager.h",
+                           "language":  "cpp",
+                           "sizeLines":  25,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/managers/ResourceManager.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  119,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/managers/ResourceManager.h",
+                           "language":  "cpp",
+                           "sizeLines":  27,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/managers/UserManager.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  135,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/application/managers/UserManager.h",
+                           "language":  "cpp",
+                           "sizeLines":  23,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/AlphabetEntry.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  50,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/EntityId.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  62,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/Question.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  79,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/QuizAttempt.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  48,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/QuizSession.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  53,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/QuizSession.h",
+                           "language":  "cpp",
+                           "sizeLines":  20,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/ReviewSession.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  68,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/ReviewSession.h",
+                           "language":  "cpp",
+                           "sizeLines":  28,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/Time.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  38,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/Time.h",
+                           "language":  "cpp",
+                           "sizeLines":  5,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/Validation.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  64,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/Validation.h",
+                           "language":  "cpp",
+                           "sizeLines":  11,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/favorite.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  18,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/favorite.h",
+                           "language":  "cpp",
+                           "sizeLines":  14,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/grammar.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  55,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/kanji.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  65,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/level.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  39,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/resource.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  23,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/search_his.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  45,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/user.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  140,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/user.h",
+                           "language":  "cpp",
+                           "sizeLines":  35,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/domain/vocabulary.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  67,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/dsa/LinkedList.h",
+                           "language":  "cpp",
+                           "sizeLines":  40,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/dsa/LinkedList.tpp",
+                           "language":  "cpp",
+                           "sizeLines":  162,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/search/ResourceSearch.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  136,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/search/SearchText.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  84,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/search/SearchText.h",
+                           "language":  "cpp",
+                           "sizeLines":  6,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/storage/DataStore.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  155,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/storage/DataStore.h",
+                           "language":  "cpp",
+                           "sizeLines":  68,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/storage/FileStorage.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  902,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/storage/FileStorage.h",
+                           "language":  "cpp",
+                           "sizeLines":  48,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/storage/Paths.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  232,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/storage/Paths.h",
+                           "language":  "cpp",
+                           "sizeLines":  12,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/storage/migrate_users.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  26,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "tests/search_benchmark.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  119,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "tests/support/Fixture.h",
+                           "language":  "cpp",
+                           "sizeLines":  32,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "tests/support/InternalApplication.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  53,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "tests/support/InternalApplication.h",
+                           "language":  "cpp",
+                           "sizeLines":  31,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "tests/support/ReplacedFiles.h",
+                           "language":  "cpp",
+                           "sizeLines":  26,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "tests/support/TestSupport.h",
+                           "language":  "cpp",
+                           "sizeLines":  41,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "tests/test_algorithms.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  90,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "tests/test_api.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  523,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "tests/test_backend.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  176,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "tests/test_credentials.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  408,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "tests/test_raylib_state.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  1714,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "tests/test_search.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  398,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "tests/test_storage.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  180,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "tests/test_storage_recovery.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  417,
+                           "fileCategory":  "code"
+                       }
+                   ]
+}

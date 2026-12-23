@@ -1,0 +1,77 @@
+{
+  "nodes": [
+    {
+      "id": "document:database/NGUON_DU_LIEU.md",
+      "type": "document",
+      "name": "NGUON_DU_LIEU.md",
+      "filePath": "database/NGUON_DU_LIEU.md",
+      "summary": "Ghi nhận nguồn dữ liệu học tiếng Nhật đi kèm dự án.",
+      "tags": [],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:database/alphabet.txt",
+      "type": "document",
+      "name": "alphabet.txt",
+      "filePath": "database/alphabet.txt",
+      "summary": "Các bản ghi kana với hệ chữ, ký tự, romaji, nhóm, thứ tự và ghi chú.",
+      "tags": [],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:database/grammar.txt",
+      "type": "document",
+      "name": "grammar.txt",
+      "filePath": "database/grammar.txt",
+      "summary": "Chi tiết mẫu ngữ pháp, nghĩa, cấu trúc, cách dùng, ví dụ và ghi chú.",
+      "tags": [],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:database/kanji.txt",
+      "type": "document",
+      "name": "kanji.txt",
+      "filePath": "database/kanji.txt",
+      "summary": "Chi tiết Hán tự, nghĩa, số nét, cách đọc và ví dụ.",
+      "tags": [],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:database/learning_resource.txt",
+      "type": "document",
+      "name": "learning_resource.txt",
+      "filePath": "database/learning_resource.txt",
+      "summary": "Bảng ghép ID học liệu với loại học liệu và cấp độ.",
+      "tags": [],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:database/quiz_attempt.txt",
+      "type": "document",
+      "name": "quiz_attempt.txt",
+      "filePath": "database/quiz_attempt.txt",
+      "summary": "Bảng lưu lần nộp quiz theo người dùng, cấp, số câu, điểm và thời gian UTC.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:database/resource_levels.txt",
+      "type": "document",
+      "name": "resource_levels.txt",
+      "filePath": "database/resource_levels.txt",
+      "summary": "Bảng cấp độ, nhóm cấp, tên, thứ tự và mô tả.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:database/vocabulary.txt",
+      "type": "document",
+      "name": "vocabulary.txt",
+      "filePath": "database/vocabulary.txt",
+      "summary": "Chi tiết từ vựng, cách đọc, nghĩa, từ loại và ví dụ.",
+      "tags": [],
+      "complexity": "complex"
+    }
+  ],
+  "edges": []
+}

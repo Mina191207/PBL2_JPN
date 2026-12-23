@@ -1,0 +1,1682 @@
+{
+  "nodes": [
+    {
+      "id": "file:include/IdGenerator.h",
+      "type": "file",
+      "name": "IdGenerator.h",
+      "filePath": "include/IdGenerator.h",
+      "summary": "idAfter<Id>(maxValue) chặn tràn số ở giới hạn uint64_t, tăng phần số, đệm cho đủ ít nhất ba chữ số và thêm Id::prefixValue trước khi dựng ID có kiểu.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:include/IdGenerator.h:idAfter@7:24",
+      "type": "function",
+      "name": "idAfter",
+      "filePath": "include/IdGenerator.h",
+      "lineRange": [
+        7,
+        16
+      ],
+      "summary": "idAfter<Id>(maxValue) chặn tràn số ở giới hạn uint64_t, tăng phần số, đệm cho đủ ít nhất ba chữ số và thêm Id::prefixValue trước khi dựng ID có kiểu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Id idAfter(std::uint64_t maxValue)"
+    },
+    {
+      "id": "function:include/IdGenerator.h:nextId@18:41",
+      "type": "function",
+      "name": "nextId",
+      "filePath": "include/IdGenerator.h",
+      "lineRange": [
+        18,
+        26
+      ],
+      "summary": "nextId<Id>(values) duyệt container, lấy số lớn nhất từ getId().number(), rồi gọi idAfter. Kho rỗng bắt đầu từ 001. Tính duy nhất được xét trên bản ghi đang có và thời gian là O(n) trên container đầu vào.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Id nextId(const Container& values)"
+    },
+    {
+      "id": "file:include/pbl2/domain/Question.h",
+      "type": "file",
+      "name": "Question.h",
+      "filePath": "include/pbl2/domain/Question.h",
+      "summary": "QuestionStatus có ACTIVE và INACTIVE. Question giữ ID, cấp độ, ID học liệu tùy chọn, đề, bốn lựa chọn, đáp án, giải thích và trạng thái. Constructor tạo giá trị. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation, getStatus đọc tám trường. isCorrect chấm một lựa chọn, setStatus cập nhật trạng thái.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:include/pbl2/domain/Question.h:QuestionStatus@7:0",
+      "type": "class",
+      "name": "QuestionStatus",
+      "filePath": "include/pbl2/domain/Question.h",
+      "lineRange": [
+        7,
+        10
+      ],
+      "summary": "QuestionStatus có ACTIVE và INACTIVE. Question giữ ID, cấp độ, ID học liệu tùy chọn, đề, bốn lựa chọn, đáp án, giải thích và trạng thái. Constructor tạo giá trị. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation, getStatus đọc tám trường. isCorrect chấm một lựa chọn, setStatus cập nhật trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "enum class QuestionStatus"
+    },
+    {
+      "id": "class:include/pbl2/domain/Question.h:Question@12:0",
+      "type": "class",
+      "name": "Question",
+      "filePath": "include/pbl2/domain/Question.h",
+      "lineRange": [
+        12,
+        41
+      ],
+      "summary": "QuestionStatus có ACTIVE và INACTIVE. Question giữ ID, cấp độ, ID học liệu tùy chọn, đề, bốn lựa chọn, đáp án, giải thích và trạng thái. Constructor tạo giá trị. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation, getStatus đọc tám trường. isCorrect chấm một lựa chọn, setStatus cập nhật trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "class Question"
+    },
+    {
+      "id": "function:include/pbl2/domain/Question.h:Question::Question@23:5",
+      "type": "function",
+      "name": "Question::Question",
+      "filePath": "include/pbl2/domain/Question.h",
+      "lineRange": [
+        23,
+        30
+      ],
+      "summary": "QuestionStatus có ACTIVE và INACTIVE. Question giữ ID, cấp độ, ID học liệu tùy chọn, đề, bốn lựa chọn, đáp án, giải thích và trạng thái. Constructor tạo giá trị. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation, getStatus đọc tám trường. isCorrect chấm một lựa chọn, setStatus cập nhật trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Question(QuestionId id, LevelId levelId, std::optional<ResourceId> resourceId, std::string prompt, std::array<std::string, 4> options, char correctOption, std::string explanation, QuestionStatus status)"
+    },
+    {
+      "id": "function:include/pbl2/domain/Question.h:Question::getId@31:23",
+      "type": "function",
+      "name": "Question::getId",
+      "filePath": "include/pbl2/domain/Question.h",
+      "lineRange": [
+        31,
+        31
+      ],
+      "summary": "QuestionStatus có ACTIVE và INACTIVE. Question giữ ID, cấp độ, ID học liệu tùy chọn, đề, bốn lựa chọn, đáp án, giải thích và trạng thái. Constructor tạo giá trị. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation, getStatus đọc tám trường. isCorrect chấm một lựa chọn, setStatus cập nhật trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "QuestionId & getId() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/Question.h:Question::getLevelId@32:20",
+      "type": "function",
+      "name": "Question::getLevelId",
+      "filePath": "include/pbl2/domain/Question.h",
+      "lineRange": [
+        32,
+        32
+      ],
+      "summary": "QuestionStatus có ACTIVE và INACTIVE. Question giữ ID, cấp độ, ID học liệu tùy chọn, đề, bốn lựa chọn, đáp án, giải thích và trạng thái. Constructor tạo giá trị. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation, getStatus đọc tám trường. isCorrect chấm một lựa chọn, setStatus cập nhật trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "LevelId & getLevelId() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/Question.h:Question::getResourceId@33:38",
+      "type": "function",
+      "name": "Question::getResourceId",
+      "filePath": "include/pbl2/domain/Question.h",
+      "lineRange": [
+        33,
+        33
+      ],
+      "summary": "QuestionStatus có ACTIVE và INACTIVE. Question giữ ID, cấp độ, ID học liệu tùy chọn, đề, bốn lựa chọn, đáp án, giải thích và trạng thái. Constructor tạo giá trị. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation, getStatus đọc tám trường. isCorrect chấm một lựa chọn, setStatus cập nhật trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::optional<ResourceId> & getResourceId() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/Question.h:Question::getPrompt@34:24",
+      "type": "function",
+      "name": "Question::getPrompt",
+      "filePath": "include/pbl2/domain/Question.h",
+      "lineRange": [
+        34,
+        34
+      ],
+      "summary": "QuestionStatus có ACTIVE và INACTIVE. Question giữ ID, cấp độ, ID học liệu tùy chọn, đề, bốn lựa chọn, đáp án, giải thích và trạng thái. Constructor tạo giá trị. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation, getStatus đọc tám trường. isCorrect chấm một lựa chọn, setStatus cập nhật trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & getPrompt() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/Question.h:Question::getOptions@35:39",
+      "type": "function",
+      "name": "Question::getOptions",
+      "filePath": "include/pbl2/domain/Question.h",
+      "lineRange": [
+        35,
+        35
+      ],
+      "summary": "QuestionStatus có ACTIVE và INACTIVE. Question giữ ID, cấp độ, ID học liệu tùy chọn, đề, bốn lựa chọn, đáp án, giải thích và trạng thái. Constructor tạo giá trị. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation, getStatus đọc tám trường. isCorrect chấm một lựa chọn, setStatus cập nhật trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::array<std::string, 4> & getOptions() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/Question.h:Question::getCorrectOption@36:10",
+      "type": "function",
+      "name": "Question::getCorrectOption",
+      "filePath": "include/pbl2/domain/Question.h",
+      "lineRange": [
+        36,
+        36
+      ],
+      "summary": "QuestionStatus có ACTIVE và INACTIVE. Question giữ ID, cấp độ, ID học liệu tùy chọn, đề, bốn lựa chọn, đáp án, giải thích và trạng thái. Constructor tạo giá trị. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation, getStatus đọc tám trường. isCorrect chấm một lựa chọn, setStatus cập nhật trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "char getCorrectOption() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/Question.h:Question::getExplanation@37:24",
+      "type": "function",
+      "name": "Question::getExplanation",
+      "filePath": "include/pbl2/domain/Question.h",
+      "lineRange": [
+        37,
+        37
+      ],
+      "summary": "QuestionStatus có ACTIVE và INACTIVE. Question giữ ID, cấp độ, ID học liệu tùy chọn, đề, bốn lựa chọn, đáp án, giải thích và trạng thái. Constructor tạo giá trị. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation, getStatus đọc tám trường. isCorrect chấm một lựa chọn, setStatus cập nhật trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & getExplanation() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/Question.h:Question::getStatus@38:20",
+      "type": "function",
+      "name": "Question::getStatus",
+      "filePath": "include/pbl2/domain/Question.h",
+      "lineRange": [
+        38,
+        38
+      ],
+      "summary": "QuestionStatus có ACTIVE và INACTIVE. Question giữ ID, cấp độ, ID học liệu tùy chọn, đề, bốn lựa chọn, đáp án, giải thích và trạng thái. Constructor tạo giá trị. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation, getStatus đọc tám trường. isCorrect chấm một lựa chọn, setStatus cập nhật trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "QuestionStatus getStatus() const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/Question.h:Question::isCorrect@39:10",
+      "type": "function",
+      "name": "Question::isCorrect",
+      "filePath": "include/pbl2/domain/Question.h",
+      "lineRange": [
+        39,
+        39
+      ],
+      "summary": "QuestionStatus có ACTIVE và INACTIVE. Question giữ ID, cấp độ, ID học liệu tùy chọn, đề, bốn lựa chọn, đáp án, giải thích và trạng thái. Constructor tạo giá trị. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation, getStatus đọc tám trường. isCorrect chấm một lựa chọn, setStatus cập nhật trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool isCorrect(char answer) const noexcept"
+    },
+    {
+      "id": "function:include/pbl2/domain/Question.h:Question::setStatus@40:10",
+      "type": "function",
+      "name": "Question::setStatus",
+      "filePath": "include/pbl2/domain/Question.h",
+      "lineRange": [
+        40,
+        40
+      ],
+      "summary": "QuestionStatus có ACTIVE và INACTIVE. Question giữ ID, cấp độ, ID học liệu tùy chọn, đề, bốn lựa chọn, đáp án, giải thích và trạng thái. Constructor tạo giá trị. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation, getStatus đọc tám trường. isCorrect chấm một lựa chọn, setStatus cập nhật trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void setStatus(QuestionStatus status)"
+    },
+    {
+      "id": "file:src/algorithms/KmpMatcher.cpp",
+      "type": "file",
+      "name": "KmpMatcher.cpp",
+      "filePath": "src/algorithms/KmpMatcher.cpp",
+      "summary": "Constructor KmpMatcher duyệt mẫu và dùng LPS đã tính để lùi biên khớp. pattern trả tham chiếu const. findFirst tiến qua văn bản, khi lệch dùng lps_[j - 1] để tái sử dụng phần khớp, trả i - j lúc khớp đủ. Mẫu rỗng trả 0, không tìm thấy trả npos.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/algorithms/KmpMatcher.cpp:KmpMatcher::KmpMatcher@4:1",
+      "type": "function",
+      "name": "KmpMatcher::KmpMatcher",
+      "filePath": "src/algorithms/KmpMatcher.cpp",
+      "lineRange": [
+        4,
+        16
+      ],
+      "summary": "Constructor KmpMatcher duyệt mẫu và dùng LPS đã tính để lùi biên khớp. pattern trả tham chiếu const. findFirst tiến qua văn bản, khi lệch dùng lps_[j - 1] để tái sử dụng phần khớp, trả i - j lúc khớp đủ. Mẫu rỗng trả 0, không tìm thấy trả npos.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "KmpMatcher::KmpMatcher(std::string pattern)"
+    },
+    {
+      "id": "function:src/algorithms/KmpMatcher.cpp:KmpMatcher::pattern@18:20",
+      "type": "function",
+      "name": "KmpMatcher::pattern",
+      "filePath": "src/algorithms/KmpMatcher.cpp",
+      "lineRange": [
+        18,
+        20
+      ],
+      "summary": "Trả trực tiếp biểu thức pattern_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & KmpMatcher::pattern() const noexcept"
+    },
+    {
+      "id": "function:src/algorithms/KmpMatcher.cpp:KmpMatcher::findFirst@22:13",
+      "type": "function",
+      "name": "KmpMatcher::findFirst",
+      "filePath": "src/algorithms/KmpMatcher.cpp",
+      "lineRange": [
+        22,
+        38
+      ],
+      "summary": "Constructor KmpMatcher duyệt mẫu và dùng LPS đã tính để lùi biên khớp. pattern trả tham chiếu const. findFirst tiến qua văn bản, khi lệch dùng lps_[j - 1] để tái sử dụng phần khớp, trả i - j lúc khớp đủ. Mẫu rỗng trả 0, không tìm thấy trả npos.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::size_t KmpMatcher::findFirst(std::string_view value) const noexcept"
+    },
+    {
+      "id": "file:src/algorithms/KmpMatcher.h",
+      "type": "file",
+      "name": "KmpMatcher.h",
+      "filePath": "src/algorithms/KmpMatcher.h",
+      "summary": "KmpMatcher giữ mẫu riêng và vector LPS. Constructor tiền xử lý, pattern cho đọc mẫu, findFirst nhận string_view và trả chỉ số byte hoặc npos.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/algorithms/KmpMatcher.h:KmpMatcher@7:0",
+      "type": "class",
+      "name": "KmpMatcher",
+      "filePath": "src/algorithms/KmpMatcher.h",
+      "lineRange": [
+        7,
+        15
+      ],
+      "summary": "KmpMatcher giữ mẫu riêng và vector LPS. Constructor tiền xử lý, pattern cho đọc mẫu, findFirst nhận string_view và trả chỉ số byte hoặc npos.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "class KmpMatcher"
+    },
+    {
+      "id": "function:src/algorithms/KmpMatcher.h:KmpMatcher::KmpMatcher@12:14",
+      "type": "function",
+      "name": "KmpMatcher::KmpMatcher",
+      "filePath": "src/algorithms/KmpMatcher.h",
+      "lineRange": [
+        12,
+        12
+      ],
+      "summary": "KmpMatcher giữ mẫu riêng và vector LPS. Constructor tiền xử lý, pattern cho đọc mẫu, findFirst nhận string_view và trả chỉ số byte hoặc npos.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "KmpMatcher(std::string pattern)"
+    },
+    {
+      "id": "function:src/algorithms/KmpMatcher.h:KmpMatcher::pattern@13:24",
+      "type": "function",
+      "name": "KmpMatcher::pattern",
+      "filePath": "src/algorithms/KmpMatcher.h",
+      "lineRange": [
+        13,
+        13
+      ],
+      "summary": "KmpMatcher giữ mẫu riêng và vector LPS. Constructor tiền xử lý, pattern cho đọc mẫu, findFirst nhận string_view và trả chỉ số byte hoặc npos.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & pattern() const noexcept"
+    },
+    {
+      "id": "function:src/algorithms/KmpMatcher.h:KmpMatcher::findFirst@14:17",
+      "type": "function",
+      "name": "KmpMatcher::findFirst",
+      "filePath": "src/algorithms/KmpMatcher.h",
+      "lineRange": [
+        14,
+        14
+      ],
+      "summary": "KmpMatcher giữ mẫu riêng và vector LPS. Constructor tiền xử lý, pattern cho đọc mẫu, findFirst nhận string_view và trả chỉ số byte hoặc npos.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::size_t findFirst(std::string_view value) const noexcept"
+    },
+    {
+      "id": "file:src/algorithms/MergeSort.h",
+      "type": "file",
+      "name": "MergeSort.h",
+      "filePath": "src/algorithms/MergeSort.h",
+      "summary": "Khai báo mergeSort<T, Compare> với đầu vào vector<T>& và comparator, include MergeSort.tpp để trình biên dịch thấy phần định nghĩa lúc instantiate.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/algorithms/MergeSort.h:mergeSort@4:40",
+      "type": "function",
+      "name": "mergeSort",
+      "filePath": "src/algorithms/MergeSort.h",
+      "lineRange": [
+        4,
+        4
+      ],
+      "summary": "Khai báo mergeSort<T, Compare> với đầu vào vector<T>& và comparator, include MergeSort.tpp để trình biên dịch thấy phần định nghĩa lúc instantiate.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void mergeSort(std::vector<T>& values, Compare less)"
+    },
+    {
+      "id": "file:src/algorithms/MergeSort.tpp",
+      "type": "file",
+      "name": "MergeSort.tpp",
+      "filePath": "src/algorithms/MergeSort.tpp",
+      "summary": "mergeSort tạo bộ đệm kích thước bằng vector, rồi gọi lambda đệ quy sort trên đoạn nửa mở. Lambda chia giữa, gọi chính nó cho hai nửa, trộn bằng hai con trỏ và chép đoạn đã sắp về vector. Khi comparator coi hai giá trị ngang nhau, phần tử của nửa trái đi trước.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/algorithms/MergeSort.tpp:mergeSort@3:40",
+      "type": "function",
+      "name": "mergeSort",
+      "filePath": "src/algorithms/MergeSort.tpp",
+      "lineRange": [
+        3,
+        30
+      ],
+      "summary": "mergeSort tạo bộ đệm kích thước bằng vector, rồi gọi lambda đệ quy sort trên đoạn nửa mở. Lambda chia giữa, gọi chính nó cho hai nửa, trộn bằng hai con trỏ và chép đoạn đã sắp về vector. Khi comparator coi hai giá trị ngang nhau, phần tử của nửa trái đi trước.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void mergeSort(std::vector<T>& values, Compare less)"
+    },
+    {
+      "id": "function:src/algorithms/MergeSort.tpp:sort@8:10",
+      "type": "function",
+      "name": "sort",
+      "filePath": "src/algorithms/MergeSort.tpp",
+      "lineRange": [
+        8,
+        28
+      ],
+      "summary": "mergeSort tạo bộ đệm kích thước bằng vector, rồi gọi lambda đệ quy sort trên đoạn nửa mở. Lambda chia giữa, gọi chính nó cho hai nửa, trộn bằng hai con trỏ và chép đoạn đã sắp về vector. Khi comparator coi hai giá trị ngang nhau, phần tử của nửa trái đi trước.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(auto&& self, std::size_t begin, std::size_t end) -> void"
+    },
+    {
+      "id": "file:src/domain/Question.cpp",
+      "type": "file",
+      "name": "Question.cpp",
+      "filePath": "src/domain/Question.cpp",
+      "summary": "Constructor Question kiểm đề và bốn lựa chọn, dùng set loại trường hợp hai lựa chọn trùng sau khi cắt space/tab, yêu cầu đáp án A–D, kiểm trạng thái và dành đủ độ dài cho token INACTIVE. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation và getStatus trả các trường tương ứng. isCorrect so trực tiếp ký tự, setStatus chỉ nhận hai giá trị enum hợp lệ. Việc kiểm Question và Resource cùng cấp thuộc tầng kho/manager.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/domain/Question.cpp:Question::Question@7:1",
+      "type": "function",
+      "name": "Question::Question",
+      "filePath": "src/domain/Question.cpp",
+      "lineRange": [
+        7,
+        46
+      ],
+      "summary": "Constructor Question kiểm đề và bốn lựa chọn, dùng set loại trường hợp hai lựa chọn trùng sau khi cắt space/tab, yêu cầu đáp án A–D, kiểm trạng thái và dành đủ độ dài cho token INACTIVE. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation và getStatus trả các trường tương ứng. isCorrect so trực tiếp ký tự, setStatus chỉ nhận hai giá trị enum hợp lệ. Việc kiểm Question và Resource cùng cấp thuộc tầng kho/manager.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Question::Question(QuestionId id, LevelId levelId, std::optional<ResourceId> resourceId, std::string prompt, std::array<std::string, 4> options, char correctOption, std::string explanation, QuestionStatus status)"
+    },
+    {
+      "id": "function:src/domain/Question.cpp:Question::getId@48:19",
+      "type": "function",
+      "name": "Question::getId",
+      "filePath": "src/domain/Question.cpp",
+      "lineRange": [
+        48,
+        50
+      ],
+      "summary": "Trả trực tiếp biểu thức id_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "QuestionId & Question::getId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/Question.cpp:Question::getLevelId@51:16",
+      "type": "function",
+      "name": "Question::getLevelId",
+      "filePath": "src/domain/Question.cpp",
+      "lineRange": [
+        51,
+        53
+      ],
+      "summary": "Trả trực tiếp biểu thức levelId_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "LevelId & Question::getLevelId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/Question.cpp:Question::getResourceId@54:34",
+      "type": "function",
+      "name": "Question::getResourceId",
+      "filePath": "src/domain/Question.cpp",
+      "lineRange": [
+        54,
+        56
+      ],
+      "summary": "Trả trực tiếp biểu thức resourceId_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::optional<ResourceId> & Question::getResourceId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/Question.cpp:Question::getPrompt@57:20",
+      "type": "function",
+      "name": "Question::getPrompt",
+      "filePath": "src/domain/Question.cpp",
+      "lineRange": [
+        57,
+        59
+      ],
+      "summary": "Trả trực tiếp biểu thức prompt_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Question::getPrompt() const noexcept"
+    },
+    {
+      "id": "function:src/domain/Question.cpp:Question::getOptions@60:35",
+      "type": "function",
+      "name": "Question::getOptions",
+      "filePath": "src/domain/Question.cpp",
+      "lineRange": [
+        60,
+        62
+      ],
+      "summary": "Trả trực tiếp biểu thức options_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::array<std::string, 4> & Question::getOptions() const noexcept"
+    },
+    {
+      "id": "function:src/domain/Question.cpp:Question::getCorrectOption@63:6",
+      "type": "function",
+      "name": "Question::getCorrectOption",
+      "filePath": "src/domain/Question.cpp",
+      "lineRange": [
+        63,
+        65
+      ],
+      "summary": "Trả trực tiếp biểu thức correctOption_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "char Question::getCorrectOption() const noexcept"
+    },
+    {
+      "id": "function:src/domain/Question.cpp:Question::getExplanation@66:20",
+      "type": "function",
+      "name": "Question::getExplanation",
+      "filePath": "src/domain/Question.cpp",
+      "lineRange": [
+        66,
+        68
+      ],
+      "summary": "Trả trực tiếp biểu thức explanation_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Question::getExplanation() const noexcept"
+    },
+    {
+      "id": "function:src/domain/Question.cpp:Question::getStatus@69:16",
+      "type": "function",
+      "name": "Question::getStatus",
+      "filePath": "src/domain/Question.cpp",
+      "lineRange": [
+        69,
+        71
+      ],
+      "summary": "Trả trực tiếp biểu thức status_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "QuestionStatus Question::getStatus() const noexcept"
+    },
+    {
+      "id": "function:src/domain/Question.cpp:Question::isCorrect@72:6",
+      "type": "function",
+      "name": "Question::isCorrect",
+      "filePath": "src/domain/Question.cpp",
+      "lineRange": [
+        72,
+        74
+      ],
+      "summary": "Trả trực tiếp biểu thức answer == correctOption_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool Question::isCorrect(char answer) const noexcept"
+    },
+    {
+      "id": "function:src/domain/Question.cpp:Question::setStatus@75:6",
+      "type": "function",
+      "name": "Question::setStatus",
+      "filePath": "src/domain/Question.cpp",
+      "lineRange": [
+        75,
+        79
+      ],
+      "summary": "Constructor Question kiểm đề và bốn lựa chọn, dùng set loại trường hợp hai lựa chọn trùng sau khi cắt space/tab, yêu cầu đáp án A–D, kiểm trạng thái và dành đủ độ dài cho token INACTIVE. getId, getLevelId, getResourceId, getPrompt, getOptions, getCorrectOption, getExplanation và getStatus trả các trường tương ứng. isCorrect so trực tiếp ký tự, setStatus chỉ nhận hai giá trị enum hợp lệ. Việc kiểm Question và Resource cùng cấp thuộc tầng kho/manager.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void Question::setStatus(QuestionStatus status)"
+    },
+    {
+      "id": "file:src/domain/QuizSession.cpp",
+      "type": "file",
+      "name": "QuizSession.cpp",
+      "filePath": "src/domain/QuizSession.cpp",
+      "summary": "Constructor QuizSession tạo đáp án '-' cho từng câu, kiểm số lượng và tất cả câu cùng cấp. questions, answers, submitted đọc snapshot và cờ. markSubmitted đặt cờ. select từ chối phiên đã nộp, chỉ số sai hoặc ký tự ngoài A–D và dấu trống. correctCount đếm đúng sau khi quét đề, wrongQuestions sao chép các câu sai để lập đề mới.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/domain/QuizSession.cpp:QuizSession::QuizSession@6:1",
+      "type": "function",
+      "name": "QuizSession::QuizSession",
+      "filePath": "src/domain/QuizSession.cpp",
+      "lineRange": [
+        6,
+        14
+      ],
+      "summary": "Constructor QuizSession tạo đáp án '-' cho từng câu, kiểm số lượng và tất cả câu cùng cấp. questions, answers, submitted đọc snapshot và cờ. markSubmitted đặt cờ. select từ chối phiên đã nộp, chỉ số sai hoặc ký tự ngoài A–D và dấu trống. correctCount đếm đúng sau khi quét đề, wrongQuestions sao chép các câu sai để lập đề mới.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "QuizSession::QuizSession(std::vector<Question> questions)"
+    },
+    {
+      "id": "function:src/domain/QuizSession.cpp:QuizSession::questions@16:30",
+      "type": "function",
+      "name": "QuizSession::questions",
+      "filePath": "src/domain/QuizSession.cpp",
+      "lineRange": [
+        16,
+        18
+      ],
+      "summary": "Trả trực tiếp biểu thức questions_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::vector<Question> & QuizSession::questions() const noexcept"
+    },
+    {
+      "id": "function:src/domain/QuizSession.cpp:QuizSession::answers@20:26",
+      "type": "function",
+      "name": "QuizSession::answers",
+      "filePath": "src/domain/QuizSession.cpp",
+      "lineRange": [
+        20,
+        22
+      ],
+      "summary": "Trả trực tiếp biểu thức answers_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::vector<char> & QuizSession::answers() const noexcept"
+    },
+    {
+      "id": "function:src/domain/QuizSession.cpp:QuizSession::submitted@24:6",
+      "type": "function",
+      "name": "QuizSession::submitted",
+      "filePath": "src/domain/QuizSession.cpp",
+      "lineRange": [
+        24,
+        26
+      ],
+      "summary": "Trả trực tiếp biểu thức submitted_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool QuizSession::submitted() const noexcept"
+    },
+    {
+      "id": "function:src/domain/QuizSession.cpp:QuizSession::markSubmitted@28:6",
+      "type": "function",
+      "name": "QuizSession::markSubmitted",
+      "filePath": "src/domain/QuizSession.cpp",
+      "lineRange": [
+        28,
+        30
+      ],
+      "summary": "Constructor QuizSession tạo đáp án '-' cho từng câu, kiểm số lượng và tất cả câu cùng cấp. questions, answers, submitted đọc snapshot và cờ. markSubmitted đặt cờ. select từ chối phiên đã nộp, chỉ số sai hoặc ký tự ngoài A–D và dấu trống. correctCount đếm đúng sau khi quét đề, wrongQuestions sao chép các câu sai để lập đề mới.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void QuizSession::markSubmitted() noexcept"
+    },
+    {
+      "id": "function:src/domain/QuizSession.cpp:QuizSession::select@32:6",
+      "type": "function",
+      "name": "QuizSession::select",
+      "filePath": "src/domain/QuizSession.cpp",
+      "lineRange": [
+        32,
+        37
+      ],
+      "summary": "Constructor QuizSession tạo đáp án '-' cho từng câu, kiểm số lượng và tất cả câu cùng cấp. questions, answers, submitted đọc snapshot và cờ. markSubmitted đặt cờ. select từ chối phiên đã nộp, chỉ số sai hoặc ký tự ngoài A–D và dấu trống. correctCount đếm đúng sau khi quét đề, wrongQuestions sao chép các câu sai để lập đề mới.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool QuizSession::select(std::size_t index, char answer)"
+    },
+    {
+      "id": "function:src/domain/QuizSession.cpp:QuizSession::correctCount@39:5",
+      "type": "function",
+      "name": "QuizSession::correctCount",
+      "filePath": "src/domain/QuizSession.cpp",
+      "lineRange": [
+        39,
+        45
+      ],
+      "summary": "Constructor QuizSession tạo đáp án '-' cho từng câu, kiểm số lượng và tất cả câu cùng cấp. questions, answers, submitted đọc snapshot và cờ. markSubmitted đặt cờ. select từ chối phiên đã nộp, chỉ số sai hoặc ký tự ngoài A–D và dấu trống. correctCount đếm đúng sau khi quét đề, wrongQuestions sao chép các câu sai để lập đề mới.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int QuizSession::correctCount() const noexcept"
+    },
+    {
+      "id": "function:src/domain/QuizSession.cpp:QuizSession::wrongQuestions@47:23",
+      "type": "function",
+      "name": "QuizSession::wrongQuestions",
+      "filePath": "src/domain/QuizSession.cpp",
+      "lineRange": [
+        47,
+        53
+      ],
+      "summary": "Constructor QuizSession tạo đáp án '-' cho từng câu, kiểm số lượng và tất cả câu cùng cấp. questions, answers, submitted đọc snapshot và cờ. markSubmitted đặt cờ. select từ chối phiên đã nộp, chỉ số sai hoặc ký tự ngoài A–D và dấu trống. correctCount đếm đúng sau khi quét đề, wrongQuestions sao chép các câu sai để lập đề mới.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::vector<Question> QuizSession::wrongQuestions() const"
+    },
+    {
+      "id": "file:src/domain/QuizSession.h",
+      "type": "file",
+      "name": "QuizSession.h",
+      "filePath": "src/domain/QuizSession.h",
+      "summary": "QuizSession giữ vector bản sao câu hỏi, vector đáp án theo chỉ số và cờ nộp. Constructor nhận đề. questions, answers, submitted đọc dữ liệu, select chọn đáp án, markSubmitted khóa việc sửa, correctCount và wrongQuestions phục vụ chấm điểm và luyện lại.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/domain/QuizSession.h:QuizSession@6:0",
+      "type": "class",
+      "name": "QuizSession",
+      "filePath": "src/domain/QuizSession.h",
+      "lineRange": [
+        6,
+        20
+      ],
+      "summary": "QuizSession giữ vector bản sao câu hỏi, vector đáp án theo chỉ số và cờ nộp. Constructor nhận đề. questions, answers, submitted đọc dữ liệu, select chọn đáp án, markSubmitted khóa việc sửa, correctCount và wrongQuestions phục vụ chấm điểm và luyện lại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "class QuizSession"
+    },
+    {
+      "id": "function:src/domain/QuizSession.h:QuizSession::QuizSession@12:14",
+      "type": "function",
+      "name": "QuizSession::QuizSession",
+      "filePath": "src/domain/QuizSession.h",
+      "lineRange": [
+        12,
+        12
+      ],
+      "summary": "QuizSession giữ vector bản sao câu hỏi, vector đáp án theo chỉ số và cờ nộp. Constructor nhận đề. questions, answers, submitted đọc dữ liệu, select chọn đáp án, markSubmitted khóa việc sửa, correctCount và wrongQuestions phục vụ chấm điểm và luyện lại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "QuizSession(std::vector<Question> questions)"
+    },
+    {
+      "id": "function:src/domain/QuizSession.h:QuizSession::questions@13:34",
+      "type": "function",
+      "name": "QuizSession::questions",
+      "filePath": "src/domain/QuizSession.h",
+      "lineRange": [
+        13,
+        13
+      ],
+      "summary": "QuizSession giữ vector bản sao câu hỏi, vector đáp án theo chỉ số và cờ nộp. Constructor nhận đề. questions, answers, submitted đọc dữ liệu, select chọn đáp án, markSubmitted khóa việc sửa, correctCount và wrongQuestions phục vụ chấm điểm và luyện lại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::vector<Question> & questions() const noexcept"
+    },
+    {
+      "id": "function:src/domain/QuizSession.h:QuizSession::answers@14:30",
+      "type": "function",
+      "name": "QuizSession::answers",
+      "filePath": "src/domain/QuizSession.h",
+      "lineRange": [
+        14,
+        14
+      ],
+      "summary": "QuizSession giữ vector bản sao câu hỏi, vector đáp án theo chỉ số và cờ nộp. Constructor nhận đề. questions, answers, submitted đọc dữ liệu, select chọn đáp án, markSubmitted khóa việc sửa, correctCount và wrongQuestions phục vụ chấm điểm và luyện lại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::vector<char> & answers() const noexcept"
+    },
+    {
+      "id": "function:src/domain/QuizSession.h:QuizSession::select@15:10",
+      "type": "function",
+      "name": "QuizSession::select",
+      "filePath": "src/domain/QuizSession.h",
+      "lineRange": [
+        15,
+        15
+      ],
+      "summary": "QuizSession giữ vector bản sao câu hỏi, vector đáp án theo chỉ số và cờ nộp. Constructor nhận đề. questions, answers, submitted đọc dữ liệu, select chọn đáp án, markSubmitted khóa việc sửa, correctCount và wrongQuestions phục vụ chấm điểm và luyện lại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool select(std::size_t index, char answer)"
+    },
+    {
+      "id": "function:src/domain/QuizSession.h:QuizSession::correctCount@16:9",
+      "type": "function",
+      "name": "QuizSession::correctCount",
+      "filePath": "src/domain/QuizSession.h",
+      "lineRange": [
+        16,
+        16
+      ],
+      "summary": "QuizSession giữ vector bản sao câu hỏi, vector đáp án theo chỉ số và cờ nộp. Constructor nhận đề. questions, answers, submitted đọc dữ liệu, select chọn đáp án, markSubmitted khóa việc sửa, correctCount và wrongQuestions phục vụ chấm điểm và luyện lại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int correctCount() const noexcept"
+    },
+    {
+      "id": "function:src/domain/QuizSession.h:QuizSession::wrongQuestions@17:27",
+      "type": "function",
+      "name": "QuizSession::wrongQuestions",
+      "filePath": "src/domain/QuizSession.h",
+      "lineRange": [
+        17,
+        17
+      ],
+      "summary": "QuizSession giữ vector bản sao câu hỏi, vector đáp án theo chỉ số và cờ nộp. Constructor nhận đề. questions, answers, submitted đọc dữ liệu, select chọn đáp án, markSubmitted khóa việc sửa, correctCount và wrongQuestions phục vụ chấm điểm và luyện lại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::vector<Question> wrongQuestions() const"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:include/IdGenerator.h",
+      "target": "function:include/IdGenerator.h:idAfter@7:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:include/IdGenerator.h",
+      "target": "function:include/IdGenerator.h:nextId@18:41",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/IdGenerator.h:nextId@18:41",
+      "target": "function:include/IdGenerator.h:idAfter@7:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi idAfter<Id> tại dòng 25.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:include/pbl2/domain/Question.h",
+      "target": "file:include/pbl2/domain/EntityId.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:include/pbl2/domain/Question.h",
+      "target": "class:include/pbl2/domain/Question.h:QuestionStatus@7:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:include/pbl2/domain/Question.h",
+      "target": "class:include/pbl2/domain/Question.h:Question@12:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:include/pbl2/domain/Question.h:Question@12:0",
+      "target": "function:include/pbl2/domain/Question.h:Question::Question@23:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/Question.h:Question::Question@23:5",
+      "target": "function:src/domain/Question.cpp:Question::Question@7:1",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/domain/Question.h:Question@12:0",
+      "target": "function:include/pbl2/domain/Question.h:Question::getId@31:23",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/Question.h:Question::getId@31:23",
+      "target": "function:src/domain/Question.cpp:Question::getId@48:19",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/domain/Question.h:Question@12:0",
+      "target": "function:include/pbl2/domain/Question.h:Question::getLevelId@32:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/Question.h:Question::getLevelId@32:20",
+      "target": "function:src/domain/Question.cpp:Question::getLevelId@51:16",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/domain/Question.h:Question@12:0",
+      "target": "function:include/pbl2/domain/Question.h:Question::getResourceId@33:38",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/Question.h:Question::getResourceId@33:38",
+      "target": "function:src/domain/Question.cpp:Question::getResourceId@54:34",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/domain/Question.h:Question@12:0",
+      "target": "function:include/pbl2/domain/Question.h:Question::getPrompt@34:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/Question.h:Question::getPrompt@34:24",
+      "target": "function:src/domain/Question.cpp:Question::getPrompt@57:20",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/domain/Question.h:Question@12:0",
+      "target": "function:include/pbl2/domain/Question.h:Question::getOptions@35:39",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/Question.h:Question::getOptions@35:39",
+      "target": "function:src/domain/Question.cpp:Question::getOptions@60:35",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/domain/Question.h:Question@12:0",
+      "target": "function:include/pbl2/domain/Question.h:Question::getCorrectOption@36:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/Question.h:Question::getCorrectOption@36:10",
+      "target": "function:src/domain/Question.cpp:Question::getCorrectOption@63:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/domain/Question.h:Question@12:0",
+      "target": "function:include/pbl2/domain/Question.h:Question::getExplanation@37:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/Question.h:Question::getExplanation@37:24",
+      "target": "function:src/domain/Question.cpp:Question::getExplanation@66:20",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/domain/Question.h:Question@12:0",
+      "target": "function:include/pbl2/domain/Question.h:Question::getStatus@38:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/Question.h:Question::getStatus@38:20",
+      "target": "function:src/domain/Question.cpp:Question::getStatus@69:16",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/domain/Question.h:Question@12:0",
+      "target": "function:include/pbl2/domain/Question.h:Question::isCorrect@39:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/Question.h:Question::isCorrect@39:10",
+      "target": "function:src/domain/Question.cpp:Question::isCorrect@72:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/domain/Question.h:Question@12:0",
+      "target": "function:include/pbl2/domain/Question.h:Question::setStatus@40:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/domain/Question.h:Question::setStatus@40:10",
+      "target": "function:src/domain/Question.cpp:Question::setStatus@75:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/algorithms/KmpMatcher.cpp",
+      "target": "file:src/algorithms/KmpMatcher.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/algorithms/KmpMatcher.cpp",
+      "target": "function:src/algorithms/KmpMatcher.cpp:KmpMatcher::KmpMatcher@4:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/algorithms/KmpMatcher.cpp",
+      "target": "function:src/algorithms/KmpMatcher.cpp:KmpMatcher::pattern@18:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/algorithms/KmpMatcher.cpp",
+      "target": "function:src/algorithms/KmpMatcher.cpp:KmpMatcher::findFirst@22:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/algorithms/KmpMatcher.h",
+      "target": "class:src/algorithms/KmpMatcher.h:KmpMatcher@7:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/algorithms/KmpMatcher.h:KmpMatcher@7:0",
+      "target": "function:src/algorithms/KmpMatcher.h:KmpMatcher::KmpMatcher@12:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/algorithms/KmpMatcher.h:KmpMatcher::KmpMatcher@12:14",
+      "target": "function:src/algorithms/KmpMatcher.cpp:KmpMatcher::KmpMatcher@4:1",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/algorithms/KmpMatcher.h:KmpMatcher@7:0",
+      "target": "function:src/algorithms/KmpMatcher.h:KmpMatcher::pattern@13:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/algorithms/KmpMatcher.h:KmpMatcher::pattern@13:24",
+      "target": "function:src/algorithms/KmpMatcher.cpp:KmpMatcher::pattern@18:20",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/algorithms/KmpMatcher.h:KmpMatcher@7:0",
+      "target": "function:src/algorithms/KmpMatcher.h:KmpMatcher::findFirst@14:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/algorithms/KmpMatcher.h:KmpMatcher::findFirst@14:17",
+      "target": "function:src/algorithms/KmpMatcher.cpp:KmpMatcher::findFirst@22:13",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/algorithms/MergeSort.h",
+      "target": "file:src/algorithms/MergeSort.tpp",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/algorithms/MergeSort.h",
+      "target": "function:src/algorithms/MergeSort.h:mergeSort@4:40",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/algorithms/MergeSort.h:mergeSort@4:40",
+      "target": "function:src/algorithms/MergeSort.tpp:mergeSort@3:40",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/algorithms/MergeSort.tpp",
+      "target": "function:src/algorithms/MergeSort.tpp:mergeSort@3:40",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/algorithms/MergeSort.tpp:mergeSort@3:40",
+      "target": "function:src/algorithms/MergeSort.tpp:sort@8:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/Question.cpp",
+      "target": "file:include/pbl2/domain/Question.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/Question.cpp",
+      "target": "file:src/domain/Validation.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/Question.cpp",
+      "target": "function:src/domain/Question.cpp:Question::Question@7:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/Question.cpp:Question::Question@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 23.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/Question.cpp:Question::Question@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 25.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/Question.cpp:Question::Question@7:1",
+      "target": "function:src/domain/Validation.cpp:trimBasic@8:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi trimBasic tại dòng 29.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/Question.cpp:Question::Question@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 34.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/Question.cpp:Question::Question@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtRecord@50:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtRecord tại dòng 39.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/Question.cpp",
+      "target": "function:src/domain/Question.cpp:Question::getId@48:19",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/Question.cpp",
+      "target": "function:src/domain/Question.cpp:Question::getLevelId@51:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/Question.cpp",
+      "target": "function:src/domain/Question.cpp:Question::getResourceId@54:34",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/Question.cpp",
+      "target": "function:src/domain/Question.cpp:Question::getPrompt@57:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/Question.cpp",
+      "target": "function:src/domain/Question.cpp:Question::getOptions@60:35",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/Question.cpp",
+      "target": "function:src/domain/Question.cpp:Question::getCorrectOption@63:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/Question.cpp",
+      "target": "function:src/domain/Question.cpp:Question::getExplanation@66:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/Question.cpp",
+      "target": "function:src/domain/Question.cpp:Question::getStatus@69:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/Question.cpp",
+      "target": "function:src/domain/Question.cpp:Question::isCorrect@72:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/Question.cpp",
+      "target": "function:src/domain/Question.cpp:Question::setStatus@75:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/QuizSession.cpp",
+      "target": "file:src/domain/QuizSession.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/QuizSession.cpp",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::QuizSession@6:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/QuizSession.cpp",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::questions@16:30",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/QuizSession.cpp",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::answers@20:26",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/QuizSession.cpp",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::submitted@24:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/QuizSession.cpp",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::markSubmitted@28:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/QuizSession.cpp",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::select@32:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/QuizSession.cpp",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::correctCount@39:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/QuizSession.cpp",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::wrongQuestions@47:23",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/QuizSession.h",
+      "target": "file:include/pbl2/domain/Question.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/QuizSession.h",
+      "target": "class:src/domain/QuizSession.h:QuizSession@6:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/domain/QuizSession.h:QuizSession@6:0",
+      "target": "function:src/domain/QuizSession.h:QuizSession::QuizSession@12:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/QuizSession.h:QuizSession::QuizSession@12:14",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::QuizSession@6:1",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/domain/QuizSession.h:QuizSession@6:0",
+      "target": "function:src/domain/QuizSession.h:QuizSession::questions@13:34",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/QuizSession.h:QuizSession::questions@13:34",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::questions@16:30",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/domain/QuizSession.h:QuizSession@6:0",
+      "target": "function:src/domain/QuizSession.h:QuizSession::answers@14:30",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/QuizSession.h:QuizSession::answers@14:30",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::answers@20:26",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/domain/QuizSession.h:QuizSession@6:0",
+      "target": "function:src/domain/QuizSession.h:QuizSession::select@15:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/QuizSession.h:QuizSession::select@15:10",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::select@32:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/domain/QuizSession.h:QuizSession@6:0",
+      "target": "function:src/domain/QuizSession.h:QuizSession::correctCount@16:9",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/QuizSession.h:QuizSession::correctCount@16:9",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::correctCount@39:5",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/domain/QuizSession.h:QuizSession@6:0",
+      "target": "function:src/domain/QuizSession.h:QuizSession::wrongQuestions@17:27",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/QuizSession.h:QuizSession::wrongQuestions@17:27",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::wrongQuestions@47:23",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/domain/QuizSession.h:QuizSession@6:0",
+      "target": "function:src/domain/QuizSession.h:QuizSession::submitted@18:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/QuizSession.h:QuizSession::submitted@18:10",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::submitted@24:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/domain/QuizSession.h:QuizSession@6:0",
+      "target": "function:src/domain/QuizSession.h:QuizSession::markSubmitted@19:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/QuizSession.h:QuizSession::markSubmitted@19:10",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::markSubmitted@28:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/ReviewSession.cpp",
+      "target": "file:src/domain/ReviewSession.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/ReviewSession.cpp",
+      "target": "function:src/domain/ReviewSession.cpp:ReviewSession::ReviewSession@3:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/ReviewSession.cpp:ReviewSession::ReviewSession@3:1",
+      "target": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::pushBack@105:25",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pending_.pushBack tại dòng 6.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/ReviewSession.cpp:ReviewSession::ReviewSession@3:1",
+      "target": "function:src/domain/ReviewSession.cpp:ReviewSession::advance@11:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi advance tại dòng 8.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/ReviewSession.cpp",
+      "target": "function:src/domain/ReviewSession.cpp:ReviewSession::advance@11:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/ReviewSession.cpp:ReviewSession::advance@11:6",
+      "target": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::empty@57:25",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pending_.empty tại dòng 14.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/ReviewSession.cpp:ReviewSession::advance@11:6",
+      "target": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::popFront@117:25",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pending_.popFront tại dòng 16.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/ReviewSession.cpp",
+      "target": "function:src/domain/ReviewSession.cpp:ReviewSession::current@20:19",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/ReviewSession.cpp",
+      "target": "function:src/domain/ReviewSession.cpp:ReviewSession::reveal@24:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/ReviewSession.cpp",
+      "target": "function:src/domain/ReviewSession.cpp:ReviewSession::revealed@32:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/ReviewSession.cpp",
+      "target": "function:src/domain/ReviewSession.cpp:ReviewSession::rate@36:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/ReviewSession.cpp:ReviewSession::rate@36:6",
+      "target": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::pushBack@105:25",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pending_.pushBack tại dòng 41.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/ReviewSession.cpp:ReviewSession::rate@36:6",
+      "target": "function:src/domain/ReviewSession.cpp:ReviewSession::advance@11:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi advance tại dòng 44.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/ReviewSession.cpp",
+      "target": "function:src/domain/ReviewSession.cpp:ReviewSession::finished@48:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/ReviewSession.cpp:ReviewSession::finished@48:6",
+      "target": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::empty@57:25",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pending_.empty tại dòng 49.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/ReviewSession.cpp",
+      "target": "function:src/domain/ReviewSession.cpp:ReviewSession::remaining@52:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/ReviewSession.cpp:ReviewSession::remaining@52:13",
+      "target": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::size@61:32",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pending_.size tại dòng 53.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/ReviewSession.cpp",
+      "target": "function:src/domain/ReviewSession.cpp:ReviewSession::initialCount@56:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/ReviewSession.cpp",
+      "target": "function:src/domain/ReviewSession.cpp:ReviewSession::ratingCount@60:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/ReviewSession.cpp",
+      "target": "function:src/domain/ReviewSession.cpp:ReviewSession::stop@64:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/ReviewSession.cpp:ReviewSession::stop@64:6",
+      "target": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::clear@158:25",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pending_.clear tại dòng 65.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/ReviewSession.h",
+      "target": "file:include/pbl2/domain/ReviewCard.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/ReviewSession.h",
+      "target": "file:src/dsa/LinkedList.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/ReviewSession.h",
+      "target": "class:src/domain/ReviewSession.h:ReviewSession@8:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/domain/ReviewSession.h:ReviewSession@8:0",
+      "target": "function:src/domain/ReviewSession.h:ReviewSession::advance@15:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/ReviewSession.h:ReviewSession::advance@15:10",
+      "target": "function:src/domain/ReviewSession.cpp:ReviewSession::advance@11:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/domain/ReviewSession.h:ReviewSession@8:0",
+      "target": "function:src/domain/ReviewSession.h:ReviewSession::ReviewSession@18:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/ReviewSession.h:ReviewSession::ReviewSession@18:14",
+      "target": "function:src/domain/ReviewSession.cpp:ReviewSession::ReviewSession@3:1",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/domain/ReviewSession.h:ReviewSession@8:0",
+      "target": "function:src/domain/ReviewSession.h:ReviewSession::current@19:23",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/ReviewSession.h:ReviewSession::current@19:23",
+      "target": "function:src/domain/ReviewSession.cpp:ReviewSession::current@20:19",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/domain/ReviewSession.h:ReviewSession@8:0",
+      "target": "function:src/domain/ReviewSession.h:ReviewSession::reveal@20:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

@@ -29,7 +29,10 @@ class ApplicationService {
                        QuizManager& quizzes,
                        FileStorage& storage);
     bool removeResource(const ResourceId& id, std::string& error);
-    bool startReview(std::string& error);
+    bool startReview(std::string& error, std::optional<std::int64_t> now = {});
+    std::vector<ResourceId> reviewQueue(std::int64_t now, std::size_t& due, std::int64_t& next) const;
+    std::optional<MemoryState> memory(const ResourceId& id) const;
+    bool stageRating(Rating rating, std::int64_t now, std::string& error);
     ReviewSession* review() noexcept;
     void logout() noexcept;
     bool initialize(const std::string& folder, DataStore& staged);

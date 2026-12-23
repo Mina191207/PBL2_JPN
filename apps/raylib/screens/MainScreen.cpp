@@ -209,7 +209,7 @@ void drawMetricRow(Rectangle bounds, const char* label, const std::string& value
                    {bounds.x + bounds.width - 12, bounds.y + bounds.height}, 1, UITheme::rule);
 }
 
-void drawCover(const DeskLayout& desk, bool admin, bool searchFocus, bool studyFocus) {
+void drawCover(const DeskLayout& desk, bool admin, std::size_t due, bool searchFocus, bool studyFocus) {
     const Rectangle cover = desk.cover;
     const char* title = admin ? "Learning catalog" : "Open your notebook";
     UITheme::drawPanel(cover, UITheme::card, 16);
@@ -229,7 +229,7 @@ void drawCover(const DeskLayout& desk, bool admin, bool searchFocus, bool studyF
     }
     UITheme::drawButton(deskAction(desk, false), admin ? "Resources" : "Search library",
                         true, true, false, searchFocus);
-    UITheme::drawButton(deskAction(desk, true), admin ? "Questions" : "Review", false, true, false, studyFocus);
+    UITheme::drawButton(deskAction(desk, true), admin ? "Questions" : TextFormat("Review (%zu due)",due), false, true, false, studyFocus);
 }
 
 void drawDashboard(const AccountSummary& account, const DashboardData& dashboard,
@@ -238,7 +238,7 @@ void drawDashboard(const AccountSummary& account, const DashboardData& dashboard
     const bool admin = account.role == UserRole::ADMIN;
     const CalendarMonth month = currentUtcMonth(monthOffset);
     const DeskLayout desk = deskLayout(content, month, account.role);
-    drawCover(desk, admin, searchFocus, studyFocus);
+    drawCover(desk, admin, dashboard.dueCount, searchFocus, studyFocus);
     if (!dashboard.loaded) {
         const std::string message = dashboard.message.empty() ? "Dashboard data could not be loaded." : dashboard.message;
         const auto panel = desk.calendar;

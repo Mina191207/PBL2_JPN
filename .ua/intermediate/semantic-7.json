@@ -1,0 +1,1099 @@
+{
+  "nodes": [
+    {
+      "id": "file:apps/raylib/Sections.h",
+      "type": "file",
+      "name": "Sections.h",
+      "filePath": "apps/raylib/Sections.h",
+      "summary": "Section liệt kê Dashboard, Resources và các trang nghiệp vụ. MenuEntry ghép section với nhãn. menu chọn danh sách menu tĩnh theo UserRole, gồm các trang quản trị hoặc học tập tương ứng. sectionTitle tìm nhãn qua menu và dùng Workspace nếu section vắng mặt.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:apps/raylib/Sections.h:Section@7:0",
+      "type": "class",
+      "name": "Section",
+      "filePath": "apps/raylib/Sections.h",
+      "summary": "Section liệt kê Dashboard, Resources và các trang nghiệp vụ. MenuEntry ghép section với nhãn. menu chọn danh sách menu tĩnh theo UserRole, gồm các trang quản trị hoặc học tập tương ứng. sectionTitle tìm nhãn qua menu và dùng Workspace nếu section vắng mặt.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        7,
+        10
+      ],
+      "languageNotes": "enum class Section"
+    },
+    {
+      "id": "class:apps/raylib/Sections.h:MenuEntry@12:0",
+      "type": "class",
+      "name": "MenuEntry",
+      "filePath": "apps/raylib/Sections.h",
+      "summary": "Section liệt kê Dashboard, Resources và các trang nghiệp vụ. MenuEntry ghép section với nhãn. menu chọn danh sách menu tĩnh theo UserRole, gồm các trang quản trị hoặc học tập tương ứng. sectionTitle tìm nhãn qua menu và dùng Workspace nếu section vắng mặt.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        12,
+        12
+      ],
+      "languageNotes": "struct MenuEntry"
+    },
+    {
+      "id": "function:apps/raylib/Sections.h:menu@14:48",
+      "type": "function",
+      "name": "menu",
+      "filePath": "apps/raylib/Sections.h",
+      "summary": "Section liệt kê Dashboard, Resources và các trang nghiệp vụ. MenuEntry ghép section với nhãn. menu chọn danh sách menu tĩnh theo UserRole, gồm các trang quản trị hoặc học tập tương ứng. sectionTitle tìm nhãn qua menu và dùng Workspace nếu section vắng mặt.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        14,
+        26
+      ],
+      "languageNotes": "std::initializer_list<MenuEntry> & menu(UserRole role)"
+    },
+    {
+      "id": "function:apps/raylib/Sections.h:sectionTitle@28:20",
+      "type": "function",
+      "name": "sectionTitle",
+      "filePath": "apps/raylib/Sections.h",
+      "summary": "Section liệt kê Dashboard, Resources và các trang nghiệp vụ. MenuEntry ghép section với nhãn. menu chọn danh sách menu tĩnh theo UserRole, gồm các trang quản trị hoặc học tập tương ứng. sectionTitle tìm nhãn qua menu và dùng Workspace nếu section vắng mặt.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        28,
+        34
+      ],
+      "languageNotes": "char * sectionTitle(UserRole role, Section section)"
+    },
+    {
+      "id": "file:include/pbl2/UserRole.h",
+      "type": "file",
+      "name": "UserRole.h",
+      "filePath": "include/pbl2/UserRole.h",
+      "summary": "UserRole mô tả Admin và Learner. UserStatus giữ trạng thái tài khoản ACTIVE hoặc LOCKED. Quyết định quyền cụ thể do Application và các manager thực hiện.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:include/pbl2/UserRole.h:UserRole@3:0",
+      "type": "class",
+      "name": "UserRole",
+      "filePath": "include/pbl2/UserRole.h",
+      "summary": "UserRole mô tả Admin và Learner. UserStatus giữ trạng thái tài khoản ACTIVE hoặc LOCKED. Quyết định quyền cụ thể do Application và các manager thực hiện.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        3,
+        3
+      ],
+      "languageNotes": "enum class UserRole"
+    },
+    {
+      "id": "class:include/pbl2/UserRole.h:UserStatus@4:0",
+      "type": "class",
+      "name": "UserStatus",
+      "filePath": "include/pbl2/UserRole.h",
+      "summary": "UserRole mô tả Admin và Learner. UserStatus giữ trạng thái tài khoản ACTIVE hoặc LOCKED. Quyết định quyền cụ thể do Application và các manager thực hiện.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        4,
+        4
+      ],
+      "languageNotes": "enum class UserStatus"
+    },
+    {
+      "id": "file:src/domain/user.cpp",
+      "type": "file",
+      "name": "user.cpp",
+      "filePath": "src/domain/user.cpp",
+      "summary": "requireSodium khởi tạo thư viện một lần. encodePassword gọi libsodium để tạo chuỗi Argon2id. validateNewPassword kiểm điều kiện dữ liệu đầu vào. takePrefix và takeNumber đọc trường trong chuỗi lưu, validBase64 kiểm mã hóa có kích thước dự kiến và validHash xác nhận định dạng/hạn mức trước khi khôi phục thông tin. Constructor với tag kiểm tên, vai trò, trạng thái và giữ hash; constructor công khai ủy quyền rồi gọi resetPassword. getId, getUsername, getRole, getStatus chỉ trả metadata. checkPassword gọi trình xác thực libsodium, rehashPassword nâng định dạng theo cấu hình sau khi mật khẩu đã được xác thực, restore kiểm chuỗi lưu và gọi constructor tag, setStatus kiểm enum và resetPassword kiểm rồi thay hash.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/domain/user.cpp:requireSodium@13:6",
+      "type": "function",
+      "name": "requireSodium",
+      "filePath": "src/domain/user.cpp",
+      "summary": "requireSodium khởi tạo thư viện một lần. encodePassword gọi libsodium để tạo chuỗi Argon2id. validateNewPassword kiểm điều kiện dữ liệu đầu vào. takePrefix và takeNumber đọc trường trong chuỗi lưu, validBase64 kiểm mã hóa có kích thước dự kiến và validHash xác nhận định dạng/hạn mức trước khi khôi phục thông tin. Constructor với tag kiểm tên, vai trò, trạng thái và giữ hash; constructor công khai ủy quyền rồi gọi resetPassword. getId, getUsername, getRole, getStatus chỉ trả metadata. checkPassword gọi trình xác thực libsodium, rehashPassword nâng định dạng theo cấu hình sau khi mật khẩu đã được xác thực, restore kiểm chuỗi lưu và gọi constructor tag, setStatus kiểm enum và resetPassword kiểm rồi thay hash.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        13,
+        16
+      ],
+      "languageNotes": "void requireSodium()"
+    },
+    {
+      "id": "function:src/domain/user.cpp:encodePassword@18:13",
+      "type": "function",
+      "name": "encodePassword",
+      "filePath": "src/domain/user.cpp",
+      "summary": "requireSodium khởi tạo thư viện một lần. encodePassword gọi libsodium để tạo chuỗi Argon2id. validateNewPassword kiểm điều kiện dữ liệu đầu vào. takePrefix và takeNumber đọc trường trong chuỗi lưu, validBase64 kiểm mã hóa có kích thước dự kiến và validHash xác nhận định dạng/hạn mức trước khi khôi phục thông tin. Constructor với tag kiểm tên, vai trò, trạng thái và giữ hash; constructor công khai ủy quyền rồi gọi resetPassword. getId, getUsername, getRole, getStatus chỉ trả metadata. checkPassword gọi trình xác thực libsodium, rehashPassword nâng định dạng theo cấu hình sau khi mật khẩu đã được xác thực, restore kiểm chuỗi lưu và gọi constructor tag, setStatus kiểm enum và resetPassword kiểm rồi thay hash.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        18,
+        24
+      ],
+      "languageNotes": "std::string encodePassword(const std::string& password)"
+    },
+    {
+      "id": "function:src/domain/user.cpp:validateNewPassword@26:6",
+      "type": "function",
+      "name": "validateNewPassword",
+      "filePath": "src/domain/user.cpp",
+      "summary": "requireSodium khởi tạo thư viện một lần. encodePassword gọi libsodium để tạo chuỗi Argon2id. validateNewPassword kiểm điều kiện dữ liệu đầu vào. takePrefix và takeNumber đọc trường trong chuỗi lưu, validBase64 kiểm mã hóa có kích thước dự kiến và validHash xác nhận định dạng/hạn mức trước khi khôi phục thông tin. Constructor với tag kiểm tên, vai trò, trạng thái và giữ hash; constructor công khai ủy quyền rồi gọi resetPassword. getId, getUsername, getRole, getStatus chỉ trả metadata. checkPassword gọi trình xác thực libsodium, rehashPassword nâng định dạng theo cấu hình sau khi mật khẩu đã được xác thực, restore kiểm chuỗi lưu và gọi constructor tag, setStatus kiểm enum và resetPassword kiểm rồi thay hash.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        26,
+        32
+      ],
+      "languageNotes": "void validateNewPassword(const std::string& password)"
+    },
+    {
+      "id": "function:src/domain/user.cpp:takePrefix@34:6",
+      "type": "function",
+      "name": "takePrefix",
+      "filePath": "src/domain/user.cpp",
+      "summary": "requireSodium khởi tạo thư viện một lần. encodePassword gọi libsodium để tạo chuỗi Argon2id. validateNewPassword kiểm điều kiện dữ liệu đầu vào. takePrefix và takeNumber đọc trường trong chuỗi lưu, validBase64 kiểm mã hóa có kích thước dự kiến và validHash xác nhận định dạng/hạn mức trước khi khôi phục thông tin. Constructor với tag kiểm tên, vai trò, trạng thái và giữ hash; constructor công khai ủy quyền rồi gọi resetPassword. getId, getUsername, getRole, getStatus chỉ trả metadata. checkPassword gọi trình xác thực libsodium, rehashPassword nâng định dạng theo cấu hình sau khi mật khẩu đã được xác thực, restore kiểm chuỗi lưu và gọi constructor tag, setStatus kiểm enum và resetPassword kiểm rồi thay hash.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        34,
+        38
+      ],
+      "languageNotes": "bool takePrefix(std::string_view& text, std::string_view prefix)"
+    },
+    {
+      "id": "function:src/domain/user.cpp:takeNumber@40:6",
+      "type": "function",
+      "name": "takeNumber",
+      "filePath": "src/domain/user.cpp",
+      "summary": "requireSodium khởi tạo thư viện một lần. encodePassword gọi libsodium để tạo chuỗi Argon2id. validateNewPassword kiểm điều kiện dữ liệu đầu vào. takePrefix và takeNumber đọc trường trong chuỗi lưu, validBase64 kiểm mã hóa có kích thước dự kiến và validHash xác nhận định dạng/hạn mức trước khi khôi phục thông tin. Constructor với tag kiểm tên, vai trò, trạng thái và giữ hash; constructor công khai ủy quyền rồi gọi resetPassword. getId, getUsername, getRole, getStatus chỉ trả metadata. checkPassword gọi trình xác thực libsodium, rehashPassword nâng định dạng theo cấu hình sau khi mật khẩu đã được xác thực, restore kiểm chuỗi lưu và gọi constructor tag, setStatus kiểm enum và resetPassword kiểm rồi thay hash.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        40,
+        48
+      ],
+      "languageNotes": "bool takeNumber(std::string_view& text, unsigned min, unsigned max)"
+    },
+    {
+      "id": "function:src/domain/user.cpp:validBase64@50:34",
+      "type": "function",
+      "name": "validBase64",
+      "filePath": "src/domain/user.cpp",
+      "summary": "requireSodium khởi tạo thư viện một lần. encodePassword gọi libsodium để tạo chuỗi Argon2id. validateNewPassword kiểm điều kiện dữ liệu đầu vào. takePrefix và takeNumber đọc trường trong chuỗi lưu, validBase64 kiểm mã hóa có kích thước dự kiến và validHash xác nhận định dạng/hạn mức trước khi khôi phục thông tin. Constructor với tag kiểm tên, vai trò, trạng thái và giữ hash; constructor công khai ủy quyền rồi gọi resetPassword. getId, getUsername, getRole, getStatus chỉ trả metadata. checkPassword gọi trình xác thực libsodium, rehashPassword nâng định dạng theo cấu hình sau khi mật khẩu đã được xác thực, restore kiểm chuỗi lưu và gọi constructor tag, setStatus kiểm enum và resetPassword kiểm rồi thay hash.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        50,
+        56
+      ],
+      "languageNotes": "bool validBase64(std::string_view text)"
+    },
+    {
+      "id": "function:src/domain/user.cpp:validHash@58:6",
+      "type": "function",
+      "name": "validHash",
+      "filePath": "src/domain/user.cpp",
+      "summary": "requireSodium khởi tạo thư viện một lần. encodePassword gọi libsodium để tạo chuỗi Argon2id. validateNewPassword kiểm điều kiện dữ liệu đầu vào. takePrefix và takeNumber đọc trường trong chuỗi lưu, validBase64 kiểm mã hóa có kích thước dự kiến và validHash xác nhận định dạng/hạn mức trước khi khôi phục thông tin. Constructor với tag kiểm tên, vai trò, trạng thái và giữ hash; constructor công khai ủy quyền rồi gọi resetPassword. getId, getUsername, getRole, getStatus chỉ trả metadata. checkPassword gọi trình xác thực libsodium, rehashPassword nâng định dạng theo cấu hình sau khi mật khẩu đã được xác thực, restore kiểm chuỗi lưu và gọi constructor tag, setStatus kiểm enum và resetPassword kiểm rồi thay hash.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        58,
+        69
+      ],
+      "languageNotes": "bool validHash(std::string_view text)"
+    },
+    {
+      "id": "function:src/domain/user.cpp:User::User@72:1",
+      "type": "function",
+      "name": "User::User",
+      "filePath": "src/domain/user.cpp",
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        72,
+        75
+      ],
+      "languageNotes": "User::User(UserId id, std::string username, const std::string& password, UserRole role, UserStatus status)"
+    },
+    {
+      "id": "function:src/domain/user.cpp:User::User@77:1",
+      "type": "function",
+      "name": "User::User",
+      "filePath": "src/domain/user.cpp",
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        77,
+        98
+      ],
+      "languageNotes": "User::User(UserId id, std::string username, std::string hash, UserRole role, UserStatus status, StoredCredential)"
+    },
+    {
+      "id": "function:src/domain/user.cpp:User::getId@100:15",
+      "type": "function",
+      "name": "User::getId",
+      "filePath": "src/domain/user.cpp",
+      "summary": "Trả trực tiếp biểu thức id_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        100,
+        102
+      ],
+      "languageNotes": "UserId & User::getId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/user.cpp:User::getUsername@103:20",
+      "type": "function",
+      "name": "User::getUsername",
+      "filePath": "src/domain/user.cpp",
+      "summary": "Trả trực tiếp biểu thức username_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        103,
+        105
+      ],
+      "languageNotes": "std::string & User::getUsername() const noexcept"
+    },
+    {
+      "id": "function:src/domain/user.cpp:User::getRole@106:10",
+      "type": "function",
+      "name": "User::getRole",
+      "filePath": "src/domain/user.cpp",
+      "summary": "Trả trực tiếp biểu thức role_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        106,
+        108
+      ],
+      "languageNotes": "UserRole User::getRole() const noexcept"
+    },
+    {
+      "id": "function:src/domain/user.cpp:User::getStatus@109:12",
+      "type": "function",
+      "name": "User::getStatus",
+      "filePath": "src/domain/user.cpp",
+      "summary": "Trả trực tiếp biểu thức status_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        109,
+        111
+      ],
+      "languageNotes": "UserStatus User::getStatus() const noexcept"
+    },
+    {
+      "id": "function:src/domain/user.cpp:User::checkPassword@113:6",
+      "type": "function",
+      "name": "User::checkPassword",
+      "filePath": "src/domain/user.cpp",
+      "summary": "requireSodium khởi tạo thư viện một lần. encodePassword gọi libsodium để tạo chuỗi Argon2id. validateNewPassword kiểm điều kiện dữ liệu đầu vào. takePrefix và takeNumber đọc trường trong chuỗi lưu, validBase64 kiểm mã hóa có kích thước dự kiến và validHash xác nhận định dạng/hạn mức trước khi khôi phục thông tin. Constructor với tag kiểm tên, vai trò, trạng thái và giữ hash; constructor công khai ủy quyền rồi gọi resetPassword. getId, getUsername, getRole, getStatus chỉ trả metadata. checkPassword gọi trình xác thực libsodium, rehashPassword nâng định dạng theo cấu hình sau khi mật khẩu đã được xác thực, restore kiểm chuỗi lưu và gọi constructor tag, setStatus kiểm enum và resetPassword kiểm rồi thay hash.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        113,
+        116
+      ],
+      "languageNotes": "bool User::checkPassword(const std::string& password) const"
+    },
+    {
+      "id": "function:src/domain/user.cpp:User::rehashPassword@118:6",
+      "type": "function",
+      "name": "User::rehashPassword",
+      "filePath": "src/domain/user.cpp",
+      "summary": "requireSodium khởi tạo thư viện một lần. encodePassword gọi libsodium để tạo chuỗi Argon2id. validateNewPassword kiểm điều kiện dữ liệu đầu vào. takePrefix và takeNumber đọc trường trong chuỗi lưu, validBase64 kiểm mã hóa có kích thước dự kiến và validHash xác nhận định dạng/hạn mức trước khi khôi phục thông tin. Constructor với tag kiểm tên, vai trò, trạng thái và giữ hash; constructor công khai ủy quyền rồi gọi resetPassword. getId, getUsername, getRole, getStatus chỉ trả metadata. checkPassword gọi trình xác thực libsodium, rehashPassword nâng định dạng theo cấu hình sau khi mật khẩu đã được xác thực, restore kiểm chuỗi lưu và gọi constructor tag, setStatus kiểm enum và resetPassword kiểm rồi thay hash.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        118,
+        124
+      ],
+      "languageNotes": "bool User::rehashPassword(const std::string& verifiedPassword)"
+    },
+    {
+      "id": "function:src/domain/user.cpp:User::restore@126:6",
+      "type": "function",
+      "name": "User::restore",
+      "filePath": "src/domain/user.cpp",
+      "summary": "requireSodium khởi tạo thư viện một lần. encodePassword gọi libsodium để tạo chuỗi Argon2id. validateNewPassword kiểm điều kiện dữ liệu đầu vào. takePrefix và takeNumber đọc trường trong chuỗi lưu, validBase64 kiểm mã hóa có kích thước dự kiến và validHash xác nhận định dạng/hạn mức trước khi khôi phục thông tin. Constructor với tag kiểm tên, vai trò, trạng thái và giữ hash; constructor công khai ủy quyền rồi gọi resetPassword. getId, getUsername, getRole, getStatus chỉ trả metadata. checkPassword gọi trình xác thực libsodium, rehashPassword nâng định dạng theo cấu hình sau khi mật khẩu đã được xác thực, restore kiểm chuỗi lưu và gọi constructor tag, setStatus kiểm enum và resetPassword kiểm rồi thay hash.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        126,
+        129
+      ],
+      "languageNotes": "User User::restore(UserId id, std::string username, const std::string& hash, UserRole role, UserStatus status)"
+    },
+    {
+      "id": "function:src/domain/user.cpp:User::setStatus@131:6",
+      "type": "function",
+      "name": "User::setStatus",
+      "filePath": "src/domain/user.cpp",
+      "summary": "requireSodium khởi tạo thư viện một lần. encodePassword gọi libsodium để tạo chuỗi Argon2id. validateNewPassword kiểm điều kiện dữ liệu đầu vào. takePrefix và takeNumber đọc trường trong chuỗi lưu, validBase64 kiểm mã hóa có kích thước dự kiến và validHash xác nhận định dạng/hạn mức trước khi khôi phục thông tin. Constructor với tag kiểm tên, vai trò, trạng thái và giữ hash; constructor công khai ủy quyền rồi gọi resetPassword. getId, getUsername, getRole, getStatus chỉ trả metadata. checkPassword gọi trình xác thực libsodium, rehashPassword nâng định dạng theo cấu hình sau khi mật khẩu đã được xác thực, restore kiểm chuỗi lưu và gọi constructor tag, setStatus kiểm enum và resetPassword kiểm rồi thay hash.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        131,
+        135
+      ],
+      "languageNotes": "void User::setStatus(UserStatus status)"
+    },
+    {
+      "id": "function:src/domain/user.cpp:User::resetPassword@137:6",
+      "type": "function",
+      "name": "User::resetPassword",
+      "filePath": "src/domain/user.cpp",
+      "summary": "requireSodium khởi tạo thư viện một lần. encodePassword gọi libsodium để tạo chuỗi Argon2id. validateNewPassword kiểm điều kiện dữ liệu đầu vào. takePrefix và takeNumber đọc trường trong chuỗi lưu, validBase64 kiểm mã hóa có kích thước dự kiến và validHash xác nhận định dạng/hạn mức trước khi khôi phục thông tin. Constructor với tag kiểm tên, vai trò, trạng thái và giữ hash; constructor công khai ủy quyền rồi gọi resetPassword. getId, getUsername, getRole, getStatus chỉ trả metadata. checkPassword gọi trình xác thực libsodium, rehashPassword nâng định dạng theo cấu hình sau khi mật khẩu đã được xác thực, restore kiểm chuỗi lưu và gọi constructor tag, setStatus kiểm enum và resetPassword kiểm rồi thay hash.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        137,
+        140
+      ],
+      "languageNotes": "void User::resetPassword(const std::string& password)"
+    },
+    {
+      "id": "file:src/domain/user.h",
+      "type": "file",
+      "name": "user.h",
+      "filePath": "src/domain/user.h",
+      "summary": "CredentialError kế thừa std::runtime_error và dùng lại constructor. User gói ID, tên, hash mật khẩu, vai trò và trạng thái. StoredCredential là tag riêng để chọn overload nạp hash đã lưu. restore và rehashPassword nằm ở phần nội bộ cho các lớp friend. Constructor công khai, getId, getUsername, getRole, getStatus, checkPassword, setStatus và resetPassword hỗ trợ quản lý thông tin tài khoản.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/domain/user.h:CredentialError@7:0",
+      "type": "class",
+      "name": "CredentialError",
+      "filePath": "src/domain/user.h",
+      "summary": "CredentialError kế thừa std::runtime_error và dùng lại constructor. User gói ID, tên, hash mật khẩu, vai trò và trạng thái. StoredCredential là tag riêng để chọn overload nạp hash đã lưu. restore và rehashPassword nằm ở phần nội bộ cho các lớp friend. Constructor công khai, getId, getUsername, getRole, getStatus, checkPassword, setStatus và resetPassword hỗ trợ quản lý thông tin tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        7,
+        10
+      ],
+      "languageNotes": "class CredentialError : public std::runtime_error"
+    },
+    {
+      "id": "class:src/domain/user.h:User@12:0",
+      "type": "class",
+      "name": "User",
+      "filePath": "src/domain/user.h",
+      "summary": "CredentialError kế thừa std::runtime_error và dùng lại constructor. User gói ID, tên, hash mật khẩu, vai trò và trạng thái. StoredCredential là tag riêng để chọn overload nạp hash đã lưu. restore và rehashPassword nằm ở phần nội bộ cho các lớp friend. Constructor công khai, getId, getUsername, getRole, getStatus, checkPassword, setStatus và resetPassword hỗ trợ quản lý thông tin tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        12,
+        35
+      ],
+      "languageNotes": "class User"
+    },
+    {
+      "id": "class:src/domain/user.h:User::StoredCredential@19:0",
+      "type": "class",
+      "name": "User::StoredCredential",
+      "filePath": "src/domain/user.h",
+      "summary": "CredentialError kế thừa std::runtime_error và dùng lại constructor. User gói ID, tên, hash mật khẩu, vai trò và trạng thái. StoredCredential là tag riêng để chọn overload nạp hash đã lưu. restore và rehashPassword nằm ở phần nội bộ cho các lớp friend. Constructor công khai, getId, getUsername, getRole, getStatus, checkPassword, setStatus và resetPassword hỗ trợ quản lý thông tin tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        19,
+        19
+      ],
+      "languageNotes": "struct StoredCredential"
+    },
+    {
+      "id": "function:src/domain/user.h:User::User@20:5",
+      "type": "function",
+      "name": "User::User",
+      "filePath": "src/domain/user.h",
+      "summary": "CredentialError kế thừa std::runtime_error và dùng lại constructor. User gói ID, tên, hash mật khẩu, vai trò và trạng thái. StoredCredential là tag riêng để chọn overload nạp hash đã lưu. restore và rehashPassword nằm ở phần nội bộ cho các lớp friend. Constructor công khai, getId, getUsername, getRole, getStatus, checkPassword, setStatus và resetPassword hỗ trợ quản lý thông tin tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        20,
+        20
+      ],
+      "languageNotes": "User(UserId id, std::string username, std::string hash, UserRole role, UserStatus status, StoredCredential)"
+    },
+    {
+      "id": "function:src/domain/user.h:User::restore@21:17",
+      "type": "function",
+      "name": "User::restore",
+      "filePath": "src/domain/user.h",
+      "summary": "CredentialError kế thừa std::runtime_error và dùng lại constructor. User gói ID, tên, hash mật khẩu, vai trò và trạng thái. StoredCredential là tag riêng để chọn overload nạp hash đã lưu. restore và rehashPassword nằm ở phần nội bộ cho các lớp friend. Constructor công khai, getId, getUsername, getRole, getStatus, checkPassword, setStatus và resetPassword hỗ trợ quản lý thông tin tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        21,
+        21
+      ],
+      "languageNotes": "User restore(UserId id, std::string username, const std::string& hash, UserRole role, UserStatus status)"
+    },
+    {
+      "id": "function:src/domain/user.h:User::rehashPassword@22:10",
+      "type": "function",
+      "name": "User::rehashPassword",
+      "filePath": "src/domain/user.h",
+      "summary": "CredentialError kế thừa std::runtime_error và dùng lại constructor. User gói ID, tên, hash mật khẩu, vai trò và trạng thái. StoredCredential là tag riêng để chọn overload nạp hash đã lưu. restore và rehashPassword nằm ở phần nội bộ cho các lớp friend. Constructor công khai, getId, getUsername, getRole, getStatus, checkPassword, setStatus và resetPassword hỗ trợ quản lý thông tin tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        22,
+        22
+      ],
+      "languageNotes": "bool rehashPassword(const std::string& verifiedPassword)"
+    },
+    {
+      "id": "function:src/domain/user.h:User::User@27:5",
+      "type": "function",
+      "name": "User::User",
+      "filePath": "src/domain/user.h",
+      "summary": "CredentialError kế thừa std::runtime_error và dùng lại constructor. User gói ID, tên, hash mật khẩu, vai trò và trạng thái. StoredCredential là tag riêng để chọn overload nạp hash đã lưu. restore và rehashPassword nằm ở phần nội bộ cho các lớp friend. Constructor công khai, getId, getUsername, getRole, getStatus, checkPassword, setStatus và resetPassword hỗ trợ quản lý thông tin tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        27,
+        27
+      ],
+      "languageNotes": "User(UserId id, std::string username, const std::string& password, UserRole role, UserStatus status)"
+    },
+    {
+      "id": "function:src/domain/user.h:User::getId@28:19",
+      "type": "function",
+      "name": "User::getId",
+      "filePath": "src/domain/user.h",
+      "summary": "CredentialError kế thừa std::runtime_error và dùng lại constructor. User gói ID, tên, hash mật khẩu, vai trò và trạng thái. StoredCredential là tag riêng để chọn overload nạp hash đã lưu. restore và rehashPassword nằm ở phần nội bộ cho các lớp friend. Constructor công khai, getId, getUsername, getRole, getStatus, checkPassword, setStatus và resetPassword hỗ trợ quản lý thông tin tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        28,
+        28
+      ],
+      "languageNotes": "UserId & getId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/user.h:User::getUsername@29:24",
+      "type": "function",
+      "name": "User::getUsername",
+      "filePath": "src/domain/user.h",
+      "summary": "CredentialError kế thừa std::runtime_error và dùng lại constructor. User gói ID, tên, hash mật khẩu, vai trò và trạng thái. StoredCredential là tag riêng để chọn overload nạp hash đã lưu. restore và rehashPassword nằm ở phần nội bộ cho các lớp friend. Constructor công khai, getId, getUsername, getRole, getStatus, checkPassword, setStatus và resetPassword hỗ trợ quản lý thông tin tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        29,
+        29
+      ],
+      "languageNotes": "std::string & getUsername() const noexcept"
+    },
+    {
+      "id": "function:src/domain/user.h:User::getRole@30:14",
+      "type": "function",
+      "name": "User::getRole",
+      "filePath": "src/domain/user.h",
+      "summary": "CredentialError kế thừa std::runtime_error và dùng lại constructor. User gói ID, tên, hash mật khẩu, vai trò và trạng thái. StoredCredential là tag riêng để chọn overload nạp hash đã lưu. restore và rehashPassword nằm ở phần nội bộ cho các lớp friend. Constructor công khai, getId, getUsername, getRole, getStatus, checkPassword, setStatus và resetPassword hỗ trợ quản lý thông tin tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        30,
+        30
+      ],
+      "languageNotes": "UserRole getRole() const noexcept"
+    },
+    {
+      "id": "function:src/domain/user.h:User::getStatus@31:16",
+      "type": "function",
+      "name": "User::getStatus",
+      "filePath": "src/domain/user.h",
+      "summary": "CredentialError kế thừa std::runtime_error và dùng lại constructor. User gói ID, tên, hash mật khẩu, vai trò và trạng thái. StoredCredential là tag riêng để chọn overload nạp hash đã lưu. restore và rehashPassword nằm ở phần nội bộ cho các lớp friend. Constructor công khai, getId, getUsername, getRole, getStatus, checkPassword, setStatus và resetPassword hỗ trợ quản lý thông tin tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        31,
+        31
+      ],
+      "languageNotes": "UserStatus getStatus() const noexcept"
+    },
+    {
+      "id": "function:src/domain/user.h:User::checkPassword@32:10",
+      "type": "function",
+      "name": "User::checkPassword",
+      "filePath": "src/domain/user.h",
+      "summary": "CredentialError kế thừa std::runtime_error và dùng lại constructor. User gói ID, tên, hash mật khẩu, vai trò và trạng thái. StoredCredential là tag riêng để chọn overload nạp hash đã lưu. restore và rehashPassword nằm ở phần nội bộ cho các lớp friend. Constructor công khai, getId, getUsername, getRole, getStatus, checkPassword, setStatus và resetPassword hỗ trợ quản lý thông tin tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        32,
+        32
+      ],
+      "languageNotes": "bool checkPassword(const std::string& password) const"
+    },
+    {
+      "id": "function:src/domain/user.h:User::setStatus@33:10",
+      "type": "function",
+      "name": "User::setStatus",
+      "filePath": "src/domain/user.h",
+      "summary": "CredentialError kế thừa std::runtime_error và dùng lại constructor. User gói ID, tên, hash mật khẩu, vai trò và trạng thái. StoredCredential là tag riêng để chọn overload nạp hash đã lưu. restore và rehashPassword nằm ở phần nội bộ cho các lớp friend. Constructor công khai, getId, getUsername, getRole, getStatus, checkPassword, setStatus và resetPassword hỗ trợ quản lý thông tin tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        33,
+        33
+      ],
+      "languageNotes": "void setStatus(UserStatus status)"
+    },
+    {
+      "id": "function:src/domain/user.h:User::resetPassword@34:10",
+      "type": "function",
+      "name": "User::resetPassword",
+      "filePath": "src/domain/user.h",
+      "summary": "CredentialError kế thừa std::runtime_error và dùng lại constructor. User gói ID, tên, hash mật khẩu, vai trò và trạng thái. StoredCredential là tag riêng để chọn overload nạp hash đã lưu. restore và rehashPassword nằm ở phần nội bộ cho các lớp friend. Constructor công khai, getId, getUsername, getRole, getStatus, checkPassword, setStatus và resetPassword hỗ trợ quản lý thông tin tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        34,
+        34
+      ],
+      "languageNotes": "void resetPassword(const std::string& password)"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:apps/raylib/Sections.h",
+      "target": "file:include/pbl2/UserRole.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/Sections.h",
+      "target": "class:apps/raylib/Sections.h:Section@7:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/Sections.h",
+      "target": "class:apps/raylib/Sections.h:MenuEntry@12:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/Sections.h",
+      "target": "function:apps/raylib/Sections.h:menu@14:48",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/Sections.h",
+      "target": "function:apps/raylib/Sections.h:sectionTitle@28:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/Sections.h:sectionTitle@28:20",
+      "target": "function:apps/raylib/Sections.h:menu@14:48",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi menu tại dòng 29."
+    },
+    {
+      "source": "file:include/pbl2/UserRole.h",
+      "target": "class:include/pbl2/UserRole.h:UserRole@3:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:include/pbl2/UserRole.h",
+      "target": "class:include/pbl2/UserRole.h:UserStatus@4:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "file:src/domain/Validation.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "file:src/domain/user.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:requireSodium@13:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:encodePassword@18:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.cpp:encodePassword@18:13",
+      "target": "function:src/domain/user.cpp:requireSodium@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi requireSodium tại dòng 19."
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:validateNewPassword@26:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.cpp:validateNewPassword@26:6",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtField tại dòng 31."
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:takePrefix@34:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:takeNumber@40:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:validBase64@50:34",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:validHash@58:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.cpp:validHash@58:6",
+      "target": "function:src/domain/user.cpp:takePrefix@34:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi takePrefix tại dòng 61."
+    },
+    {
+      "source": "function:src/domain/user.cpp:validHash@58:6",
+      "target": "function:src/domain/user.cpp:takeNumber@40:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi takeNumber tại dòng 61."
+    },
+    {
+      "source": "function:src/domain/user.cpp:validHash@58:6",
+      "target": "function:src/domain/user.cpp:takePrefix@34:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi takePrefix tại dòng 62."
+    },
+    {
+      "source": "function:src/domain/user.cpp:validHash@58:6",
+      "target": "function:src/domain/user.cpp:requireSodium@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi requireSodium tại dòng 64."
+    },
+    {
+      "source": "function:src/domain/user.cpp:validHash@58:6",
+      "target": "function:src/domain/user.cpp:validBase64@50:34",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validBase64<crypto_pwhash_argon2id_SALTBYTES> tại dòng 67."
+    },
+    {
+      "source": "function:src/domain/user.cpp:validHash@58:6",
+      "target": "function:src/domain/user.cpp:validBase64@50:34",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validBase64<32> tại dòng 68."
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:User::User@72:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.cpp:User::User@72:1",
+      "target": "function:src/domain/user.cpp:User::resetPassword@137:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi resetPassword tại dòng 74."
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:User::User@77:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.cpp:User::User@77:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateTxtField tại dòng 83."
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:User::getId@100:15",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:User::getUsername@103:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:User::getRole@106:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:User::getStatus@109:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:User::checkPassword@113:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.cpp:User::checkPassword@113:6",
+      "target": "function:src/domain/user.cpp:requireSodium@13:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi requireSodium tại dòng 114."
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:User::rehashPassword@118:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.cpp:User::rehashPassword@118:6",
+      "target": "function:src/domain/user.cpp:encodePassword@18:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi encodePassword tại dòng 122."
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:User::restore@126:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.cpp:User::restore@126:6",
+      "target": "function:src/domain/user.cpp:validHash@58:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validHash tại dòng 127."
+    },
+    {
+      "source": "function:src/domain/user.cpp:User::restore@126:6",
+      "target": "function:src/domain/user.cpp:User::User@77:1",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi User tại dòng 128."
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:User::setStatus@131:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/user.cpp",
+      "target": "function:src/domain/user.cpp:User::resetPassword@137:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.cpp:User::resetPassword@137:6",
+      "target": "function:src/domain/user.cpp:validateNewPassword@26:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi validateNewPassword tại dòng 138."
+    },
+    {
+      "source": "function:src/domain/user.cpp:User::resetPassword@137:6",
+      "target": "function:src/domain/user.cpp:encodePassword@18:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi encodePassword tại dòng 139."
+    },
+    {
+      "source": "file:src/domain/user.h",
+      "target": "file:include/pbl2/UserRole.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/user.h",
+      "target": "file:include/pbl2/domain/EntityId.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/user.h",
+      "target": "class:src/domain/user.h:CredentialError@7:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/user.h",
+      "target": "class:src/domain/user.h:User@12:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/domain/user.h:User@12:0",
+      "target": "class:src/domain/user.h:User::StoredCredential@19:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/domain/user.h:User@12:0",
+      "target": "function:src/domain/user.h:User::User@20:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.h:User::User@20:5",
+      "target": "function:src/domain/user.cpp:User::User@77:1",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/domain/user.h:User@12:0",
+      "target": "function:src/domain/user.h:User::restore@21:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.h:User::restore@21:17",
+      "target": "function:src/domain/user.cpp:User::restore@126:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/domain/user.h:User@12:0",
+      "target": "function:src/domain/user.h:User::rehashPassword@22:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.h:User::rehashPassword@22:10",
+      "target": "function:src/domain/user.cpp:User::rehashPassword@118:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/domain/user.h:User@12:0",
+      "target": "function:src/domain/user.h:User::User@27:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.h:User::User@27:5",
+      "target": "function:src/domain/user.cpp:User::User@72:1",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/domain/user.h:User@12:0",
+      "target": "function:src/domain/user.h:User::getId@28:19",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.h:User::getId@28:19",
+      "target": "function:src/domain/user.cpp:User::getId@100:15",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/domain/user.h:User@12:0",
+      "target": "function:src/domain/user.h:User::getUsername@29:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.h:User::getUsername@29:24",
+      "target": "function:src/domain/user.cpp:User::getUsername@103:20",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/domain/user.h:User@12:0",
+      "target": "function:src/domain/user.h:User::getRole@30:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.h:User::getRole@30:14",
+      "target": "function:src/domain/user.cpp:User::getRole@106:10",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/domain/user.h:User@12:0",
+      "target": "function:src/domain/user.h:User::getStatus@31:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.h:User::getStatus@31:16",
+      "target": "function:src/domain/user.cpp:User::getStatus@109:12",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/domain/user.h:User@12:0",
+      "target": "function:src/domain/user.h:User::checkPassword@32:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.h:User::checkPassword@32:10",
+      "target": "function:src/domain/user.cpp:User::checkPassword@113:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/domain/user.h:User@12:0",
+      "target": "function:src/domain/user.h:User::setStatus@33:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.h:User::setStatus@33:10",
+      "target": "function:src/domain/user.cpp:User::setStatus@131:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/domain/user.h:User@12:0",
+      "target": "function:src/domain/user.h:User::resetPassword@34:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/user.h:User::resetPassword@34:10",
+      "target": "function:src/domain/user.cpp:User::resetPassword@137:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    }
+  ]
+}

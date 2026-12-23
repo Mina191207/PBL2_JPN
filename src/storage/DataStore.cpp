@@ -69,6 +69,9 @@ const User* DataStore::findUser(const UserId& id) const noexcept {
     return it == userById.end() ? nullptr : &users[it->second];
 }
 void DataStore::validateRelations(bool requireAdmin) const {
+    for (const auto& [key,state] : reviews)
+        if (!findUser(key.user) || !findResource(key.resource) || !FsrsScheduler::valid(state))
+            throw std::invalid_argument("review_state.txt: invalid reference or memory state");
     std::unordered_set<std::string> levelNames;
     for (const auto& level : levels) {
         if (!levelNames.insert(level.getCategory() + "|" + level.getName()).second) {
@@ -141,6 +144,7 @@ void DataStore::swap(DataStore& other) noexcept {
     swap(kanjis, other.kanjis);
     swap(levels, other.levels);
     swap(users, other.users);
+    swap(reviews, other.reviews);
     swap(favorites, other.favorites);
     histories.swap(other.histories);
     swap(alphabet, other.alphabet);

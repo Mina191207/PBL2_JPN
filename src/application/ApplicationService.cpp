@@ -62,6 +62,12 @@ bool ApplicationService::removeResource(const ResourceId& id, std::string& error
         staged.dirtyTables |= StoreTable::KANJI;
         break;
     }
+    for (auto it = staged.reviews.begin(); it != staged.reviews.end();) {
+        if (it->first.resource == id) {
+            it = staged.reviews.erase(it);
+            staged.dirtyTables |= StoreTable::REVIEWS;
+        } else ++it;
+    }
     staged.favorites.erase(std::remove_if(staged.favorites.begin(),
                                           staged.favorites.end(),
                                           [&](const Favorite& favorite) {
@@ -81,14 +87,81 @@ bool ApplicationService::removeResource(const ResourceId& id, std::string& error
     data_.swap(staged);
     return true;
 }
-bool ApplicationService::startReview(std::string& error) {
+std::optional<MemoryState> ApplicationService::memory(const ResourceId& id) const {
+    const auto it = data_.reviews.find({users_.currentUser()->getId(),id});
+    if (it == data_.reviews.end()) return {};
+    return it->second;
+}
+
+std::vector<ResourceId> ApplicationService::reviewQueue(std::int64_t now, std::size_t& due,
+                                                        std::int64_t& next) const {
+    std::vector<std::pair<std::int64_t,ResourceId>> ready;
+    std::vector<ResourceId> fresh, queue;
+    next = 0;
+    for (const auto& favorite : favorites_.list()) {
+        const auto& id = favorite.getResourceId();
+        if (!data_.findResource(id)) continue;
+        const auto state = memory(id);
+        if (!state) fresh.push_back(id);
+        else if (state->due <= now) ready.emplace_back(state->due,id);
+        else if (!next || next > state->due) next = state->due;
+    }
+    std::sort(ready.begin(),ready.end(),[](const auto& a,const auto& b) {
+        return a.first == b.first ? a.second.number() < b.second.number() : a.first < b.first;
+    });
+    due = ready.size();
+    for (const auto& item : ready) queue.push_back(item.second);
+    queue.insert(queue.end(),fresh.begin(),fresh.end());
+    return queue;
+}
+
+bool ApplicationService::stageRating(Rating rating, std::int64_t now, std::string& error) {
+    auto* session = review();
+    const int g = static_cast<int>(rating);
+    if (!session || !session->scheduled() || !session->revealed() || session->saving() ||
+        users_.isAdmin() || g < 1 || g > 4 || dirty()) {
+        error = "Reveal a scheduled card before rating.";
+        return false;
+    }
+    const auto& id = session->current()->resourceId;
+    const auto shown = session->options()[g-1];
+    if (now < shown.last) throw std::invalid_argument("Check system clock.");
+    const auto updated = FsrsScheduler::schedule(memory(id),rating,now);
+    if (updated.due-now != shown.due-shown.last) {
+        session->preview(memory(id),now);
+        error = "Intervals changed. Choose again.";
+        return false;
+    }
+    data_.reviews.insert_or_assign(ReviewKey{users_.currentUser()->getId(),id},updated);
+    data_.dirtyTables |= StoreTable::REVIEWS;
+    session->stage();
+    return true;
+}
+
+bool ApplicationService::startReview(std::string& error, std::optional<std::int64_t> now) {
+    if ((review() && review()->saving()) || (now && (dirty() || users_.isAdmin()))) {
+        error = "Scheduled review requires a learner and saved changes.";
+        return false;
+    }
     if (!users_.currentUser()) {
         error = "login required";
         return false;
     }
     std::vector<ReviewCard> cards;
-    for (const auto& favorite : favorites_.list()) {
-        const Resource* item = data_.findResource(favorite.getResourceId());
+    std::vector<ResourceId> ids;
+    if (now) {
+        std::size_t due{};
+        std::int64_t next{};
+        ids = reviewQueue(*now,due,next);
+        if (ids.empty() && next) {
+            error = "No cards due yet.";
+            return false;
+        }
+    } else {
+        for (const auto& f : favorites_.list()) ids.push_back(f.getResourceId());
+    }
+    for (const auto& id : ids) {
+        const Resource* item = data_.findResource(id);
         if (!item) {
             error = "favorite resource missing";
             return false;
@@ -99,7 +172,7 @@ bool ApplicationService::startReview(std::string& error) {
         error = "no favorites";
         return false;
     }
-    review_.emplace(cards);
+    review_.emplace(cards,now.has_value());
     reviewEpoch_ = users_.sessionEpoch();
     return true;
 }
@@ -131,7 +204,9 @@ bool ApplicationService::load(const std::string& folder, std::string& error, boo
     return true;
 }
 bool ApplicationService::save(std::string& error) {
-    return storage_.saveDirty(*lock_, data_, error);
+    if (!storage_.saveDirty(*lock_, data_, error)) return false;
+    if (auto* session = review()) session->saved();
+    return true;
 }
 bool ApplicationService::importPackage(const std::string& folder, std::string& error) {
     if (!users_.isAdmin()) {

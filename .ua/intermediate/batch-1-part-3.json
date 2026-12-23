@@ -1,0 +1,1719 @@
+{
+  "nodes": [
+    {
+      "id": "function:apps/raylib/UiInput.h:UiInput::edit@92:6",
+      "type": "function",
+      "name": "UiInput::edit",
+      "filePath": "apps/raylib/UiInput.h",
+      "lineRange": [
+        92,
+        143
+      ],
+      "summary": "edit nhận các callable đọc/ghi/xóa và bộ lọc ký tự. Nó di chuyển, xóa theo codepoint, đếm byte hợp lệ trước khi chèn clipboard, xử lý ký tự raylib và cập nhật caret. Lambda append dùng chung quy tắc chèn cho clipboard và phím. text nối cơ chế này với std::string, password nối với PasswordInput và đánh dấu quá dài.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "Edit edit(Cursor& cursor, std::size_t limit, Value value, Insert insert, Erase erase, Accept accept, PrepareClipboard prepareClipboard = nullptr)"
+    },
+    {
+      "id": "function:apps/raylib/UiInput.h:append@112:16",
+      "type": "function",
+      "name": "append",
+      "filePath": "apps/raylib/UiInput.h",
+      "lineRange": [
+        112,
+        129
+      ],
+      "summary": "edit nhận các callable đọc/ghi/xóa và bộ lọc ký tự. Nó di chuyển, xóa theo codepoint, đếm byte hợp lệ trước khi chèn clipboard, xử lý ký tự raylib và cập nhật caret. Lambda append dùng chung quy tắc chèn cho clipboard và phím. text nối cơ chế này với std::string, password nối với PasswordInput và đánh dấu quá dài.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(std::string_view source)"
+    },
+    {
+      "id": "function:apps/raylib/UiInput.h:UiInput::text@145:13",
+      "type": "function",
+      "name": "UiInput::text",
+      "filePath": "apps/raylib/UiInput.h",
+      "lineRange": [
+        145,
+        150
+      ],
+      "summary": "edit nhận các callable đọc/ghi/xóa và bộ lọc ký tự. Nó di chuyển, xóa theo codepoint, đếm byte hợp lệ trước khi chèn clipboard, xử lý ký tự raylib và cập nhật caret. Lambda append dùng chung quy tắc chèn cho clipboard và phím. text nối cơ chế này với std::string, password nối với PasswordInput và đánh dấu quá dài.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Edit text(std::string& value, Cursor& cursor, std::size_t limit, bool (*accept)(int) = txt, PrepareClipboard prepareClipboard = nullptr)"
+    },
+    {
+      "id": "function:apps/raylib/UiInput.h:UiInput::password@152:13",
+      "type": "function",
+      "name": "UiInput::password",
+      "filePath": "apps/raylib/UiInput.h",
+      "lineRange": [
+        152,
+        159
+      ],
+      "summary": "edit nhận các callable đọc/ghi/xóa và bộ lọc ký tự. Nó di chuyển, xóa theo codepoint, đếm byte hợp lệ trước khi chèn clipboard, xử lý ký tự raylib và cập nhật caret. Lambda append dùng chung quy tắc chèn cho clipboard và phím. text nối cơ chế này với std::string, password nối với PasswordInput và đánh dấu quá dài.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Edit password(PasswordInput& value, Cursor& cursor)"
+    },
+    {
+      "id": "file:apps/raylib/UiLayout.h",
+      "type": "file",
+      "name": "UiLayout.h",
+      "filePath": "apps/raylib/UiLayout.h",
+      "summary": "Đọc kích thước cửa sổ từ raylib rồi tính hình học co giãn. sidebarWidth giới hạn độ rộng sidebar, content tính vùng nội dung, centeredDialog căn giữa hộp thoại theo kích thước ưu tiên và lề, margin tính biên co giãn. UiLayout::Login gom vùng khung, artwork, username, password, show/hide, submit và close để phần input và phần draw dùng cùng tọa độ.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:apps/raylib/UiLayout.h:UiLayout::sidebarWidth@8:14",
+      "type": "function",
+      "name": "UiLayout::sidebarWidth",
+      "filePath": "apps/raylib/UiLayout.h",
+      "lineRange": [
+        8,
+        10
+      ],
+      "summary": "Trả trực tiếp biểu thức std::clamp(static_cast<float>(GetScreenWidth()) * 0.275f, 220.0f, 264.0f).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "float sidebarWidth()"
+    },
+    {
+      "id": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "function",
+      "name": "UiLayout::content",
+      "filePath": "apps/raylib/UiLayout.h",
+      "lineRange": [
+        12,
+        21
+      ],
+      "summary": "Đọc kích thước cửa sổ từ raylib rồi tính hình học co giãn. sidebarWidth giới hạn độ rộng sidebar, content tính vùng nội dung, centeredDialog căn giữa hộp thoại theo kích thước ưu tiên và lề, margin tính biên co giãn. UiLayout::Login gom vùng khung, artwork, username, password, show/hide, submit và close để phần input và phần draw dùng cùng tọa độ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle content()"
+    },
+    {
+      "id": "function:apps/raylib/UiLayout.h:UiLayout::centeredDialog@23:18",
+      "type": "function",
+      "name": "UiLayout::centeredDialog",
+      "filePath": "apps/raylib/UiLayout.h",
+      "lineRange": [
+        23,
+        28
+      ],
+      "summary": "Đọc kích thước cửa sổ từ raylib rồi tính hình học co giãn. sidebarWidth giới hạn độ rộng sidebar, content tính vùng nội dung, centeredDialog căn giữa hộp thoại theo kích thước ưu tiên và lề, margin tính biên co giãn. UiLayout::Login gom vùng khung, artwork, username, password, show/hide, submit và close để phần input và phần draw dùng cùng tọa độ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle centeredDialog(float preferredWidth, float preferredHeight, float margin = 24.0f)"
+    },
+    {
+      "id": "function:apps/raylib/UiLayout.h:UiLayout::margin@30:14",
+      "type": "function",
+      "name": "UiLayout::margin",
+      "filePath": "apps/raylib/UiLayout.h",
+      "lineRange": [
+        30,
+        32
+      ],
+      "summary": "Trả trực tiếp biểu thức std::clamp(static_cast<float>(GetScreenWidth()) * 0.018f, 16.0f, 28.0f).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "float margin()"
+    },
+    {
+      "id": "class:apps/raylib/UiLayout.h:UiLayout::Login@34:0",
+      "type": "class",
+      "name": "UiLayout::Login",
+      "filePath": "apps/raylib/UiLayout.h",
+      "lineRange": [
+        34,
+        47
+      ],
+      "summary": "Kiểu C++ được định nghĩa trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct Login"
+    },
+    {
+      "id": "file:apps/raylib/UiText.cpp",
+      "type": "file",
+      "name": "UiText.cpp",
+      "filePath": "apps/raylib/UiText.cpp",
+      "summary": "Cài bộ vẽ Unicode trên raylib bằng font Noto Sans JP và helper Utf8.",
+      "tags": [],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:apps/raylib/UiText.cpp:Glyph@16:0",
+      "type": "class",
+      "name": "Glyph",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        16,
+        16
+      ],
+      "summary": "Glyph chỉ font, chỉ số và codepoint sẽ vẽ. Location chỉ trang và chỉ số trong texture. Atlas giữ cỡ raster, vector trang, bảng hash vị trí và tập glyph thiếu. atlasFor chọn nhóm raster 18, 36 hoặc 72 pixel.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct Glyph"
+    },
+    {
+      "id": "class:apps/raylib/UiText.cpp:Location@17:0",
+      "type": "class",
+      "name": "Location",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        17,
+        17
+      ],
+      "summary": "Glyph chỉ font, chỉ số và codepoint sẽ vẽ. Location chỉ trang và chỉ số trong texture. Atlas giữ cỡ raster, vector trang, bảng hash vị trí và tập glyph thiếu. atlasFor chọn nhóm raster 18, 36 hoặc 72 pixel.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct Location"
+    },
+    {
+      "id": "class:apps/raylib/UiText.cpp:Atlas@18:0",
+      "type": "class",
+      "name": "Atlas",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        18,
+        23
+      ],
+      "summary": "Glyph chỉ font, chỉ số và codepoint sẽ vẽ. Location chỉ trang và chỉ số trong texture. Atlas giữ cỡ raster, vector trang, bảng hash vị trí và tập glyph thiếu. atlasFor chọn nhóm raster 18, 36 hoặc 72 pixel.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct Atlas"
+    },
+    {
+      "id": "function:apps/raylib/UiText.cpp:atlasFor@29:8",
+      "type": "function",
+      "name": "atlasFor",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        29,
+        31
+      ],
+      "summary": "Trả trực tiếp biểu thức atlases[size <= 23 ? 0 : size <= 51 ? 1 : 2].",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Atlas & atlasFor(int size)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.cpp:load@33:6",
+      "type": "function",
+      "name": "load",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        33,
+        78
+      ],
+      "summary": "load raster hóa codepoint theo trang, tính ô đủ lớn cho glyph, dựng atlas gray-alpha có vùng đệm và tạo texture. exactIndex kiểm tra chỉ số glyph đúng codepoint và drawable. addPage đăng ký vị trí glyph và nhớ các glyph thiếu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Font load(std::vector<int>& codes, int rasterSize)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.cpp:exactIndex@80:5",
+      "type": "function",
+      "name": "exactIndex",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        80,
+        85
+      ],
+      "summary": "load raster hóa codepoint theo trang, tính ô đủ lớn cho glyph, dựng atlas gray-alpha có vùng đệm và tạo texture. exactIndex kiểm tra chỉ số glyph đúng codepoint và drawable. addPage đăng ký vị trí glyph và nhớ các glyph thiếu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int exactIndex(const Font& font, int cp)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.cpp:addPage@87:6",
+      "type": "function",
+      "name": "addPage",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        87,
+        99
+      ],
+      "summary": "load raster hóa codepoint theo trang, tính ô đủ lớn cho glyph, dựng atlas gray-alpha có vùng đệm và tạo texture. exactIndex kiểm tra chỉ số glyph đúng codepoint và drawable. addPage đăng ký vị trí glyph và nhớ các glyph thiếu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void addPage(Atlas& atlas, std::vector<int> codes)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.cpp:resolve@101:7",
+      "type": "function",
+      "name": "resolve",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        101,
+        114
+      ],
+      "summary": "resolve thử atlas chung, font riêng, dấu hỏi trong atlas và font mặc định theo thứ tự hiện tại. advance quy đổi bước ngang glyph sang cỡ chữ yêu cầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Glyph resolve(const Atlas& atlas, int cp, const Font* privateFont, const Font& fallback)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.cpp:advance@116:7",
+      "type": "function",
+      "name": "advance",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        116,
+        121
+      ],
+      "summary": "resolve thử atlas chung, font riêng, dấu hỏi trong atlas và font mặc định theo thứ tự hiện tại. advance quy đổi bước ngang glyph sang cỡ chữ yêu cầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "float advance(const Glyph& glyph, int size)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.cpp:UiText::initialize@125:6",
+      "type": "function",
+      "name": "UiText::initialize",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        125,
+        146
+      ],
+      "summary": "initialize nạp dữ liệu font và thử glyph mẫu Latin, tiếng Việt, kana và kanji. shutdown dọn các atlas và byte font. hasGlyph hỏi bảng vị trí atlas nhỏ. error trả thông báo còn lưu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool initialize()"
+    },
+    {
+      "id": "function:apps/raylib/UiText.cpp:UiText::shutdown@148:6",
+      "type": "function",
+      "name": "UiText::shutdown",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        148,
+        158
+      ],
+      "summary": "initialize nạp dữ liệu font và thử glyph mẫu Latin, tiếng Việt, kana và kanji. shutdown dọn các atlas và byte font. hasGlyph hỏi bảng vị trí atlas nhỏ. error trả thông báo còn lưu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void shutdown()"
+    },
+    {
+      "id": "function:apps/raylib/UiText.cpp:UiText::hasGlyph@160:6",
+      "type": "function",
+      "name": "UiText::hasGlyph",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        160,
+        160
+      ],
+      "summary": "Trả trực tiếp biểu thức atlases.front().locations.count(codepoint) != 0.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool hasGlyph(int codepoint)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.cpp:UiText::prepare@162:6",
+      "type": "function",
+      "name": "UiText::prepare",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        162,
+        178
+      ],
+      "summary": "prepare giải mã text và nạp thêm các glyph chưa thấy theo trang tối đa 512. draw tiến bút theo glyph, xử lý xuống dòng và khóa việc bổ sung atlas chung khi truyền font riêng. glyphAdvance hành xử tương ứng cho từng glyph. measure cộng độ tiến theo dòng và làm tròn bề rộng lớn nhất.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void prepare(std::string_view text, int fontSize)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.cpp:UiText::draw@180:6",
+      "type": "function",
+      "name": "UiText::draw",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        180,
+        193
+      ],
+      "summary": "prepare giải mã text và nạp thêm các glyph chưa thấy theo trang tối đa 512. draw tiến bút theo glyph, xử lý xuống dòng và khóa việc bổ sung atlas chung khi truyền font riêng. glyphAdvance hành xử tương ứng cho từng glyph. measure cộng độ tiến theo dòng và làm tròn bề rộng lớn nhất.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void draw(std::string_view text, int x, int y, int fontSize, Color tint, const Font* privateFont)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.cpp:UiText::glyphAdvance@195:7",
+      "type": "function",
+      "name": "UiText::glyphAdvance",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        195,
+        201
+      ],
+      "summary": "prepare giải mã text và nạp thêm các glyph chưa thấy theo trang tối đa 512. draw tiến bút theo glyph, xử lý xuống dòng và khóa việc bổ sung atlas chung khi truyền font riêng. glyphAdvance hành xử tương ứng cho từng glyph. measure cộng độ tiến theo dòng và làm tròn bề rộng lớn nhất.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "float glyphAdvance(int cp, int size, const Font* privateFont)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.cpp:UiText::measure@203:5",
+      "type": "function",
+      "name": "UiText::measure",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        203,
+        216
+      ],
+      "summary": "prepare giải mã text và nạp thêm các glyph chưa thấy theo trang tối đa 512. draw tiến bút theo glyph, xử lý xuống dòng và khóa việc bổ sung atlas chung khi truyền font riêng. glyphAdvance hành xử tương ứng cho từng glyph. measure cộng độ tiến theo dòng và làm tròn bề rộng lớn nhất.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int measure(const char* value, int fontSize)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.cpp:PrivateFont::prepare@218:13",
+      "type": "function",
+      "name": "PrivateFont::prepare",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        218,
+        236
+      ],
+      "summary": "prepare giải mã text và nạp thêm các glyph chưa thấy theo trang tối đa 512. draw tiến bút theo glyph, xử lý xuống dòng và khóa việc bổ sung atlas chung khi truyền font riêng. glyphAdvance hành xử tương ứng cho từng glyph. measure cộng độ tiến theo dòng và làm tròn bề rộng lớn nhất.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Font * PrivateFont::prepare(std::string_view text)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.cpp:PrivateFont::clear@238:6",
+      "type": "function",
+      "name": "PrivateFont::clear",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        238,
+        242
+      ],
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void PrivateFont::clear() noexcept"
+    },
+    {
+      "id": "function:apps/raylib/UiText.cpp:UiText::error@244:20",
+      "type": "function",
+      "name": "UiText::error",
+      "filePath": "apps/raylib/UiText.cpp",
+      "lineRange": [
+        244,
+        244
+      ],
+      "summary": "Trả trực tiếp biểu thức errorMessage.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & error()"
+    },
+    {
+      "id": "file:apps/raylib/UiText.h",
+      "type": "file",
+      "name": "UiText.h",
+      "filePath": "apps/raylib/UiText.h",
+      "summary": "Hợp đồng vẽ văn bản dùng Font và Color của raylib. initialize và shutdown quản lý font, prepare bổ sung glyph, draw vẽ, glyphAdvance lấy độ tiến, measure đo dòng dài nhất, hasGlyph kiểm thử glyph trong atlas nhỏ và error lấy lỗi khởi tạo. PrivateFont sở hữu font phục vụ vùng chữ riêng. Constructor mặc định tạo trạng thái rỗng, copy constructor và copy operator= bị xóa, ~PrivateFont gọi clear, còn prepare cấp glyph theo chuỗi đưa vào.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:apps/raylib/UiText.h:UiText::initialize@10:6",
+      "type": "function",
+      "name": "UiText::initialize",
+      "filePath": "apps/raylib/UiText.h",
+      "lineRange": [
+        10,
+        10
+      ],
+      "summary": "Hợp đồng vẽ văn bản dùng Font và Color của raylib. initialize và shutdown quản lý font, prepare bổ sung glyph, draw vẽ, glyphAdvance lấy độ tiến, measure đo dòng dài nhất, hasGlyph kiểm thử glyph trong atlas nhỏ và error lấy lỗi khởi tạo. PrivateFont sở hữu font phục vụ vùng chữ riêng. Constructor mặc định tạo trạng thái rỗng, copy constructor và copy operator= bị xóa, ~PrivateFont gọi clear, còn prepare cấp glyph theo chuỗi đưa vào.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool initialize()"
+    },
+    {
+      "id": "function:apps/raylib/UiText.h:UiText::shutdown@11:6",
+      "type": "function",
+      "name": "UiText::shutdown",
+      "filePath": "apps/raylib/UiText.h",
+      "lineRange": [
+        11,
+        11
+      ],
+      "summary": "Hợp đồng vẽ văn bản dùng Font và Color của raylib. initialize và shutdown quản lý font, prepare bổ sung glyph, draw vẽ, glyphAdvance lấy độ tiến, measure đo dòng dài nhất, hasGlyph kiểm thử glyph trong atlas nhỏ và error lấy lỗi khởi tạo. PrivateFont sở hữu font phục vụ vùng chữ riêng. Constructor mặc định tạo trạng thái rỗng, copy constructor và copy operator= bị xóa, ~PrivateFont gọi clear, còn prepare cấp glyph theo chuỗi đưa vào.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void shutdown()"
+    },
+    {
+      "id": "function:apps/raylib/UiText.h:UiText::prepare@12:6",
+      "type": "function",
+      "name": "UiText::prepare",
+      "filePath": "apps/raylib/UiText.h",
+      "lineRange": [
+        12,
+        12
+      ],
+      "summary": "Hợp đồng vẽ văn bản dùng Font và Color của raylib. initialize và shutdown quản lý font, prepare bổ sung glyph, draw vẽ, glyphAdvance lấy độ tiến, measure đo dòng dài nhất, hasGlyph kiểm thử glyph trong atlas nhỏ và error lấy lỗi khởi tạo. PrivateFont sở hữu font phục vụ vùng chữ riêng. Constructor mặc định tạo trạng thái rỗng, copy constructor và copy operator= bị xóa, ~PrivateFont gọi clear, còn prepare cấp glyph theo chuỗi đưa vào.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void prepare(std::string_view text, int fontSize)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.h:UiText::draw@13:6",
+      "type": "function",
+      "name": "UiText::draw",
+      "filePath": "apps/raylib/UiText.h",
+      "lineRange": [
+        13,
+        13
+      ],
+      "summary": "Hợp đồng vẽ văn bản dùng Font và Color của raylib. initialize và shutdown quản lý font, prepare bổ sung glyph, draw vẽ, glyphAdvance lấy độ tiến, measure đo dòng dài nhất, hasGlyph kiểm thử glyph trong atlas nhỏ và error lấy lỗi khởi tạo. PrivateFont sở hữu font phục vụ vùng chữ riêng. Constructor mặc định tạo trạng thái rỗng, copy constructor và copy operator= bị xóa, ~PrivateFont gọi clear, còn prepare cấp glyph theo chuỗi đưa vào.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void draw(std::string_view text, int x, int y, int fontSize, Color tint, const Font* privateFont = nullptr)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.h:UiText::glyphAdvance@14:7",
+      "type": "function",
+      "name": "UiText::glyphAdvance",
+      "filePath": "apps/raylib/UiText.h",
+      "lineRange": [
+        14,
+        14
+      ],
+      "summary": "Hợp đồng vẽ văn bản dùng Font và Color của raylib. initialize và shutdown quản lý font, prepare bổ sung glyph, draw vẽ, glyphAdvance lấy độ tiến, measure đo dòng dài nhất, hasGlyph kiểm thử glyph trong atlas nhỏ và error lấy lỗi khởi tạo. PrivateFont sở hữu font phục vụ vùng chữ riêng. Constructor mặc định tạo trạng thái rỗng, copy constructor và copy operator= bị xóa, ~PrivateFont gọi clear, còn prepare cấp glyph theo chuỗi đưa vào.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "float glyphAdvance(int codepoint, int fontSize, const Font* privateFont = nullptr)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.h:UiText::measure@15:5",
+      "type": "function",
+      "name": "UiText::measure",
+      "filePath": "apps/raylib/UiText.h",
+      "lineRange": [
+        15,
+        15
+      ],
+      "summary": "Hợp đồng vẽ văn bản dùng Font và Color của raylib. initialize và shutdown quản lý font, prepare bổ sung glyph, draw vẽ, glyphAdvance lấy độ tiến, measure đo dòng dài nhất, hasGlyph kiểm thử glyph trong atlas nhỏ và error lấy lỗi khởi tạo. PrivateFont sở hữu font phục vụ vùng chữ riêng. Constructor mặc định tạo trạng thái rỗng, copy constructor và copy operator= bị xóa, ~PrivateFont gọi clear, còn prepare cấp glyph theo chuỗi đưa vào.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int measure(const char* text, int fontSize)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.h:UiText::hasGlyph@16:6",
+      "type": "function",
+      "name": "UiText::hasGlyph",
+      "filePath": "apps/raylib/UiText.h",
+      "lineRange": [
+        16,
+        16
+      ],
+      "summary": "Hợp đồng vẽ văn bản dùng Font và Color của raylib. initialize và shutdown quản lý font, prepare bổ sung glyph, draw vẽ, glyphAdvance lấy độ tiến, measure đo dòng dài nhất, hasGlyph kiểm thử glyph trong atlas nhỏ và error lấy lỗi khởi tạo. PrivateFont sở hữu font phục vụ vùng chữ riêng. Constructor mặc định tạo trạng thái rỗng, copy constructor và copy operator= bị xóa, ~PrivateFont gọi clear, còn prepare cấp glyph theo chuỗi đưa vào.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool hasGlyph(int codepoint)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.h:UiText::error@17:20",
+      "type": "function",
+      "name": "UiText::error",
+      "filePath": "apps/raylib/UiText.h",
+      "lineRange": [
+        17,
+        17
+      ],
+      "summary": "Hợp đồng vẽ văn bản dùng Font và Color của raylib. initialize và shutdown quản lý font, prepare bổ sung glyph, draw vẽ, glyphAdvance lấy độ tiến, measure đo dòng dài nhất, hasGlyph kiểm thử glyph trong atlas nhỏ và error lấy lỗi khởi tạo. PrivateFont sở hữu font phục vụ vùng chữ riêng. Constructor mặc định tạo trạng thái rỗng, copy constructor và copy operator= bị xóa, ~PrivateFont gọi clear, còn prepare cấp glyph theo chuỗi đưa vào.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & error()"
+    },
+    {
+      "id": "class:apps/raylib/UiText.h:UiText::PrivateFont@19:0",
+      "type": "class",
+      "name": "UiText::PrivateFont",
+      "filePath": "apps/raylib/UiText.h",
+      "lineRange": [
+        19,
+        30
+      ],
+      "summary": "Hợp đồng vẽ văn bản dùng Font và Color của raylib. initialize và shutdown quản lý font, prepare bổ sung glyph, draw vẽ, glyphAdvance lấy độ tiến, measure đo dòng dài nhất, hasGlyph kiểm thử glyph trong atlas nhỏ và error lấy lỗi khởi tạo. PrivateFont sở hữu font phục vụ vùng chữ riêng. Constructor mặc định tạo trạng thái rỗng, copy constructor và copy operator= bị xóa, ~PrivateFont gọi clear, còn prepare cấp glyph theo chuỗi đưa vào.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "class PrivateFont"
+    },
+    {
+      "id": "function:apps/raylib/UiText.h:UiText::PrivateFont::PrivateFont@24:5",
+      "type": "function",
+      "name": "UiText::PrivateFont::PrivateFont",
+      "filePath": "apps/raylib/UiText.h",
+      "lineRange": [
+        24,
+        24
+      ],
+      "summary": "Khai báo C++ đánh dấu thao tác theo quy tắc của lớp (default).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "PrivateFont()"
+    },
+    {
+      "id": "function:apps/raylib/UiText.h:UiText::PrivateFont::PrivateFont@25:5",
+      "type": "function",
+      "name": "UiText::PrivateFont::PrivateFont",
+      "filePath": "apps/raylib/UiText.h",
+      "lineRange": [
+        25,
+        25
+      ],
+      "summary": "Khai báo C++ đánh dấu thao tác theo quy tắc của lớp (delete).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "PrivateFont(const PrivateFont&)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.h:UiText::PrivateFont::operator=@26:18",
+      "type": "function",
+      "name": "UiText::PrivateFont::operator=",
+      "filePath": "apps/raylib/UiText.h",
+      "lineRange": [
+        26,
+        26
+      ],
+      "summary": "Khai báo C++ đánh dấu thao tác theo quy tắc của lớp (delete).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "PrivateFont & operator=(const PrivateFont&)"
+    },
+    {
+      "id": "function:apps/raylib/UiText.h:UiText::PrivateFont::~PrivateFont@27:5",
+      "type": "function",
+      "name": "UiText::PrivateFont::~PrivateFont",
+      "filePath": "apps/raylib/UiText.h",
+      "lineRange": [
+        27,
+        27
+      ],
+      "summary": "Hợp đồng vẽ văn bản dùng Font và Color của raylib. initialize và shutdown quản lý font, prepare bổ sung glyph, draw vẽ, glyphAdvance lấy độ tiến, measure đo dòng dài nhất, hasGlyph kiểm thử glyph trong atlas nhỏ và error lấy lỗi khởi tạo. PrivateFont sở hữu font phục vụ vùng chữ riêng. Constructor mặc định tạo trạng thái rỗng, copy constructor và copy operator= bị xóa, ~PrivateFont gọi clear, còn prepare cấp glyph theo chuỗi đưa vào.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "~PrivateFont()"
+    },
+    {
+      "id": "function:apps/raylib/UiText.h:UiText::PrivateFont::clear@28:10",
+      "type": "function",
+      "name": "UiText::PrivateFont::clear",
+      "filePath": "apps/raylib/UiText.h",
+      "lineRange": [
+        28,
+        28
+      ],
+      "summary": "Hợp đồng vẽ văn bản dùng Font và Color của raylib. initialize và shutdown quản lý font, prepare bổ sung glyph, draw vẽ, glyphAdvance lấy độ tiến, measure đo dòng dài nhất, hasGlyph kiểm thử glyph trong atlas nhỏ và error lấy lỗi khởi tạo. PrivateFont sở hữu font phục vụ vùng chữ riêng. Constructor mặc định tạo trạng thái rỗng, copy constructor và copy operator= bị xóa, ~PrivateFont gọi clear, còn prepare cấp glyph theo chuỗi đưa vào.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void clear() noexcept"
+    },
+    {
+      "id": "function:apps/raylib/UiText.h:UiText::PrivateFont::prepare@29:17",
+      "type": "function",
+      "name": "UiText::PrivateFont::prepare",
+      "filePath": "apps/raylib/UiText.h",
+      "lineRange": [
+        29,
+        29
+      ],
+      "summary": "Hợp đồng vẽ văn bản dùng Font và Color của raylib. initialize và shutdown quản lý font, prepare bổ sung glyph, draw vẽ, glyphAdvance lấy độ tiến, measure đo dòng dài nhất, hasGlyph kiểm thử glyph trong atlas nhỏ và error lấy lỗi khởi tạo. PrivateFont sở hữu font phục vụ vùng chữ riêng. Constructor mặc định tạo trạng thái rỗng, copy constructor và copy operator= bị xóa, ~PrivateFont gọi clear, còn prepare cấp glyph theo chuỗi đưa vào.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Font * prepare(std::string_view text)"
+    },
+    {
+      "id": "file:apps/raylib/Utf8.h",
+      "type": "file",
+      "name": "Utf8.h",
+      "filePath": "apps/raylib/Utf8.h",
+      "summary": "Helper xử lý UTF-8 tại frontend, chỉ dùng thư viện chuẩn. Unit ghi codepoint, khoảng byte và cờ hợp lệ.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:apps/raylib/Utf8.h:Utf8::Unit@10:0",
+      "type": "class",
+      "name": "Utf8::Unit",
+      "filePath": "apps/raylib/Utf8.h",
+      "lineRange": [
+        10,
+        10
+      ],
+      "summary": "Helper xử lý UTF-8 tại frontend, chỉ dùng thư viện chuẩn. Unit ghi codepoint, khoảng byte và cờ hợp lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct Unit"
+    },
+    {
+      "id": "function:apps/raylib/Utf8.h:Utf8::next@12:13",
+      "type": "function",
+      "name": "Utf8::next",
+      "filePath": "apps/raylib/Utf8.h",
+      "lineRange": [
+        12,
+        35
+      ],
+      "summary": "next đọc byte đầu và byte tiếp nối, chuyển lỗi sang U+FFFD, chặn overlong, surrogate và giá trị quá U+10FFFF. decode gom các Unit cho thuật toán chia dòng. encode phát từ một đến bốn byte cho codepoint hợp lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Unit next(std::string_view text, std::size_t& i)"
+    },
+    {
+      "id": "function:apps/raylib/Utf8.h:Utf8::decode@37:26",
+      "type": "function",
+      "name": "Utf8::decode",
+      "filePath": "apps/raylib/Utf8.h",
+      "lineRange": [
+        37,
+        41
+      ],
+      "summary": "next đọc byte đầu và byte tiếp nối, chuyển lỗi sang U+FFFD, chặn overlong, surrogate và giá trị quá U+10FFFF. decode gom các Unit cho thuật toán chia dòng. encode phát từ một đến bốn byte cho codepoint hợp lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::vector<Unit> decode(std::string_view text)"
+    },
+    {
+      "id": "function:apps/raylib/Utf8.h:Utf8::encode@43:20",
+      "type": "function",
+      "name": "Utf8::encode",
+      "filePath": "apps/raylib/Utf8.h",
+      "lineRange": [
+        43,
+        61
+      ],
+      "summary": "next đọc byte đầu và byte tiếp nối, chuyển lỗi sang U+FFFD, chặn overlong, surrogate và giá trị quá U+10FFFF. decode gom các Unit cho thuật toán chia dòng. encode phát từ một đến bốn byte cho codepoint hợp lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string encode(int cp)"
+    },
+    {
+      "id": "function:apps/raylib/Utf8.h:Utf8::previous@63:20",
+      "type": "function",
+      "name": "Utf8::previous",
+      "filePath": "apps/raylib/Utf8.h",
+      "lineRange": [
+        63,
+        68
+      ],
+      "summary": "previous lùi tới đầu codepoint trước, lastOffset lùi từ cuối chuỗi, boundary ép offset thành ranh giới ký tự trong chuỗi. eraseLast xóa theo offset đó. appendWithinLimit thử nối khi tổng số byte cho phép. countValid đếm byte đầu trong đầu vào đã hợp lệ, dùng để căn caret trên chuỗi mật khẩu đã che.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::size_t previous(std::string_view value, std::size_t offset) noexcept"
+    },
+    {
+      "id": "function:apps/raylib/Utf8.h:Utf8::lastOffset@70:20",
+      "type": "function",
+      "name": "Utf8::lastOffset",
+      "filePath": "apps/raylib/Utf8.h",
+      "lineRange": [
+        70,
+        70
+      ],
+      "summary": "Trả trực tiếp biểu thức previous(value, value.size()).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::size_t lastOffset(std::string_view value) noexcept"
+    },
+    {
+      "id": "function:apps/raylib/Utf8.h:Utf8::boundary@72:20",
+      "type": "function",
+      "name": "Utf8::boundary",
+      "filePath": "apps/raylib/Utf8.h",
+      "lineRange": [
+        72,
+        77
+      ],
+      "summary": "previous lùi tới đầu codepoint trước, lastOffset lùi từ cuối chuỗi, boundary ép offset thành ranh giới ký tự trong chuỗi. eraseLast xóa theo offset đó. appendWithinLimit thử nối khi tổng số byte cho phép. countValid đếm byte đầu trong đầu vào đã hợp lệ, dùng để căn caret trên chuỗi mật khẩu đã che.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::size_t boundary(std::string_view value, std::size_t offset) noexcept"
+    },
+    {
+      "id": "function:apps/raylib/Utf8.h:Utf8::eraseLast@79:13",
+      "type": "function",
+      "name": "Utf8::eraseLast",
+      "filePath": "apps/raylib/Utf8.h",
+      "lineRange": [
+        79,
+        81
+      ],
+      "summary": "previous lùi tới đầu codepoint trước, lastOffset lùi từ cuối chuỗi, boundary ép offset thành ranh giới ký tự trong chuỗi. eraseLast xóa theo offset đó. appendWithinLimit thử nối khi tổng số byte cho phép. countValid đếm byte đầu trong đầu vào đã hợp lệ, dùng để căn caret trên chuỗi mật khẩu đã che.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void eraseLast(std::string& value)"
+    },
+    {
+      "id": "function:apps/raylib/Utf8.h:Utf8::appendWithinLimit@83:13",
+      "type": "function",
+      "name": "Utf8::appendWithinLimit",
+      "filePath": "apps/raylib/Utf8.h",
+      "lineRange": [
+        83,
+        87
+      ],
+      "summary": "previous lùi tới đầu codepoint trước, lastOffset lùi từ cuối chuỗi, boundary ép offset thành ranh giới ký tự trong chuỗi. eraseLast xóa theo offset đó. appendWithinLimit thử nối khi tổng số byte cho phép. countValid đếm byte đầu trong đầu vào đã hợp lệ, dùng để căn caret trên chuỗi mật khẩu đã che.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool appendWithinLimit(std::string& value, std::string_view input, std::size_t limit)"
+    },
+    {
+      "id": "function:apps/raylib/Utf8.h:Utf8::countValid@90:20",
+      "type": "function",
+      "name": "Utf8::countValid",
+      "filePath": "apps/raylib/Utf8.h",
+      "lineRange": [
+        90,
+        95
+      ],
+      "summary": "previous lùi tới đầu codepoint trước, lastOffset lùi từ cuối chuỗi, boundary ép offset thành ranh giới ký tự trong chuỗi. eraseLast xóa theo offset đó. appendWithinLimit thử nối khi tổng số byte cho phép. countValid đếm byte đầu trong đầu vào đã hợp lệ, dùng để căn caret trên chuỗi mật khẩu đã che.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::size_t countValid(std::string_view value) noexcept"
+    },
+    {
+      "id": "file:apps/raylib/app/AdminActions.cpp",
+      "type": "file",
+      "name": "AdminActions.cpp",
+      "filePath": "apps/raylib/app/AdminActions.cpp",
+      "summary": "Triển khai hai phương thức quản trị của AppController. Dùng DTO của Application, BackendScreenEvent, FormFields và giới hạn nhập của backend.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:apps/raylib/app/AdminActions.cpp:Field@7:0",
+      "type": "class",
+      "name": "Field",
+      "filePath": "apps/raylib/app/AdminActions.cpp",
+      "lineRange": [
+        7,
+        7
+      ],
+      "summary": "Bí danh cho kiểu C++ đã khai báo.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "using Field = FieldId;"
+    },
+    {
+      "id": "class:apps/raylib/app/AdminActions.cpp:Event@8:0",
+      "type": "class",
+      "name": "Event",
+      "filePath": "apps/raylib/app/AdminActions.cpp",
+      "lineRange": [
+        8,
+        8
+      ],
+      "summary": "Bí danh cho kiểu C++ đã khai báo.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "using Event = BackendScreenEvent::Type;"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:apps/raylib/UiInput.h",
+      "target": "class:apps/raylib/UiInput.h:UiInput::PrepareClipboard@89:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiInput.h",
+      "target": "function:apps/raylib/UiInput.h:UiInput::edit@92:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiInput.h:UiInput::edit@92:6",
+      "target": "function:apps/raylib/UiInput.h:UiInput::key@19:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi key tại dòng 98.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiInput.h:UiInput::edit@92:6",
+      "target": "function:apps/raylib/Utf8.h:Utf8::previous@63:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::previous tại dòng 98.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiInput.h:UiInput::edit@92:6",
+      "target": "function:apps/raylib/UiInput.h:UiInput::key@19:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi key tại dòng 99.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiInput.h:UiInput::edit@92:6",
+      "target": "function:apps/raylib/Utf8.h:Utf8::next@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::next tại dòng 99.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiInput.h:UiInput::edit@92:6",
+      "target": "function:apps/raylib/UiInput.h:UiInput::key@19:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi key tại dòng 100.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiInput.h:UiInput::edit@92:6",
+      "target": "function:apps/raylib/Utf8.h:Utf8::previous@63:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::previous tại dòng 101.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiInput.h:UiInput::edit@92:6",
+      "target": "function:apps/raylib/UiInput.h:UiInput::key@19:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi key tại dòng 105.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiInput.h:UiInput::edit@92:6",
+      "target": "function:apps/raylib/Utf8.h:Utf8::next@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::next tại dòng 107.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiInput.h:UiInput::edit@92:6",
+      "target": "function:apps/raylib/Utf8.h:Utf8::next@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::next tại dòng 115.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiInput.h:UiInput::edit@92:6",
+      "target": "function:apps/raylib/Utf8.h:Utf8::next@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::next tại dòng 122.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiInput.h:UiInput::edit@92:6",
+      "target": "function:apps/raylib/Utf8.h:Utf8::encode@43:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::encode tại dòng 137.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiInput.h:UiInput::edit@92:6",
+      "target": "function:apps/raylib/UiInput.h:append@112:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiInput.h",
+      "target": "function:apps/raylib/UiInput.h:UiInput::text@145:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiInput.h:UiInput::text@145:13",
+      "target": "function:apps/raylib/UiInput.h:UiInput::edit@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi edit tại dòng 147.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiInput.h",
+      "target": "function:apps/raylib/UiInput.h:UiInput::password@152:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiInput.h:UiInput::password@152:13",
+      "target": "function:apps/raylib/UiInput.h:UiInput::edit@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi edit tại dòng 153.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiInput.h:UiInput::password@152:13",
+      "target": "function:apps/raylib/UiInput.h:UiInput::txt@83:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi txt tại dòng 156.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiLayout.h",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::sidebarWidth@8:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiLayout.h",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::sidebarWidth@8:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi sidebarWidth tại dòng 15.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiLayout.h",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::centeredDialog@23:18",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiLayout.h",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::margin@30:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiLayout.h",
+      "target": "class:apps/raylib/UiLayout.h:UiLayout::Login@34:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "file:apps/raylib/UiText.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "file:apps/raylib/Utf8.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "class:apps/raylib/UiText.cpp:Glyph@16:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "class:apps/raylib/UiText.cpp:Location@17:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "class:apps/raylib/UiText.cpp:Atlas@18:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "function:apps/raylib/UiText.cpp:atlasFor@29:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "function:apps/raylib/UiText.cpp:load@33:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "function:apps/raylib/UiText.cpp:exactIndex@80:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "function:apps/raylib/UiText.cpp:addPage@87:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:addPage@87:6",
+      "target": "function:apps/raylib/UiText.cpp:load@33:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi load tại dòng 88.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "function:apps/raylib/UiText.cpp:resolve@101:7",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:resolve@101:7",
+      "target": "function:apps/raylib/UiText.cpp:exactIndex@80:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exactIndex tại dòng 106.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:resolve@101:7",
+      "target": "function:apps/raylib/UiText.cpp:exactIndex@80:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exactIndex tại dòng 111.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:resolve@101:7",
+      "target": "function:apps/raylib/UiText.cpp:exactIndex@80:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exactIndex tại dòng 113.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "function:apps/raylib/UiText.cpp:advance@116:7",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "function:apps/raylib/UiText.cpp:UiText::initialize@125:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::initialize@125:6",
+      "target": "function:apps/raylib/UiText.cpp:addPage@87:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi addPage tại dòng 138.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::initialize@125:6",
+      "target": "function:apps/raylib/UiText.cpp:UiText::hasGlyph@160:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi hasGlyph tại dòng 140.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::initialize@125:6",
+      "target": "function:apps/raylib/UiText.cpp:UiText::shutdown@148:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi shutdown tại dòng 142.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "function:apps/raylib/UiText.cpp:UiText::shutdown@148:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "function:apps/raylib/UiText.cpp:UiText::hasGlyph@160:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "function:apps/raylib/UiText.cpp:UiText::prepare@162:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::prepare@162:6",
+      "target": "function:apps/raylib/UiText.cpp:atlasFor@29:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi atlasFor tại dòng 164.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::prepare@162:6",
+      "target": "function:apps/raylib/Utf8.h:Utf8::next@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::next tại dòng 172.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::prepare@162:6",
+      "target": "function:apps/raylib/UiText.cpp:addPage@87:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi addPage tại dòng 175.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::prepare@162:6",
+      "target": "function:apps/raylib/UiText.cpp:addPage@87:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi addPage tại dòng 177.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "function:apps/raylib/UiText.cpp:UiText::draw@180:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::draw@180:6",
+      "target": "function:apps/raylib/UiText.cpp:UiText::prepare@162:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi prepare tại dòng 181.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::draw@180:6",
+      "target": "function:apps/raylib/UiText.cpp:atlasFor@29:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi atlasFor tại dòng 182.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::draw@180:6",
+      "target": "function:apps/raylib/Utf8.h:Utf8::next@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::next tại dòng 186.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::draw@180:6",
+      "target": "function:apps/raylib/UiText.cpp:resolve@101:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resolve tại dòng 188.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::draw@180:6",
+      "target": "function:apps/raylib/UiText.cpp:advance@116:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi advance tại dòng 191.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "function:apps/raylib/UiText.cpp:UiText::glyphAdvance@195:7",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::glyphAdvance@195:7",
+      "target": "function:apps/raylib/UiText.cpp:atlasFor@29:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi atlasFor tại dòng 196.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::glyphAdvance@195:7",
+      "target": "function:apps/raylib/UiText.cpp:UiText::prepare@162:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi prepare tại dòng 198.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::glyphAdvance@195:7",
+      "target": "function:apps/raylib/Utf8.h:Utf8::encode@43:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::encode tại dòng 198.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::glyphAdvance@195:7",
+      "target": "function:apps/raylib/UiText.cpp:advance@116:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi advance tại dòng 200.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::glyphAdvance@195:7",
+      "target": "function:apps/raylib/UiText.cpp:resolve@101:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resolve tại dòng 200.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "function:apps/raylib/UiText.cpp:UiText::measure@203:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::measure@203:5",
+      "target": "function:apps/raylib/UiText.cpp:UiText::prepare@162:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi prepare tại dòng 206.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::measure@203:5",
+      "target": "function:apps/raylib/UiText.cpp:atlasFor@29:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi atlasFor tại dòng 207.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::measure@203:5",
+      "target": "function:apps/raylib/Utf8.h:Utf8::next@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::next tại dòng 211.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::measure@203:5",
+      "target": "function:apps/raylib/UiText.cpp:advance@116:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi advance tại dòng 213.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:UiText::measure@203:5",
+      "target": "function:apps/raylib/UiText.cpp:resolve@101:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resolve tại dòng 213.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "function:apps/raylib/UiText.cpp:PrivateFont::prepare@218:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:PrivateFont::prepare@218:13",
+      "target": "function:apps/raylib/Utf8.h:Utf8::next@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::next tại dòng 221.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:PrivateFont::prepare@218:13",
+      "target": "function:apps/raylib/UiText.cpp:UiText::hasGlyph@160:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi hasGlyph tại dòng 222.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:PrivateFont::prepare@218:13",
+      "target": "function:apps/raylib/UiText.cpp:PrivateFont::clear@238:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi clear tại dòng 228.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UiText.cpp:PrivateFont::prepare@218:13",
+      "target": "function:apps/raylib/UiText.cpp:load@33:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi load tại dòng 231.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "function:apps/raylib/UiText.cpp:PrivateFont::clear@238:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiText.cpp",
+      "target": "function:apps/raylib/UiText.cpp:UiText::error@244:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UiText.h",
+      "target": "function:apps/raylib/UiText.h:UiText::initialize@10:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiText.h:UiText::initialize@10:6",
+      "target": "function:apps/raylib/UiText.cpp:UiText::initialize@125:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiText.h",
+      "target": "function:apps/raylib/UiText.h:UiText::shutdown@11:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiText.h:UiText::shutdown@11:6",
+      "target": "function:apps/raylib/UiText.cpp:UiText::shutdown@148:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiText.h",
+      "target": "function:apps/raylib/UiText.h:UiText::prepare@12:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiText.h:UiText::prepare@12:6",
+      "target": "function:apps/raylib/UiText.cpp:UiText::prepare@162:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiText.h",
+      "target": "function:apps/raylib/UiText.h:UiText::draw@13:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiText.h:UiText::draw@13:6",
+      "target": "function:apps/raylib/UiText.cpp:UiText::draw@180:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiText.h",
+      "target": "function:apps/raylib/UiText.h:UiText::glyphAdvance@14:7",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiText.h:UiText::glyphAdvance@14:7",
+      "target": "function:apps/raylib/UiText.cpp:UiText::glyphAdvance@195:7",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiText.h",
+      "target": "function:apps/raylib/UiText.h:UiText::measure@15:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiText.h:UiText::measure@15:5",
+      "target": "function:apps/raylib/UiText.cpp:UiText::measure@203:5",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiText.h",
+      "target": "function:apps/raylib/UiText.h:UiText::hasGlyph@16:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiText.h:UiText::hasGlyph@16:6",
+      "target": "function:apps/raylib/UiText.cpp:UiText::hasGlyph@160:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiText.h",
+      "target": "function:apps/raylib/UiText.h:UiText::error@17:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UiText.h:UiText::error@17:20",
+      "target": "function:apps/raylib/UiText.cpp:UiText::error@244:20",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UiText.h",
+      "target": "class:apps/raylib/UiText.h:UiText::PrivateFont@19:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/UiText.h:UiText::PrivateFont@19:0",
+      "target": "function:apps/raylib/UiText.h:UiText::PrivateFont::PrivateFont@24:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/UiText.h:UiText::PrivateFont@19:0",
+      "target": "function:apps/raylib/UiText.h:UiText::PrivateFont::PrivateFont@25:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/UiText.h:UiText::PrivateFont@19:0",
+      "target": "function:apps/raylib/UiText.h:UiText::PrivateFont::operator=@26:18",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/UiText.h:UiText::PrivateFont@19:0",
+      "target": "function:apps/raylib/UiText.h:UiText::PrivateFont::~PrivateFont@27:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/UiText.h:UiText::PrivateFont@19:0",
+      "target": "function:apps/raylib/UiText.h:UiText::PrivateFont::clear@28:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/UiText.h:UiText::PrivateFont@19:0",
+      "target": "function:apps/raylib/UiText.h:UiText::PrivateFont::prepare@29:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/Utf8.h",
+      "target": "class:apps/raylib/Utf8.h:Utf8::Unit@10:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/Utf8.h",
+      "target": "function:apps/raylib/Utf8.h:Utf8::next@12:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/Utf8.h",
+      "target": "function:apps/raylib/Utf8.h:Utf8::decode@37:26",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/Utf8.h:Utf8::decode@37:26",
+      "target": "function:apps/raylib/Utf8.h:Utf8::next@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi next tại dòng 39.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/Utf8.h",
+      "target": "function:apps/raylib/Utf8.h:Utf8::encode@43:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/Utf8.h",
+      "target": "function:apps/raylib/Utf8.h:Utf8::previous@63:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/Utf8.h",
+      "target": "function:apps/raylib/Utf8.h:Utf8::lastOffset@70:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/Utf8.h:Utf8::lastOffset@70:20",
+      "target": "function:apps/raylib/Utf8.h:Utf8::previous@63:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi previous tại dòng 70.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/Utf8.h",
+      "target": "function:apps/raylib/Utf8.h:Utf8::boundary@72:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/Utf8.h",
+      "target": "function:apps/raylib/Utf8.h:Utf8::eraseLast@79:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/Utf8.h:Utf8::eraseLast@79:13",
+      "target": "function:apps/raylib/Utf8.h:Utf8::lastOffset@70:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi lastOffset tại dòng 80.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/Utf8.h",
+      "target": "function:apps/raylib/Utf8.h:Utf8::appendWithinLimit@83:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/Utf8.h",
+      "target": "function:apps/raylib/Utf8.h:Utf8::countValid@90:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/app/AdminActions.cpp",
+      "target": "file:apps/raylib/app/AppController.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/app/AdminActions.cpp",
+      "target": "file:include/pbl2/InputLimits.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/app/AdminActions.cpp",
+      "target": "class:apps/raylib/app/AdminActions.cpp:Field@7:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/app/AdminActions.cpp",
+      "target": "class:apps/raylib/app/AdminActions.cpp:Event@8:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/app/AdminActions.cpp",
+      "target": "function:apps/raylib/app/AdminActions.cpp:missingRecord@9:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/app/AdminActions.cpp",
+      "target": "function:apps/raylib/app/AdminActions.cpp:AppController::refreshAdminBackendSection@14:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::refreshAdminBackendSection@14:6",
+      "target": "function:src/application/Application.cpp:Application::levels@226:28",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.levels tại dòng 16.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::refreshAdminBackendSection@14:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reportBackend tại dòng 17.",
+      "weight": 0.8
+    }
+  ]
+}

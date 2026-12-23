@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tra cứu mã nguồn PBL2_JPN</title>
+<style>
+:root{color-scheme:light;--paper:#f5f3ed;--panel:#fffcf5;--ink:#172722;--muted:#4d6158;--line:#cfdbd1;--accent:#245b46;--soft:#e5eee5;--ring:#a44438}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.52 system-ui,sans-serif}
+a{color:var(--accent);text-underline-offset:3px}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+main{width:min(1440px,100%);margin:auto;padding:34px clamp(14px,4vw,55px) 55px}
+h1,h2,h3,p{margin-top:0}
+h1{font-family:Georgia,serif;font-size:clamp(30px,4.1vw,53px);line-height:1.07;margin-bottom:9px;letter-spacing:-.035em}
+header{border-bottom:2px solid var(--accent);padding-bottom:18px;margin-bottom:19px}
+header p{margin-bottom:8px;color:var(--muted)}
+header nav{display:flex;gap:20px;flex-wrap:wrap}
+.tour{margin-bottom:18px}
+.tour summary{font-weight:650;cursor:pointer}
+.tour ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:11px;list-style:none;padding:0}
+.tour li{border:1px solid var(--line);padding:10px 12px;background:var(--panel)}
+.tour li span{display:block;color:var(--muted);font-size:.86rem}
+.tour li button{padding:0;border:0;background:none;color:var(--accent);font-weight:650;text-align:left}
+.layout{display:grid;grid-template-columns:minmax(280px,360px) minmax(0,1fr);gap:18px}
+.rail,.detail{border:1px solid var(--line);background:var(--panel);min-width:0}
+.controls{display:grid;gap:8px;padding:13px;border-bottom:1px solid var(--line)}
+.controls label{display:grid;gap:3px;font-size:.88rem;font-weight:650}
+input,select{min-width:0;padding:6px 8px;border:1px solid var(--line);border-radius:3px;background:#fff}
+.count,.note{color:var(--muted);font-size:.86rem}
+.results{max-height:72vh;overflow:auto;list-style:none;margin:0;padding:0}
+.results button{padding:8px 13px;width:100%;display:block;border:0;border-bottom:1px solid var(--line);background:transparent;text-align:left;overflow-wrap:anywhere}
+.results button:hover,.results button[aria-current="true"]{background:var(--soft)}
+.results small{display:block;color:var(--muted)}
+.detail{padding:clamp(13px,2.5vw,27px)}
+.detail h2{font-size:1.43rem;margin-bottom:6px;line-height:1.25;overflow-wrap:anywhere}
+.detail h3{font-size:1rem;margin:19px 0 5px}
+pre{margin:10px 0;padding:8px 10px;background:var(--soft);white-space:pre-wrap;overflow-wrap:anywhere}
+code,a,.path{overflow-wrap:anywhere}
+.links{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.adjacency{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:9px;margin:12px 0}
+.adjacency section{border:1px solid var(--line);padding:8px 10px;min-width:0}
+.adjacency h3{margin:0 0 4px}
+.adjacency ul,.symbols,.calls{padding:0;margin:0;list-style:none}
+.adjacency li,.symbols li,.calls li{border-top:1px solid var(--line);padding:4px 0}
+.jump{border:0;color:var(--accent);background:none;cursor:pointer;text-align:left;padding:0;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.symbols,.calls{max-height:460px;overflow:auto}
+.subtle{color:var(--muted);font-size:.82rem}
+@media(max-width:740px){main{padding-top:21px}.layout{grid-template-columns:1fr}.results{max-height:225px}}
+</style>
+<main>
+  <header>
+    <h1>Tra cứu mã nguồn PBL2_JPN</h1>
+    <p id="stats"></p>
+    <nav aria-label="Tài liệu">
+      <a href="README.md">Sổ tay ôn tập</a>
+      <a href="danh-muc.md">Danh mục C++</a>
+      <a href="do-thi.json">Dữ liệu đồ thị</a>
+    </nav>
+  </header>
+  <details class="tour">
+    <summary>Luồng ôn theo chức năng</summary>
+    <ol id="tour"></ol>
+  </details>
+  <div class="layout">
+    <aside class="rail" aria-label="Tìm trong đồ thị">
+      <div class="controls">
+        <label>Tìm file, lớp hoặc hàm<input type="search" id="query" autocomplete="off" placeholder="Ví dụ AppController::run"></label>
+        <label>Tầng<select id="layer"><option value="">Tất cả tầng</option></select></label>
+        <label>Dạng ký hiệu<select id="kind">
+          <option value="">Tất cả dạng</option><option value="files">File</option>
+          <option value="function">Hàm</option><option value="class">Class, struct</option>
+          <option value="enum">Enum</option><option value="alias">Bí danh</option><option value="lambda">Lambda</option>
+        </select></label>
+        <span id="count" class="count" aria-live="polite"></span>
+      </div>
+      <ul id="results" class="results"></ul>
+    </aside>
+    <article id="detail" class="detail" aria-label="Ký hiệu đang xem"></article>
+  </div>
+</main>
+<script id="graph" type="application/json"><!-- GRAPH_DATA --></script>
+<script>
+'use strict';
+const graph = JSON.parse(document.getElementById('graph').textContent);
+const element = id => document.getElementById(id);
+const byId = new Map(graph.nodes.map(node => [node.id,node]));
+const byFile = new Map(graph.nodes.filter(node => !node.lineRange).map(node => [node.filePath,node]));
+const outgoing = new Map();
+const incoming = new Map();
+for (const edge of graph.edges) {
+  if (!outgoing.has(edge.source)) outgoing.set(edge.source, []);
+  if (!incoming.has(edge.target)) incoming.set(edge.target, []);
+  outgoing.get(edge.source).push(edge);
+  incoming.get(edge.target).push(edge);
+}
+const kindNames = { file:'File C++', config:'Cấu hình', document:'Tài liệu hoặc dữ liệu mẫu',
+  function:'Hàm', class:'Kiểu', enum:'Enum', alias:'Bí danh', lambda:'Lambda' };
+const relationshipNames = {
+  imports:['Include','Được include bởi'], contains:['Khai báo trong phạm vi','Phạm vi khai báo'],
+  calls:['Gọi đến','Được gọi từ'], inherits:['Kế thừa','Lớp dẫn xuất'], defines:['Cài đặt tương ứng','Khai báo tương ứng']
+};
+const titleOf = node => node.qualified || node.name;
+const doc = (tag,text,cls) => {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  if (cls) node.className = cls;
+  return node;
+};
+const link = (label,url) => {
+  const item = doc('a',label);
+  item.href = url;
+  return item;
+};
+const jump = (node,label) => {
+  const item = doc('button',label || titleOf(node),'jump');
+  item.type = 'button';
+  item.addEventListener('click', () => selectNode(node.id));
+  return item;
+};
+const located = node => node.filePath + (node.lineRange ? ':' + node.lineRange[0] : '');
+const sorted = graph.nodes.map(node => ({node, name:titleOf(node).toLowerCase(),
+  path:node.filePath.toLowerCase(), summary:node.summary.toLowerCase()}));
+for (const layer of graph.layers) {
+  const option = doc('option',layer.name);
+  option.value = layer.id.slice(6);
+  element('layer').append(option);
+}
+element('stats').textContent = byFile.size + ' file trong phạm vi đồ thị · ' +
+  graph.nodes.filter(node => node.type === 'file').length + ' file C++ · Mỗi nút có đường dẫn nguồn';
+for (const section of graph.tour) {
+  const li = doc('li');
+  li.append(jump(byId.get(section.nodeIds[0]),section.title), doc('span',section.description));
+  element('tour').append(li);
+}
+let selected = null;
+function renderResults() {
+  const tokens = element('query').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  const layer = element('layer').value;
+  const kind = element('kind').value;
+  let entries = sorted.filter(({node,name,path,summary}) =>
+    (!layer || node.layer === layer) && (!kind || (kind === 'files' ? !node.lineRange : node.type === kind)) &&
+    tokens.every(token => name.includes(token) || path.includes(token) || summary.includes(token)));
+  if (tokens.length) entries = entries.sort((left,right) =>
+    Number(right.name.includes(tokens[0])) - Number(left.name.includes(tokens[0])) ||
+    Number(right.name.startsWith(tokens[0])) - Number(left.name.startsWith(tokens[0])) ||
+    left.name.localeCompare(right.name));
+  else entries = entries.sort((a,b) => Number(Boolean(a.node.lineRange)) - Number(Boolean(b.node.lineRange)) ||
+    a.path.localeCompare(b.path) || (a.node.lineRange?.[0] || 0) - (b.node.lineRange?.[0] || 0));
+  const visible = entries.slice(0,150);
+  element('count').textContent = entries.length + ' kết quả' + (visible.length < entries.length ? ' · hiển thị 150 mục đầu' : '');
+  element('results').replaceChildren(...visible.map(({node}) => {
+    const item = doc('li');
+    const button = doc('button');
+    button.type = 'button';
+    button.setAttribute('aria-current',String(node.id === selected));
+    button.append(doc('span',titleOf(node)),doc('small',located(node)));
+    button.addEventListener('click',() => selectNode(node.id));
+    item.append(button);
+    return item;
+  }));
+}
+
+function addRelations(panel,node) {
+  const groups = new Map();
+  for (const [list,index,field] of [[outgoing.get(node.id) || [],0,'target'],[incoming.get(node.id) || [],1,'source']]) {
+    for (const edge of list) {
+      const category = relationshipNames[edge.type]?.[index];
+      if (!category || (edge.type === 'contains' && index === 0 && !node.lineRange)) continue;
+      if (!groups.has(category)) groups.set(category,new Map());
+      const peers = groups.get(category);
+      if (!peers.has(edge[field])) peers.set(edge[field],new Set());
+      if (edge.line) peers.get(edge[field]).add(edge.line);
+    }
+  }
+  if (!groups.size) return;
+  const frame = doc('div','','adjacency');
+  for (const [category,peers] of groups) {
+    const section = doc('section');
+    const list = doc('ul');
+    for (const [target,lines] of peers) {
+      const item = doc('li');
+      const peer = byId.get(target);
+      item.append(jump(peer, peer.lineRange ? titleOf(peer) : peer.filePath));
+      if (lines.size) item.append(doc('span',' · dòng ' + [...lines].join(', '),'subtle'));
+      list.append(item);
+    }
+    section.append(doc('h3',category),list);
+    frame.append(section);
+  }
+  panel.append(frame);
+}
+
+function selectNode(id) {
+  const node = byId.get(id);
+  if (!node) return;
+  selected = id;
+  renderResults();
+  const panel = element('detail');
+  const file = byFile.get(node.filePath);
+  const source = node.sourceUrl + (node.lineRange ? '#L' + node.lineRange[0] : '');
+  const links = doc('div','','links');
+  links.append(link(located(node),source));
+  if (file.lesson) links.append(link('Diễn giải theo file',file.lesson));
+  if (node.lineRange) links.append(jump(file,'Mở mục của file'));
+  panel.replaceChildren(doc('h2',titleOf(node)),links,doc('p',node.summary));
+  if (node.signature) panel.append(doc('pre',node.signature));
+  if (node.fields?.length) panel.append(doc('p','Các thành phần gồm ' + node.fields.join(', '),'subtle'));
+  addRelations(panel,node);
+  if (!node.lineRange) {
+    const symbols = graph.nodes.filter(candidate => candidate.lineRange && candidate.filePath === node.filePath);
+    panel.append(doc('h3','Ký hiệu trong file · ' + symbols.length));
+    const list = doc('ul','','symbols');
+    for (const symbol of symbols) {
+      const row = doc('li');
+      row.append(jump(symbol),doc('span',' · ' + (kindNames[symbol.type] || symbol.type) + ' · dòng ' + symbol.lineRange[0],'subtle'));
+      list.append(row);
+    }
+    if (symbols.length) panel.append(list);
+    else panel.append(doc('p','Không có ký hiệu C++ được trích xuất cho file này.','note'));
+  }
+  if (node.calls?.length) {
+    panel.append(doc('h3','Các biểu thức gọi trong nguồn'));
+    const list = doc('ul','','calls');
+    for (const call of node.calls) {
+      const row = doc('li');
+      row.append(doc('span','Dòng ' + call.line + ' · ','subtle'));
+      if (call.target) row.append(jump(byId.get(call.target),call.expression));
+      else row.append(doc('code',call.expression));
+      list.append(row);
+    }
+    panel.append(list,doc('p','Liên kết lời gọi dựa trên cú pháp và các kiểu nhận diện được. Biểu thức dạng chữ thuần giữ vị trí nguồn khi chưa gắn đích.','note'));
+  }
+}
+for (const id of ['query','layer','kind']) element(id).addEventListener('input',renderResults);
+selectNode(byFile.get('apps/raylib/main.cpp').id);
+</script>
+</html>

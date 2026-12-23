@@ -1,0 +1,72 @@
+{
+  "runId": "9f132cac-b8e1-41ff-8f9c-a7aeec8e9aaf",
+  "batchIndex": 1,
+  "partCount": 16,
+  "parts": [
+    {
+      "name": "batch-1-part-1.json",
+      "sha256": "5b1a3216eb364cc8b71d2f820a7a13e6f5b699e6ebfbd028f111a5f991642390"
+    },
+    {
+      "name": "batch-1-part-2.json",
+      "sha256": "c8cc9126cc5ee18892d4dbc753acf4a15c02ae9ad6d89ae06c7dc3b8388ac7b3"
+    },
+    {
+      "name": "batch-1-part-3.json",
+      "sha256": "4e01dd6d820a81e40f0c3a82c70641fc2c8472345baf56c001290a7cd0c30106"
+    },
+    {
+      "name": "batch-1-part-4.json",
+      "sha256": "3ce7e37e668951eec56e8a7895388f59ee462c1f16f8c2a5018e3ee0767203dc"
+    },
+    {
+      "name": "batch-1-part-5.json",
+      "sha256": "d97fe09d2f84278d163887786721ba767fd0df77a2e6c86e14715263d03b5e59"
+    },
+    {
+      "name": "batch-1-part-6.json",
+      "sha256": "aeb0972b4139fa71b98fac65c86025761fb784dcef215b49b6382e019d35c23c"
+    },
+    {
+      "name": "batch-1-part-7.json",
+      "sha256": "68288ea1ba684026883e6b07c0cfc67e4c79de8b86245e8ea755deb5eea9f864"
+    },
+    {
+      "name": "batch-1-part-8.json",
+      "sha256": "11438d4b60abda933179c807a2b8f2a1eb426b916ecebe8c7e1ad760fbe8cd3a"
+    },
+    {
+      "name": "batch-1-part-9.json",
+      "sha256": "015148b5db14e2db9aba8aea781917b7bcff54a27d02e82e8e505ff711480fc5"
+    },
+    {
+      "name": "batch-1-part-10.json",
+      "sha256": "49159d523b63f72c6611c0bd615bebe7547926e1affcbf4fae92c0435297c90a"
+    },
+    {
+      "name": "batch-1-part-11.json",
+      "sha256": "f7f1ec7e2fd3e94953cfaedceb60998b88a498b95928ebcb5a575a5a27ab48ac"
+    },
+    {
+      "name": "batch-1-part-12.json",
+      "sha256": "35a75031c2c9643c4fc9c372644b0921d8ee839e2b97671f86c6a9821596ada1"
+    },
+    {
+      "name": "batch-1-part-13.json",
+      "sha256": "ce3d91280a1b5b5d7dd4e1419269af9e31ebcc97664e9e09a31dcdb7ce2c75a4"
+    },
+    {
+      "name": "batch-1-part-14.json",
+      "sha256": "a2c2b1eccb2a6760d9cb7c3f73cac9b29fcbf8de6e90b7c8f24c9b39ad1a9e42"
+    },
+    {
+      "name": "batch-1-part-15.json",
+      "sha256": "24bfd84f45485e75addb97e6673c02e82b8b991414ad09e70b7ff5f0ab7725c9"
+    },
+    {
+      "name": "batch-1-part-16.json",
+      "sha256": "6348c7bcecbec4dff32b009955e4eab8267f800e80058950f42e63e358442437"
+    }
+  ],
+  "failures": []
+}

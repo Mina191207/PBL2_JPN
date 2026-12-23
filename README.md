@@ -32,6 +32,8 @@ cmake --build build-raylib --parallel
 
 ## Chạy ứng dụng
 
+Review của Learner mặc định dùng FSRS-6. Xem [thuật toán, kiểm thử và demo 90 giây](docs/fsrs.md) và [định dạng lịch cá nhân](docs/data_format.md).
+
 Thư mục `database/` chứa học liệu và dữ liệu mẫu. Với checkout mới, tạo bản sao làm việc để app lưu lịch sử, Favorites và kết quả quiz ngoài các tệp mẫu của Git.
 
 ```powershell

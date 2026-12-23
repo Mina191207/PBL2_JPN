@@ -1,4 +1,5 @@
 #include "AppController.h"
+#include <ctime>
 
 #include "raylib.h"
 #include "../UiText.h"
@@ -202,6 +203,11 @@ bool AppController::contentTab() {
 }
 
 void AppController::handleMainScreenEvent(MainScreenEvent event) {
+    if (selectedSection_ == Section::Review && backendActivity_.review && backendActivity_.review->saving &&
+        event.type != MainScreenEvent::Type::REQUEST_CLOSE) {
+        updateContent();
+        return;
+    }
     if (event.type == MainScreenEvent::Type::CHANGE_PASSWORD) {
         changePasswordDialog_.open();
         return;
@@ -248,6 +254,9 @@ void AppController::updateContent() {
         handleResourcesEvent(resourcesScreen_.update(resourceRows_, resourceLevels_, *activeAccount_,
                                                      selectedResourceFavorited_, selectedResource_, resourcesMessage_));
     } else if (selectedSection_ != Section::Dashboard && selectedSection_ != Section::Resources) {
+        if (selectedSection_ == Section::Review && backendActivity_.summary.next &&
+            std::time(nullptr) >= backendActivity_.summary.next)
+            backendActivity_.summary = application_.reviewSummary().value.value_or(ReviewSummary{});
         handleBackendEvent(backendScreen_.update(selectedSection_, activeAccount_->role, backendAlphabet_,
                                                    backendTable_, backendActivity_, backendMessage_));
     }
@@ -398,6 +407,7 @@ void AppController::refreshDashboard() {
         else addError(questions.status.message);
     } else {
         const auto favorites = application_.favorites();
+        dashboardData_.dueCount = application_.reviewSummary().value.value_or(ReviewSummary{}).due;
         if (favorites.ok() && favorites.value) dashboardData_.favoriteCount = favorites.value->size();
         else addError(favorites.status.message);
         const auto attempts = application_.attempts();

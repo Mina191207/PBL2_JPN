@@ -1,0 +1,1753 @@
+{
+  "nodes": [
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsDialog@83:11",
+      "type": "function",
+      "name": "rowDetailsDialog",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        83,
+        86
+      ],
+      "summary": "Trả trực tiếp biểu thức section == Section::Statistics ? UiLayout::centeredDialog(500, 256) : UiLayout::centeredDialog(680, 500).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle rowDetailsDialog(Section section)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsViewport@87:11",
+      "type": "function",
+      "name": "rowDetailsViewport",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        87,
+        89
+      ],
+      "summary": "Trả trực tiếp biểu thức {panel.x + 20.0f, panel.y + 62.0f, panel.width - 40.0f, panel.height - 126.0f}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle rowDetailsViewport(Rectangle panel)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsClose@90:11",
+      "type": "function",
+      "name": "rowDetailsClose",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        90,
+        92
+      ],
+      "summary": "Trả trực tiếp biểu thức {panel.x + panel.width - 122.0f, panel.y + panel.height - 52.0f, 102.0f, 36.0f}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle rowDetailsClose(Rectangle panel)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:rowDetails@94:35",
+      "type": "function",
+      "name": "rowDetails",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        94,
+        104
+      ],
+      "summary": "supportsRowDetails chọn trang có modal đọc hàng đầy đủ. rowDetailsButton, rowDetailsDialog, rowDetailsViewport và rowDetailsClose đặt nút, hộp, vùng cuộn và nút đóng tương ứng. rowDetails tìm hàng theo ID và wrap từng cặp tiêu đề/giá trị, rowDetailsHeight cộng chiều cao. accountRoleFilterBounds định vị nút lọc vai trò và accountRows trả chỉ số hàng đúng vai trò.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::vector<UITheme::WrappedText> rowDetails(const BackendTableData& table, const BackendId& selected, Rectangle viewport)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:rowDetailsHeight@106:7",
+      "type": "function",
+      "name": "rowDetailsHeight",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        106,
+        110
+      ],
+      "summary": "supportsRowDetails chọn trang có modal đọc hàng đầy đủ. rowDetailsButton, rowDetailsDialog, rowDetailsViewport và rowDetailsClose đặt nút, hộp, vùng cuộn và nút đóng tương ứng. rowDetails tìm hàng theo ID và wrap từng cặp tiêu đề/giá trị, rowDetailsHeight cộng chiều cao. accountRoleFilterBounds định vị nút lọc vai trò và accountRows trả chỉ số hàng đúng vai trò.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "float rowDetailsHeight(const std::vector<UITheme::WrappedText>& fields)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:accountRoleFilterBounds@112:11",
+      "type": "function",
+      "name": "accountRoleFilterBounds",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        112,
+        115
+      ],
+      "summary": "supportsRowDetails chọn trang có modal đọc hàng đầy đủ. rowDetailsButton, rowDetailsDialog, rowDetailsViewport và rowDetailsClose đặt nút, hộp, vùng cuộn và nút đóng tương ứng. rowDetails tìm hàng theo ID và wrap từng cặp tiêu đề/giá trị, rowDetailsHeight cộng chiều cao. accountRoleFilterBounds định vị nút lọc vai trò và accountRows trả chỉ số hàng đúng vai trò.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle accountRoleFilterBounds(const BackendUiLayout& ui)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:accountRows@116:26",
+      "type": "function",
+      "name": "accountRows",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        116,
+        123
+      ],
+      "summary": "supportsRowDetails chọn trang có modal đọc hàng đầy đủ. rowDetailsButton, rowDetailsDialog, rowDetailsViewport và rowDetailsClose đặt nút, hộp, vùng cuộn và nút đóng tương ứng. rowDetails tìm hàng theo ID và wrap từng cặp tiêu đề/giá trị, rowDetailsHeight cộng chiều cao. accountRoleFilterBounds định vị nút lọc vai trò và accountRows trả chỉ số hàng đúng vai trò.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::vector<std::size_t> accountRows(const BackendTableData& table, std::size_t filter)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:action@124:11",
+      "type": "function",
+      "name": "action",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        124,
+        124
+      ],
+      "summary": "Trả trực tiếp biểu thức {x, y, w, h}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle action(float x, float y, float w = kActionButtonWidth, float h = 40.0f)"
+    },
+    {
+      "id": "class:apps/raylib/screens/BackendScreen.cpp:KanaCell@126:0",
+      "type": "class",
+      "name": "KanaCell",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        126,
+        129
+      ],
+      "summary": "KanaCell giữ chỉ số mục gốc và hình học, KanaHeading giữ nhãn nhóm và vùng đặt, KanaChart gom viewport, ô, nhóm, chiều cao, KanaDialog gom hộp chi tiết và nút. kanaTab đặt nút đổi script, kanaGroup đổi một số mã nhóm sang nhãn. kanaChart ghép các mục Hiragana/Katakana với bảng âm cơ bản, âm đục và phần bổ sung. Trong hàm này, add ghi ô và đánh dấu mục đã xếp, code tính UTF-8 theo script, addGlyph tìm mục rồi đưa vào ô, addTable đặt các ô cho một nhóm. kanaOnScreen áp offset, kanaDialog dựng bố cục thẻ chi tiết, kanaMotion tính mức hiện hiệu ứng và centeredKanaText căn giữa chữ đã cắt đến độ rộng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct KanaCell"
+    },
+    {
+      "id": "class:apps/raylib/screens/BackendScreen.cpp:KanaHeading@130:0",
+      "type": "class",
+      "name": "KanaHeading",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        130,
+        133
+      ],
+      "summary": "KanaCell giữ chỉ số mục gốc và hình học, KanaHeading giữ nhãn nhóm và vùng đặt, KanaChart gom viewport, ô, nhóm, chiều cao, KanaDialog gom hộp chi tiết và nút. kanaTab đặt nút đổi script, kanaGroup đổi một số mã nhóm sang nhãn. kanaChart ghép các mục Hiragana/Katakana với bảng âm cơ bản, âm đục và phần bổ sung. Trong hàm này, add ghi ô và đánh dấu mục đã xếp, code tính UTF-8 theo script, addGlyph tìm mục rồi đưa vào ô, addTable đặt các ô cho một nhóm. kanaOnScreen áp offset, kanaDialog dựng bố cục thẻ chi tiết, kanaMotion tính mức hiện hiệu ứng và centeredKanaText căn giữa chữ đã cắt đến độ rộng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct KanaHeading"
+    },
+    {
+      "id": "class:apps/raylib/screens/BackendScreen.cpp:KanaChart@134:0",
+      "type": "class",
+      "name": "KanaChart",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        134,
+        139
+      ],
+      "summary": "KanaCell giữ chỉ số mục gốc và hình học, KanaHeading giữ nhãn nhóm và vùng đặt, KanaChart gom viewport, ô, nhóm, chiều cao, KanaDialog gom hộp chi tiết và nút. kanaTab đặt nút đổi script, kanaGroup đổi một số mã nhóm sang nhãn. kanaChart ghép các mục Hiragana/Katakana với bảng âm cơ bản, âm đục và phần bổ sung. Trong hàm này, add ghi ô và đánh dấu mục đã xếp, code tính UTF-8 theo script, addGlyph tìm mục rồi đưa vào ô, addTable đặt các ô cho một nhóm. kanaOnScreen áp offset, kanaDialog dựng bố cục thẻ chi tiết, kanaMotion tính mức hiện hiệu ứng và centeredKanaText căn giữa chữ đã cắt đến độ rộng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct KanaChart"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:kanaTab@141:11",
+      "type": "function",
+      "name": "kanaTab",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        141,
+        143
+      ],
+      "summary": "Trả trực tiếp biểu thức {list.x + (katakana ? 120.0f : 0.0f), list.y - 58.0f, 112, 38}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle kanaTab(Rectangle list, bool katakana)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:kanaGroup@145:13",
+      "type": "function",
+      "name": "kanaGroup",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        145,
+        152
+      ],
+      "summary": "KanaCell giữ chỉ số mục gốc và hình học, KanaHeading giữ nhãn nhóm và vùng đặt, KanaChart gom viewport, ô, nhóm, chiều cao, KanaDialog gom hộp chi tiết và nút. kanaTab đặt nút đổi script, kanaGroup đổi một số mã nhóm sang nhãn. kanaChart ghép các mục Hiragana/Katakana với bảng âm cơ bản, âm đục và phần bổ sung. Trong hàm này, add ghi ô và đánh dấu mục đã xếp, code tính UTF-8 theo script, addGlyph tìm mục rồi đưa vào ô, addTable đặt các ô cho một nhóm. kanaOnScreen áp offset, kanaDialog dựng bố cục thẻ chi tiết, kanaMotion tính mức hiện hiệu ứng và centeredKanaText căn giữa chữ đã cắt đến độ rộng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string kanaGroup(const std::string& group)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:kanaChart@154:11",
+      "type": "function",
+      "name": "kanaChart",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        154,
+        234
+      ],
+      "summary": "KanaCell giữ chỉ số mục gốc và hình học, KanaHeading giữ nhãn nhóm và vùng đặt, KanaChart gom viewport, ô, nhóm, chiều cao, KanaDialog gom hộp chi tiết và nút. kanaTab đặt nút đổi script, kanaGroup đổi một số mã nhóm sang nhãn. kanaChart ghép các mục Hiragana/Katakana với bảng âm cơ bản, âm đục và phần bổ sung. Trong hàm này, add ghi ô và đánh dấu mục đã xếp, code tính UTF-8 theo script, addGlyph tìm mục rồi đưa vào ô, addTable đặt các ô cho một nhóm. kanaOnScreen áp offset, kanaDialog dựng bố cục thẻ chi tiết, kanaMotion tính mức hiện hiệu ứng và centeredKanaText căn giữa chữ đã cắt đến độ rộng.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "KanaChart kanaChart(Rectangle viewport, const std::vector<AlphabetEntry>& entries, bool katakana)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:add@182:16",
+      "type": "function",
+      "name": "add",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        182,
+        185
+      ],
+      "summary": "KanaCell giữ chỉ số mục gốc và hình học, KanaHeading giữ nhãn nhóm và vùng đặt, KanaChart gom viewport, ô, nhóm, chiều cao, KanaDialog gom hộp chi tiết và nút. kanaTab đặt nút đổi script, kanaGroup đổi một số mã nhóm sang nhãn. kanaChart ghép các mục Hiragana/Katakana với bảng âm cơ bản, âm đục và phần bổ sung. Trong hàm này, add ghi ô và đánh dấu mục đã xếp, code tính UTF-8 theo script, addGlyph tìm mục rồi đưa vào ô, addTable đặt các ô cho một nhóm. kanaOnScreen áp offset, kanaDialog dựng bố cục thẻ chi tiết, kanaMotion tính mức hiện hiệu ứng và centeredKanaText căn giữa chữ đã cắt đến độ rộng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(std::size_t source, float x, float y, float w)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:code@186:16",
+      "type": "function",
+      "name": "code",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        186,
+        186
+      ],
+      "summary": "KanaCell giữ chỉ số mục gốc và hình học, KanaHeading giữ nhãn nhóm và vùng đặt, KanaChart gom viewport, ô, nhóm, chiều cao, KanaDialog gom hộp chi tiết và nút. kanaTab đặt nút đổi script, kanaGroup đổi một số mã nhóm sang nhãn. kanaChart ghép các mục Hiragana/Katakana với bảng âm cơ bản, âm đục và phần bổ sung. Trong hàm này, add ghi ô và đánh dấu mục đã xếp, code tính UTF-8 theo script, addGlyph tìm mục rồi đưa vào ô, addTable đặt các ô cho một nhóm. kanaOnScreen áp offset, kanaDialog dựng bố cục thẻ chi tiết, kanaMotion tính mức hiện hiệu ứng và centeredKanaText căn giữa chữ đã cắt đến độ rộng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(char32_t hira)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:addGlyph@187:16",
+      "type": "function",
+      "name": "addGlyph",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        187,
+        190
+      ],
+      "summary": "KanaCell giữ chỉ số mục gốc và hình học, KanaHeading giữ nhãn nhóm và vùng đặt, KanaChart gom viewport, ô, nhóm, chiều cao, KanaDialog gom hộp chi tiết và nút. kanaTab đặt nút đổi script, kanaGroup đổi một số mã nhóm sang nhãn. kanaChart ghép các mục Hiragana/Katakana với bảng âm cơ bản, âm đục và phần bổ sung. Trong hàm này, add ghi ô và đánh dấu mục đã xếp, code tính UTF-8 theo script, addGlyph tìm mục rồi đưa vào ô, addTable đặt các ô cho một nhóm. kanaOnScreen áp offset, kanaDialog dựng bố cục thẻ chi tiết, kanaMotion tính mức hiện hiệu ứng và centeredKanaText căn giữa chữ đã cắt đến độ rộng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const std::string& glyph, float x, float y, float w)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:addTable@191:16",
+      "type": "function",
+      "name": "addTable",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        191,
+        200
+      ],
+      "summary": "KanaCell giữ chỉ số mục gốc và hình học, KanaHeading giữ nhãn nhóm và vùng đặt, KanaChart gom viewport, ô, nhóm, chiều cao, KanaDialog gom hộp chi tiết và nút. kanaTab đặt nút đổi script, kanaGroup đổi một số mã nhóm sang nhãn. kanaChart ghép các mục Hiragana/Katakana với bảng âm cơ bản, âm đục và phần bổ sung. Trong hàm này, add ghi ô và đánh dấu mục đã xếp, code tính UTF-8 theo script, addGlyph tìm mục rồi đưa vào ô, addTable đặt các ô cho một nhóm. kanaOnScreen áp offset, kanaDialog dựng bố cục thẻ chi tiết, kanaMotion tính mức hiện hiệu ứng và centeredKanaText căn giữa chữ đã cắt đến độ rộng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const auto& rows, const char* label, float x, float y)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:kanaOnScreen@236:11",
+      "type": "function",
+      "name": "kanaOnScreen",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        236,
+        239
+      ],
+      "summary": "KanaCell giữ chỉ số mục gốc và hình học, KanaHeading giữ nhãn nhóm và vùng đặt, KanaChart gom viewport, ô, nhóm, chiều cao, KanaDialog gom hộp chi tiết và nút. kanaTab đặt nút đổi script, kanaGroup đổi một số mã nhóm sang nhãn. kanaChart ghép các mục Hiragana/Katakana với bảng âm cơ bản, âm đục và phần bổ sung. Trong hàm này, add ghi ô và đánh dấu mục đã xếp, code tính UTF-8 theo script, addGlyph tìm mục rồi đưa vào ô, addTable đặt các ô cho một nhóm. kanaOnScreen áp offset, kanaDialog dựng bố cục thẻ chi tiết, kanaMotion tính mức hiện hiệu ứng và centeredKanaText căn giữa chữ đã cắt đến độ rộng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle kanaOnScreen(Rectangle bounds, Rectangle viewport, float offset)"
+    },
+    {
+      "id": "class:apps/raylib/screens/BackendScreen.cpp:KanaDialog@241:0",
+      "type": "class",
+      "name": "KanaDialog",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        241,
+        243
+      ],
+      "summary": "KanaCell giữ chỉ số mục gốc và hình học, KanaHeading giữ nhãn nhóm và vùng đặt, KanaChart gom viewport, ô, nhóm, chiều cao, KanaDialog gom hộp chi tiết và nút. kanaTab đặt nút đổi script, kanaGroup đổi một số mã nhóm sang nhãn. kanaChart ghép các mục Hiragana/Katakana với bảng âm cơ bản, âm đục và phần bổ sung. Trong hàm này, add ghi ô và đánh dấu mục đã xếp, code tính UTF-8 theo script, addGlyph tìm mục rồi đưa vào ô, addTable đặt các ô cho một nhóm. kanaOnScreen áp offset, kanaDialog dựng bố cục thẻ chi tiết, kanaMotion tính mức hiện hiệu ứng và centeredKanaText căn giữa chữ đã cắt đến độ rộng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct KanaDialog"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:kanaDialog@244:12",
+      "type": "function",
+      "name": "kanaDialog",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        244,
+        249
+      ],
+      "summary": "KanaCell giữ chỉ số mục gốc và hình học, KanaHeading giữ nhãn nhóm và vùng đặt, KanaChart gom viewport, ô, nhóm, chiều cao, KanaDialog gom hộp chi tiết và nút. kanaTab đặt nút đổi script, kanaGroup đổi một số mã nhóm sang nhãn. kanaChart ghép các mục Hiragana/Katakana với bảng âm cơ bản, âm đục và phần bổ sung. Trong hàm này, add ghi ô và đánh dấu mục đã xếp, code tính UTF-8 theo script, addGlyph tìm mục rồi đưa vào ô, addTable đặt các ô cho một nhóm. kanaOnScreen áp offset, kanaDialog dựng bố cục thẻ chi tiết, kanaMotion tính mức hiện hiệu ứng và centeredKanaText căn giữa chữ đã cắt đến độ rộng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "KanaDialog kanaDialog()"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:kanaMotion@251:7",
+      "type": "function",
+      "name": "kanaMotion",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        251,
+        254
+      ],
+      "summary": "KanaCell giữ chỉ số mục gốc và hình học, KanaHeading giữ nhãn nhóm và vùng đặt, KanaChart gom viewport, ô, nhóm, chiều cao, KanaDialog gom hộp chi tiết và nút. kanaTab đặt nút đổi script, kanaGroup đổi một số mã nhóm sang nhãn. kanaChart ghép các mục Hiragana/Katakana với bảng âm cơ bản, âm đục và phần bổ sung. Trong hàm này, add ghi ô và đánh dấu mục đã xếp, code tính UTF-8 theo script, addGlyph tìm mục rồi đưa vào ô, addTable đặt các ô cho một nhóm. kanaOnScreen áp offset, kanaDialog dựng bố cục thẻ chi tiết, kanaMotion tính mức hiện hiệu ứng và centeredKanaText căn giữa chữ đã cắt đến độ rộng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "float kanaMotion(double started)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:centeredKanaText@256:6",
+      "type": "function",
+      "name": "centeredKanaText",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        256,
+        260
+      ],
+      "summary": "KanaCell giữ chỉ số mục gốc và hình học, KanaHeading giữ nhãn nhóm và vùng đặt, KanaChart gom viewport, ô, nhóm, chiều cao, KanaDialog gom hộp chi tiết và nút. kanaTab đặt nút đổi script, kanaGroup đổi một số mã nhóm sang nhãn. kanaChart ghép các mục Hiragana/Katakana với bảng âm cơ bản, âm đục và phần bổ sung. Trong hàm này, add ghi ô và đánh dấu mục đã xếp, code tính UTF-8 theo script, addGlyph tìm mục rồi đưa vào ô, addTable đặt các ô cho một nhóm. kanaOnScreen áp offset, kanaDialog dựng bố cục thẻ chi tiết, kanaMotion tính mức hiện hiệu ứng và centeredKanaText căn giữa chữ đã cắt đến độ rộng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void centeredKanaText(Rectangle bounds, const std::string& label, float y, int size, Color color)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:isTableSection@262:6",
+      "type": "function",
+      "name": "isTableSection",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        262,
+        265
+      ],
+      "summary": "Trả trực tiếp biểu thức section == Section::Levels || section == Section::Accounts || section == Section::Questions || section == Section::Favorites || section == Section::History || section == Section::Statistics.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool isTableSection(Section section)"
+    },
+    {
+      "id": "class:apps/raylib/screens/BackendScreen.cpp:Event@267:0",
+      "type": "class",
+      "name": "Event",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        267,
+        267
+      ],
+      "summary": "Bí danh cho kiểu C++ đã khai báo.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "using Event = BackendScreenEvent::Type;"
+    },
+    {
+      "id": "class:apps/raylib/screens/BackendScreen.cpp:TableAction@268:0",
+      "type": "class",
+      "name": "TableAction",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        268,
+        268
+      ],
+      "summary": "action tạo rectangle nút chuẩn. TableAction mô tả sự kiện, nhãn, offset, yêu cầu selection và nút chính. tableActions cho biết bộ thao tác tương ứng section/vai trò. tableActionBounds chọn bố trí nút theo hàng hoặc cột. isTableSection nhận các section dùng bảng hàng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct TableAction"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:tableActions@270:43",
+      "type": "function",
+      "name": "tableActions",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        270,
+        293
+      ],
+      "summary": "action tạo rectangle nút chuẩn. TableAction mô tả sự kiện, nhãn, offset, yêu cầu selection và nút chính. tableActions cho biết bộ thao tác tương ứng section/vai trò. tableActionBounds chọn bố trí nút theo hàng hoặc cột. isTableSection nhận các section dùng bảng hàng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::initializer_list<TableAction> & tableActions(Section section, UserRole role)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:tableActionBounds@295:11",
+      "type": "function",
+      "name": "tableActionBounds",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        295,
+        299
+      ],
+      "summary": "action tạo rectangle nút chuẩn. TableAction mô tả sự kiện, nhãn, offset, yêu cầu selection và nút chính. tableActions cho biết bộ thao tác tương ứng section/vai trò. tableActionBounds chọn bố trí nút theo hàng hoặc cột. isTableSection nhận các section dùng bảng hàng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle tableActionBounds(Section section, float x, float y, float offset)"
+    },
+    {
+      "id": "class:apps/raylib/screens/BackendScreen.cpp:BackendTableLayout@301:0",
+      "type": "class",
+      "name": "BackendTableLayout",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        301,
+        307
+      ],
+      "summary": "BackendTableLayout giữ vùng clip, vị trí cột, chiều cao hàng, số hàng và độ rộng cột. tableLayout dùng lambda column để đo theo nội dung mẫu, hoặc phân bổ theo trọng số. tableRowBounds tính hình chữ nhật hàng trong viewport. confirmDialog, confirmYes, confirmNo tính layout hộp xác nhận, với kích thước rộng hơn khi thay gói.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct BackendTableLayout"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:tableLayout@309:20",
+      "type": "function",
+      "name": "tableLayout",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        309,
+        341
+      ],
+      "summary": "BackendTableLayout giữ vùng clip, vị trí cột, chiều cao hàng, số hàng và độ rộng cột. tableLayout dùng lambda column để đo theo nội dung mẫu, hoặc phân bổ theo trọng số. tableRowBounds tính hình chữ nhật hàng trong viewport. confirmDialog, confirmYes, confirmNo tính layout hộp xác nhận, với kích thước rộng hơn khi thay gói.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "BackendTableLayout tableLayout(const BackendUiLayout& ui, Section section, const BackendTableData& table)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:column@318:16",
+      "type": "function",
+      "name": "column",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        318,
+        318
+      ],
+      "summary": "BackendTableLayout giữ vùng clip, vị trí cột, chiều cao hàng, số hàng và độ rộng cột. tableLayout dùng lambda column để đo theo nội dung mẫu, hoặc phân bổ theo trọng số. tableRowBounds tính hình chữ nhật hàng trong viewport. confirmDialog, confirmYes, confirmNo tính layout hộp xác nhận, với kích thước rộng hơn khi thay gói.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const char* sample)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:tableRowBounds@343:11",
+      "type": "function",
+      "name": "tableRowBounds",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        343,
+        346
+      ],
+      "summary": "BackendTableLayout giữ vùng clip, vị trí cột, chiều cao hàng, số hàng và độ rộng cột. tableLayout dùng lambda column để đo theo nội dung mẫu, hoặc phân bổ theo trọng số. tableRowBounds tính hình chữ nhật hàng trong viewport. confirmDialog, confirmYes, confirmNo tính layout hộp xác nhận, với kích thước rộng hơn khi thay gói.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle tableRowBounds(const BackendTableLayout& ui, std::size_t visibleRow)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:confirmDialog@348:11",
+      "type": "function",
+      "name": "confirmDialog",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        348,
+        350
+      ],
+      "summary": "Trả trực tiếp biểu thức package ? UiLayout::centeredDialog(700, 360, 20) : UiLayout::centeredDialog(460, 220, 20).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle confirmDialog(bool package)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:confirmYes@351:11",
+      "type": "function",
+      "name": "confirmYes",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        351,
+        351
+      ],
+      "summary": "Trả trực tiếp biểu thức {d.x+d.width-236.0f,d.y+d.height-58.0f,104,38}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle confirmYes(Rectangle d)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:confirmNo@352:11",
+      "type": "function",
+      "name": "confirmNo",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        352,
+        352
+      ],
+      "summary": "Trả trực tiếp biểu thức {d.x+d.width-120.0f,d.y+d.height-58.0f,96,38}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle confirmNo(Rectangle d)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::click@356:6",
+      "type": "function",
+      "name": "BackendScreen::click",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        356,
+        358
+      ],
+      "summary": "Trả trực tiếp biểu thức UiInput::click(r).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool BackendScreen::click(Rectangle r)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::button@359:6",
+      "type": "function",
+      "name": "BackendScreen::button",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        359,
+        361
+      ],
+      "summary": "BackendScreen::click bọc UiInput::click. button vẽ nút cơ bản bằng theme. controlButton vẽ nút phản ánh đúng focus và tình trạng modal. tab tạo thứ tự focus theo data và section, đồng thời cuộn tới đáp án quiz đang focus nếu cần.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void BackendScreen::button(Rectangle r, const char* label, bool primary, bool enabled)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::controlButton@362:6",
+      "type": "function",
+      "name": "BackendScreen::controlButton",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        362,
+        364
+      ],
+      "summary": "BackendScreen::click bọc UiInput::click. button vẽ nút cơ bản bằng theme. controlButton vẽ nút phản ánh đúng focus và tình trạng modal. tab tạo thứ tự focus theo data và section, đồng thời cuộn tới đáp án quiz đang focus nếu cần.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void BackendScreen::controlButton(int control, Rectangle r, const char* label, bool primary, bool enabled) const"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::tab@366:6",
+      "type": "function",
+      "name": "BackendScreen::tab",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        366,
+        392
+      ],
+      "summary": "BackendScreen::click bọc UiInput::click. button vẽ nút cơ bản bằng theme. controlButton vẽ nút phản ánh đúng focus và tình trạng modal. tab tạo thứ tự focus theo data và section, đồng thời cuộn tới đáp án quiz đang focus nếu cần.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool BackendScreen::tab(Section section, UserRole role, const BackendTableData& table, const std::vector<AlphabetEntry>& alphabet, const BackendActivityState& activity, const std::string& message)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::navigate@394:6",
+      "type": "function",
+      "name": "BackendScreen::navigate",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        394,
+        406
+      ],
+      "summary": "navigate lưu selection và offset của section cũ, đóng modal rồi khôi phục vị trí section mới. revalidate kiểm tra ID còn trong bảng, bảng chữ hoặc bộ lọc vai trò. reset xóa trạng thái của phiên UI, gồm positions, form, cuộn, lựa chọn và modal.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void BackendScreen::navigate(Section section)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::revalidate@408:6",
+      "type": "function",
+      "name": "BackendScreen::revalidate",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        408,
+        422
+      ],
+      "summary": "navigate lưu selection và offset của section cũ, đóng modal rồi khôi phục vị trí section mới. revalidate kiểm tra ID còn trong bảng, bảng chữ hoặc bộ lọc vai trò. reset xóa trạng thái của phiên UI, gồm positions, form, cuộn, lựa chọn và modal.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void BackendScreen::revalidate(const BackendTableData& table, const std::vector<AlphabetEntry>& alphabet)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::reset@424:6",
+      "type": "function",
+      "name": "BackendScreen::reset",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        424,
+        440
+      ],
+      "summary": "navigate lưu selection và offset của section cũ, đóng modal rồi khôi phục vị trí section mới. revalidate kiểm tra ID còn trong bảng, bảng chữ hoặc bộ lọc vai trò. reset xóa trạng thái của phiên UI, gồm positions, form, cuộn, lựa chọn và modal.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void BackendScreen::reset() noexcept"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::update@442:20",
+      "type": "function",
+      "name": "BackendScreen::update",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        442,
+        534
+      ],
+      "summary": "update ưu tiên modal kana, chi tiết hàng, xác nhận và form, rồi xử lý gói dữ liệu, refresh, Review, Quiz, lọc và chọn hàng. Phần chọn ID hiện hành đi qua lambda idAt. confirm ghi sự kiện chờ xác nhận, updateConfirmation hủy hoặc phát sự kiện. updateActions tra khai báo nút cho trang, mở form tạo, hỏi xác nhận xóa hoặc phát sự kiện đích.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "BackendScreenEvent BackendScreen::update(Section section, UserRole role, const std::vector<AlphabetEntry>& alphabet, const BackendTableData& table, const BackendActivityState& activity, const std::string& message)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:idAt@505:20",
+      "type": "function",
+      "name": "idAt",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        505,
+        505
+      ],
+      "summary": "update ưu tiên modal kana, chi tiết hàng, xác nhận và form, rồi xử lý gói dữ liệu, refresh, Review, Quiz, lọc và chọn hàng. Phần chọn ID hiện hành đi qua lambda idAt. confirm ghi sự kiện chờ xác nhận, updateConfirmation hủy hoặc phát sự kiện. updateActions tra khai báo nút cho trang, mở form tạo, hỏi xác nhận xóa hoặc phát sự kiện đích.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(std::size_t i) -> const BackendId&"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::confirm@536:6",
+      "type": "function",
+      "name": "BackendScreen::confirm",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        536,
+        539
+      ],
+      "summary": "update ưu tiên modal kana, chi tiết hàng, xác nhận và form, rồi xử lý gói dữ liệu, refresh, Review, Quiz, lọc và chọn hàng. Phần chọn ID hiện hành đi qua lambda idAt. confirm ghi sự kiện chờ xác nhận, updateConfirmation hủy hoặc phát sự kiện. updateActions tra khai báo nút cho trang, mở form tạo, hỏi xác nhận xóa hoặc phát sự kiện đích.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void BackendScreen::confirm(BackendScreenEvent event, std::string title, std::string message)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::updateConfirmation@541:20",
+      "type": "function",
+      "name": "BackendScreen::updateConfirmation",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        541,
+        554
+      ],
+      "summary": "update ưu tiên modal kana, chi tiết hàng, xác nhận và form, rồi xử lý gói dữ liệu, refresh, Review, Quiz, lọc và chọn hàng. Phần chọn ID hiện hành đi qua lambda idAt. confirm ghi sự kiện chờ xác nhận, updateConfirmation hủy hoặc phát sự kiện. updateActions tra khai báo nút cho trang, mở form tạo, hỏi xác nhận xóa hoặc phát sự kiện đích.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "BackendScreenEvent BackendScreen::updateConfirmation()"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::updateActions@556:20",
+      "type": "function",
+      "name": "BackendScreen::updateActions",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        556,
+        568
+      ],
+      "summary": "update ưu tiên modal kana, chi tiết hàng, xác nhận và form, rồi xử lý gói dữ liệu, refresh, Review, Quiz, lọc và chọn hàng. Phần chọn ID hiện hành đi qua lambda idAt. confirm ghi sự kiện chờ xác nhận, updateConfirmation hủy hoặc phát sự kiện. updateActions tra khai báo nút cho trang, mở form tạo, hỏi xác nhận xóa hoặc phát sự kiện đích.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "BackendScreenEvent BackendScreen::updateActions(Section section, UserRole role, float x, float y)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::drawStatisticsCards@570:6",
+      "type": "function",
+      "name": "BackendScreen::drawStatisticsCards",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        570,
+        590
+      ],
+      "summary": "drawStatisticsCards vẽ số lượng theo nhóm học liệu. drawTablePage vẽ cột/hàng, metadata riêng của Favorites/History, thanh cuộn và nút chi tiết. Lambda drawCell cắt nhãn theo độ rộng cột. drawRowDetails vẽ bản ghi đầy đủ trong modal có clip và cuộn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void BackendScreen::drawStatisticsCards(Rectangle content, const BackendActivityState& activity) const"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::drawTablePage@592:6",
+      "type": "function",
+      "name": "BackendScreen::drawTablePage",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        592,
+        676
+      ],
+      "summary": "drawStatisticsCards vẽ số lượng theo nhóm học liệu. drawTablePage vẽ cột/hàng, metadata riêng của Favorites/History, thanh cuộn và nút chi tiết. Lambda drawCell cắt nhãn theo độ rộng cột. drawRowDetails vẽ bản ghi đầy đủ trong modal có clip và cuộn.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void BackendScreen::drawTablePage(Rectangle content, Rectangle list, Section section, const BackendTableData& table, const std::vector<std::size_t>* sourceRows, bool statisticsPage) const"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:drawCell@625:20",
+      "type": "function",
+      "name": "drawCell",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        625,
+        628
+      ],
+      "summary": "drawStatisticsCards vẽ số lượng theo nhóm học liệu. drawTablePage vẽ cột/hàng, metadata riêng của Favorites/History, thanh cuộn và nút chi tiết. Lambda drawCell cắt nhãn theo độ rộng cột. drawRowDetails vẽ bản ghi đầy đủ trong modal có clip và cuộn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const std::string& value, float x, float width, int top, int size, Color color)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::updateAlphabet@678:6",
+      "type": "function",
+      "name": "BackendScreen::updateAlphabet",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        678,
+        772
+      ],
+      "summary": "updateAlphabet đổi tab, cuộn, chọn ô, hỗ trợ phím điều hướng và quản lý modal/ghi chú. Các lambda find, reveal và open tìm ô bằng ID, cuộn tới ô và mở chi tiết. drawAlphabetPage vẽ nhóm kana, ô, trạng thái focus và chi tiết kana. drawActions vẽ hành động học tập, bảng hoặc chuyển gói và xác nhận. draw điều phối các trang con rồi vẽ lớp thông báo/form/chi tiết theo trạng thái.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void BackendScreen::updateAlphabet(Rectangle list, const std::vector<AlphabetEntry>& entries)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:find@680:16",
+      "type": "function",
+      "name": "find",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        680,
+        683
+      ],
+      "summary": "updateAlphabet đổi tab, cuộn, chọn ô, hỗ trợ phím điều hướng và quản lý modal/ghi chú. Các lambda find, reveal và open tìm ô bằng ID, cuộn tới ô và mở chi tiết. drawAlphabetPage vẽ nhóm kana, ô, trạng thái focus và chi tiết kana. drawActions vẽ hành động học tập, bảng hoặc chuyển gói và xác nhận. draw điều phối các trang con rồi vẽ lớp thông báo/form/chi tiết theo trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const BackendId& id)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:reveal@684:16",
+      "type": "function",
+      "name": "reveal",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        684,
+        689
+      ],
+      "summary": "updateAlphabet đổi tab, cuộn, chọn ô, hỗ trợ phím điều hướng và quản lý modal/ghi chú. Các lambda find, reveal và open tìm ô bằng ID, cuộn tới ô và mở chi tiết. drawAlphabetPage vẽ nhóm kana, ô, trạng thái focus và chi tiết kana. drawActions vẽ hành động học tập, bảng hoặc chuyển gói và xác nhận. draw điều phối các trang con rồi vẽ lớp thông báo/form/chi tiết theo trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const KanaCell& cell)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:open@734:16",
+      "type": "function",
+      "name": "open",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        734,
+        741
+      ],
+      "summary": "updateAlphabet đổi tab, cuộn, chọn ô, hỗ trợ phím điều hướng và quản lý modal/ghi chú. Các lambda find, reveal và open tìm ô bằng ID, cuộn tới ô và mở chi tiết. drawAlphabetPage vẽ nhóm kana, ô, trạng thái focus và chi tiết kana. drawActions vẽ hành động học tập, bảng hoặc chuyển gói và xác nhận. draw điều phối các trang con rồi vẽ lớp thông báo/form/chi tiết theo trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const KanaCell& cell)"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::drawAlphabetPage@774:6",
+      "type": "function",
+      "name": "BackendScreen::drawAlphabetPage",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        774,
+        860
+      ],
+      "summary": "updateAlphabet đổi tab, cuộn, chọn ô, hỗ trợ phím điều hướng và quản lý modal/ghi chú. Các lambda find, reveal và open tìm ô bằng ID, cuộn tới ô và mở chi tiết. drawAlphabetPage vẽ nhóm kana, ô, trạng thái focus và chi tiết kana. drawActions vẽ hành động học tập, bảng hoặc chuyển gói và xác nhận. draw điều phối các trang con rồi vẽ lớp thông báo/form/chi tiết theo trạng thái.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void BackendScreen::drawAlphabetPage(Rectangle list, const std::vector<AlphabetEntry>& entries) const"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::drawActions@862:6",
+      "type": "function",
+      "name": "BackendScreen::drawActions",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        862,
+        899
+      ],
+      "summary": "updateAlphabet đổi tab, cuộn, chọn ô, hỗ trợ phím điều hướng và quản lý modal/ghi chú. Các lambda find, reveal và open tìm ô bằng ID, cuộn tới ô và mở chi tiết. drawAlphabetPage vẽ nhóm kana, ô, trạng thái focus và chi tiết kana. drawActions vẽ hành động học tập, bảng hoặc chuyển gói và xác nhận. draw điều phối các trang con rồi vẽ lớp thông báo/form/chi tiết theo trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void BackendScreen::drawActions(Rectangle content, Rectangle helper, float actionX, float actionY, Section section, UserRole role, const std::string& message, bool messageError, const BackendActivityState& activity) const"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::draw@901:6",
+      "type": "function",
+      "name": "BackendScreen::draw",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        901,
+        935
+      ],
+      "summary": "updateAlphabet đổi tab, cuộn, chọn ô, hỗ trợ phím điều hướng và quản lý modal/ghi chú. Các lambda find, reveal và open tìm ô bằng ID, cuộn tới ô và mở chi tiết. drawAlphabetPage vẽ nhóm kana, ô, trạng thái focus và chi tiết kana. drawActions vẽ hành động học tập, bảng hoặc chuyển gói và xác nhận. draw điều phối các trang con rồi vẽ lớp thông báo/form/chi tiết theo trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void BackendScreen::draw(Section section, UserRole role, const std::vector<AlphabetEntry>& entries, const BackendTableData& table, const std::string& message, bool messageError, const BackendActivityState& activity) const"
+    },
+    {
+      "id": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::drawRowDetails@937:6",
+      "type": "function",
+      "name": "BackendScreen::drawRowDetails",
+      "filePath": "apps/raylib/screens/BackendScreen.cpp",
+      "lineRange": [
+        937,
+        956
+      ],
+      "summary": "drawStatisticsCards vẽ số lượng theo nhóm học liệu. drawTablePage vẽ cột/hàng, metadata riêng của Favorites/History, thanh cuộn và nút chi tiết. Lambda drawCell cắt nhãn theo độ rộng cột. drawRowDetails vẽ bản ghi đầy đủ trong modal có clip và cuộn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void BackendScreen::drawRowDetails(const BackendTableData& table) const"
+    },
+    {
+      "id": "file:apps/raylib/screens/BackendScreen.h",
+      "type": "file",
+      "name": "BackendScreen.h",
+      "filePath": "apps/raylib/screens/BackendScreen.h",
+      "summary": "Hợp đồng màn dùng chung của Levels, Accounts, Alphabet, Questions, Packages, Favorites, History, Review, Quiz và Statistics. Header dùng DTO backend, variant ID, FolderField, FormFields, Section và input raylib.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:apps/raylib/screens/BackendScreen.h:BackendId@16:0",
+      "type": "class",
+      "name": "BackendId",
+      "filePath": "apps/raylib/screens/BackendScreen.h",
+      "lineRange": [
+        16,
+        16
+      ],
+      "summary": "BackendId mang một trong các kiểu ID hoặc monostate. BackendTableRow chứa ID, vector nội dung cột và vai trò tùy chọn. BackendTableData chứa tiêu đề và các hàng. BackendActivityState chứa dữ liệu Review, Quiz và thống kê để vẽ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "using BackendId = std::variant<std::monostate, LevelId, UserId, AlphabetId, QuestionId, ResourceId, HistoryId, AttemptId>;"
+    }
+  ],
+  "edges": [
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::~AppController@16:5",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::~AppController@51:1",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::run@17:9",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::run@17:9",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::run@53:5",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "class:apps/raylib/app/AppController.h:AppController::ViewState@21:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::initializeWindow@62:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::initializeWindow@62:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::initializeWindow@70:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::initializeApplication@63:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::initializeApplication@63:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::initializeApplication@100:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::handleStartup@64:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::handleStartup@64:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::handleStartup@128:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::finishInitialization@65:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::finishInitialization@65:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::finishInitialization@114:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::processFrame@66:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::processFrame@66:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::drawFrame@67:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::drawFrame@67:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::drawFrame@270:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::drawScene@68:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::drawScene@68:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::drawScene@276:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::shutdownWindow@69:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::shutdownWindow@69:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::shutdownWindow@304:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::handleMainScreenEvent@70:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::handleMainScreenEvent@70:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::handleMainScreenEvent@204:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::updateContent@71:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::updateContent@71:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::updateContent@246:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::contentTab@72:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::contentTab@72:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::contentTab@195:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::contentModal@73:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::contentModal@73:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::contentModal@191:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::navigate@74:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::navigate@74:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::navigate@256:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::handleLoginEvent@75:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::handleLoginEvent@75:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::handleLoginEvent@314:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::performPendingLogin@76:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::performPendingLogin@76:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::performPendingLogin@338:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::requestClose@77:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::requestClose@77:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::requestClose@467:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::retrySaveAndClose@78:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::retrySaveAndClose@78:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::retrySaveAndClose@488:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::discardAndClose@79:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::discardAndClose@79:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::discardAndClose@515:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::cancelClose@80:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::cancelClose@80:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::cancelClose@531:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::handleResourcesEvent@81:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::handleResourcesEvent@81:10",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::refreshResources@82:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::refreshResources@82:10",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:AppController::refreshResources@6:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::showResourceResults@83:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::showResourceResults@83:10",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:AppController::showResourceResults@16:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::refreshDashboard@84:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::refreshDashboard@84:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::refreshDashboard@380:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::refreshSelectedFavoriteState@85:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::refreshSelectedFavoriteState@85:10",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:AppController::refreshSelectedFavoriteState@162:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::refreshBackendSection@86:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::refreshBackendSection@86:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::refreshBackendSection@427:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::refreshAdminBackendSection@87:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::refreshAdminBackendSection@87:10",
+      "target": "function:apps/raylib/app/AdminActions.cpp:AppController::refreshAdminBackendSection@14:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::refreshLearnerBackendSection@88:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::refreshLearnerBackendSection@88:10",
+      "target": "function:apps/raylib/app/StudyActions.cpp:AppController::refreshLearnerBackendSection@35:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::handleBackendLearningEvent@89:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::handleBackendLearningEvent@89:10",
+      "target": "function:apps/raylib/app/StudyActions.cpp:AppController::handleBackendLearningEvent@135:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::handleBackendEvent@90:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::handleBackendEvent@90:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::handleBackendEvent@452:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::handleAdminEvent@91:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::handleAdminEvent@91:10",
+      "target": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "target": "function:apps/raylib/app/AppController.h:AppController::reportBackend@92:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.h:AppController::reportBackend@92:10",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/app/ResourceActions.cpp",
+      "target": "file:apps/raylib/app/AppController.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/app/ResourceActions.cpp",
+      "target": "file:include/pbl2/InputLimits.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/app/ResourceActions.cpp",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:AppController::refreshResources@6:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::refreshResources@6:6",
+      "target": "function:src/application/Application.cpp:Application::levels@226:28",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.levels tại dòng 7.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::refreshResources@6:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::setSearch@703:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resourcesScreen_.setSearch tại dòng 12.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::refreshResources@6:6",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:AppController::showResourceResults@16:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi showResourceResults tại dòng 13.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::refreshResources@6:6",
+      "target": "function:src/application/Application.cpp:Application::search@242:32",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.search tại dòng 13.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/app/ResourceActions.cpp",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:AppController::showResourceResults@16:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::showResourceResults@16:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::clearSelection@708:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resourcesScreen_.clearSelection tại dòng 18.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::showResourceResults@16:6",
+      "target": "function:src/application/Application.cpp:Application::resource@236:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.resource tại dòng 36.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::showResourceResults@16:6",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:AppController::refreshSelectedFavoriteState@162:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi refreshSelectedFavoriteState tại dòng 40.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::showResourceResults@16:6",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:clear@17:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/app/ResourceActions.cpp",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:src/application/Application.cpp:Application::resource@236:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.resource tại dòng 68.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::setEditing@675:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resourcesScreen_.setEditing tại dòng 70.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:src/application/Application.cpp:Application::submitSearch@250:32",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.submitSearch tại dòng 79.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:src/application/Application.cpp:Application::search@242:32",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.search tại dòng 79.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:src/application/Application.cpp:Application::resource@236:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.resource tại dòng 84.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:AppController::refreshSelectedFavoriteState@162:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi refreshSelectedFavoriteState tại dòng 87.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::clearSelection@708:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resourcesScreen_.clearSelection tại dòng 90.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:src/application/Application.cpp:Application::removeFavorite@565:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.removeFavorite tại dòng 103.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:src/application/Application.cpp:Application::addFavorite@559:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.addFavorite tại dòng 103.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:AppController::refreshSelectedFavoriteState@162:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi refreshSelectedFavoriteState tại dòng 105.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:src/application/Application.cpp:Application::removeResource@541:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.removeResource tại dòng 109.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::clearSelection@708:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resourcesScreen_.clearSelection tại dòng 112.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:AppController::refreshResources@6:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi refreshResources tại dòng 115.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:src/application/Application.cpp:Application::createVocabulary@451:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.createVocabulary tại dòng 136.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:src/application/Application.cpp:Application::updateVocabulary@459:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.updateVocabulary tại dòng 136.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:src/application/Application.cpp:Application::createGrammar@465:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.createGrammar tại dòng 140.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:src/application/Application.cpp:Application::updateGrammar@473:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.updateGrammar tại dòng 140.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:src/application/Application.cpp:Application::createKanji@479:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.createKanji tại dòng 145.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:src/application/Application.cpp:Application::updateKanji@487:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.updateKanji tại dòng 145.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::closeForm@714:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resourcesScreen_.closeForm tại dòng 152.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:AppController::refreshResources@6:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi refreshResources tại dòng 154.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:report@51:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/app/ResourceActions.cpp",
+      "target": "class:apps/raylib/app/ResourceActions.cpp:Field@121:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::handleResourcesEvent@50:6",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:value@123:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/app/ResourceActions.cpp",
+      "target": "function:apps/raylib/app/ResourceActions.cpp:AppController::refreshSelectedFavoriteState@162:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/ResourceActions.cpp:AppController::refreshSelectedFavoriteState@162:6",
+      "target": "function:src/application/Application.cpp:Application::favorites@264:37",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.favorites tại dòng 165.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/app/StudyActions.cpp",
+      "target": "file:apps/raylib/app/AppController.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/app/StudyActions.cpp",
+      "target": "function:apps/raylib/app/StudyActions.cpp:formatUtcTimestamp@7:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/app/StudyActions.cpp",
+      "target": "function:apps/raylib/app/StudyActions.cpp:typeName@19:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/app/StudyActions.cpp",
+      "target": "function:apps/raylib/app/StudyActions.cpp:joinMetadata@28:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/app/StudyActions.cpp",
+      "target": "function:apps/raylib/app/StudyActions.cpp:AppController::refreshLearnerBackendSection@35:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/StudyActions.cpp:AppController::refreshLearnerBackendSection@35:6",
+      "target": "function:src/application/Application.cpp:Application::favorites@264:37",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.favorites tại dòng 43.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/StudyActions.cpp:AppController::refreshLearnerBackendSection@35:6",
+      "target": "function:apps/raylib/app/StudyActions.cpp:joinMetadata@28:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi joinMetadata tại dòng 48.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/StudyActions.cpp:AppController::refreshLearnerBackendSection@35:6",
+      "target": "function:apps/raylib/app/StudyActions.cpp:typeName@19:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi typeName tại dòng 48.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/StudyActions.cpp:AppController::refreshLearnerBackendSection@35:6",
+      "target": "function:src/application/Application.cpp:Application::history@271:36",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.history tại dòng 57.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/StudyActions.cpp:AppController::refreshLearnerBackendSection@35:6",
+      "target": "function:src/application/Application.cpp:Application::resource@236:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.resource tại dòng 69.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/StudyActions.cpp:AppController::refreshLearnerBackendSection@35:6",
+      "target": "function:apps/raylib/app/StudyActions.cpp:typeName@19:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi typeName tại dòng 76.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/StudyActions.cpp:AppController::refreshLearnerBackendSection@35:6",
+      "target": "function:apps/raylib/app/StudyActions.cpp:joinMetadata@28:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi joinMetadata tại dòng 77.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/StudyActions.cpp:AppController::refreshLearnerBackendSection@35:6",
+      "target": "function:apps/raylib/app/StudyActions.cpp:formatUtcTimestamp@7:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi formatUtcTimestamp tại dòng 79.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/StudyActions.cpp:AppController::refreshLearnerBackendSection@35:6",
+      "target": "function:src/application/Application.cpp:Application::review@297:21",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.review tại dòng 84.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/StudyActions.cpp:AppController::refreshLearnerBackendSection@35:6",
+      "target": "function:src/application/Application.cpp:Application::resource@236:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.resource tại dòng 88.",
+      "weight": 0.8
+    }
+  ]
+}

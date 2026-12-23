@@ -1,0 +1,1794 @@
+{
+  "nodes": [
+    {
+      "id": "function:tests/test_raylib_state.cpp:readBytes@137:13",
+      "type": "function",
+      "name": "readBytes",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        137,
+        141
+      ],
+      "summary": "click đặt tọa độ, press đặt phím, paste mô phỏng Ctrl+V, backTab mô phỏng Shift+Tab, selectAll mô phỏng Ctrl+A. login đưa username và password qua input rồi xác nhận vào phiên. readBytes đọc file để so sánh trạng thái đã lưu. wheelAt tạo wheel event tại điểm chỉ định, resizeFrame cập nhật cả kích thước giả lập lẫn cửa sổ thật.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string readBytes(const fs::path& file)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:startupRecovery@143:6",
+      "type": "function",
+      "name": "startupRecovery",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        143,
+        190
+      ],
+      "summary": "startupRecovery thử thiếu thư mục, kho sai, kho đang bận và tạo kho trống ở đường dẫn Unicode. accountSelectionAndForm thử chọn theo ID, mở/hủy form, giữ trạng thái đúng sau khi danh sách đổi và xử lý trạng thái khóa. searchAndScroll kiểm tra edit/submit/preview, filter, sort, cuộn và chọn hàng đúng. searchHistoryReplay đi giữa History và Resources, thử khôi phục bộ lọc, thứ tự, chế độ ID và dữ liệu lịch sử cũ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void startupRecovery()"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:open@155:16",
+      "type": "function",
+      "name": "open",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        155,
+        160
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const fs::path& folder)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:accountSelectionAndForm@192:6",
+      "type": "function",
+      "name": "accountSelectionAndForm",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        192,
+        255
+      ],
+      "summary": "startupRecovery thử thiếu thư mục, kho sai, kho đang bận và tạo kho trống ở đường dẫn Unicode. accountSelectionAndForm thử chọn theo ID, mở/hủy form, giữ trạng thái đúng sau khi danh sách đổi và xử lý trạng thái khóa. searchAndScroll kiểm tra edit/submit/preview, filter, sort, cuộn và chọn hàng đúng. searchHistoryReplay đi giữa History và Resources, thử khôi phục bộ lọc, thứ tự, chế độ ID và dữ liệu lịch sử cũ.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void accountSelectionAndForm()"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:update@209:16",
+      "type": "function",
+      "name": "update",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        209,
+        212
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(InputFrame frame = {})"
+    },
+    {
+      "id": "class:tests/test_raylib_state.cpp:Event@213:0",
+      "type": "class",
+      "name": "Event",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        213,
+        213
+      ],
+      "summary": "Bí danh cho kiểu C++ đã khai báo.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "using Event = BackendScreenEvent::Type;"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:searchAndScroll@257:6",
+      "type": "function",
+      "name": "searchAndScroll",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        257,
+        296
+      ],
+      "summary": "startupRecovery thử thiếu thư mục, kho sai, kho đang bận và tạo kho trống ở đường dẫn Unicode. accountSelectionAndForm thử chọn theo ID, mở/hủy form, giữ trạng thái đúng sau khi danh sách đổi và xử lý trạng thái khóa. searchAndScroll kiểm tra edit/submit/preview, filter, sort, cuộn và chọn hàng đúng. searchHistoryReplay đi giữa History và Resources, thử khôi phục bộ lọc, thứ tự, chế độ ID và dữ liệu lịch sử cũ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void searchAndScroll()"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:update@265:16",
+      "type": "function",
+      "name": "update",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        265,
+        268
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(InputFrame frame = {})"
+    },
+    {
+      "id": "class:tests/test_raylib_state.cpp:Event@269:0",
+      "type": "class",
+      "name": "Event",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        269,
+        269
+      ],
+      "summary": "Bí danh cho kiểu C++ đã khai báo.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "using Event = ResourcesEvent::Type;"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "type": "function",
+      "name": "searchHistoryReplay",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        298,
+        396
+      ],
+      "summary": "startupRecovery thử thiếu thư mục, kho sai, kho đang bận và tạo kho trống ở đường dẫn Unicode. accountSelectionAndForm thử chọn theo ID, mở/hủy form, giữ trạng thái đúng sau khi danh sách đổi và xử lý trạng thái khóa. searchAndScroll kiểm tra edit/submit/preview, filter, sort, cuộn và chọn hàng đúng. searchHistoryReplay đi giữa History và Resources, thử khôi phục bộ lọc, thứ tự, chế độ ID và dữ liệu lịch sử cũ.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void searchHistoryReplay()"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:ids@313:16",
+      "type": "function",
+      "name": "ids",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        313,
+        317
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const RaylibStateTest& ui)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:replaceQuery@356:16",
+      "type": "function",
+      "name": "replaceQuery",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        356,
+        361
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const char* text)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:quizResizeAndCloseKeys@398:6",
+      "type": "function",
+      "name": "quizResizeAndCloseKeys",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        398,
+        423
+      ],
+      "summary": "quizResizeAndCloseKeys kiểm tra chọn đáp án vào câu đúng sau thay kích thước và ánh xạ phím dialog đóng. controllerInput đi qua login thiếu dữ liệu, focus, menu, chỉnh/hủy form, chuyển màn và đăng xuất. changePasswordFlow kiểm tra focus và che mật khẩu, thông báo lỗi, luồng pending/retry, xóa trường và đăng nhập sau reload.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void quizResizeAndCloseKeys()"
+    },
+    {
+      "id": "class:tests/test_raylib_state.cpp:Event@399:0",
+      "type": "class",
+      "name": "Event",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        399,
+        399
+      ],
+      "summary": "Bí danh cho kiểu C++ đã khai báo.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "using Event = BackendScreenEvent::Type;"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "type": "function",
+      "name": "controllerInput",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        425,
+        475
+      ],
+      "summary": "quizResizeAndCloseKeys kiểm tra chọn đáp án vào câu đúng sau thay kích thước và ánh xạ phím dialog đóng. controllerInput đi qua login thiếu dữ liệu, focus, menu, chỉnh/hủy form, chuyển màn và đăng xuất. changePasswordFlow kiểm tra focus và che mật khẩu, thông báo lỗi, luồng pending/retry, xóa trường và đăng nhập sau reload.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void controllerInput()"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "type": "function",
+      "name": "changePasswordFlow",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        477,
+        562
+      ],
+      "summary": "quizResizeAndCloseKeys kiểm tra chọn đáp án vào câu đúng sau thay kích thước và ánh xạ phím dialog đóng. controllerInput đi qua login thiếu dữ liệu, focus, menu, chỉnh/hủy form, chuyển màn và đăng xuất. changePasswordFlow kiểm tra focus và che mật khẩu, thông báo lỗi, luồng pending/retry, xóa trường và đăng nhập sau reload.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void changePasswordFlow()"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:fill@490:10",
+      "type": "function",
+      "name": "fill",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        490,
+        497
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const char* current, const char* replacement, const char* confirmation)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:open@498:10",
+      "type": "function",
+      "name": "open",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        498,
+        501
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "[]"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "type": "function",
+      "name": "packageClipboardAndRows",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        564,
+        607
+      ],
+      "summary": "packageClipboardAndRows thử đường dẫn Unicode qua clipboard, tab tới nút package và xác nhận thao tác trên tài khoản đã chọn. packageOverwrite kiểm tra hộp xác nhận liệt kê giao nhau, cập nhật danh sách khi đích đổi, chặn thư mục chồng lấn và nhập gói hợp lệ vào kho khác. learningConfirmations kiểm tra hủy/xác nhận xóa history, user khác giữ dòng riêng, quiz chưa làm hết, nộp/làm lại/dừng và lịch sử attempt sau reload.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void packageClipboardAndRows()"
+    },
+    {
+      "id": "class:tests/test_raylib_state.cpp:Event@565:0",
+      "type": "class",
+      "name": "Event",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        565,
+        565
+      ],
+      "summary": "Bí danh cho kiểu C++ đã khai báo.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "using Event = BackendScreenEvent::Type;"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:update@569:16",
+      "type": "function",
+      "name": "update",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        569,
+        572
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(InputFrame frame)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:packageOverwrite@609:6",
+      "type": "function",
+      "name": "packageOverwrite",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        609,
+        698
+      ],
+      "summary": "packageClipboardAndRows thử đường dẫn Unicode qua clipboard, tab tới nút package và xác nhận thao tác trên tài khoản đã chọn. packageOverwrite kiểm tra hộp xác nhận liệt kê giao nhau, cập nhật danh sách khi đích đổi, chặn thư mục chồng lấn và nhập gói hợp lệ vào kho khác. learningConfirmations kiểm tra hủy/xác nhận xóa history, user khác giữ dòng riêng, quiz chưa làm hết, nộp/làm lại/dừng và lịch sử attempt sau reload.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void packageOverwrite()"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:setPath@623:16",
+      "type": "function",
+      "name": "setPath",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        623,
+        631
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const fs::path& path)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:learningConfirmations@700:6",
+      "type": "function",
+      "name": "learningConfirmations",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        700,
+        775
+      ],
+      "summary": "packageClipboardAndRows thử đường dẫn Unicode qua clipboard, tab tới nút package và xác nhận thao tác trên tài khoản đã chọn. packageOverwrite kiểm tra hộp xác nhận liệt kê giao nhau, cập nhật danh sách khi đích đổi, chặn thư mục chồng lấn và nhập gói hợp lệ vào kho khác. learningConfirmations kiểm tra hủy/xác nhận xóa history, user khác giữ dòng riêng, quiz chưa làm hết, nộp/làm lại/dừng và lịch sử attempt sau reload.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void learningConfirmations()"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:quizActionY@711:16",
+      "type": "function",
+      "name": "quizActionY",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        711,
+        714
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "[]"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:primary@715:16",
+      "type": "function",
+      "name": "primary",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        715,
+        715
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "[]"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:stop@716:16",
+      "type": "function",
+      "name": "stop",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        716,
+        716
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "[]"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:next@718:16",
+      "type": "function",
+      "name": "next",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        718,
+        718
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "[]"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:workspaceSmoke@777:6",
+      "type": "function",
+      "name": "workspaceSmoke",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        777,
+        964
+      ],
+      "summary": "workspaceSmoke qua các màn Learner/Admin, tạo–sửa–xóa ba loại học liệu, tập thao tác level/kana/question, rồi tra cứu, lưu favorite và ôn. corpusSmoke tạo tập lớn giả lập để kiểm tra cuộn chọn, số câu active khi đổi level và bắt đầu quiz với mười câu. longField thử chạm mốc 8192 byte, viewport ngang theo con trỏ, di chuyển/cắt tại biên UTF-8.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void workspaceSmoke()"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:action@787:16",
+      "type": "function",
+      "name": "action",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        787,
+        787
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(float offset)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:firstRow@788:16",
+      "type": "function",
+      "name": "firstRow",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        788,
+        788
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "[]"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:confirm@789:16",
+      "type": "function",
+      "name": "confirm",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        789,
+        789
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "[]"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:fill@790:16",
+      "type": "function",
+      "name": "fill",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        790,
+        798
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(std::initializer_list<const char*> values)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:nav@799:16",
+      "type": "function",
+      "name": "nav",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        799,
+        803
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(UserRole role, int index)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:resourceField@812:16",
+      "type": "function",
+      "name": "resourceField",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        812,
+        815
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(int index, const char* value)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:search@816:16",
+      "type": "function",
+      "name": "search",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        816,
+        824
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const char* query)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:corpusSmoke@966:6",
+      "type": "function",
+      "name": "corpusSmoke",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        966,
+        1008
+      ],
+      "summary": "workspaceSmoke qua các màn Learner/Admin, tạo–sửa–xóa ba loại học liệu, tập thao tác level/kana/question, rồi tra cứu, lưu favorite và ôn. corpusSmoke tạo tập lớn giả lập để kiểm tra cuộn chọn, số câu active khi đổi level và bắt đầu quiz với mười câu. longField thử chạm mốc 8192 byte, viewport ngang theo con trỏ, di chuyển/cắt tại biên UTF-8.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void corpusSmoke()"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:firstId@985:16",
+      "type": "function",
+      "name": "firstId",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        985,
+        985
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "[]"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:longField@1010:6",
+      "type": "function",
+      "name": "longField",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1010,
+        1039
+      ],
+      "summary": "workspaceSmoke qua các màn Learner/Admin, tạo–sửa–xóa ba loại học liệu, tập thao tác level/kana/question, rồi tra cứu, lưu favorite và ôn. corpusSmoke tạo tập lớn giả lập để kiểm tra cuộn chọn, số câu active khi đổi level và bắt đầu quiz với mười câu. longField thử chạm mốc 8192 byte, viewport ngang theo con trỏ, di chuyển/cắt tại biên UTF-8.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void longField()"
+    },
+    {
+      "id": "class:tests/test_raylib_state.cpp:CapturedFrame@1041:0",
+      "type": "class",
+      "name": "CapturedFrame",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1041,
+        1070
+      ],
+      "summary": "CapturedFrame sở hữu ảnh. Constructor template vẽ vào render texture, lấy ảnh và lật chiều, destructor giải phóng ảnh, copy constructor bị xóa. changedFrom đếm số điểm ảnh RGB khác trong một vùng. firstFrameGlyphs kiểm tra vị trí con trỏ với chuỗi Nhật, trạng thái che/hiện mật khẩu dùng font riêng và việc nạp glyph mới ngay frame đầu tiên khi mở view tra cứu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct CapturedFrame"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:CapturedFrame::CapturedFrame@1045:14",
+      "type": "function",
+      "name": "CapturedFrame::CapturedFrame",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1045,
+        1055
+      ],
+      "summary": "CapturedFrame sở hữu ảnh. Constructor template vẽ vào render texture, lấy ảnh và lật chiều, destructor giải phóng ảnh, copy constructor bị xóa. changedFrom đếm số điểm ảnh RGB khác trong một vùng. firstFrameGlyphs kiểm tra vị trí con trỏ với chuỗi Nhật, trạng thái che/hiện mật khẩu dùng font riêng và việc nạp glyph mới ngay frame đầu tiên khi mở view tra cứu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "CapturedFrame(Draw draw)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:CapturedFrame::~CapturedFrame@1056:5",
+      "type": "function",
+      "name": "CapturedFrame::~CapturedFrame",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1056,
+        1056
+      ],
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "~CapturedFrame()"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:CapturedFrame::CapturedFrame@1057:5",
+      "type": "function",
+      "name": "CapturedFrame::CapturedFrame",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1057,
+        1057
+      ],
+      "summary": "Khai báo C++ đánh dấu thao tác theo quy tắc của lớp (delete).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "CapturedFrame(const CapturedFrame&)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:CapturedFrame::changedFrom@1059:9",
+      "type": "function",
+      "name": "CapturedFrame::changedFrom",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1059,
+        1069
+      ],
+      "summary": "CapturedFrame sở hữu ảnh. Constructor template vẽ vào render texture, lấy ảnh và lật chiều, destructor giải phóng ảnh, copy constructor bị xóa. changedFrom đếm số điểm ảnh RGB khác trong một vùng. firstFrameGlyphs kiểm tra vị trí con trỏ với chuỗi Nhật, trạng thái che/hiện mật khẩu dùng font riêng và việc nạp glyph mới ngay frame đầu tiên khi mở view tra cứu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int changedFrom(const CapturedFrame& previous, int left, int top, int width, int height) const"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:firstFrameGlyphs@1072:6",
+      "type": "function",
+      "name": "firstFrameGlyphs",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1072,
+        1128
+      ],
+      "summary": "main chạy bộ kiểm tra state mặc định. --draw chạy firstFrameGlyphs và layoutFrames. --ui-review gọi reviewFrames với hai đối số thư mục. Ngoại lệ được in và trả 1.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void firstFrameGlyphs()"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:wheelAt@1130:12",
+      "type": "function",
+      "name": "wheelAt",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1130,
+        1135
+      ],
+      "summary": "click đặt tọa độ, press đặt phím, paste mô phỏng Ctrl+V, backTab mô phỏng Shift+Tab, selectAll mô phỏng Ctrl+A. login đưa username và password qua input rồi xác nhận vào phiên. readBytes đọc file để so sánh trạng thái đã lưu. wheelAt tạo wheel event tại điểm chỉ định, resizeFrame cập nhật cả kích thước giả lập lẫn cửa sổ thật.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "InputFrame wheelAt(float x, float y, float amount)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:resizeFrame@1137:6",
+      "type": "function",
+      "name": "resizeFrame",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1137,
+        1141
+      ],
+      "summary": "click đặt tọa độ, press đặt phím, paste mô phỏng Ctrl+V, backTab mô phỏng Shift+Tab, selectAll mô phỏng Ctrl+A. login đưa username và password qua input rồi xác nhận vào phiên. readBytes đọc file để so sánh trạng thái đã lưu. wheelAt tạo wheel event tại điểm chỉ định, resizeFrame cập nhật cả kích thước giả lập lẫn cửa sổ thật.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void resizeFrame(int width, int height)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:reviewFrames@1143:6",
+      "type": "function",
+      "name": "reviewFrames",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1143,
+        1318
+      ],
+      "summary": "main chạy bộ kiểm tra state mặc định. --draw chạy firstFrameGlyphs và layoutFrames. --ui-review gọi reviewFrames với hai đối số thư mục. Ngoại lệ được in và trả 1.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void reviewFrames(const fs::path& evidence, const fs::path& database)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:capture@1149:16",
+      "type": "function",
+      "name": "capture",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1149,
+        1155
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(RaylibStateTest& ui, const std::string& name)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:byId@1221:24",
+      "type": "function",
+      "name": "byId",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1221,
+        1221
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const AlphabetId& a, const AlphabetId& b)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:layoutFrames@1320:6",
+      "type": "function",
+      "name": "layoutFrames",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1320,
+        1687
+      ],
+      "summary": "main chạy bộ kiểm tra state mặc định. --draw chạy firstFrameGlyphs và layoutFrames. --ui-review gọi reviewFrames với hai đối số thư mục. Ngoại lệ được in và trả 1.",
+      "tags": [],
+      "complexity": "complex",
+      "languageNotes": "void layoutFrames(const fs::path& evidence)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:capture@1327:16",
+      "type": "function",
+      "name": "capture",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1327,
+        1334
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(RaylibStateTest& ui, const std::string& name)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:select@1433:20",
+      "type": "function",
+      "name": "select",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1433,
+        1436
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(int row)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:resourceScreens@1442:20",
+      "type": "function",
+      "name": "resourceScreens",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1442,
+        1475
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const std::string& state)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:step@1451:24",
+      "type": "function",
+      "name": "step",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1451,
+        1451
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(float offset)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:blockHeight@1454:24",
+      "type": "function",
+      "name": "blockHeight",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1454,
+        1457
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const std::string& value, int size, int spacing)"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:favorite@1488:20",
+      "type": "function",
+      "name": "favorite",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1488,
+        1491
+      ],
+      "summary": "workspaceSmoke qua các màn Learner/Admin, tạo–sửa–xóa ba loại học liệu, tập thao tác level/kana/question, rồi tra cứu, lưu favorite và ôn. corpusSmoke tạo tập lớn giả lập để kiểm tra cuộn chọn, số câu active khi đổi level và bắt đầu quiz với mười câu. longField thử chạm mốc 8192 byte, viewport ngang theo con trỏ, di chuyển/cắt tại biên UTF-8.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "[]"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:actionY@1576:20",
+      "type": "function",
+      "name": "actionY",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1576,
+        1580
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "[]"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:quizAction@1581:20",
+      "type": "function",
+      "name": "quizAction",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1581,
+        1581
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "[]"
+    },
+    {
+      "id": "function:tests/test_raylib_state.cpp:block@1642:24",
+      "type": "function",
+      "name": "block",
+      "filePath": "tests/test_raylib_state.cpp",
+      "lineRange": [
+        1642,
+        1644
+      ],
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const std::string& text, int fontSize)"
+    }
+  ],
+  "edges": [
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:login@129:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi login tại dòng 321.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 322.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 325.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 328.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 329.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 330.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 334.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:login@129:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi login tại dòng 339.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 340.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 343.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 344.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:readBytes@137:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi readBytes tại dòng 346.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 358.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 359.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 383.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 384.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 390.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:login@129:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi login tại dòng 391.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 393.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:ids@313:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:searchHistoryReplay@298:6",
+      "target": "function:tests/test_raylib_state.cpp:replaceQuery@356:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_raylib_state.cpp",
+      "target": "function:tests/test_raylib_state.cpp:quizResizeAndCloseKeys@398:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:quizResizeAndCloseKeys@398:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 405.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:quizResizeAndCloseKeys@398:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::wrap@271:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::wrap tại dòng 407.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:quizResizeAndCloseKeys@398:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::wrap@271:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::wrap tại dòng 408.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:quizResizeAndCloseKeys@398:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 411.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:quizResizeAndCloseKeys@398:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 413.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:quizResizeAndCloseKeys@398:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 417.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:quizResizeAndCloseKeys@398:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 419.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:quizResizeAndCloseKeys@398:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 421.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_raylib_state.cpp",
+      "target": "class:tests/test_raylib_state.cpp:Event@399:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_raylib_state.cpp",
+      "target": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 429.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 431.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 433.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 434.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 435.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 437.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 438.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 441.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 442.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 444.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 445.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 454.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 455.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:backTab@117:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi backTab tại dòng 457.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 458.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 461.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 466.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 468.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 470.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:backTab@117:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi backTab tại dòng 472.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:controllerInput@425:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 473.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_raylib_state.cpp",
+      "target": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:readBytes@137:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi readBytes tại dòng 481.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:login@129:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi login tại dòng 484.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 487.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 488.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 491.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 492.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 493.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 494.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 495.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 496.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 499.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 504.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 506.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 511.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:readBytes@137:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi readBytes tại dòng 513.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 519.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 521.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:login@129:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi login tại dòng 523.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:readBytes@137:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi readBytes tại dòng 527.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:readBytes@137:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi readBytes tại dòng 530.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 532.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:readBytes@137:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi readBytes tại dòng 533.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 534.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 536.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 539.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 541.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 542.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 546.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 547.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 548.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 549.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 551.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 552.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 554.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:login@129:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi login tại dòng 555.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 557.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:login@129:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi login tại dòng 558.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 559.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:fill@490:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:changePasswordFlow@477:6",
+      "target": "function:tests/test_raylib_state.cpp:open@498:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_raylib_state.cpp",
+      "target": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 568.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 573.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 574.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 575.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 578.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 580.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 582.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 584.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 585.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:tests/test_raylib_state.cpp:backTab@117:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi backTab tại dòng 586.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 587.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 593.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 597.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 600.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 602.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:tests/test_raylib_state.cpp:press@104:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi press tại dòng 604.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_raylib_state.cpp",
+      "target": "class:tests/test_raylib_state.cpp:Event@565:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageClipboardAndRows@564:6",
+      "target": "function:tests/test_raylib_state.cpp:update@569:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_raylib_state.cpp",
+      "target": "function:tests/test_raylib_state.cpp:packageOverwrite@609:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageOverwrite@609:6",
+      "target": "function:tests/test_raylib_state.cpp:login@129:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi login tại dòng 620.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageOverwrite@609:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::content@12:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::content tại dòng 622.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageOverwrite@609:6",
+      "target": "function:tests/test_raylib_state.cpp:click@97:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 624.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageOverwrite@609:6",
+      "target": "function:tests/test_raylib_state.cpp:selectAll@123:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi selectAll tại dòng 625.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageOverwrite@609:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 627.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_raylib_state.cpp:packageOverwrite@609:6",
+      "target": "function:tests/test_raylib_state.cpp:paste@110:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi paste tại dòng 629.",
+      "weight": 0.8
+    }
+  ]
+}

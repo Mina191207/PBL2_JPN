@@ -1,0 +1,603 @@
+{
+  "nodes": [
+    {
+      "id": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::size@61:32",
+      "type": "function",
+      "name": "DoublyLinkedList<T>::size",
+      "filePath": "src/dsa/LinkedList.tpp",
+      "lineRange": [
+        61,
+        63
+      ],
+      "summary": "Trả trực tiếp biểu thức count_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::size_t DoublyLinkedList<T>::size() const noexcept"
+    },
+    {
+      "id": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::front@65:23",
+      "type": "function",
+      "name": "DoublyLinkedList<T>::front",
+      "filePath": "src/dsa/LinkedList.tpp",
+      "lineRange": [
+        65,
+        70
+      ],
+      "summary": "Node::Node chép giá trị. Constructor mặc định tạo danh sách rỗng, constructor copy duyệt nguồn và dọn dữ liệu đã cấp nếu ném lỗi, operator= dùng copy-and-swap, destructor gọi clear. unlink nối hai láng giềng, cập nhật head/tail ở biên, delete và giảm số node. swap đổi ba trường quản lý. empty và size đọc bộ đếm. Hai phiên bản front/ back đọc đầu/cuối hoặc ném nếu rỗng. pushFront/ pushBack cấp node và gắn vào đầu/cuối, popFront/ popBack gọi unlink nếu còn node. forEach và forEachReverse chạy callback theo hai chiều, eraseIf giữ con trỏ next trước khi xóa node phù hợp, clear xóa lần lượt từ đầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "T & DoublyLinkedList<T>::front()"
+    },
+    {
+      "id": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::front@72:29",
+      "type": "function",
+      "name": "DoublyLinkedList<T>::front",
+      "filePath": "src/dsa/LinkedList.tpp",
+      "lineRange": [
+        72,
+        77
+      ],
+      "summary": "Node::Node chép giá trị. Constructor mặc định tạo danh sách rỗng, constructor copy duyệt nguồn và dọn dữ liệu đã cấp nếu ném lỗi, operator= dùng copy-and-swap, destructor gọi clear. unlink nối hai láng giềng, cập nhật head/tail ở biên, delete và giảm số node. swap đổi ba trường quản lý. empty và size đọc bộ đếm. Hai phiên bản front/ back đọc đầu/cuối hoặc ném nếu rỗng. pushFront/ pushBack cấp node và gắn vào đầu/cuối, popFront/ popBack gọi unlink nếu còn node. forEach và forEachReverse chạy callback theo hai chiều, eraseIf giữ con trỏ next trước khi xóa node phù hợp, clear xóa lần lượt từ đầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "T & DoublyLinkedList<T>::front() const"
+    },
+    {
+      "id": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::back@79:23",
+      "type": "function",
+      "name": "DoublyLinkedList<T>::back",
+      "filePath": "src/dsa/LinkedList.tpp",
+      "lineRange": [
+        79,
+        84
+      ],
+      "summary": "Node::Node chép giá trị. Constructor mặc định tạo danh sách rỗng, constructor copy duyệt nguồn và dọn dữ liệu đã cấp nếu ném lỗi, operator= dùng copy-and-swap, destructor gọi clear. unlink nối hai láng giềng, cập nhật head/tail ở biên, delete và giảm số node. swap đổi ba trường quản lý. empty và size đọc bộ đếm. Hai phiên bản front/ back đọc đầu/cuối hoặc ném nếu rỗng. pushFront/ pushBack cấp node và gắn vào đầu/cuối, popFront/ popBack gọi unlink nếu còn node. forEach và forEachReverse chạy callback theo hai chiều, eraseIf giữ con trỏ next trước khi xóa node phù hợp, clear xóa lần lượt từ đầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "T & DoublyLinkedList<T>::back()"
+    },
+    {
+      "id": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::back@86:29",
+      "type": "function",
+      "name": "DoublyLinkedList<T>::back",
+      "filePath": "src/dsa/LinkedList.tpp",
+      "lineRange": [
+        86,
+        91
+      ],
+      "summary": "Node::Node chép giá trị. Constructor mặc định tạo danh sách rỗng, constructor copy duyệt nguồn và dọn dữ liệu đã cấp nếu ném lỗi, operator= dùng copy-and-swap, destructor gọi clear. unlink nối hai láng giềng, cập nhật head/tail ở biên, delete và giảm số node. swap đổi ba trường quản lý. empty và size đọc bộ đếm. Hai phiên bản front/ back đọc đầu/cuối hoặc ném nếu rỗng. pushFront/ pushBack cấp node và gắn vào đầu/cuối, popFront/ popBack gọi unlink nếu còn node. forEach và forEachReverse chạy callback theo hai chiều, eraseIf giữ con trỏ next trước khi xóa node phù hợp, clear xóa lần lượt từ đầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "T & DoublyLinkedList<T>::back() const"
+    },
+    {
+      "id": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::pushFront@93:25",
+      "type": "function",
+      "name": "DoublyLinkedList<T>::pushFront",
+      "filePath": "src/dsa/LinkedList.tpp",
+      "lineRange": [
+        93,
+        103
+      ],
+      "summary": "Node::Node chép giá trị. Constructor mặc định tạo danh sách rỗng, constructor copy duyệt nguồn và dọn dữ liệu đã cấp nếu ném lỗi, operator= dùng copy-and-swap, destructor gọi clear. unlink nối hai láng giềng, cập nhật head/tail ở biên, delete và giảm số node. swap đổi ba trường quản lý. empty và size đọc bộ đếm. Hai phiên bản front/ back đọc đầu/cuối hoặc ném nếu rỗng. pushFront/ pushBack cấp node và gắn vào đầu/cuối, popFront/ popBack gọi unlink nếu còn node. forEach và forEachReverse chạy callback theo hai chiều, eraseIf giữ con trỏ next trước khi xóa node phù hợp, clear xóa lần lượt từ đầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void DoublyLinkedList<T>::pushFront(const T& value)"
+    },
+    {
+      "id": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::pushBack@105:25",
+      "type": "function",
+      "name": "DoublyLinkedList<T>::pushBack",
+      "filePath": "src/dsa/LinkedList.tpp",
+      "lineRange": [
+        105,
+        115
+      ],
+      "summary": "Node::Node chép giá trị. Constructor mặc định tạo danh sách rỗng, constructor copy duyệt nguồn và dọn dữ liệu đã cấp nếu ném lỗi, operator= dùng copy-and-swap, destructor gọi clear. unlink nối hai láng giềng, cập nhật head/tail ở biên, delete và giảm số node. swap đổi ba trường quản lý. empty và size đọc bộ đếm. Hai phiên bản front/ back đọc đầu/cuối hoặc ném nếu rỗng. pushFront/ pushBack cấp node và gắn vào đầu/cuối, popFront/ popBack gọi unlink nếu còn node. forEach và forEachReverse chạy callback theo hai chiều, eraseIf giữ con trỏ next trước khi xóa node phù hợp, clear xóa lần lượt từ đầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void DoublyLinkedList<T>::pushBack(const T& value)"
+    },
+    {
+      "id": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::popFront@117:25",
+      "type": "function",
+      "name": "DoublyLinkedList<T>::popFront",
+      "filePath": "src/dsa/LinkedList.tpp",
+      "lineRange": [
+        117,
+        123
+      ],
+      "summary": "Node::Node chép giá trị. Constructor mặc định tạo danh sách rỗng, constructor copy duyệt nguồn và dọn dữ liệu đã cấp nếu ném lỗi, operator= dùng copy-and-swap, destructor gọi clear. unlink nối hai láng giềng, cập nhật head/tail ở biên, delete và giảm số node. swap đổi ba trường quản lý. empty và size đọc bộ đếm. Hai phiên bản front/ back đọc đầu/cuối hoặc ném nếu rỗng. pushFront/ pushBack cấp node và gắn vào đầu/cuối, popFront/ popBack gọi unlink nếu còn node. forEach và forEachReverse chạy callback theo hai chiều, eraseIf giữ con trỏ next trước khi xóa node phù hợp, clear xóa lần lượt từ đầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool DoublyLinkedList<T>::popFront()"
+    },
+    {
+      "id": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::popBack@125:25",
+      "type": "function",
+      "name": "DoublyLinkedList<T>::popBack",
+      "filePath": "src/dsa/LinkedList.tpp",
+      "lineRange": [
+        125,
+        131
+      ],
+      "summary": "Node::Node chép giá trị. Constructor mặc định tạo danh sách rỗng, constructor copy duyệt nguồn và dọn dữ liệu đã cấp nếu ném lỗi, operator= dùng copy-and-swap, destructor gọi clear. unlink nối hai láng giềng, cập nhật head/tail ở biên, delete và giảm số node. swap đổi ba trường quản lý. empty và size đọc bộ đếm. Hai phiên bản front/ back đọc đầu/cuối hoặc ném nếu rỗng. pushFront/ pushBack cấp node và gắn vào đầu/cuối, popFront/ popBack gọi unlink nếu còn node. forEach và forEachReverse chạy callback theo hai chiều, eraseIf giữ con trỏ next trước khi xóa node phù hợp, clear xóa lần lượt từ đầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool DoublyLinkedList<T>::popBack()"
+    },
+    {
+      "id": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::forEach@133:44",
+      "type": "function",
+      "name": "DoublyLinkedList<T>::forEach",
+      "filePath": "src/dsa/LinkedList.tpp",
+      "lineRange": [
+        133,
+        137
+      ],
+      "summary": "Node::Node chép giá trị. Constructor mặc định tạo danh sách rỗng, constructor copy duyệt nguồn và dọn dữ liệu đã cấp nếu ném lỗi, operator= dùng copy-and-swap, destructor gọi clear. unlink nối hai láng giềng, cập nhật head/tail ở biên, delete và giảm số node. swap đổi ba trường quản lý. empty và size đọc bộ đếm. Hai phiên bản front/ back đọc đầu/cuối hoặc ném nếu rỗng. pushFront/ pushBack cấp node và gắn vào đầu/cuối, popFront/ popBack gọi unlink nếu còn node. forEach và forEachReverse chạy callback theo hai chiều, eraseIf giữ con trỏ next trước khi xóa node phù hợp, clear xóa lần lượt từ đầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void DoublyLinkedList<T>::forEach(F callback) const"
+    },
+    {
+      "id": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::forEachReverse@139:44",
+      "type": "function",
+      "name": "DoublyLinkedList<T>::forEachReverse",
+      "filePath": "src/dsa/LinkedList.tpp",
+      "lineRange": [
+        139,
+        143
+      ],
+      "summary": "Node::Node chép giá trị. Constructor mặc định tạo danh sách rỗng, constructor copy duyệt nguồn và dọn dữ liệu đã cấp nếu ném lỗi, operator= dùng copy-and-swap, destructor gọi clear. unlink nối hai láng giềng, cập nhật head/tail ở biên, delete và giảm số node. swap đổi ba trường quản lý. empty và size đọc bộ đếm. Hai phiên bản front/ back đọc đầu/cuối hoặc ném nếu rỗng. pushFront/ pushBack cấp node và gắn vào đầu/cuối, popFront/ popBack gọi unlink nếu còn node. forEach và forEachReverse chạy callback theo hai chiều, eraseIf giữ con trỏ next trước khi xóa node phù hợp, clear xóa lần lượt từ đầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void DoublyLinkedList<T>::forEachReverse(F callback) const"
+    },
+    {
+      "id": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::eraseIf@145:51",
+      "type": "function",
+      "name": "DoublyLinkedList<T>::eraseIf",
+      "filePath": "src/dsa/LinkedList.tpp",
+      "lineRange": [
+        145,
+        156
+      ],
+      "summary": "Node::Node chép giá trị. Constructor mặc định tạo danh sách rỗng, constructor copy duyệt nguồn và dọn dữ liệu đã cấp nếu ném lỗi, operator= dùng copy-and-swap, destructor gọi clear. unlink nối hai láng giềng, cập nhật head/tail ở biên, delete và giảm số node. swap đổi ba trường quản lý. empty và size đọc bộ đếm. Hai phiên bản front/ back đọc đầu/cuối hoặc ném nếu rỗng. pushFront/ pushBack cấp node và gắn vào đầu/cuối, popFront/ popBack gọi unlink nếu còn node. forEach và forEachReverse chạy callback theo hai chiều, eraseIf giữ con trỏ next trước khi xóa node phù hợp, clear xóa lần lượt từ đầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::size_t DoublyLinkedList<T>::eraseIf(F predicate)"
+    },
+    {
+      "id": "function:src/dsa/LinkedList.tpp:DoublyLinkedList<T>::clear@158:25",
+      "type": "function",
+      "name": "DoublyLinkedList<T>::clear",
+      "filePath": "src/dsa/LinkedList.tpp",
+      "lineRange": [
+        158,
+        162
+      ],
+      "summary": "Node::Node chép giá trị. Constructor mặc định tạo danh sách rỗng, constructor copy duyệt nguồn và dọn dữ liệu đã cấp nếu ném lỗi, operator= dùng copy-and-swap, destructor gọi clear. unlink nối hai láng giềng, cập nhật head/tail ở biên, delete và giảm số node. swap đổi ba trường quản lý. empty và size đọc bộ đếm. Hai phiên bản front/ back đọc đầu/cuối hoặc ném nếu rỗng. pushFront/ pushBack cấp node và gắn vào đầu/cuối, popFront/ popBack gọi unlink nếu còn node. forEach và forEachReverse chạy callback theo hai chiều, eraseIf giữ con trỏ next trước khi xóa node phù hợp, clear xóa lần lượt từ đầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void DoublyLinkedList<T>::clear() noexcept"
+    },
+    {
+      "id": "file:src/search/ResourceSearch.cpp",
+      "type": "file",
+      "name": "ResourceSearch.cpp",
+      "filePath": "src/search/ResourceSearch.cpp",
+      "summary": "ContentQuery sở hữu matcher và các view kanji tham chiếu mẫu, đồng thời thu thập Hán tự nếu truy vấn chứa ít nhất hai Hán tự. ContentQuery::score chọn mức điểm theo thuật ngữ, prefix, chữ kanji, cách đọc/trường phụ rồi nghĩa. reading chọn on'yomi trước và dùng kun'yomi nếu on'yomi rỗng. ResourceManager::search rẽ nhánh tra ID hoặc quét vector học liệu, giữ type/level hợp lệ, tạo SearchRow và gọi Merge Sort. Lambda matchesFilter lọc loại/cấp, include dựng dòng, allows bỏ vector loại khác, match chấm điểm cache và quyết định thêm kết quả. Comparator cuối dùng tiêu chí yêu cầu rồi phần số của ID để phá hòa.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/search/ResourceSearch.cpp:ContentQuery@9:0",
+      "type": "class",
+      "name": "ContentQuery",
+      "filePath": "src/search/ResourceSearch.cpp",
+      "lineRange": [
+        9,
+        46
+      ],
+      "summary": "ContentQuery sở hữu matcher và các view kanji tham chiếu mẫu, đồng thời thu thập Hán tự nếu truy vấn chứa ít nhất hai Hán tự. ContentQuery::score chọn mức điểm theo thuật ngữ, prefix, chữ kanji, cách đọc/trường phụ rồi nghĩa. reading chọn on'yomi trước và dùng kun'yomi nếu on'yomi rỗng. ResourceManager::search rẽ nhánh tra ID hoặc quét vector học liệu, giữ type/level hợp lệ, tạo SearchRow và gọi Merge Sort. Lambda matchesFilter lọc loại/cấp, include dựng dòng, allows bỏ vector loại khác, match chấm điểm cache và quyết định thêm kết quả. Comparator cuối dùng tiêu chí yêu cầu rồi phần số của ID để phá hòa.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct ContentQuery"
+    },
+    {
+      "id": "function:src/search/ResourceSearch.cpp:ContentQuery::ContentQuery@13:5",
+      "type": "function",
+      "name": "ContentQuery::ContentQuery",
+      "filePath": "src/search/ResourceSearch.cpp",
+      "lineRange": [
+        13,
+        35
+      ],
+      "summary": "ContentQuery sở hữu matcher và các view kanji tham chiếu mẫu, đồng thời thu thập Hán tự nếu truy vấn chứa ít nhất hai Hán tự. ContentQuery::score chọn mức điểm theo thuật ngữ, prefix, chữ kanji, cách đọc/trường phụ rồi nghĩa. reading chọn on'yomi trước và dùng kun'yomi nếu on'yomi rỗng. ResourceManager::search rẽ nhánh tra ID hoặc quét vector học liệu, giữ type/level hợp lệ, tạo SearchRow và gọi Merge Sort. Lambda matchesFilter lọc loại/cấp, include dựng dòng, allows bỏ vector loại khác, match chấm điểm cache và quyết định thêm kết quả. Comparator cuối dùng tiêu chí yêu cầu rồi phần số của ID để phá hòa.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ContentQuery(std::string_view query, bool includeKanji)"
+    },
+    {
+      "id": "function:src/search/ResourceSearch.cpp:ContentQuery::score@37:9",
+      "type": "function",
+      "name": "ContentQuery::score",
+      "filePath": "src/search/ResourceSearch.cpp",
+      "lineRange": [
+        37,
+        45
+      ],
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int score(std::string_view term, std::string_view meaning, std::string_view first, std::string_view second, bool kanji) const"
+    },
+    {
+      "id": "function:src/search/ResourceSearch.cpp:reading@48:20",
+      "type": "function",
+      "name": "reading",
+      "filePath": "src/search/ResourceSearch.cpp",
+      "lineRange": [
+        48,
+        50
+      ],
+      "summary": "Trả trực tiếp biểu thức item.getOnyomi().empty() ? item.getKunyomi() : item.getOnyomi().",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & reading(const Kanji& item)"
+    },
+    {
+      "id": "function:src/search/ResourceSearch.cpp:ResourceManager::search@53:24",
+      "type": "function",
+      "name": "ResourceManager::search",
+      "filePath": "src/search/ResourceSearch.cpp",
+      "lineRange": [
+        53,
+        136
+      ],
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "std::vector<SearchRow> ResourceManager::search(const SearchOptions& options) const"
+    },
+    {
+      "id": "function:src/search/ResourceSearch.cpp:matchesFilter@55:16",
+      "type": "function",
+      "name": "matchesFilter",
+      "filePath": "src/search/ResourceSearch.cpp",
+      "lineRange": [
+        55,
+        58
+      ],
+      "summary": "ContentQuery sở hữu matcher và các view kanji tham chiếu mẫu, đồng thời thu thập Hán tự nếu truy vấn chứa ít nhất hai Hán tự. ContentQuery::score chọn mức điểm theo thuật ngữ, prefix, chữ kanji, cách đọc/trường phụ rồi nghĩa. reading chọn on'yomi trước và dùng kun'yomi nếu on'yomi rỗng. ResourceManager::search rẽ nhánh tra ID hoặc quét vector học liệu, giữ type/level hợp lệ, tạo SearchRow và gọi Merge Sort. Lambda matchesFilter lọc loại/cấp, include dựng dòng, allows bỏ vector loại khác, match chấm điểm cache và quyết định thêm kết quả. Comparator cuối dùng tiêu chí yêu cầu rồi phần số của ID để phá hòa.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const Resource& item)"
+    },
+    {
+      "id": "function:src/search/ResourceSearch.cpp:include@59:10",
+      "type": "function",
+      "name": "include",
+      "filePath": "src/search/ResourceSearch.cpp",
+      "lineRange": [
+        59,
+        69
+      ],
+      "summary": "ContentQuery sở hữu matcher và các view kanji tham chiếu mẫu, đồng thời thu thập Hán tự nếu truy vấn chứa ít nhất hai Hán tự. ContentQuery::score chọn mức điểm theo thuật ngữ, prefix, chữ kanji, cách đọc/trường phụ rồi nghĩa. reading chọn on'yomi trước và dùng kun'yomi nếu on'yomi rỗng. ResourceManager::search rẽ nhánh tra ID hoặc quét vector học liệu, giữ type/level hợp lệ, tạo SearchRow và gọi Merge Sort. Lambda matchesFilter lọc loại/cấp, include dựng dòng, allows bỏ vector loại khác, match chấm điểm cache và quyết định thêm kết quả. Comparator cuối dùng tiêu chí yêu cầu rồi phần số của ID để phá hòa.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const Resource& item, std::string_view term, std::string_view pronunciation, int score)"
+    },
+    {
+      "id": "function:src/search/ResourceSearch.cpp:allows@83:20",
+      "type": "function",
+      "name": "allows",
+      "filePath": "src/search/ResourceSearch.cpp",
+      "lineRange": [
+        83,
+        83
+      ],
+      "summary": "ContentQuery sở hữu matcher và các view kanji tham chiếu mẫu, đồng thời thu thập Hán tự nếu truy vấn chứa ít nhất hai Hán tự. ContentQuery::score chọn mức điểm theo thuật ngữ, prefix, chữ kanji, cách đọc/trường phụ rồi nghĩa. reading chọn on'yomi trước và dùng kun'yomi nếu on'yomi rỗng. ResourceManager::search rẽ nhánh tra ID hoặc quét vector học liệu, giữ type/level hợp lệ, tạo SearchRow và gọi Merge Sort. Lambda matchesFilter lọc loại/cấp, include dựng dòng, allows bỏ vector loại khác, match chấm điểm cache và quyết định thêm kết quả. Comparator cuối dùng tiêu chí yêu cầu rồi phần số của ID để phá hòa.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(ResourceType type)"
+    },
+    {
+      "id": "function:src/search/ResourceSearch.cpp:match@86:20",
+      "type": "function",
+      "name": "match",
+      "filePath": "src/search/ResourceSearch.cpp",
+      "lineRange": [
+        86,
+        91
+      ],
+      "summary": "ContentQuery sở hữu matcher và các view kanji tham chiếu mẫu, đồng thời thu thập Hán tự nếu truy vấn chứa ít nhất hai Hán tự. ContentQuery::score chọn mức điểm theo thuật ngữ, prefix, chữ kanji, cách đọc/trường phụ rồi nghĩa. reading chọn on'yomi trước và dùng kun'yomi nếu on'yomi rỗng. ResourceManager::search rẽ nhánh tra ID hoặc quét vector học liệu, giữ type/level hợp lệ, tạo SearchRow và gọi Merge Sort. Lambda matchesFilter lọc loại/cấp, include dựng dòng, allows bỏ vector loại khác, match chấm điểm cache và quyết định thêm kết quả. Comparator cuối dùng tiêu chí yêu cầu rồi phần số của ID để phá hòa.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const Resource& item, std::string_view term, std::string_view pronunciation, bool kanji = false)"
+    },
+    {
+      "id": "file:tests/test_algorithms.cpp",
+      "type": "file",
+      "name": "test_algorithms.cpp",
+      "filePath": "tests/test_algorithms.cpp",
+      "summary": "File dùng TestSupport, MergeSort, danh sách liên kết, sinh ID, ID miền và QuizSession.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:tests/test_algorithms.cpp:Item@10:0",
+      "type": "class",
+      "name": "Item",
+      "filePath": "tests/test_algorithms.cpp",
+      "lineRange": [
+        10,
+        22
+      ],
+      "summary": "listTests kiểm tra danh sách rỗng, ngoại lệ front/back, thao tác hai đầu, duyệt hai chiều, xóa đoạn và xóa hết, tự gán và copy độc lập. Khi một bản sao ném giữa chừng, đối tượng đích giữ giá trị cũ và số Item còn sống giữ nguyên.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct Item"
+    },
+    {
+      "id": "function:tests/test_algorithms.cpp:Item::Item@13:5",
+      "type": "function",
+      "name": "Item::Item",
+      "filePath": "tests/test_algorithms.cpp",
+      "lineRange": [
+        13,
+        13
+      ],
+      "summary": "Khai báo C++ đánh dấu thao tác theo quy tắc của lớp (delete).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Item()"
+    },
+    {
+      "id": "function:tests/test_algorithms.cpp:Item::Item@14:5",
+      "type": "function",
+      "name": "Item::Item",
+      "filePath": "tests/test_algorithms.cpp",
+      "lineRange": [
+        14,
+        14
+      ],
+      "summary": "listTests kiểm tra danh sách rỗng, ngoại lệ front/back, thao tác hai đầu, duyệt hai chiều, xóa đoạn và xóa hết, tự gán và copy độc lập. Khi một bản sao ném giữa chừng, đối tượng đích giữ giá trị cũ và số Item còn sống giữ nguyên.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Item(int k, int n)"
+    },
+    {
+      "id": "function:tests/test_algorithms.cpp:Item::Item@15:5",
+      "type": "function",
+      "name": "Item::Item",
+      "filePath": "tests/test_algorithms.cpp",
+      "lineRange": [
+        15,
+        19
+      ],
+      "summary": "listTests kiểm tra danh sách rỗng, ngoại lệ front/back, thao tác hai đầu, duyệt hai chiều, xóa đoạn và xóa hết, tự gán và copy độc lập. Khi một bản sao ném giữa chừng, đối tượng đích giữ giá trị cũ và số Item còn sống giữ nguyên.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Item(const Item& other)"
+    },
+    {
+      "id": "function:tests/test_algorithms.cpp:Item::operator=@20:11",
+      "type": "function",
+      "name": "Item::operator=",
+      "filePath": "tests/test_algorithms.cpp",
+      "lineRange": [
+        20,
+        20
+      ],
+      "summary": "Khai báo C++ đánh dấu thao tác theo quy tắc của lớp (default).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Item & operator=(const Item&)"
+    },
+    {
+      "id": "function:tests/test_algorithms.cpp:Item::~Item@21:5",
+      "type": "function",
+      "name": "Item::~Item",
+      "filePath": "tests/test_algorithms.cpp",
+      "lineRange": [
+        21,
+        21
+      ],
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "~Item()"
+    },
+    {
+      "id": "function:tests/test_algorithms.cpp:listTests@26:6",
+      "type": "function",
+      "name": "listTests",
+      "filePath": "tests/test_algorithms.cpp",
+      "lineRange": [
+        26,
+        68
+      ],
+      "summary": "main gọi listTests rồi algorithmTests, kiểm tra số đối tượng sống bằng 0 sau mỗi nhóm, in lỗi và trả 1 khi có ngoại lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void listTests()"
+    },
+    {
+      "id": "function:tests/test_algorithms.cpp:algorithmTests@69:6",
+      "type": "function",
+      "name": "algorithmTests",
+      "filePath": "tests/test_algorithms.cpp",
+      "lineRange": [
+        69,
+        86
+      ],
+      "summary": "main gọi listTests rồi algorithmTests, kiểm tra số đối tượng sống bằng 0 sau mỗi nhóm, in lỗi và trả 1 khi có ngoại lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void algorithmTests()"
+    },
+    {
+      "id": "function:tests/test_algorithms.cpp:main@87:5",
+      "type": "function",
+      "name": "main",
+      "filePath": "tests/test_algorithms.cpp",
+      "lineRange": [
+        87,
+        90
+      ],
+      "summary": "main gọi listTests rồi algorithmTests, kiểm tra số đối tượng sống bằng 0 sau mỗi nhóm, in lỗi và trả 1 khi có ngoại lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int main()"
+    },
+    {
+      "id": "file:tests/test_backend.cpp",
+      "type": "file",
+      "name": "test_backend.cpp",
+      "filePath": "tests/test_backend.cpp",
+      "summary": "main là bài tích hợp trực tiếp các manager qua InternalApplication. File định nghĩa lại macro assert để luôn chạy điều kiện, in dòng lỗi và kết thúc với mã 1.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:tests/test_backend.cpp:main@20:5",
+      "type": "function",
+      "name": "main",
+      "filePath": "tests/test_backend.cpp",
+      "lineRange": [
+        20,
+        176
+      ],
+      "summary": "main là bài tích hợp trực tiếp các manager qua InternalApplication. File định nghĩa lại macro assert để luôn chạy điều kiện, in dòng lỗi và kết thúc với mã 1.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "int main()"
+    }
+  ],
+  "edges": [
+    {
+      "source": "class:tests/test_algorithms.cpp:Item@10:0",
+      "target": "function:tests/test_algorithms.cpp:Item::~Item@21:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_algorithms.cpp",
+      "target": "function:tests/test_algorithms.cpp:listTests@26:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_algorithms.cpp",
+      "target": "function:tests/test_algorithms.cpp:algorithmTests@69:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_algorithms.cpp:algorithmTests@69:6",
+      "target": "function:src/algorithms/MergeSort.tpp:mergeSort@3:40",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi mergeSort tại dòng 72.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_algorithms.cpp:algorithmTests@69:6",
+      "target": "function:src/algorithms/MergeSort.tpp:mergeSort@3:40",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi mergeSort tại dòng 74.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_algorithms.cpp:algorithmTests@69:6",
+      "target": "function:src/algorithms/MergeSort.tpp:mergeSort@3:40",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi mergeSort tại dòng 76.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_algorithms.cpp:algorithmTests@69:6",
+      "target": "function:include/IdGenerator.h:idAfter@7:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi idAfter<ResourceId> tại dòng 79.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_algorithms.cpp:algorithmTests@69:6",
+      "target": "function:include/IdGenerator.h:idAfter@7:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi idAfter<ResourceId> tại dòng 80.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_algorithms.cpp:algorithmTests@69:6",
+      "target": "function:include/IdGenerator.h:idAfter@7:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi idAfter<ResourceId> tại dòng 83.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_algorithms.cpp",
+      "target": "function:tests/test_algorithms.cpp:main@87:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_algorithms.cpp:main@87:5",
+      "target": "function:tests/test_algorithms.cpp:listTests@26:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi listTests tại dòng 88.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_algorithms.cpp:main@87:5",
+      "target": "function:tests/test_algorithms.cpp:algorithmTests@69:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi algorithmTests tại dòng 88.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_backend.cpp",
+      "target": "file:src/algorithms/MergeSort.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/test_backend.cpp",
+      "target": "function:tests/test_backend.cpp:main@20:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_backend.cpp:main@20:5",
+      "target": "function:src/algorithms/MergeSort.tpp:mergeSort@3:40",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi mergeSort tại dòng 26.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_backend.cpp:main@20:5",
+      "target": "function:src/algorithms/MergeSort.tpp:mergeSort@3:40",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi mergeSort tại dòng 31.",
+      "weight": 0.8
+    }
+  ]
+}

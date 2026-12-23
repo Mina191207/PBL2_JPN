@@ -1,5 +1,6 @@
 #include "pbl2/Application.h"
 #include "application/ApplicationService.h"
+#include <ctime>
 #include "storage/Paths.h"
 #include "domain/Validation.h"
 #include "application/managers/LevelManager.h"
@@ -49,6 +50,7 @@ ResourceDetail detail(const DataStore& data, const ResourceId& id) {
 }
 
 struct Application::Impl {
+    std::function<std::int64_t()> clock = [] { return std::time(nullptr); };
     DataStore data;
     UserManager users{data};
     LevelManager levels{data, users};
@@ -122,6 +124,9 @@ struct Application::Impl {
 
 Application::Application() : Application(std::random_device{}()) {}
 Application::Application(std::uint32_t quizSeed) : impl_(std::make_unique<Impl>(quizSeed)) {}
+Application::Application(std::uint32_t seed, std::function<std::int64_t()> clock) : Application(seed) {
+    if (clock) impl_->clock = std::move(clock);
+}
 Application::~Application() = default;
 bool Application::loaded() const noexcept { return impl_->ready; }
 bool Application::dirty() const noexcept { return impl_->data.dirty(); }
@@ -287,6 +292,29 @@ Result<SearchReplay> Application::searchAgain(const HistoryId& id) {
 Status Application::clearHistory() {
     return impl_->change(false, [&](std::string& error) { return impl_->histories.clear(error); });
 }
+Result<ReviewSummary> Application::reviewSummary() const {
+    auto status = impl_->guard();
+    if (!status.ok()) return {status,{}};
+    if (impl_->users.isAdmin()) return {failure(BackendError::FORBIDDEN,"Learner only"),{}};
+    ReviewSummary summary;
+    auto ids = impl_->service.reviewQueue(impl_->clock(),summary.due,summary.next);
+    summary.fresh = ids.size()-summary.due;
+    return {{},summary};
+}
+Status Application::startScheduledReview() {
+    auto status = impl_->guard();
+    if (!status.ok()) return status;
+    if (impl_->users.isAdmin()) return failure(BackendError::FORBIDDEN,"Learner only");
+    std::string error;
+    if (!impl_->service.startReview(error,impl_->clock())) return failure(BackendError::REJECTED,error);
+    return {};
+}
+Status Application::rateScheduled(Rating rating) {
+    return impl_->change(false,[&](std::string& error) {
+        return impl_->service.stageRating(rating,impl_->clock(),error);
+    });
+}
+
 Status Application::startReview() {
     auto status = impl_->guard();
     if (!status.ok()) return status;
@@ -300,6 +328,13 @@ Result<ReviewState> Application::review() const {
     const auto* session = impl_->service.review();
     if (!session) return {failure(BackendError::INVALID_STATE, "no review session"), {}};
     ReviewState view{{}, session->remaining(), session->initialCount(), session->ratingCount(), session->finished()};
+    view.scheduled = session->scheduled();
+    view.saving = session->saving();
+    if (view.scheduled && session->revealed())
+        for (int i=0; i<4; ++i) {
+            const auto& choice = session->options()[i];
+            view.intervals[i] = choice.due-choice.last;
+        }
     if (const auto* card = session->current()) {
         view.current = ReviewView{card->resourceId, card->type, card->front, {}};
         if (session->revealed()) view.current->back = card->back;
@@ -310,6 +345,14 @@ Status Application::revealReview() {
     auto status = impl_->guard();
     if (!status.ok()) return status;
     auto* session = impl_->service.review();
+    if (session && session->scheduled() && session->current()) {
+        if (session->saving()) return failure(BackendError::UNSAVED_CHANGES,"Retry save first.");
+        try {
+            session->preview(impl_->service.memory(session->current()->resourceId),impl_->clock());
+        } catch (const std::invalid_argument& e) {
+            return failure(BackendError::INVALID_INPUT,e.what());
+        }
+    }
     if (!session || !session->reveal()) return failure(BackendError::INVALID_STATE, "no current card");
     return {};
 }

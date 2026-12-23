@@ -1,0 +1,1764 @@
+{
+  "nodes": [
+    {
+      "id": "function:src/application/managers/ResourceManager.h:ResourceManager::addGrammar@19:10",
+      "type": "function",
+      "name": "ResourceManager::addGrammar",
+      "filePath": "src/application/managers/ResourceManager.h",
+      "lineRange": [
+        19,
+        19
+      ],
+      "summary": "ResourceManager giữ kho và quyền phiên. Nó khai báo constructor, canChange kiểm điều kiện, nextResourceId sinh ID, addVocabulary/ updateVocabulary, addGrammar/ updateGrammar, addKanji/ updateKanji quản lý ba loại học liệu. find đọc theo ID, search lập danh sách kết quả và statistics đếm theo loại. Định nghĩa search nằm ở module tìm kiếm riêng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool addGrammar(const Grammar& item, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/ResourceManager.h:ResourceManager::addKanji@20:10",
+      "type": "function",
+      "name": "ResourceManager::addKanji",
+      "filePath": "src/application/managers/ResourceManager.h",
+      "lineRange": [
+        20,
+        20
+      ],
+      "summary": "ResourceManager giữ kho và quyền phiên. Nó khai báo constructor, canChange kiểm điều kiện, nextResourceId sinh ID, addVocabulary/ updateVocabulary, addGrammar/ updateGrammar, addKanji/ updateKanji quản lý ba loại học liệu. find đọc theo ID, search lập danh sách kết quả và statistics đếm theo loại. Định nghĩa search nằm ở module tìm kiếm riêng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool addKanji(const Kanji& item, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/ResourceManager.h:ResourceManager::updateVocabulary@21:10",
+      "type": "function",
+      "name": "ResourceManager::updateVocabulary",
+      "filePath": "src/application/managers/ResourceManager.h",
+      "lineRange": [
+        21,
+        21
+      ],
+      "summary": "ResourceManager giữ kho và quyền phiên. Nó khai báo constructor, canChange kiểm điều kiện, nextResourceId sinh ID, addVocabulary/ updateVocabulary, addGrammar/ updateGrammar, addKanji/ updateKanji quản lý ba loại học liệu. find đọc theo ID, search lập danh sách kết quả và statistics đếm theo loại. Định nghĩa search nằm ở module tìm kiếm riêng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool updateVocabulary(const Vocabulary& item, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/ResourceManager.h:ResourceManager::updateGrammar@22:10",
+      "type": "function",
+      "name": "ResourceManager::updateGrammar",
+      "filePath": "src/application/managers/ResourceManager.h",
+      "lineRange": [
+        22,
+        22
+      ],
+      "summary": "ResourceManager giữ kho và quyền phiên. Nó khai báo constructor, canChange kiểm điều kiện, nextResourceId sinh ID, addVocabulary/ updateVocabulary, addGrammar/ updateGrammar, addKanji/ updateKanji quản lý ba loại học liệu. find đọc theo ID, search lập danh sách kết quả và statistics đếm theo loại. Định nghĩa search nằm ở module tìm kiếm riêng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool updateGrammar(const Grammar& item, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/ResourceManager.h:ResourceManager::updateKanji@23:10",
+      "type": "function",
+      "name": "ResourceManager::updateKanji",
+      "filePath": "src/application/managers/ResourceManager.h",
+      "lineRange": [
+        23,
+        23
+      ],
+      "summary": "ResourceManager giữ kho và quyền phiên. Nó khai báo constructor, canChange kiểm điều kiện, nextResourceId sinh ID, addVocabulary/ updateVocabulary, addGrammar/ updateGrammar, addKanji/ updateKanji quản lý ba loại học liệu. find đọc theo ID, search lập danh sách kết quả và statistics đếm theo loại. Định nghĩa search nằm ở module tìm kiếm riêng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool updateKanji(const Kanji& item, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/ResourceManager.h:ResourceManager::find@24:21",
+      "type": "function",
+      "name": "ResourceManager::find",
+      "filePath": "src/application/managers/ResourceManager.h",
+      "lineRange": [
+        24,
+        24
+      ],
+      "summary": "ResourceManager giữ kho và quyền phiên. Nó khai báo constructor, canChange kiểm điều kiện, nextResourceId sinh ID, addVocabulary/ updateVocabulary, addGrammar/ updateGrammar, addKanji/ updateKanji quản lý ba loại học liệu. find đọc theo ID, search lập danh sách kết quả và statistics đếm theo loại. Định nghĩa search nằm ở module tìm kiếm riêng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Resource * find(const ResourceId& id) const noexcept"
+    },
+    {
+      "id": "function:src/application/managers/ResourceManager.h:ResourceManager::search@25:28",
+      "type": "function",
+      "name": "ResourceManager::search",
+      "filePath": "src/application/managers/ResourceManager.h",
+      "lineRange": [
+        25,
+        25
+      ],
+      "summary": "ResourceManager giữ kho và quyền phiên. Nó khai báo constructor, canChange kiểm điều kiện, nextResourceId sinh ID, addVocabulary/ updateVocabulary, addGrammar/ updateGrammar, addKanji/ updateKanji quản lý ba loại học liệu. find đọc theo ID, search lập danh sách kết quả và statistics đếm theo loại. Định nghĩa search nằm ở module tìm kiếm riêng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::vector<SearchRow> search(const SearchOptions& options) const"
+    },
+    {
+      "id": "function:src/application/managers/ResourceManager.h:ResourceManager::statistics@26:19",
+      "type": "function",
+      "name": "ResourceManager::statistics",
+      "filePath": "src/application/managers/ResourceManager.h",
+      "lineRange": [
+        26,
+        26
+      ],
+      "summary": "ResourceManager giữ kho và quyền phiên. Nó khai báo constructor, canChange kiểm điều kiện, nextResourceId sinh ID, addVocabulary/ updateVocabulary, addGrammar/ updateGrammar, addKanji/ updateKanji quản lý ba loại học liệu. find đọc theo ID, search lập danh sách kết quả và statistics đếm theo loại. Định nghĩa search nằm ở module tìm kiếm riêng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ResourceStats statistics(std::optional<LevelId> level = {}) const"
+    },
+    {
+      "id": "file:src/storage/FileStorage.cpp",
+      "type": "file",
+      "name": "FileStorage.cpp",
+      "filePath": "src/storage/FileStorage.cpp",
+      "summary": "File gom các bước parse, serialize, giữ khóa và ghi bền vững. Mã dùng filesystem, Paths, quy tắc miền, primitive của hệ điều hành và tiện ích xóa bộ đệm nhạy cảm của libsodium. Fields là vector cột và Rows ánh xạ loại bảng sang nội dung tuần tự hóa.",
+      "tags": [],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/storage/FileStorage.cpp:Fields@35:0",
+      "type": "class",
+      "name": "Fields",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        35,
+        35
+      ],
+      "summary": "File gom các bước parse, serialize, giữ khóa và ghi bền vững. Mã dùng filesystem, Paths, quy tắc miền, primitive của hệ điều hành và tiện ích xóa bộ đệm nhạy cảm của libsodium. Fields là vector cột và Rows ánh xạ loại bảng sang nội dung tuần tự hóa.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "using Fields = std::vector<std::string>;"
+    },
+    {
+      "id": "class:src/storage/FileStorage.cpp:Rows@36:0",
+      "type": "class",
+      "name": "Rows",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        36,
+        36
+      ],
+      "summary": "File gom các bước parse, serialize, giữ khóa và ghi bền vững. Mã dùng filesystem, Paths, quy tắc miền, primitive của hệ điều hành và tiện ích xóa bộ đệm nhạy cảm của libsodium. Fields là vector cột và Rows ánh xạ loại bảng sang nội dung tuần tự hóa.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "using Rows = std::map<StoreTable, std::string>;"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:storeRoot@42:10",
+      "type": "function",
+      "name": "storeRoot",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        42,
+        48
+      ],
+      "summary": "storeRoot, emptyStore · storeRoot tạo thư mục nếu yêu cầu rồi xác nhận thư mục và lấy đường dẫn canonical. emptyStore xét thư mục là rỗng khi mọi mục còn lại chỉ là file khóa.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "fs::path storeRoot(const fs::path& folder, bool create)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:emptyStore@50:6",
+      "type": "function",
+      "name": "emptyStore",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        50,
+        54
+      ],
+      "summary": "storeRoot, emptyStore · storeRoot tạo thư mục nếu yêu cầu rồi xác nhận thư mục và lấy đường dẫn canonical. emptyStore xét thư mục là rỗng khi mọi mục còn lại chỉ là file khóa.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool emptyStore(const fs::path& root)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:fileName@70:13",
+      "type": "function",
+      "name": "fileName",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        70,
+        74
+      ],
+      "summary": "fileName, emptyRows · Lần lượt tra tên file qua tableFiles và khởi tạo chuỗi rỗng cho mỗi bảng được chọn trong bitmask.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "char * fileName(StoreTable key)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:emptyRows@76:6",
+      "type": "function",
+      "name": "emptyRows",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        76,
+        81
+      ],
+      "summary": "fileName, emptyRows · Lần lượt tra tên file qua tableFiles và khởi tạo chuỗi rỗng cho mỗi bảng được chọn trong bitmask.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rows emptyRows(StoreTable tables)"
+    },
+    {
+      "id": "class:src/storage/FileStorage.cpp:WipeText@83:0",
+      "type": "class",
+      "name": "WipeText",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        83,
+        89
+      ],
+      "summary": "WipeText::~WipeText · Xóa nội dung vùng chuỗi bằng sodium_memzero khi cờ enabled được bật, phục vụ bộ đệm đọc dữ liệu tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct WipeText"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:WipeText::~WipeText@86:5",
+      "type": "function",
+      "name": "WipeText::~WipeText",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        86,
+        88
+      ],
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "~WipeText()"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:split@91:8",
+      "type": "function",
+      "name": "split",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        91,
+        104
+      ],
+      "summary": "split, integer · split tách theo dấu \\ ·  và giữ trường rỗng. integer đọc số không âm theo khoảng cho phép, kiểm tra từng bước và quy tắc số 0 đầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Fields split(const std::string& line)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:integer@105:5",
+      "type": "function",
+      "name": "integer",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        105,
+        117
+      ],
+      "summary": "split, integer · split tách theo dấu \\ ·  và giữ trường rỗng. integer đọc số không âm theo khoảng cho phép, kiểm tra từng bước và quy tắc số 0 đầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int integer(const std::string& text, int min, int max)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:readLines@119:6",
+      "type": "function",
+      "name": "readLines",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        119,
+        150
+      ],
+      "summary": "readLines<F>, validateColumns, readRows<F> · readLines đọc file nhị phân từng dòng, bỏ BOM ở đầu, xử lý CRLF, kiểm tra mã hóa/độ dài và ghi lỗi kèm file/dòng. validateColumns kiểm tra số cột và giới hạn trường. readRows kết hợp hai bước để chuyển các dòng khác rỗng thành danh sách cột hợp lệ cho callback.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void readLines(const fs::path& path, const char* name, F consume, bool secret = false)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:validateColumns@151:6",
+      "type": "function",
+      "name": "validateColumns",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        151,
+        155
+      ],
+      "summary": "readLines<F>, validateColumns, readRows<F> · readLines đọc file nhị phân từng dòng, bỏ BOM ở đầu, xử lý CRLF, kiểm tra mã hóa/độ dài và ghi lỗi kèm file/dòng. validateColumns kiểm tra số cột và giới hạn trường. readRows kết hợp hai bước để chuyển các dòng khác rỗng thành danh sách cột hợp lệ cho callback.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void validateColumns(const Fields& fields, std::size_t columns)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:readRows@157:6",
+      "type": "function",
+      "name": "readRows",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        157,
+        164
+      ],
+      "summary": "readLines<F>, validateColumns, readRows<F> · readLines đọc file nhị phân từng dòng, bỏ BOM ở đầu, xử lý CRLF, kiểm tra mã hóa/độ dài và ghi lỗi kèm file/dòng. validateColumns kiểm tra số cột và giới hạn trường. readRows kết hợp hai bước để chuyển các dòng khác rỗng thành danh sách cột hợp lệ cho callback.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void readRows(const fs::path& folder, const char* name, std::size_t columns, F consume)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:resourceType@165:14",
+      "type": "function",
+      "name": "resourceType",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        165,
+        173
+      ],
+      "summary": "resourceType, token, searchSort, partOfSpeech · Chuyển token TXT sang loại học liệu, chuyển ngược loại sang token, nhận token thứ tự tìm kiếm qua bảng searchSortTokens, chuyển từ loại sang enum.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ResourceType resourceType(const std::string& value)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:searchSort@176:12",
+      "type": "function",
+      "name": "searchSort",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        176,
+        180
+      ],
+      "summary": "resourceType, token, searchSort, partOfSpeech · Chuyển token TXT sang loại học liệu, chuyển ngược loại sang token, nhận token thứ tự tìm kiếm qua bảng searchSortTokens, chuyển từ loại sang enum.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "SearchSort searchSort(const std::string& value)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:token@181:13",
+      "type": "function",
+      "name": "token",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        181,
+        191
+      ],
+      "summary": "resourceType, token, searchSort, partOfSpeech · Chuyển token TXT sang loại học liệu, chuyển ngược loại sang token, nhận token thứ tự tìm kiếm qua bảng searchSortTokens, chuyển từ loại sang enum.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "char * token(ResourceType value)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:partOfSpeech@192:14",
+      "type": "function",
+      "name": "partOfSpeech",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        192,
+        206
+      ],
+      "summary": "resourceType, token, searchSort, partOfSpeech · Chuyển token TXT sang loại học liệu, chuyển ngược loại sang token, nhận token thứ tự tìm kiếm qua bảng searchSortTokens, chuyển từ loại sang enum.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "PartOfSpeech partOfSpeech(const std::string& value)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:append@207:6",
+      "type": "function",
+      "name": "append",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        207,
+        223
+      ],
+      "summary": "append · Kiểm tra dữ liệu trường có thể tuần tự hóa, ghép bằng \\ · , chặn dòng/file vượt giới hạn và gắn newline.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void append(Rows& rows, StoreTable table, const Fields& fields)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:replaceFile@224:6",
+      "type": "function",
+      "name": "replaceFile",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        224,
+        233
+      ],
+      "summary": "replaceFile · Thực hiện thay thế bằng MoveFileExW có WRITE_THROUGH trên Windows hoặc filesystem::rename trên POSIX.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool replaceFile(const fs::path& from, const fs::path& to)"
+    },
+    {
+      "id": "class:src/storage/FileStorage.cpp:StagedFile@235:0",
+      "type": "class",
+      "name": "StagedFile",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        235,
+        294
+      ],
+      "summary": "StagedFile · Sở hữu đường dẫn tạm. Constructor mặc định, sao chép/gán sao chép bị xóa. write tạo file độc quyền, ghi và flush trước khi đóng, dùng quyền thích hợp cho tệp tài khoản. Destructor dọn tệp tạm còn lại.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "struct StagedFile"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:StagedFile::StagedFile@237:5",
+      "type": "function",
+      "name": "StagedFile::StagedFile",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        237,
+        237
+      ],
+      "summary": "Khai báo C++ đánh dấu thao tác theo quy tắc của lớp (default).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "StagedFile()"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:StagedFile::StagedFile@238:5",
+      "type": "function",
+      "name": "StagedFile::StagedFile",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        238,
+        238
+      ],
+      "summary": "Khai báo C++ đánh dấu thao tác theo quy tắc của lớp (delete).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "StagedFile(const StagedFile&)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:StagedFile::operator=@239:17",
+      "type": "function",
+      "name": "StagedFile::operator=",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        239,
+        239
+      ],
+      "summary": "Khai báo C++ đánh dấu thao tác theo quy tắc của lớp (delete).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "StagedFile & operator=(const StagedFile&)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:StagedFile::~StagedFile@241:5",
+      "type": "function",
+      "name": "StagedFile::~StagedFile",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        241,
+        245
+      ],
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "~StagedFile()"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:StagedFile::write@247:10",
+      "type": "function",
+      "name": "StagedFile::write",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        247,
+        293
+      ],
+      "summary": "StagedFile · Sở hữu đường dẫn tạm. Constructor mặc định, sao chép/gán sao chép bị xóa. write tạo file độc quyền, ghi và flush trước khi đóng, dùng quyền thích hợp cho tệp tài khoản. Destructor dọn tệp tạm còn lại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void write(const fs::path& folder, StoreTable table, const std::string& bytes)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:journalExists@296:6",
+      "type": "function",
+      "name": "journalExists",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        296,
+        305
+      ],
+      "summary": "journalExists, syncDirectory · journalExists kiểm tra journal có mặt và là thư mục hợp lệ. syncDirectory flush thư mục trên POSIX. Nhánh Windows đồng bộ qua thao tác thay file.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool journalExists(const fs::path& path)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:syncDirectory@307:6",
+      "type": "function",
+      "name": "syncDirectory",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        307,
+        317
+      ],
+      "summary": "journalExists, syncDirectory · journalExists kiểm tra journal có mặt và là thư mục hợp lệ. syncDirectory flush thư mục trên POSIX. Nhánh Windows đồng bộ qua thao tác thay file.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void syncDirectory(const fs::path& path)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:cleanStage@319:6",
+      "type": "function",
+      "name": "cleanStage",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        319,
+        337
+      ],
+      "summary": "cleanStage, tryCleanStage · Dọn file staging có tên đã biết và thư mục staging. Hàm thứ hai thử dọn và bỏ qua lỗi vệ sinh sau cơ chế ghi/khôi phục tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void cleanStage(const fs::path& root)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:tryCleanStage@339:6",
+      "type": "function",
+      "name": "tryCleanStage",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        339,
+        341
+      ],
+      "summary": "cleanStage, tryCleanStage · Dọn file staging có tên đã biết và thư mục staging. Hàm thứ hai thử dọn và bỏ qua lỗi vệ sinh sau cơ chế ghi/khôi phục tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void tryCleanStage(const fs::path& root)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:finishJournal@343:6",
+      "type": "function",
+      "name": "finishJournal",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        343,
+        347
+      ],
+      "summary": "finishJournal · Đổi tên journal rollback về staging. Đây là mốc commit hoặc mốc hoàn tất rollback.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void finishJournal(const fs::path& root)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:recover@349:6",
+      "type": "function",
+      "name": "recover",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        349,
+        371
+      ],
+      "summary": "loadPackage(folder,...), loadPackage(lock,...) · Overload đường dẫn lấy khóa rồi ủy quyền. Overload dùng khóa chạy recover, thử dọn staging và gọi readPackage, đưa lỗi ra chuỗi.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void recover(const fs::path& root)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:backupTable@373:6",
+      "type": "function",
+      "name": "backupTable",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        373,
+        398
+      ],
+      "summary": "backupTable · Tạo dấu .absent cho bảng chưa hiện hữu, giữ bản sao của symlink nếu có, hoặc thực hiện hard link/chép file thường tùy filesystem.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void backupTable(const fs::path& root, const fs::path& stage, StoreTable table)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:writeRows@400:6",
+      "type": "function",
+      "name": "writeRows",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        400,
+        455
+      ],
+      "summary": "saveTables · Thoát sớm nếu mask rỗng, dùng emptyRows và fillPackageRows, rồi tuần tự hóa các bảng còn lại được chọn. Giữ dạng lịch sử cũ nếu bản ghi thiếu options và gọi writeRows cho tập bảng đã dựng.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "bool writeRows(const fs::path& root, const Rows& rows, std::string& error, bool rollbackOnFailure = false)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:fillPackageRows@456:6",
+      "type": "function",
+      "name": "fillPackageRows",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        456,
+        487
+      ],
+      "summary": "fillPackageRows · Gọi append để serialize metadata, Level và ba nhóm chi tiết nếu các bảng có mặt trong tập cần lưu. Lambda headers trích ID, loại và cấp cho cả ba vector học liệu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void fillPackageRows(const DataStore& data, Rows& rows)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:headers@458:20",
+      "type": "function",
+      "name": "headers",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        458,
+        462
+      ],
+      "summary": "fillPackageRows · Gọi append để serialize metadata, Level và ba nhóm chi tiết nếu các bảng có mặt trong tập cần lưu. Lambda headers trích ID, loại và cấp cho cả ba vector học liệu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const auto& items)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:StoreLock::StoreLock@491:1",
+      "type": "function",
+      "name": "StoreLock::StoreLock",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        491,
+        525
+      ],
+      "summary": "StoreLock::StoreLock, StoreLock::~StoreLock · Chốt đường dẫn canonical và khóa độc quyền thư mục qua .pbl2.lock. Windows dùng handle mở với share mode bằng 0 rồi kiểm tra loại file. POSIX dùng descriptor và flock không chờ. Destructor đóng handle/descriptor và giữ file marker tại chỗ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "StoreLock::StoreLock(const fs::path& folder, bool create)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:StoreLock::~StoreLock@527:1",
+      "type": "function",
+      "name": "StoreLock::~StoreLock",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        527,
+        534
+      ],
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "StoreLock::~StoreLock()"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:FileStorage::readUsers@536:6",
+      "type": "function",
+      "name": "FileStorage::readUsers",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        536,
+        575
+      ],
+      "summary": "FileStorage::readUsers, userRows · readUsers kiểm tra dòng đánh dấu phiên bản, năm cột, role/status và khóa duy nhất. Hệ thống dựng đối tượng qua User::restore với hash đã lưu hoặc chấp nhận dữ liệu cũ khi có tùy chọn tương ứng. Hàm kiểm tra có Admin ACTIVE. userRows serialize marker V2, ID, tên, hash, vai trò và trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool FileStorage::readUsers(const fs::path& file, DataStore& data, bool allowLegacy)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:FileStorage::userRows@577:13",
+      "type": "function",
+      "name": "FileStorage::userRows",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        577,
+        585
+      ],
+      "summary": "FileStorage::readUsers, userRows · readUsers kiểm tra dòng đánh dấu phiên bản, năm cột, role/status và khóa duy nhất. Hệ thống dựng đối tượng qua User::restore với hash đã lưu hoặc chấp nhận dữ liệu cũ khi có tùy chọn tương ứng. Hàm kiểm tra có Admin ACTIVE. userRows serialize marker V2, ID, tên, hash, vai trò và trạng thái.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string FileStorage::userRows(const std::vector<User>& users)"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:FileStorage::isEmpty@587:6",
+      "type": "function",
+      "name": "FileStorage::isEmpty",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        587,
+        591
+      ],
+      "summary": "isEmpty, migrateUsers · isEmpty chạy recover và dọn staging trước khi xét rỗng. migrateUsers yêu cầu tệp user.txt thường, khóa kho, phục hồi nếu cần, đọc bằng chế độ tương thích rồi thay từ file tạm chỉ khi kho còn ở định dạng cũ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool FileStorage::isEmpty(const StoreLock& lock) const"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:FileStorage::migrateUsers@593:6",
+      "type": "function",
+      "name": "FileStorage::migrateUsers",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        593,
+        621
+      ],
+      "summary": "isEmpty, migrateUsers · isEmpty chạy recover và dọn staging trước khi xét rỗng. migrateUsers yêu cầu tệp user.txt thường, khóa kho, phục hồi nếu cần, đọc bằng chế độ tương thích rồi thay từ file tạm chỉ khi kho còn ở định dạng cũ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool FileStorage::migrateUsers(const fs::path& file, UserMigration& result, std::string& error) const"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:FileStorage::loadPackage@623:6",
+      "type": "function",
+      "name": "FileStorage::loadPackage",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        623,
+        631
+      ],
+      "summary": "loadPackage(folder,...), loadPackage(lock,...) · Overload đường dẫn lấy khóa rồi ủy quyền. Overload dùng khóa chạy recover, thử dọn staging và gọi readPackage, đưa lỗi ra chuỗi.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool FileStorage::loadPackage(const std::string& folder, DataStore& out, std::string& error) const"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:FileStorage::loadPackage@633:6",
+      "type": "function",
+      "name": "FileStorage::loadPackage",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        633,
+        644
+      ],
+      "summary": "loadPackage(folder,...), loadPackage(lock,...) · Overload đường dẫn lấy khóa rồi ủy quyền. Overload dùng khóa chạy recover, thử dọn staging và gọi readPackage, đưa lỗi ra chuỗi.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool FileStorage::loadPackage(const StoreLock& lock, DataStore& out, std::string& error) const"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:FileStorage::readPackage@646:6",
+      "type": "function",
+      "name": "FileStorage::readPackage",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        646,
+        691
+      ],
+      "summary": "loadPackage(folder,...), loadPackage(lock,...) · Overload đường dẫn lấy khóa rồi ủy quyền. Overload dùng khóa chạy recover, thử dọn staging và gọi readPackage, đưa lỗi ra chuỗi.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void FileStorage::readPackage(const fs::path& root, DataStore& out)"
+    },
+    {
+      "id": "class:src/storage/FileStorage.cpp:Header@651:0",
+      "type": "class",
+      "name": "Header",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        651,
+        655
+      ],
+      "summary": "readPackage · Dựng kho tạm từ Level và bảng metadata. Struct cục bộ Header giữ loại, cấp và cờ đã ghép. Lambda header kiểm tra chi tiết đúng loại và chỉ xuất hiện một lần. Ba bảng chi tiết dựng lại đối tượng concrete. Sau khi kiểm tra đủ cặp metadata–chi tiết, hàm lập chỉ mục, xác thực quan hệ và swap kho tạm.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct Header"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:header@662:10",
+      "type": "function",
+      "name": "header",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        662,
+        669
+      ],
+      "summary": "readPackage · Dựng kho tạm từ Level và bảng metadata. Struct cục bộ Header giữ loại, cấp và cờ đã ghép. Lambda header kiểm tra chi tiết đúng loại và chỉ xuất hiện một lần. Ba bảng chi tiết dựng lại đối tượng concrete. Sau khi kiểm tra đủ cặp metadata–chi tiết, hàm lập chỉ mục, xác thực quan hệ và swap kho tạm.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const std::string& id, ResourceType type) -> Header&"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:FileStorage::loadAll@693:6",
+      "type": "function",
+      "name": "FileStorage::loadAll",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        693,
+        701
+      ],
+      "summary": "loadAll(folder,...), loadAll(lock,...) · Overload đường dẫn giữ khóa tạm rồi chuyển tiếp. Overload khóa phục hồi, phân biệt kho rỗng, đọc tài khoản và package vào kho tạm rồi nạp Alphabet, Question, Favorite, History và Attempt. History chấp nhận dạng bốn cột cũ hoặc tám cột kèm options. Cuối cùng lập chỉ mục, kiểm tra quan hệ của kho hoàn chỉnh và swap.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool FileStorage::loadAll(const std::string& folder, DataStore& out, std::string& error) const"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:FileStorage::loadAll@703:6",
+      "type": "function",
+      "name": "FileStorage::loadAll",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        703,
+        791
+      ],
+      "summary": "loadAll(folder,...), loadAll(lock,...) · Overload đường dẫn giữ khóa tạm rồi chuyển tiếp. Overload khóa phục hồi, phân biệt kho rỗng, đọc tài khoản và package vào kho tạm rồi nạp Alphabet, Question, Favorite, History và Attempt. History chấp nhận dạng bốn cột cũ hoặc tám cột kèm options. Cuối cùng lập chỉ mục, kiểm tra quan hệ của kho hoàn chỉnh và swap.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "bool FileStorage::loadAll(const StoreLock& lock, DataStore& out, std::string& error, bool* empty) const"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:FileStorage::existingPackageFiles@793:26",
+      "type": "function",
+      "name": "FileStorage::existingPackageFiles",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        793,
+        800
+      ],
+      "summary": "existingPackageFiles, savePackage · Liệt kê các bảng trong gói đã có ở đích. savePackage kiểm tra bản sao kho, dựng nội dung package, giữ khóa đích, xác nhận các tên được duyệt đè và ghi với chế độ rollback ngay khi lỗi.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::vector<std::string> FileStorage::existingPackageFiles(const fs::path& folder) const"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:FileStorage::savePackage@802:6",
+      "type": "function",
+      "name": "FileStorage::savePackage",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        802,
+        826
+      ],
+      "summary": "existingPackageFiles, savePackage · Liệt kê các bảng trong gói đã có ở đích. savePackage kiểm tra bản sao kho, dựng nội dung package, giữ khóa đích, xác nhận các tên được duyệt đè và ghi với chế độ rollback ngay khi lỗi.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool FileStorage::savePackage(const std::string& folder, const DataStore& data, std::string& error, const std::vector<std::string>* approvedFiles) const"
+    },
+    {
+      "id": "function:src/storage/FileStorage.cpp:FileStorage::saveAll@828:6",
+      "type": "function",
+      "name": "FileStorage::saveAll",
+      "filePath": "src/storage/FileStorage.cpp",
+      "lineRange": [
+        828,
+        842
+      ],
+      "summary": "saveAll, saveDirty · saveAll kiểm tra tính đầy đủ, giữ khóa và lưu tất cả bảng. saveDirty gọi saveTables theo dirty mask hiện hành, chỉ xóa bit sau thành công.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool FileStorage::saveAll(const std::string& folder, const DataStore& data, std::string& error) const"
+    }
+  ],
+  "edges": [
+    {
+      "source": "function:src/application/Application.cpp:Application::activeQuestionCount@345:21",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 350.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::question@357:18",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::question@357:18",
+      "target": "function:src/application/Application.cpp:Application::Impl::guard@67:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->guard tại dòng 358.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::question@357:18",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 361.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::setQuestionStatus@364:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::setQuestionStatus@364:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 365.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::setQuestionStatus@364:8",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::setStatus@76:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->questions.setStatus tại dòng 365.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::startQuiz@367:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::startQuiz@367:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::guard@67:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->guard tại dòng 368.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::startQuiz@367:8",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::start@19:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->quizzes.start tại dòng 371.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::startQuiz@367:8",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 371.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::quiz@374:19",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::quiz@374:19",
+      "target": "function:src/application/Application.cpp:Application::Impl::guard@67:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->guard tại dòng 375.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::quiz@374:19",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::session@11:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->quizzes.session tại dòng 377.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::quiz@374:19",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 378.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::selectAnswer@384:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::selectAnswer@384:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::guard@67:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->guard tại dòng 385.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::selectAnswer@384:8",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::selectAnswer@54:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->quizzes.selectAnswer tại dòng 387.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::selectAnswer@384:8",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 388.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::submitQuiz@391:21",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::submitQuiz@391:21",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 393.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::submitQuiz@391:21",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::submit@58:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->quizzes.submit tại dòng 393.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::quizAnswers@396:39",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::quizAnswers@396:39",
+      "target": "function:src/application/Application.cpp:Application::Impl::guard@67:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->guard tại dòng 397.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::quizAnswers@396:39",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::session@11:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->quizzes.session tại dòng 399.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::quizAnswers@396:39",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 400.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::retryWrong@408:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::retryWrong@408:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::guard@67:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->guard tại dòng 409.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::retryWrong@408:8",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::retryWrong@89:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->quizzes.retryWrong tại dòng 412.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::retryWrong@408:8",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 412.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::stopQuiz@415:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::stopQuiz@415:6",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::stop@15:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->quizzes.stop tại dòng 415.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::attempts@416:34",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::attempts@416:34",
+      "target": "function:src/application/Application.cpp:Application::Impl::guard@67:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->guard tại dòng 417.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::attempts@416:34",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::history@103:26",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->quizzes.history tại dòng 419.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::importPackage@421:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::importPackage@421:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 422.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::importPackage@421:8",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::importPackage@136:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->service.importPackage tại dòng 422.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::inspectPackageExport@424:27",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::inspectPackageExport@424:27",
+      "target": "function:src/application/Application.cpp:Application::Impl::guard@67:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->guard tại dòng 425.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::inspectPackageExport@424:27",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 428.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::inspectPackageExport@424:27",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::overlaps@199:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->service.overlaps tại dòng 429.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::inspectPackageExport@424:27",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 430.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::inspectPackageExport@424:27",
+      "target": "function:src/storage/Paths.cpp:pathFromUtf8@177:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathFromUtf8 tại dòng 431.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::inspectPackageExport@424:27",
+      "target": "function:src/storage/Paths.cpp:pathToUtf8@201:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathToUtf8 tại dòng 432.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::inspectPackageExport@424:27",
+      "target": "function:src/storage/FileStorage.cpp:FileStorage::existingPackageFiles@793:26",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->storage.existingPackageFiles tại dòng 432.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::inspectPackageExport@424:27",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 434.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::exportPackage@438:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::exportPackage@438:8",
+      "target": "function:src/application/Application.cpp:Application::inspectPackageExport@424:27",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi inspectPackageExport tại dòng 440.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::exportPackage@438:8",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 444.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::exportPackage@438:8",
+      "target": "function:src/storage/FileStorage.cpp:FileStorage::savePackage@802:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->storage.savePackage tại dòng 446.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::exportPackage@438:8",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 447.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::createVocabulary@451:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::createVocabulary@451:20",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 453.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::createVocabulary@451:20",
+      "target": "function:src/application/managers/ResourceManager.cpp:ResourceManager::nextResourceId@40:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->resources.nextResourceId tại dòng 454.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::createVocabulary@451:20",
+      "target": "function:src/application/managers/ResourceManager.cpp:ResourceManager::addVocabulary@53:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->resources.addVocabulary tại dòng 455.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::updateVocabulary@459:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::updateVocabulary@459:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 460.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::updateVocabulary@459:8",
+      "target": "function:src/application/managers/ResourceManager.cpp:ResourceManager::updateVocabulary@77:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->resources.updateVocabulary tại dòng 461.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::createGrammar@465:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::createGrammar@465:20",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 467.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::createGrammar@465:20",
+      "target": "function:src/application/managers/ResourceManager.cpp:ResourceManager::nextResourceId@40:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->resources.nextResourceId tại dòng 468.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::createGrammar@465:20",
+      "target": "function:src/application/managers/ResourceManager.cpp:ResourceManager::addGrammar@61:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->resources.addGrammar tại dòng 469.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::updateGrammar@473:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::updateGrammar@473:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 474.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::updateGrammar@473:8",
+      "target": "function:src/application/managers/ResourceManager.cpp:ResourceManager::updateGrammar@87:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->resources.updateGrammar tại dòng 475.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::createKanji@479:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::createKanji@479:20",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 481.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::createKanji@479:20",
+      "target": "function:src/application/managers/ResourceManager.cpp:ResourceManager::nextResourceId@40:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->resources.nextResourceId tại dòng 482.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::createKanji@479:20",
+      "target": "function:src/application/managers/ResourceManager.cpp:ResourceManager::addKanji@69:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->resources.addKanji tại dòng 483.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::updateKanji@487:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::updateKanji@487:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 488.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::updateKanji@487:8",
+      "target": "function:src/application/managers/ResourceManager.cpp:ResourceManager::updateKanji@97:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->resources.updateKanji tại dòng 489.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::createLevel@493:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::createLevel@493:17",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 495.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::createLevel@493:17",
+      "target": "function:src/application/managers/LevelManager.cpp:LevelManager::add@8:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->levels.add tại dòng 497.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::updateLevel@501:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::updateLevel@501:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 502.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::updateLevel@501:8",
+      "target": "function:src/application/managers/LevelManager.cpp:LevelManager::update@27:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->levels.update tại dòng 503.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::createAlphabet@507:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::createAlphabet@507:20",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 509.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::createAlphabet@507:20",
+      "target": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::add@11:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->alphabet.add tại dòng 511.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::updateAlphabet@515:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::updateAlphabet@515:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 516.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::updateAlphabet@515:8",
+      "target": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::update@32:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->alphabet.update tại dòng 517.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::createQuestion@521:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::createQuestion@521:20",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 523.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::createQuestion@521:20",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::add@26:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->questions.add tại dòng 525.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::updateQuestion@529:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::updateQuestion@529:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 530.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::updateQuestion@529:8",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::update@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->questions.update tại dòng 531.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::removeLevel@535:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::removeLevel@535:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 536.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::removeLevel@535:8",
+      "target": "function:src/application/managers/LevelManager.cpp:LevelManager::remove@59:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->levels.remove tại dòng 537.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::removeResource@541:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::removeResource@541:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 542.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::removeResource@541:8",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::removeResource@32:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->service.removeResource tại dòng 543.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::removeAlphabet@547:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::removeAlphabet@547:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 548.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::removeAlphabet@547:8",
+      "target": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::remove@54:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->alphabet.remove tại dòng 549.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::removeQuestion@553:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::removeQuestion@553:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 554.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::removeQuestion@553:8",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::remove@60:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->questions.remove tại dòng 555.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::addFavorite@559:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::addFavorite@559:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 560.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::addFavorite@559:8",
+      "target": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::add@14:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->favorites.add tại dòng 561.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::removeFavorite@565:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::removeFavorite@565:8",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->change tại dòng 566.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::removeFavorite@565:8",
+      "target": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::remove@33:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->favorites.remove tại dòng 567.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/managers/LevelManager.cpp",
+      "target": "file:src/application/managers/LevelManager.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/LevelManager.cpp",
+      "target": "function:src/application/managers/LevelManager.cpp:LevelManager::LevelManager@3:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/managers/LevelManager.cpp",
+      "target": "function:src/application/managers/LevelManager.cpp:LevelManager::add@8:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/LevelManager.cpp:LevelManager::add@8:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi users_.isAdmin tại dòng 9.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/managers/LevelManager.cpp:LevelManager::add@8:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::rebuildIndexes@12:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi data_.rebuildIndexes tại dòng 23.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/managers/LevelManager.cpp",
+      "target": "function:src/application/managers/LevelManager.cpp:LevelManager::update@27:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/LevelManager.cpp:LevelManager::update@27:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi users_.isAdmin tại dòng 28.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/managers/LevelManager.cpp",
+      "target": "function:src/application/managers/LevelManager.cpp:LevelManager::remove@59:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/LevelManager.cpp:LevelManager::remove@59:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi users_.isAdmin tại dòng 60.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/managers/LevelManager.cpp:LevelManager::remove@59:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::rebuildIndexes@12:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi data_.rebuildIndexes tại dòng 95.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/managers/LevelManager.h",
+      "target": "file:src/application/managers/UserManager.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

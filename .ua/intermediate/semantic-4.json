@@ -1,0 +1,4633 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/application/ApplicationService.cpp",
+      "type": "file",
+      "name": "ApplicationService.cpp",
+      "filePath": "src/application/ApplicationService.cpp",
+      "summary": "Constructor lưu tham chiếu. review chỉ trả phiên ôn khi epoch trùng phiên đăng nhập và tài khoản hiện hành hợp lệ. logout hủy Review, dừng Quiz và xóa đăng nhập. dirty đọc cờ bảng bẩn từ kho.",
+      "tags": [],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/application/ApplicationService.cpp:ApplicationService::ApplicationService@6:1",
+      "type": "function",
+      "name": "ApplicationService::ApplicationService",
+      "filePath": "src/application/ApplicationService.cpp",
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        6,
+        16
+      ],
+      "languageNotes": "ApplicationService::ApplicationService(DataStore& data, UserManager& users, FavoriteManager& favorites, QuizManager& quizzes, FileStorage& storage)"
+    },
+    {
+      "id": "function:src/application/ApplicationService.cpp:ApplicationService::review@18:16",
+      "type": "function",
+      "name": "ApplicationService::review",
+      "filePath": "src/application/ApplicationService.cpp",
+      "summary": "Trả trực tiếp biểu thức review_ && reviewEpoch_ == users_.sessionEpoch() && users_.currentUser() ? &*review_ : nullptr.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        18,
+        20
+      ],
+      "languageNotes": "ReviewSession * ApplicationService::review() noexcept"
+    },
+    {
+      "id": "function:src/application/ApplicationService.cpp:ApplicationService::logout@22:6",
+      "type": "function",
+      "name": "ApplicationService::logout",
+      "filePath": "src/application/ApplicationService.cpp",
+      "summary": "Constructor lưu tham chiếu. review chỉ trả phiên ôn khi epoch trùng phiên đăng nhập và tài khoản hiện hành hợp lệ. logout hủy Review, dừng Quiz và xóa đăng nhập. dirty đọc cờ bảng bẩn từ kho.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        22,
+        26
+      ],
+      "languageNotes": "void ApplicationService::logout() noexcept"
+    },
+    {
+      "id": "function:src/application/ApplicationService.cpp:ApplicationService::dirty@28:6",
+      "type": "function",
+      "name": "ApplicationService::dirty",
+      "filePath": "src/application/ApplicationService.cpp",
+      "summary": "Trả trực tiếp biểu thức data_.dirty().",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        28,
+        30
+      ],
+      "languageNotes": "bool ApplicationService::dirty() const noexcept"
+    },
+    {
+      "id": "function:src/application/ApplicationService.cpp:ApplicationService::removeResource@32:6",
+      "type": "function",
+      "name": "ApplicationService::removeResource",
+      "filePath": "src/application/ApplicationService.cpp",
+      "summary": "removeResource yêu cầu Admin, kiểm tra tồn tại và từ chối nếu Question có liên kết. Trên bản sao DataStore, hàm xóa học liệu đúng danh mục và toàn bộ Favorites trỏ tới học liệu đó. Hàm lập lại chỉ mục, kiểm tra quan hệ, đánh dấu bảng liên quan rồi swap.",
+      "tags": [],
+      "complexity": "moderate",
+      "lineRange": [
+        32,
+        83
+      ],
+      "languageNotes": "bool ApplicationService::removeResource(const ResourceId& id, std::string& error)"
+    },
+    {
+      "id": "function:src/application/ApplicationService.cpp:ApplicationService::startReview@84:6",
+      "type": "function",
+      "name": "ApplicationService::startReview",
+      "filePath": "src/application/ApplicationService.cpp",
+      "summary": "startReview lấy Favorites của tài khoản qua manager, tìm từng Resource, dựng thẻ qua makeReviewCard đa hình, từ chối bộ rỗng rồi ghi epoch khi dựng phiên mới.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        84,
+        105
+      ],
+      "languageNotes": "bool ApplicationService::startReview(std::string& error)"
+    },
+    {
+      "id": "function:src/application/ApplicationService.cpp:ApplicationService::initialize@106:6",
+      "type": "function",
+      "name": "ApplicationService::initialize",
+      "filePath": "src/application/ApplicationService.cpp",
+      "summary": "initialize giữ khóa với quyền tạo thư mục, đòi kho rỗng, đánh dấu mọi bảng dirty, đưa kho đã chuẩn bị vào sử dụng và giữ khóa.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        106,
+        113
+      ],
+      "languageNotes": "bool ApplicationService::initialize(const std::string& folder, DataStore& staged)"
+    },
+    {
+      "id": "function:src/application/ApplicationService.cpp:ApplicationService::load@114:6",
+      "type": "function",
+      "name": "ApplicationService::load",
+      "filePath": "src/application/ApplicationService.cpp",
+      "summary": "load chặn đè phiên có dữ liệu chưa lưu nếu chưa có chính sách bỏ. Khi cần, nó mở khóa mới trong biến tạm, tái sử dụng khóa khi đích trỏ cùng thư mục, gọi loadAll trước khi đổi khóa và kết thúc phiên cũ sau khi tải thành công.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        114,
+        132
+      ],
+      "languageNotes": "bool ApplicationService::load(const std::string& folder, std::string& error, bool discardUnsaved, bool& empty)"
+    },
+    {
+      "id": "function:src/application/ApplicationService.cpp:ApplicationService::save@133:6",
+      "type": "function",
+      "name": "ApplicationService::save",
+      "filePath": "src/application/ApplicationService.cpp",
+      "summary": "Trả trực tiếp biểu thức storage_.saveDirty(*lock_, data_, error).",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        133,
+        135
+      ],
+      "languageNotes": "bool ApplicationService::save(std::string& error)"
+    },
+    {
+      "id": "function:src/application/ApplicationService.cpp:ApplicationService::importPackage@136:6",
+      "type": "function",
+      "name": "ApplicationService::importPackage",
+      "filePath": "src/application/ApplicationService.cpp",
+      "summary": "importPackage kiểm tra Admin. Nó mượn khóa đang giữ nếu nguồn cùng thư mục, hoặc gọi storage mở nguồn. Trên bản sao kho, cấp trùng chỉ được giữ nếu các trường giống hệt và ID học liệu trùng bị từ chối. Sau khi ghép vector, hàm lập lại chỉ mục, kiểm tra quan hệ, đánh dấu nhóm bảng đã đổi rồi swap.",
+      "tags": [],
+      "complexity": "moderate",
+      "lineRange": [
+        136,
+        198
+      ],
+      "languageNotes": "bool ApplicationService::importPackage(const std::string& folder, std::string& error)"
+    },
+    {
+      "id": "function:src/application/ApplicationService.cpp:check@163:10",
+      "type": "function",
+      "name": "check",
+      "filePath": "src/application/ApplicationService.cpp",
+      "summary": "Callable cục bộ trong phạm vi của đoạn xử lý đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        163,
+        165
+      ],
+      "languageNotes": "(const ResourceId& id)"
+    },
+    {
+      "id": "function:src/application/ApplicationService.cpp:ApplicationService::overlaps@199:6",
+      "type": "function",
+      "name": "ApplicationService::overlaps",
+      "filePath": "src/application/ApplicationService.cpp",
+      "summary": "Trả trực tiếp biểu thức lock_ && pathsOverlap(folder, pathToUtf8(lock_->root)).",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        199,
+        201
+      ],
+      "languageNotes": "bool ApplicationService::overlaps(const std::string& folder) const"
+    },
+    {
+      "id": "file:src/application/ApplicationService.h",
+      "type": "file",
+      "name": "ApplicationService.h",
+      "filePath": "src/application/ApplicationService.h",
+      "summary": "ApplicationService nhận tham chiếu DataStore, UserManager, FavoriteManager, QuizManager, FileStorage. Nó sở hữu optional<ReviewSession>, epoch của phiên ôn và unique_ptr<StoreLock>. Constructor và các phương thức removeResource, startReview, review, logout, initialize, load, save, importPackage, overlaps, dirty được định nghĩa trong file cài đặt.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/application/ApplicationService.h:ApplicationService@15:0",
+      "type": "class",
+      "name": "ApplicationService",
+      "filePath": "src/application/ApplicationService.h",
+      "summary": "ApplicationService nhận tham chiếu DataStore, UserManager, FavoriteManager, QuizManager, FileStorage. Nó sở hữu optional<ReviewSession>, epoch của phiên ôn và unique_ptr<StoreLock>. Constructor và các phương thức removeResource, startReview, review, logout, initialize, load, save, importPackage, overlaps, dirty được định nghĩa trong file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        15,
+        41
+      ],
+      "languageNotes": "class ApplicationService"
+    },
+    {
+      "id": "function:src/application/ApplicationService.h:ApplicationService::ApplicationService@26:5",
+      "type": "function",
+      "name": "ApplicationService::ApplicationService",
+      "filePath": "src/application/ApplicationService.h",
+      "summary": "ApplicationService nhận tham chiếu DataStore, UserManager, FavoriteManager, QuizManager, FileStorage. Nó sở hữu optional<ReviewSession>, epoch của phiên ôn và unique_ptr<StoreLock>. Constructor và các phương thức removeResource, startReview, review, logout, initialize, load, save, importPackage, overlaps, dirty được định nghĩa trong file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        26,
+        30
+      ],
+      "languageNotes": "ApplicationService(DataStore& data, UserManager& users, FavoriteManager& favorites, QuizManager& quizzes, FileStorage& storage)"
+    },
+    {
+      "id": "function:src/application/ApplicationService.h:ApplicationService::removeResource@31:10",
+      "type": "function",
+      "name": "ApplicationService::removeResource",
+      "filePath": "src/application/ApplicationService.h",
+      "summary": "ApplicationService nhận tham chiếu DataStore, UserManager, FavoriteManager, QuizManager, FileStorage. Nó sở hữu optional<ReviewSession>, epoch của phiên ôn và unique_ptr<StoreLock>. Constructor và các phương thức removeResource, startReview, review, logout, initialize, load, save, importPackage, overlaps, dirty được định nghĩa trong file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        31,
+        31
+      ],
+      "languageNotes": "bool removeResource(const ResourceId& id, std::string& error)"
+    },
+    {
+      "id": "function:src/application/ApplicationService.h:ApplicationService::startReview@32:10",
+      "type": "function",
+      "name": "ApplicationService::startReview",
+      "filePath": "src/application/ApplicationService.h",
+      "summary": "ApplicationService nhận tham chiếu DataStore, UserManager, FavoriteManager, QuizManager, FileStorage. Nó sở hữu optional<ReviewSession>, epoch của phiên ôn và unique_ptr<StoreLock>. Constructor và các phương thức removeResource, startReview, review, logout, initialize, load, save, importPackage, overlaps, dirty được định nghĩa trong file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        32,
+        32
+      ],
+      "languageNotes": "bool startReview(std::string& error)"
+    },
+    {
+      "id": "function:src/application/ApplicationService.h:ApplicationService::review@33:20",
+      "type": "function",
+      "name": "ApplicationService::review",
+      "filePath": "src/application/ApplicationService.h",
+      "summary": "ApplicationService nhận tham chiếu DataStore, UserManager, FavoriteManager, QuizManager, FileStorage. Nó sở hữu optional<ReviewSession>, epoch của phiên ôn và unique_ptr<StoreLock>. Constructor và các phương thức removeResource, startReview, review, logout, initialize, load, save, importPackage, overlaps, dirty được định nghĩa trong file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        33,
+        33
+      ],
+      "languageNotes": "ReviewSession * review() noexcept"
+    },
+    {
+      "id": "function:src/application/ApplicationService.h:ApplicationService::logout@34:10",
+      "type": "function",
+      "name": "ApplicationService::logout",
+      "filePath": "src/application/ApplicationService.h",
+      "summary": "ApplicationService nhận tham chiếu DataStore, UserManager, FavoriteManager, QuizManager, FileStorage. Nó sở hữu optional<ReviewSession>, epoch của phiên ôn và unique_ptr<StoreLock>. Constructor và các phương thức removeResource, startReview, review, logout, initialize, load, save, importPackage, overlaps, dirty được định nghĩa trong file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        34,
+        34
+      ],
+      "languageNotes": "void logout() noexcept"
+    },
+    {
+      "id": "function:src/application/ApplicationService.h:ApplicationService::initialize@35:10",
+      "type": "function",
+      "name": "ApplicationService::initialize",
+      "filePath": "src/application/ApplicationService.h",
+      "summary": "ApplicationService nhận tham chiếu DataStore, UserManager, FavoriteManager, QuizManager, FileStorage. Nó sở hữu optional<ReviewSession>, epoch của phiên ôn và unique_ptr<StoreLock>. Constructor và các phương thức removeResource, startReview, review, logout, initialize, load, save, importPackage, overlaps, dirty được định nghĩa trong file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        35,
+        35
+      ],
+      "languageNotes": "bool initialize(const std::string& folder, DataStore& staged)"
+    },
+    {
+      "id": "function:src/application/ApplicationService.h:ApplicationService::load@36:10",
+      "type": "function",
+      "name": "ApplicationService::load",
+      "filePath": "src/application/ApplicationService.h",
+      "summary": "ApplicationService nhận tham chiếu DataStore, UserManager, FavoriteManager, QuizManager, FileStorage. Nó sở hữu optional<ReviewSession>, epoch của phiên ôn và unique_ptr<StoreLock>. Constructor và các phương thức removeResource, startReview, review, logout, initialize, load, save, importPackage, overlaps, dirty được định nghĩa trong file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        36,
+        36
+      ],
+      "languageNotes": "bool load(const std::string& folder, std::string& error, bool discardUnsaved, bool& empty)"
+    },
+    {
+      "id": "function:src/application/ApplicationService.h:ApplicationService::save@37:10",
+      "type": "function",
+      "name": "ApplicationService::save",
+      "filePath": "src/application/ApplicationService.h",
+      "summary": "ApplicationService nhận tham chiếu DataStore, UserManager, FavoriteManager, QuizManager, FileStorage. Nó sở hữu optional<ReviewSession>, epoch của phiên ôn và unique_ptr<StoreLock>. Constructor và các phương thức removeResource, startReview, review, logout, initialize, load, save, importPackage, overlaps, dirty được định nghĩa trong file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        37,
+        37
+      ],
+      "languageNotes": "bool save(std::string& error)"
+    },
+    {
+      "id": "function:src/application/ApplicationService.h:ApplicationService::importPackage@38:10",
+      "type": "function",
+      "name": "ApplicationService::importPackage",
+      "filePath": "src/application/ApplicationService.h",
+      "summary": "ApplicationService nhận tham chiếu DataStore, UserManager, FavoriteManager, QuizManager, FileStorage. Nó sở hữu optional<ReviewSession>, epoch của phiên ôn và unique_ptr<StoreLock>. Constructor và các phương thức removeResource, startReview, review, logout, initialize, load, save, importPackage, overlaps, dirty được định nghĩa trong file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        38,
+        38
+      ],
+      "languageNotes": "bool importPackage(const std::string& folder, std::string& error)"
+    },
+    {
+      "id": "function:src/application/ApplicationService.h:ApplicationService::overlaps@39:10",
+      "type": "function",
+      "name": "ApplicationService::overlaps",
+      "filePath": "src/application/ApplicationService.h",
+      "summary": "ApplicationService nhận tham chiếu DataStore, UserManager, FavoriteManager, QuizManager, FileStorage. Nó sở hữu optional<ReviewSession>, epoch của phiên ôn và unique_ptr<StoreLock>. Constructor và các phương thức removeResource, startReview, review, logout, initialize, load, save, importPackage, overlaps, dirty được định nghĩa trong file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        39,
+        39
+      ],
+      "languageNotes": "bool overlaps(const std::string& folder) const"
+    },
+    {
+      "id": "function:src/application/ApplicationService.h:ApplicationService::dirty@40:10",
+      "type": "function",
+      "name": "ApplicationService::dirty",
+      "filePath": "src/application/ApplicationService.h",
+      "summary": "ApplicationService nhận tham chiếu DataStore, UserManager, FavoriteManager, QuizManager, FileStorage. Nó sở hữu optional<ReviewSession>, epoch của phiên ôn và unique_ptr<StoreLock>. Constructor và các phương thức removeResource, startReview, review, logout, initialize, load, save, importPackage, overlaps, dirty được định nghĩa trong file cài đặt.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        40,
+        40
+      ],
+      "languageNotes": "bool dirty() const noexcept"
+    },
+    {
+      "id": "file:src/application/managers/AlphabetManager.cpp",
+      "type": "file",
+      "name": "AlphabetManager.cpp",
+      "filePath": "src/application/managers/AlphabetManager.cpp",
+      "summary": "Constructor gắn kho và manager người dùng. add yêu cầu Admin, dò trùng ID hoặc cặp hệ chữ–ký tự, đẩy vào vector và đánh dấu ALPHABET.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::AlphabetManager@6:1",
+      "type": "function",
+      "name": "AlphabetManager::AlphabetManager",
+      "filePath": "src/application/managers/AlphabetManager.cpp",
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        6,
+        9
+      ],
+      "languageNotes": "AlphabetManager::AlphabetManager(DataStore& data, const UserManager& users)"
+    },
+    {
+      "id": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::add@11:6",
+      "type": "function",
+      "name": "AlphabetManager::add",
+      "filePath": "src/application/managers/AlphabetManager.cpp",
+      "summary": "Constructor gắn kho và manager người dùng. add yêu cầu Admin, dò trùng ID hoặc cặp hệ chữ–ký tự, đẩy vào vector và đánh dấu ALPHABET.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        11,
+        30
+      ],
+      "languageNotes": "bool AlphabetManager::add(const AlphabetEntry& item, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::update@32:6",
+      "type": "function",
+      "name": "AlphabetManager::update",
+      "filePath": "src/application/managers/AlphabetManager.cpp",
+      "summary": "update tìm mục theo ID và yêu cầu ký tự mới duy nhất trong cùng hệ chữ trong số các mục khác. remove tìm mục theo ID rồi xóa. Cả hai trả lỗi nếu thiếu quyền hoặc ID.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        32,
+        52
+      ],
+      "languageNotes": "bool AlphabetManager::update(const AlphabetEntry& item, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::remove@54:6",
+      "type": "function",
+      "name": "AlphabetManager::remove",
+      "filePath": "src/application/managers/AlphabetManager.cpp",
+      "summary": "update tìm mục theo ID và yêu cầu ký tự mới duy nhất trong cùng hệ chữ trong số các mục khác. remove tìm mục theo ID rồi xóa. Cả hai trả lỗi nếu thiếu quyền hoặc ID.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        54,
+        67
+      ],
+      "languageNotes": "bool AlphabetManager::remove(const AlphabetId& id, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::list@69:28",
+      "type": "function",
+      "name": "AlphabetManager::list",
+      "filePath": "src/application/managers/AlphabetManager.cpp",
+      "summary": "list lọc Script tùy chọn và nhóm nếu có chuỗi, sao chép mục đạt rồi Merge Sort theo displayOrder và phần số ID.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        69,
+        82
+      ],
+      "languageNotes": "std::vector<AlphabetEntry> AlphabetManager::list(std::optional<Script> script, const std::string& group) const"
+    },
+    {
+      "id": "file:src/application/managers/AlphabetManager.h",
+      "type": "file",
+      "name": "AlphabetManager.h",
+      "filePath": "src/application/managers/AlphabetManager.h",
+      "summary": "AlphabetManager tham chiếu kho và UserManager. Constructor, add, update, remove và list phục vụ CRUD bảng chữ và lấy nội dung theo hệ chữ/nhóm.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/application/managers/AlphabetManager.h:AlphabetManager@8:0",
+      "type": "class",
+      "name": "AlphabetManager",
+      "filePath": "src/application/managers/AlphabetManager.h",
+      "summary": "AlphabetManager tham chiếu kho và UserManager. Constructor, add, update, remove và list phục vụ CRUD bảng chữ và lấy nội dung theo hệ chữ/nhóm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        8,
+        19
+      ],
+      "languageNotes": "class AlphabetManager"
+    },
+    {
+      "id": "function:src/application/managers/AlphabetManager.h:AlphabetManager::AlphabetManager@13:5",
+      "type": "function",
+      "name": "AlphabetManager::AlphabetManager",
+      "filePath": "src/application/managers/AlphabetManager.h",
+      "summary": "AlphabetManager tham chiếu kho và UserManager. Constructor, add, update, remove và list phục vụ CRUD bảng chữ và lấy nội dung theo hệ chữ/nhóm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        13,
+        13
+      ],
+      "languageNotes": "AlphabetManager(DataStore& data, const UserManager& users)"
+    },
+    {
+      "id": "function:src/application/managers/AlphabetManager.h:AlphabetManager::add@14:10",
+      "type": "function",
+      "name": "AlphabetManager::add",
+      "filePath": "src/application/managers/AlphabetManager.h",
+      "summary": "AlphabetManager tham chiếu kho và UserManager. Constructor, add, update, remove và list phục vụ CRUD bảng chữ và lấy nội dung theo hệ chữ/nhóm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        14,
+        14
+      ],
+      "languageNotes": "bool add(const AlphabetEntry& item, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/AlphabetManager.h:AlphabetManager::update@15:10",
+      "type": "function",
+      "name": "AlphabetManager::update",
+      "filePath": "src/application/managers/AlphabetManager.h",
+      "summary": "AlphabetManager tham chiếu kho và UserManager. Constructor, add, update, remove và list phục vụ CRUD bảng chữ và lấy nội dung theo hệ chữ/nhóm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        15,
+        15
+      ],
+      "languageNotes": "bool update(const AlphabetEntry& item, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/AlphabetManager.h:AlphabetManager::remove@16:10",
+      "type": "function",
+      "name": "AlphabetManager::remove",
+      "filePath": "src/application/managers/AlphabetManager.h",
+      "summary": "AlphabetManager tham chiếu kho và UserManager. Constructor, add, update, remove và list phục vụ CRUD bảng chữ và lấy nội dung theo hệ chữ/nhóm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        16,
+        16
+      ],
+      "languageNotes": "bool remove(const AlphabetId& id, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/AlphabetManager.h:AlphabetManager::list@17:32",
+      "type": "function",
+      "name": "AlphabetManager::list",
+      "filePath": "src/application/managers/AlphabetManager.h",
+      "summary": "AlphabetManager tham chiếu kho và UserManager. Constructor, add, update, remove và list phục vụ CRUD bảng chữ và lấy nội dung theo hệ chữ/nhóm.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        17,
+        18
+      ],
+      "languageNotes": "std::vector<AlphabetEntry> list(std::optional<Script> script = {}, const std::string& group = {}) const"
+    },
+    {
+      "id": "file:src/application/managers/PersonalManagers.cpp",
+      "type": "file",
+      "name": "PersonalManagers.cpp",
+      "filePath": "src/application/managers/PersonalManagers.cpp",
+      "summary": "Constructor của FavoriteManager và HistoryManager giữ tham chiếu. FavoriteManager::add xác nhận phiên, học liệu và tính duy nhất cặp người dùng–học liệu, sinh ID và thêm Favorite. remove xóa đúng cặp gắn với tài khoản hiện tại. list trả các Favorite của tài khoản, hoặc vector rỗng nếu thiếu phiên.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::FavoriteManager@4:1",
+      "type": "function",
+      "name": "FavoriteManager::FavoriteManager",
+      "filePath": "src/application/managers/PersonalManagers.cpp",
+      "summary": "Constructor của FavoriteManager và HistoryManager giữ tham chiếu. FavoriteManager::add xác nhận phiên, học liệu và tính duy nhất cặp người dùng–học liệu, sinh ID và thêm Favorite. remove xóa đúng cặp gắn với tài khoản hiện tại. list trả các Favorite của tài khoản, hoặc vector rỗng nếu thiếu phiên.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        4,
+        7
+      ],
+      "languageNotes": "FavoriteManager::FavoriteManager(DataStore& data, const UserManager& users)"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::HistoryManager@9:1",
+      "type": "function",
+      "name": "HistoryManager::HistoryManager",
+      "filePath": "src/application/managers/PersonalManagers.cpp",
+      "summary": "Constructor của FavoriteManager và HistoryManager giữ tham chiếu. FavoriteManager::add xác nhận phiên, học liệu và tính duy nhất cặp người dùng–học liệu, sinh ID và thêm Favorite. remove xóa đúng cặp gắn với tài khoản hiện tại. list trả các Favorite của tài khoản, hoặc vector rỗng nếu thiếu phiên.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        9,
+        12
+      ],
+      "languageNotes": "HistoryManager::HistoryManager(DataStore& data, const UserManager& users)"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::add@14:6",
+      "type": "function",
+      "name": "FavoriteManager::add",
+      "filePath": "src/application/managers/PersonalManagers.cpp",
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        14,
+        32
+      ],
+      "languageNotes": "bool FavoriteManager::add(const ResourceId& resourceId, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::remove@33:6",
+      "type": "function",
+      "name": "FavoriteManager::remove",
+      "filePath": "src/application/managers/PersonalManagers.cpp",
+      "summary": "Constructor của FavoriteManager và HistoryManager giữ tham chiếu. FavoriteManager::add xác nhận phiên, học liệu và tính duy nhất cặp người dùng–học liệu, sinh ID và thêm Favorite. remove xóa đúng cặp gắn với tài khoản hiện tại. list trả các Favorite của tài khoản, hoặc vector rỗng nếu thiếu phiên.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        33,
+        47
+      ],
+      "languageNotes": "bool FavoriteManager::remove(const ResourceId& resourceId, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::list@48:23",
+      "type": "function",
+      "name": "FavoriteManager::list",
+      "filePath": "src/application/managers/PersonalManagers.cpp",
+      "summary": "Constructor của FavoriteManager và HistoryManager giữ tham chiếu. FavoriteManager::add xác nhận phiên, học liệu và tính duy nhất cặp người dùng–học liệu, sinh ID và thêm Favorite. remove xóa đúng cặp gắn với tài khoản hiện tại. list trả các Favorite của tài khoản, hoặc vector rỗng nếu thiếu phiên.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        48,
+        56
+      ],
+      "languageNotes": "std::vector<Favorite> FavoriteManager::list() const"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::record@57:6",
+      "type": "function",
+      "name": "HistoryManager::record",
+      "filePath": "src/application/managers/PersonalManagers.cpp",
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        57,
+        79
+      ],
+      "languageNotes": "bool HistoryManager::record(const SearchOptions& options, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::listNewest@80:28",
+      "type": "function",
+      "name": "HistoryManager::listNewest",
+      "filePath": "src/application/managers/PersonalManagers.cpp",
+      "summary": "HistoryManager::record xác nhận phiên, bỏ qua truy vấn rỗng, duyệt danh sách tìm ID lớn nhất, tạo mục có options và thời điểm UTC, rồi nối vào đuôi. listNewest duyệt ngược và lọc owner. find chỉ trả con trỏ đến mục có ID và owner phù hợp. clear dùng eraseIf theo owner và chỉ đánh dấu HISTORY dirty khi đã xóa mục.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        80,
+        89
+      ],
+      "languageNotes": "std::vector<SearchHistory> HistoryManager::listNewest() const"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::find@90:22",
+      "type": "function",
+      "name": "HistoryManager::find",
+      "filePath": "src/application/managers/PersonalManagers.cpp",
+      "summary": "HistoryManager::record xác nhận phiên, bỏ qua truy vấn rỗng, duyệt danh sách tìm ID lớn nhất, tạo mục có options và thời điểm UTC, rồi nối vào đuôi. listNewest duyệt ngược và lọc owner. find chỉ trả con trỏ đến mục có ID và owner phù hợp. clear dùng eraseIf theo owner và chỉ đánh dấu HISTORY dirty khi đã xóa mục.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        90,
+        98
+      ],
+      "languageNotes": "SearchHistory * HistoryManager::find(const HistoryId& id) const"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::clear@99:6",
+      "type": "function",
+      "name": "HistoryManager::clear",
+      "filePath": "src/application/managers/PersonalManagers.cpp",
+      "summary": "HistoryManager::record xác nhận phiên, bỏ qua truy vấn rỗng, duyệt danh sách tìm ID lớn nhất, tạo mục có options và thời điểm UTC, rồi nối vào đuôi. listNewest duyệt ngược và lọc owner. find chỉ trả con trỏ đến mục có ID và owner phù hợp. clear dùng eraseIf theo owner và chỉ đánh dấu HISTORY dirty khi đã xóa mục.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        99,
+        109
+      ],
+      "languageNotes": "bool HistoryManager::clear(std::string& error)"
+    },
+    {
+      "id": "file:src/application/managers/PersonalManagers.h",
+      "type": "file",
+      "name": "PersonalManagers.h",
+      "filePath": "src/application/managers/PersonalManagers.h",
+      "summary": "FavoriteManager khai báo constructor, add, remove, list. HistoryManager khai báo constructor, record, listNewest, find, clear. Cả hai tham chiếu kho và manager người dùng để giới hạn phạm vi dữ liệu theo tài khoản.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/application/managers/PersonalManagers.h:FavoriteManager@7:0",
+      "type": "class",
+      "name": "FavoriteManager",
+      "filePath": "src/application/managers/PersonalManagers.h",
+      "summary": "FavoriteManager khai báo constructor, add, remove, list. HistoryManager khai báo constructor, record, listNewest, find, clear. Cả hai tham chiếu kho và manager người dùng để giới hạn phạm vi dữ liệu theo tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        7,
+        16
+      ],
+      "languageNotes": "class FavoriteManager"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.h:FavoriteManager::FavoriteManager@12:5",
+      "type": "function",
+      "name": "FavoriteManager::FavoriteManager",
+      "filePath": "src/application/managers/PersonalManagers.h",
+      "summary": "FavoriteManager khai báo constructor, add, remove, list. HistoryManager khai báo constructor, record, listNewest, find, clear. Cả hai tham chiếu kho và manager người dùng để giới hạn phạm vi dữ liệu theo tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        12,
+        12
+      ],
+      "languageNotes": "FavoriteManager(DataStore& data, const UserManager& users)"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.h:FavoriteManager::add@13:10",
+      "type": "function",
+      "name": "FavoriteManager::add",
+      "filePath": "src/application/managers/PersonalManagers.h",
+      "summary": "FavoriteManager khai báo constructor, add, remove, list. HistoryManager khai báo constructor, record, listNewest, find, clear. Cả hai tham chiếu kho và manager người dùng để giới hạn phạm vi dữ liệu theo tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        13,
+        13
+      ],
+      "languageNotes": "bool add(const ResourceId& resourceId, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.h:FavoriteManager::remove@14:10",
+      "type": "function",
+      "name": "FavoriteManager::remove",
+      "filePath": "src/application/managers/PersonalManagers.h",
+      "summary": "FavoriteManager khai báo constructor, add, remove, list. HistoryManager khai báo constructor, record, listNewest, find, clear. Cả hai tham chiếu kho và manager người dùng để giới hạn phạm vi dữ liệu theo tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        14,
+        14
+      ],
+      "languageNotes": "bool remove(const ResourceId& resourceId, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.h:FavoriteManager::list@15:27",
+      "type": "function",
+      "name": "FavoriteManager::list",
+      "filePath": "src/application/managers/PersonalManagers.h",
+      "summary": "FavoriteManager khai báo constructor, add, remove, list. HistoryManager khai báo constructor, record, listNewest, find, clear. Cả hai tham chiếu kho và manager người dùng để giới hạn phạm vi dữ liệu theo tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        15,
+        15
+      ],
+      "languageNotes": "std::vector<Favorite> list() const"
+    },
+    {
+      "id": "class:src/application/managers/PersonalManagers.h:HistoryManager@18:0",
+      "type": "class",
+      "name": "HistoryManager",
+      "filePath": "src/application/managers/PersonalManagers.h",
+      "summary": "FavoriteManager khai báo constructor, add, remove, list. HistoryManager khai báo constructor, record, listNewest, find, clear. Cả hai tham chiếu kho và manager người dùng để giới hạn phạm vi dữ liệu theo tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        18,
+        28
+      ],
+      "languageNotes": "class HistoryManager"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.h:HistoryManager::HistoryManager@23:5",
+      "type": "function",
+      "name": "HistoryManager::HistoryManager",
+      "filePath": "src/application/managers/PersonalManagers.h",
+      "summary": "FavoriteManager khai báo constructor, add, remove, list. HistoryManager khai báo constructor, record, listNewest, find, clear. Cả hai tham chiếu kho và manager người dùng để giới hạn phạm vi dữ liệu theo tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        23,
+        23
+      ],
+      "languageNotes": "HistoryManager(DataStore& data, const UserManager& users)"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.h:HistoryManager::record@24:10",
+      "type": "function",
+      "name": "HistoryManager::record",
+      "filePath": "src/application/managers/PersonalManagers.h",
+      "summary": "FavoriteManager khai báo constructor, add, remove, list. HistoryManager khai báo constructor, record, listNewest, find, clear. Cả hai tham chiếu kho và manager người dùng để giới hạn phạm vi dữ liệu theo tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        24,
+        24
+      ],
+      "languageNotes": "bool record(const SearchOptions& options, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.h:HistoryManager::listNewest@25:32",
+      "type": "function",
+      "name": "HistoryManager::listNewest",
+      "filePath": "src/application/managers/PersonalManagers.h",
+      "summary": "FavoriteManager khai báo constructor, add, remove, list. HistoryManager khai báo constructor, record, listNewest, find, clear. Cả hai tham chiếu kho và manager người dùng để giới hạn phạm vi dữ liệu theo tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        25,
+        25
+      ],
+      "languageNotes": "std::vector<SearchHistory> listNewest() const"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.h:HistoryManager::find@26:26",
+      "type": "function",
+      "name": "HistoryManager::find",
+      "filePath": "src/application/managers/PersonalManagers.h",
+      "summary": "FavoriteManager khai báo constructor, add, remove, list. HistoryManager khai báo constructor, record, listNewest, find, clear. Cả hai tham chiếu kho và manager người dùng để giới hạn phạm vi dữ liệu theo tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        26,
+        26
+      ],
+      "languageNotes": "SearchHistory * find(const HistoryId& id) const"
+    },
+    {
+      "id": "function:src/application/managers/PersonalManagers.h:HistoryManager::clear@27:10",
+      "type": "function",
+      "name": "HistoryManager::clear",
+      "filePath": "src/application/managers/PersonalManagers.h",
+      "summary": "FavoriteManager khai báo constructor, add, remove, list. HistoryManager khai báo constructor, record, listNewest, find, clear. Cả hai tham chiếu kho và manager người dùng để giới hạn phạm vi dữ liệu theo tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        27,
+        27
+      ],
+      "languageNotes": "bool clear(std::string& error)"
+    },
+    {
+      "id": "file:src/application/managers/QuestionManager.cpp",
+      "type": "file",
+      "name": "QuestionManager.cpp",
+      "filePath": "src/application/managers/QuestionManager.cpp",
+      "summary": "Constructor gắn hai phụ thuộc. valid đòi cấp JLPT, nếu có ID học liệu thì học liệu này phải hiện hữu và cùng cấp.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/application/managers/QuestionManager.cpp:QuestionManager::QuestionManager@5:1",
+      "type": "function",
+      "name": "QuestionManager::QuestionManager",
+      "filePath": "src/application/managers/QuestionManager.cpp",
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        5,
+        8
+      ],
+      "languageNotes": "QuestionManager::QuestionManager(DataStore& data, const UserManager& users)"
+    },
+    {
+      "id": "function:src/application/managers/QuestionManager.cpp:QuestionManager::valid@10:6",
+      "type": "function",
+      "name": "QuestionManager::valid",
+      "filePath": "src/application/managers/QuestionManager.cpp",
+      "summary": "Constructor gắn hai phụ thuộc. valid đòi cấp JLPT, nếu có ID học liệu thì học liệu này phải hiện hữu và cùng cấp.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        10,
+        24
+      ],
+      "languageNotes": "bool QuestionManager::valid(const Question& item, std::string& error) const"
+    },
+    {
+      "id": "function:src/application/managers/QuestionManager.cpp:QuestionManager::add@26:6",
+      "type": "function",
+      "name": "QuestionManager::add",
+      "filePath": "src/application/managers/QuestionManager.cpp",
+      "summary": "add kiểm tra Admin, tính duy nhất ID và valid rồi thêm câu và lập chỉ mục. update kiểm tra Admin, tìm ID hiện tại và valid trước khi thay tại chỗ.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        26,
+        41
+      ],
+      "languageNotes": "bool QuestionManager::add(const Question& item, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/QuestionManager.cpp:QuestionManager::update@43:6",
+      "type": "function",
+      "name": "QuestionManager::update",
+      "filePath": "src/application/managers/QuestionManager.cpp",
+      "summary": "add kiểm tra Admin, tính duy nhất ID và valid rồi thêm câu và lập chỉ mục. update kiểm tra Admin, tìm ID hiện tại và valid trước khi thay tại chỗ.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        43,
+        58
+      ],
+      "languageNotes": "bool QuestionManager::update(const Question& item, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/QuestionManager.cpp:QuestionManager::remove@60:6",
+      "type": "function",
+      "name": "QuestionManager::remove",
+      "filePath": "src/application/managers/QuestionManager.cpp",
+      "summary": "remove xóa câu hiện có và lập lại chỉ mục vì chỉ số vector dịch chuyển. setStatus kiểm tra ID và enum ACTIVE/INACTIVE rồi gọi Question::setStatus. Hai lệnh này cũng yêu cầu Admin. Mỗi lệnh thành công đánh dấu QUESTIONS.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        60,
+        74
+      ],
+      "languageNotes": "bool QuestionManager::remove(const QuestionId& id, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/QuestionManager.cpp:QuestionManager::setStatus@76:6",
+      "type": "function",
+      "name": "QuestionManager::setStatus",
+      "filePath": "src/application/managers/QuestionManager.cpp",
+      "summary": "remove xóa câu hiện có và lập lại chỉ mục vì chỉ số vector dịch chuyển. setStatus kiểm tra ID và enum ACTIVE/INACTIVE rồi gọi Question::setStatus. Hai lệnh này cũng yêu cầu Admin. Mỗi lệnh thành công đánh dấu QUESTIONS.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        76,
+        93
+      ],
+      "languageNotes": "bool QuestionManager::setStatus(const QuestionId& id, QuestionStatus status, std::string& error)"
+    },
+    {
+      "id": "file:src/application/managers/QuestionManager.h",
+      "type": "file",
+      "name": "QuestionManager.h",
+      "filePath": "src/application/managers/QuestionManager.h",
+      "summary": "QuestionManager điều khiển CRUD ngân hàng câu hỏi qua kho và phiên. Nó khai báo constructor, helper valid, các lệnh add, update, remove và setStatus.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/application/managers/QuestionManager.h:QuestionManager@8:0",
+      "type": "class",
+      "name": "QuestionManager",
+      "filePath": "src/application/managers/QuestionManager.h",
+      "summary": "QuestionManager điều khiển CRUD ngân hàng câu hỏi qua kho và phiên. Nó khai báo constructor, helper valid, các lệnh add, update, remove và setStatus.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        8,
+        19
+      ],
+      "languageNotes": "class QuestionManager"
+    },
+    {
+      "id": "function:src/application/managers/QuestionManager.h:QuestionManager::valid@11:10",
+      "type": "function",
+      "name": "QuestionManager::valid",
+      "filePath": "src/application/managers/QuestionManager.h",
+      "summary": "QuestionManager điều khiển CRUD ngân hàng câu hỏi qua kho và phiên. Nó khai báo constructor, helper valid, các lệnh add, update, remove và setStatus.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        11,
+        11
+      ],
+      "languageNotes": "bool valid(const Question& item, std::string& error) const"
+    },
+    {
+      "id": "function:src/application/managers/QuestionManager.h:QuestionManager::QuestionManager@14:5",
+      "type": "function",
+      "name": "QuestionManager::QuestionManager",
+      "filePath": "src/application/managers/QuestionManager.h",
+      "summary": "QuestionManager điều khiển CRUD ngân hàng câu hỏi qua kho và phiên. Nó khai báo constructor, helper valid, các lệnh add, update, remove và setStatus.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        14,
+        14
+      ],
+      "languageNotes": "QuestionManager(DataStore& data, const UserManager& users)"
+    },
+    {
+      "id": "function:src/application/managers/QuestionManager.h:QuestionManager::add@15:10",
+      "type": "function",
+      "name": "QuestionManager::add",
+      "filePath": "src/application/managers/QuestionManager.h",
+      "summary": "QuestionManager điều khiển CRUD ngân hàng câu hỏi qua kho và phiên. Nó khai báo constructor, helper valid, các lệnh add, update, remove và setStatus.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        15,
+        15
+      ],
+      "languageNotes": "bool add(const Question& item, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/QuestionManager.h:QuestionManager::update@16:10",
+      "type": "function",
+      "name": "QuestionManager::update",
+      "filePath": "src/application/managers/QuestionManager.h",
+      "summary": "QuestionManager điều khiển CRUD ngân hàng câu hỏi qua kho và phiên. Nó khai báo constructor, helper valid, các lệnh add, update, remove và setStatus.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        16,
+        16
+      ],
+      "languageNotes": "bool update(const Question& item, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/QuestionManager.h:QuestionManager::remove@17:10",
+      "type": "function",
+      "name": "QuestionManager::remove",
+      "filePath": "src/application/managers/QuestionManager.h",
+      "summary": "QuestionManager điều khiển CRUD ngân hàng câu hỏi qua kho và phiên. Nó khai báo constructor, helper valid, các lệnh add, update, remove và setStatus.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        17,
+        17
+      ],
+      "languageNotes": "bool remove(const QuestionId& id, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/QuestionManager.h:QuestionManager::setStatus@18:10",
+      "type": "function",
+      "name": "QuestionManager::setStatus",
+      "filePath": "src/application/managers/QuestionManager.h",
+      "summary": "QuestionManager điều khiển CRUD ngân hàng câu hỏi qua kho và phiên. Nó khai báo constructor, helper valid, các lệnh add, update, remove và setStatus.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        18,
+        18
+      ],
+      "languageNotes": "bool setStatus(const QuestionId& id, QuestionStatus status, std::string& error)"
+    },
+    {
+      "id": "file:src/application/managers/QuizManager.cpp",
+      "type": "file",
+      "name": "QuizManager.cpp",
+      "filePath": "src/application/managers/QuizManager.cpp",
+      "summary": "Constructor gắn kho và phiên. session kiểm tra phiên có mặt, epoch trùng và tài khoản còn hợp lệ. stop xóa phiên quiz.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/application/managers/QuizManager.cpp:QuizManager::QuizManager@6:1",
+      "type": "function",
+      "name": "QuizManager::QuizManager",
+      "filePath": "src/application/managers/QuizManager.cpp",
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        6,
+        9
+      ],
+      "languageNotes": "QuizManager::QuizManager(DataStore& data, const UserManager& users)"
+    },
+    {
+      "id": "function:src/application/managers/QuizManager.cpp:QuizManager::session@11:20",
+      "type": "function",
+      "name": "QuizManager::session",
+      "filePath": "src/application/managers/QuizManager.cpp",
+      "summary": "Trả trực tiếp biểu thức session_ && sessionEpoch_ == users_.sessionEpoch() && users_.currentUser() ? &*session_ : nullptr.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        11,
+        13
+      ],
+      "languageNotes": "QuizSession * QuizManager::session() const noexcept"
+    },
+    {
+      "id": "function:src/application/managers/QuizManager.cpp:QuizManager::stop@15:6",
+      "type": "function",
+      "name": "QuizManager::stop",
+      "filePath": "src/application/managers/QuizManager.cpp",
+      "summary": "Constructor gắn kho và phiên. session kiểm tra phiên có mặt, epoch trùng và tài khoản còn hợp lệ. stop xóa phiên quiz.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        15,
+        17
+      ],
+      "languageNotes": "void QuizManager::stop() noexcept"
+    },
+    {
+      "id": "function:src/application/managers/QuizManager.cpp:QuizManager::start@19:6",
+      "type": "function",
+      "name": "QuizManager::start",
+      "filePath": "src/application/managers/QuizManager.cpp",
+      "summary": "start xác nhận đăng nhập, cấp JLPT, số câu 1–50 và đủ câu ACTIVE cùng cấp. Nó thu chỉ số, gọi std::shuffle với engine do façade truyền vào, sao chép số câu được yêu cầu và dựng QuizSession với epoch hiện tại.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        19,
+        52
+      ],
+      "languageNotes": "bool QuizManager::start(const LevelId& level, std::size_t count, std::mt19937& engine, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/QuizManager.cpp:QuizManager::selectAnswer@54:6",
+      "type": "function",
+      "name": "QuizManager::selectAnswer",
+      "filePath": "src/application/managers/QuizManager.cpp",
+      "summary": "Trả trực tiếp biểu thức session() && session_->select(index, answer).",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        54,
+        56
+      ],
+      "languageNotes": "bool QuizManager::selectAnswer(std::size_t index, char answer)"
+    },
+    {
+      "id": "function:src/application/managers/QuizManager.cpp:QuizManager::submit@58:6",
+      "type": "function",
+      "name": "QuizManager::submit",
+      "filePath": "src/application/managers/QuizManager.cpp",
+      "summary": "selectAnswer chuyển chỉ số và ký tự cho QuizSession::select khi phiên hợp lệ. submit kiểm tra người dùng, phiên chưa nộp và cấp còn tồn tại thuộc JLPT. Nó tạo QuizAttempt từ số câu, số đúng và thời điểm UTC, đưa vào kho, đánh dấu đã nộp và đặt dirty bit ATTEMPTS. Nhánh ngoại lệ xóa kết quả trả về.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        58,
+        87
+      ],
+      "languageNotes": "bool QuizManager::submit(std::optional<QuizAttempt>& result, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/QuizManager.cpp:QuizManager::retryWrong@89:6",
+      "type": "function",
+      "name": "QuizManager::retryWrong",
+      "filePath": "src/application/managers/QuizManager.cpp",
+      "summary": "retryWrong yêu cầu phiên đã nộp và có câu sai, sau đó thay bằng phiên mới từ wrongQuestions. history sao các lần làm của người dùng hiện tại.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        89,
+        101
+      ],
+      "languageNotes": "bool QuizManager::retryWrong(std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/QuizManager.cpp:QuizManager::history@103:26",
+      "type": "function",
+      "name": "QuizManager::history",
+      "filePath": "src/application/managers/QuizManager.cpp",
+      "summary": "retryWrong yêu cầu phiên đã nộp và có câu sai, sau đó thay bằng phiên mới từ wrongQuestions. history sao các lần làm của người dùng hiện tại.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        103,
+        111
+      ],
+      "languageNotes": "std::vector<QuizAttempt> QuizManager::history() const"
+    },
+    {
+      "id": "file:src/application/managers/QuizManager.h",
+      "type": "file",
+      "name": "QuizManager.h",
+      "filePath": "src/application/managers/QuizManager.h",
+      "summary": "QuizManager liên kết kho, phiên người dùng và domain QuizSession. Nó sở hữu phiên học tùy chọn cùng epoch phiên đăng nhập. API gồm constructor, start, selectAnswer, submit, retryWrong, session, history, stop.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/application/managers/QuizManager.h:QuizManager@10:0",
+      "type": "class",
+      "name": "QuizManager",
+      "filePath": "src/application/managers/QuizManager.h",
+      "summary": "QuizManager liên kết kho, phiên người dùng và domain QuizSession. Nó sở hữu phiên học tùy chọn cùng epoch phiên đăng nhập. API gồm constructor, start, selectAnswer, submit, retryWrong, session, history, stop.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        10,
+        25
+      ],
+      "languageNotes": "class QuizManager"
+    },
+    {
+      "id": "function:src/application/managers/QuizManager.h:QuizManager::QuizManager@17:5",
+      "type": "function",
+      "name": "QuizManager::QuizManager",
+      "filePath": "src/application/managers/QuizManager.h",
+      "summary": "QuizManager liên kết kho, phiên người dùng và domain QuizSession. Nó sở hữu phiên học tùy chọn cùng epoch phiên đăng nhập. API gồm constructor, start, selectAnswer, submit, retryWrong, session, history, stop.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        17,
+        17
+      ],
+      "languageNotes": "QuizManager(DataStore& data, const UserManager& users)"
+    },
+    {
+      "id": "function:src/application/managers/QuizManager.h:QuizManager::start@18:10",
+      "type": "function",
+      "name": "QuizManager::start",
+      "filePath": "src/application/managers/QuizManager.h",
+      "summary": "QuizManager liên kết kho, phiên người dùng và domain QuizSession. Nó sở hữu phiên học tùy chọn cùng epoch phiên đăng nhập. API gồm constructor, start, selectAnswer, submit, retryWrong, session, history, stop.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        18,
+        18
+      ],
+      "languageNotes": "bool start(const LevelId& level, std::size_t count, std::mt19937& engine, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/QuizManager.h:QuizManager::selectAnswer@19:10",
+      "type": "function",
+      "name": "QuizManager::selectAnswer",
+      "filePath": "src/application/managers/QuizManager.h",
+      "summary": "QuizManager liên kết kho, phiên người dùng và domain QuizSession. Nó sở hữu phiên học tùy chọn cùng epoch phiên đăng nhập. API gồm constructor, start, selectAnswer, submit, retryWrong, session, history, stop.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        19,
+        19
+      ],
+      "languageNotes": "bool selectAnswer(std::size_t index, char answer)"
+    },
+    {
+      "id": "function:src/application/managers/QuizManager.h:QuizManager::submit@20:10",
+      "type": "function",
+      "name": "QuizManager::submit",
+      "filePath": "src/application/managers/QuizManager.h",
+      "summary": "QuizManager liên kết kho, phiên người dùng và domain QuizSession. Nó sở hữu phiên học tùy chọn cùng epoch phiên đăng nhập. API gồm constructor, start, selectAnswer, submit, retryWrong, session, history, stop.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        20,
+        20
+      ],
+      "languageNotes": "bool submit(std::optional<QuizAttempt>& result, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/QuizManager.h:QuizManager::retryWrong@21:10",
+      "type": "function",
+      "name": "QuizManager::retryWrong",
+      "filePath": "src/application/managers/QuizManager.h",
+      "summary": "QuizManager liên kết kho, phiên người dùng và domain QuizSession. Nó sở hữu phiên học tùy chọn cùng epoch phiên đăng nhập. API gồm constructor, start, selectAnswer, submit, retryWrong, session, history, stop.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        21,
+        21
+      ],
+      "languageNotes": "bool retryWrong(std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/QuizManager.h:QuizManager::session@22:24",
+      "type": "function",
+      "name": "QuizManager::session",
+      "filePath": "src/application/managers/QuizManager.h",
+      "summary": "QuizManager liên kết kho, phiên người dùng và domain QuizSession. Nó sở hữu phiên học tùy chọn cùng epoch phiên đăng nhập. API gồm constructor, start, selectAnswer, submit, retryWrong, session, history, stop.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        22,
+        22
+      ],
+      "languageNotes": "QuizSession * session() const noexcept"
+    },
+    {
+      "id": "function:src/application/managers/QuizManager.h:QuizManager::history@23:30",
+      "type": "function",
+      "name": "QuizManager::history",
+      "filePath": "src/application/managers/QuizManager.h",
+      "summary": "QuizManager liên kết kho, phiên người dùng và domain QuizSession. Nó sở hữu phiên học tùy chọn cùng epoch phiên đăng nhập. API gồm constructor, start, selectAnswer, submit, retryWrong, session, history, stop.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        23,
+        23
+      ],
+      "languageNotes": "std::vector<QuizAttempt> history() const"
+    },
+    {
+      "id": "function:src/application/managers/QuizManager.h:QuizManager::stop@24:10",
+      "type": "function",
+      "name": "QuizManager::stop",
+      "filePath": "src/application/managers/QuizManager.h",
+      "summary": "QuizManager liên kết kho, phiên người dùng và domain QuizSession. Nó sở hữu phiên học tùy chọn cùng epoch phiên đăng nhập. API gồm constructor, start, selectAnswer, submit, retryWrong, session, history, stop.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        24,
+        24
+      ],
+      "languageNotes": "void stop() noexcept"
+    },
+    {
+      "id": "file:src/application/managers/UserManager.cpp",
+      "type": "file",
+      "name": "UserManager.cpp",
+      "filePath": "src/application/managers/UserManager.cpp",
+      "summary": "Constructor gắn DataStore. logout bỏ ID hiện tại và tăng epoch. currentUser tra lại ID qua kho, trả con trỏ khi tài khoản còn ACTIVE. sessionEpoch cấp số phiên cho Review/Quiz, isAdmin kiểm tra vai trò trên tài khoản còn hợp lệ.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.cpp:UserManager::UserManager@4:1",
+      "type": "function",
+      "name": "UserManager::UserManager",
+      "filePath": "src/application/managers/UserManager.cpp",
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        4,
+        6
+      ],
+      "languageNotes": "UserManager::UserManager(DataStore& data)"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.cpp:UserManager::logout@8:6",
+      "type": "function",
+      "name": "UserManager::logout",
+      "filePath": "src/application/managers/UserManager.cpp",
+      "summary": "Constructor gắn DataStore. logout bỏ ID hiện tại và tăng epoch. currentUser tra lại ID qua kho, trả con trỏ khi tài khoản còn ACTIVE. sessionEpoch cấp số phiên cho Review/Quiz, isAdmin kiểm tra vai trò trên tài khoản còn hợp lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        8,
+        11
+      ],
+      "languageNotes": "void UserManager::logout() noexcept"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "function",
+      "name": "UserManager::currentUser",
+      "filePath": "src/application/managers/UserManager.cpp",
+      "summary": "Constructor gắn DataStore. logout bỏ ID hiện tại và tăng epoch. currentUser tra lại ID qua kho, trả con trỏ khi tài khoản còn ACTIVE. sessionEpoch cấp số phiên cho Review/Quiz, isAdmin kiểm tra vai trò trên tài khoản còn hợp lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        13,
+        16
+      ],
+      "languageNotes": "User * UserManager::currentUser() const noexcept"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.cpp:UserManager::sessionEpoch@18:13",
+      "type": "function",
+      "name": "UserManager::sessionEpoch",
+      "filePath": "src/application/managers/UserManager.cpp",
+      "summary": "Trả trực tiếp biểu thức epoch_.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        18,
+        20
+      ],
+      "languageNotes": "std::size_t UserManager::sessionEpoch() const noexcept"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.cpp:UserManager::login@22:6",
+      "type": "function",
+      "name": "UserManager::login",
+      "filePath": "src/application/managers/UserManager.cpp",
+      "summary": "login kết thúc đăng nhập cũ, tra tên với lowerAscii, kiểm tra tài khoản hoạt động và gọi User::checkPassword. Khi credential được nâng cấp qua User::rehashPassword, nó đánh dấu bảng người dùng dirty và đặt cờ để Application thử lưu.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        22,
+        38
+      ],
+      "languageNotes": "bool UserManager::login(const std::string& username, const std::string& password, bool* rehashed)"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "function",
+      "name": "UserManager::isAdmin",
+      "filePath": "src/application/managers/UserManager.cpp",
+      "summary": "Constructor gắn DataStore. logout bỏ ID hiện tại và tăng epoch. currentUser tra lại ID qua kho, trả con trỏ khi tài khoản còn ACTIVE. sessionEpoch cấp số phiên cho Review/Quiz, isAdmin kiểm tra vai trò trên tài khoản còn hợp lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        39,
+        42
+      ],
+      "languageNotes": "bool UserManager::isAdmin() const noexcept"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.cpp:UserManager::create@43:6",
+      "type": "function",
+      "name": "UserManager::create",
+      "filePath": "src/application/managers/UserManager.cpp",
+      "summary": "create kiểm tra Admin hoặc trường hợp tạo Admin ACTIVE đầu tiên trên kho rỗng, chặn trùng ID/tên, thêm rồi lập lại chỉ mục. Nếu lập chỉ mục ném lỗi, nó bỏ phần tử vừa thêm trước khi chuyển tiếp lỗi.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        43,
+        63
+      ],
+      "languageNotes": "bool UserManager::create(const User& user, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.cpp:UserManager::setStatus@64:6",
+      "type": "function",
+      "name": "UserManager::setStatus",
+      "filePath": "src/application/managers/UserManager.cpp",
+      "summary": "setStatus yêu cầu Admin, tìm người dùng và kiểm tra enum. Nhánh khóa từ chối khóa chính phiên hiện tại hoặc Admin ACTIVE cuối. Thành công ghi trạng thái và dirty bit.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        64,
+        98
+      ],
+      "languageNotes": "bool UserManager::setStatus(const UserId& id, UserStatus status, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.cpp:UserManager::resetPassword@99:6",
+      "type": "function",
+      "name": "UserManager::resetPassword",
+      "filePath": "src/application/managers/UserManager.cpp",
+      "summary": "resetPassword quản trị mật khẩu theo ID với quyền Admin. changePassword yêu cầu người dùng đang đăng nhập và kiểm tra mật khẩu hiện tại. Cả hai gọi replacePassword, nơi giao cho User::resetPassword, chuyển lỗi đầu vào thành thông điệp và đánh dấu bảng người dùng dirty khi thành công.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        99,
+        110
+      ],
+      "languageNotes": "bool UserManager::resetPassword(const UserId& id, const std::string& password, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.cpp:UserManager::changePassword@112:6",
+      "type": "function",
+      "name": "UserManager::changePassword",
+      "filePath": "src/application/managers/UserManager.cpp",
+      "summary": "resetPassword quản trị mật khẩu theo ID với quyền Admin. changePassword yêu cầu người dùng đang đăng nhập và kiểm tra mật khẩu hiện tại. Cả hai gọi replacePassword, nơi giao cho User::resetPassword, chuyển lỗi đầu vào thành thông điệp và đánh dấu bảng người dùng dirty khi thành công.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        112,
+        124
+      ],
+      "languageNotes": "bool UserManager::changePassword(const std::string& currentPassword, const std::string& newPassword, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.cpp:UserManager::replacePassword@126:6",
+      "type": "function",
+      "name": "UserManager::replacePassword",
+      "filePath": "src/application/managers/UserManager.cpp",
+      "summary": "resetPassword quản trị mật khẩu theo ID với quyền Admin. changePassword yêu cầu người dùng đang đăng nhập và kiểm tra mật khẩu hiện tại. Cả hai gọi replacePassword, nơi giao cho User::resetPassword, chuyển lỗi đầu vào thành thông điệp và đánh dấu bảng người dùng dirty khi thành công.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        126,
+        135
+      ],
+      "languageNotes": "bool UserManager::replacePassword(User& user, const std::string& password, std::string& error)"
+    },
+    {
+      "id": "file:src/application/managers/UserManager.h",
+      "type": "file",
+      "name": "UserManager.h",
+      "filePath": "src/application/managers/UserManager.h",
+      "summary": "UserManager giữ ID tài khoản hiện tại tùy chọn, epoch và tham chiếu kho. Constructor và các hàm login, logout, currentUser, sessionEpoch, isAdmin, create, setStatus, resetPassword, changePassword, replacePassword thực thi phiên và quản trị tài khoản.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "type": "class",
+      "name": "UserManager",
+      "filePath": "src/application/managers/UserManager.h",
+      "summary": "UserManager giữ ID tài khoản hiện tại tùy chọn, epoch và tham chiếu kho. Constructor và các hàm login, logout, currentUser, sessionEpoch, isAdmin, create, setStatus, resetPassword, changePassword, replacePassword thực thi phiên và quản trị tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        6,
+        23
+      ],
+      "languageNotes": "class UserManager"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.h:UserManager::replacePassword@10:10",
+      "type": "function",
+      "name": "UserManager::replacePassword",
+      "filePath": "src/application/managers/UserManager.h",
+      "summary": "UserManager giữ ID tài khoản hiện tại tùy chọn, epoch và tham chiếu kho. Constructor và các hàm login, logout, currentUser, sessionEpoch, isAdmin, create, setStatus, resetPassword, changePassword, replacePassword thực thi phiên và quản trị tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        10,
+        10
+      ],
+      "languageNotes": "bool replacePassword(User& user, const std::string& password, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.h:UserManager::UserManager@13:14",
+      "type": "function",
+      "name": "UserManager::UserManager",
+      "filePath": "src/application/managers/UserManager.h",
+      "summary": "UserManager giữ ID tài khoản hiện tại tùy chọn, epoch và tham chiếu kho. Constructor và các hàm login, logout, currentUser, sessionEpoch, isAdmin, create, setStatus, resetPassword, changePassword, replacePassword thực thi phiên và quản trị tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        13,
+        13
+      ],
+      "languageNotes": "UserManager(DataStore& data)"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.h:UserManager::login@14:10",
+      "type": "function",
+      "name": "UserManager::login",
+      "filePath": "src/application/managers/UserManager.h",
+      "summary": "UserManager giữ ID tài khoản hiện tại tùy chọn, epoch và tham chiếu kho. Constructor và các hàm login, logout, currentUser, sessionEpoch, isAdmin, create, setStatus, resetPassword, changePassword, replacePassword thực thi phiên và quản trị tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        14,
+        14
+      ],
+      "languageNotes": "bool login(const std::string& username, const std::string& password, bool* rehashed = nullptr)"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.h:UserManager::logout@15:10",
+      "type": "function",
+      "name": "UserManager::logout",
+      "filePath": "src/application/managers/UserManager.h",
+      "summary": "UserManager giữ ID tài khoản hiện tại tùy chọn, epoch và tham chiếu kho. Constructor và các hàm login, logout, currentUser, sessionEpoch, isAdmin, create, setStatus, resetPassword, changePassword, replacePassword thực thi phiên và quản trị tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        15,
+        15
+      ],
+      "languageNotes": "void logout() noexcept"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.h:UserManager::currentUser@16:17",
+      "type": "function",
+      "name": "UserManager::currentUser",
+      "filePath": "src/application/managers/UserManager.h",
+      "summary": "UserManager giữ ID tài khoản hiện tại tùy chọn, epoch và tham chiếu kho. Constructor và các hàm login, logout, currentUser, sessionEpoch, isAdmin, create, setStatus, resetPassword, changePassword, replacePassword thực thi phiên và quản trị tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        16,
+        16
+      ],
+      "languageNotes": "User * currentUser() const noexcept"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.h:UserManager::sessionEpoch@17:17",
+      "type": "function",
+      "name": "UserManager::sessionEpoch",
+      "filePath": "src/application/managers/UserManager.h",
+      "summary": "UserManager giữ ID tài khoản hiện tại tùy chọn, epoch và tham chiếu kho. Constructor và các hàm login, logout, currentUser, sessionEpoch, isAdmin, create, setStatus, resetPassword, changePassword, replacePassword thực thi phiên và quản trị tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        17,
+        17
+      ],
+      "languageNotes": "std::size_t sessionEpoch() const noexcept"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.h:UserManager::isAdmin@18:10",
+      "type": "function",
+      "name": "UserManager::isAdmin",
+      "filePath": "src/application/managers/UserManager.h",
+      "summary": "UserManager giữ ID tài khoản hiện tại tùy chọn, epoch và tham chiếu kho. Constructor và các hàm login, logout, currentUser, sessionEpoch, isAdmin, create, setStatus, resetPassword, changePassword, replacePassword thực thi phiên và quản trị tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        18,
+        18
+      ],
+      "languageNotes": "bool isAdmin() const noexcept"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.h:UserManager::create@19:10",
+      "type": "function",
+      "name": "UserManager::create",
+      "filePath": "src/application/managers/UserManager.h",
+      "summary": "UserManager giữ ID tài khoản hiện tại tùy chọn, epoch và tham chiếu kho. Constructor và các hàm login, logout, currentUser, sessionEpoch, isAdmin, create, setStatus, resetPassword, changePassword, replacePassword thực thi phiên và quản trị tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        19,
+        19
+      ],
+      "languageNotes": "bool create(const User& user, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.h:UserManager::setStatus@20:10",
+      "type": "function",
+      "name": "UserManager::setStatus",
+      "filePath": "src/application/managers/UserManager.h",
+      "summary": "UserManager giữ ID tài khoản hiện tại tùy chọn, epoch và tham chiếu kho. Constructor và các hàm login, logout, currentUser, sessionEpoch, isAdmin, create, setStatus, resetPassword, changePassword, replacePassword thực thi phiên và quản trị tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        20,
+        20
+      ],
+      "languageNotes": "bool setStatus(const UserId& id, UserStatus status, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.h:UserManager::resetPassword@21:10",
+      "type": "function",
+      "name": "UserManager::resetPassword",
+      "filePath": "src/application/managers/UserManager.h",
+      "summary": "UserManager giữ ID tài khoản hiện tại tùy chọn, epoch và tham chiếu kho. Constructor và các hàm login, logout, currentUser, sessionEpoch, isAdmin, create, setStatus, resetPassword, changePassword, replacePassword thực thi phiên và quản trị tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        21,
+        21
+      ],
+      "languageNotes": "bool resetPassword(const UserId& id, const std::string& password, std::string& error)"
+    },
+    {
+      "id": "function:src/application/managers/UserManager.h:UserManager::changePassword@22:10",
+      "type": "function",
+      "name": "UserManager::changePassword",
+      "filePath": "src/application/managers/UserManager.h",
+      "summary": "UserManager giữ ID tài khoản hiện tại tùy chọn, epoch và tham chiếu kho. Constructor và các hàm login, logout, currentUser, sessionEpoch, isAdmin, create, setStatus, resetPassword, changePassword, replacePassword thực thi phiên và quản trị tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        22,
+        22
+      ],
+      "languageNotes": "bool changePassword(const std::string& currentPassword, const std::string& newPassword, std::string& error)"
+    },
+    {
+      "id": "file:src/storage/DataStore.cpp",
+      "type": "file",
+      "name": "DataStore.cpp",
+      "filePath": "src/storage/DataStore.cpp",
+      "summary": "File hỗ trợ của dự án.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/storage/DataStore.cpp:DataStore::lowerAscii@6:13",
+      "type": "function",
+      "name": "DataStore::lowerAscii",
+      "filePath": "src/storage/DataStore.cpp",
+      "summary": "lowerAscii · Hạ A–Z trong bản sao chuỗi, phục vụ khóa tên tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        6,
+        11
+      ],
+      "languageNotes": "std::string DataStore::lowerAscii(std::string value)"
+    },
+    {
+      "id": "function:src/storage/DataStore.cpp:DataStore::rebuildIndexes@12:6",
+      "type": "function",
+      "name": "DataStore::rebuildIndexes",
+      "filePath": "src/storage/DataStore.cpp",
+      "summary": "rebuildIndexes · Xây bằng map tạm cho học liệu, người theo ID/tên, cấp và câu hỏi. Ném lỗi nếu trùng khóa và chỉ swap chỉ mục khi xây thành công cả nhóm. Độ phức tạp kỳ vọng tuyến tính theo tổng số bản ghi được lập chỉ mục.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        12,
+        47
+      ],
+      "languageNotes": "void DataStore::rebuildIndexes()"
+    },
+    {
+      "id": "function:src/storage/DataStore.cpp:DataStore::findResource@48:17",
+      "type": "function",
+      "name": "DataStore::findResource",
+      "filePath": "src/storage/DataStore.cpp",
+      "summary": "findResource · Tra resourceById, dùng cặp loại–vị trí để trả con trỏ lớp cơ sở.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        48,
+        62
+      ],
+      "languageNotes": "Resource * DataStore::findResource(const ResourceId& id) const noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "function",
+      "name": "DataStore::findLevel",
+      "filePath": "src/storage/DataStore.cpp",
+      "summary": "findLevel, findUser · Tra map và trả con trỏ vào vector tương ứng, hoặc nullptr.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        63,
+        66
+      ],
+      "languageNotes": "Level * DataStore::findLevel(const LevelId& id) const noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.cpp:DataStore::findUser@67:13",
+      "type": "function",
+      "name": "DataStore::findUser",
+      "filePath": "src/storage/DataStore.cpp",
+      "summary": "findLevel, findUser · Tra map và trả con trỏ vào vector tương ứng, hoặc nullptr.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        67,
+        70
+      ],
+      "languageNotes": "User * DataStore::findUser(const UserId& id) const noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "type": "function",
+      "name": "DataStore::validateRelations",
+      "filePath": "src/storage/DataStore.cpp",
+      "summary": "validateRelations · Kiểm tra cặp nhóm–tên cấp, yêu cầu có Admin ACTIVE khi bật cờ, cấp tham chiếu của học liệu, uniqueness và liên kết Favorites, owner lịch sử, ID và ký tự bảng chữ, cấp JLPT của câu hỏi/lần làm quiz, học liệu cùng cấp với Question và owner của Attempt. Dùng unordered_set để bắt trùng.",
+      "tags": [],
+      "complexity": "moderate",
+      "lineRange": [
+        71,
+        136
+      ],
+      "languageNotes": "void DataStore::validateRelations(bool requireAdmin) const"
+    },
+    {
+      "id": "function:src/storage/DataStore.cpp:DataStore::swap@137:6",
+      "type": "function",
+      "name": "DataStore::swap",
+      "filePath": "src/storage/DataStore.cpp",
+      "summary": "swap · Hoán đổi đồng thời tất cả vector, danh sách, bit dirty và map, giữ sự tương ứng giữa vị trí phần tử và chỉ mục.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        137,
+        155
+      ],
+      "languageNotes": "void DataStore::swap(DataStore& other) noexcept"
+    },
+    {
+      "id": "file:src/storage/DataStore.h",
+      "type": "file",
+      "name": "DataStore.h",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "ResourceLocation cặp loại học liệu và chỉ số phần tử trong vector tương ứng. StoreTable biểu diễn 11 bảng bằng bitmask, PACKAGE gộp metadata Resource, ba bảng chi tiết và Level, còn ALL gộp đủ 11 bit. operator| gộp nhóm, operator& lấy giao, operator~ đảo các bit của kiểu nền và operator|= cập nhật toán hạng trái bằng phép gộp.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/storage/DataStore.h:ResourceLocation@18:0",
+      "type": "class",
+      "name": "ResourceLocation",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "ResourceLocation cặp loại học liệu và chỉ số phần tử trong vector tương ứng. StoreTable biểu diễn 11 bảng bằng bitmask, PACKAGE gộp metadata Resource, ba bảng chi tiết và Level, còn ALL gộp đủ 11 bit. operator| gộp nhóm, operator& lấy giao, operator~ đảo các bit của kiểu nền và operator|= cập nhật toán hạng trái bằng phép gộp.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        18,
+        21
+      ],
+      "languageNotes": "struct ResourceLocation"
+    },
+    {
+      "id": "class:src/storage/DataStore.h:StoreTable@23:0",
+      "type": "class",
+      "name": "StoreTable",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "ResourceLocation cặp loại học liệu và chỉ số phần tử trong vector tương ứng. StoreTable biểu diễn 11 bảng bằng bitmask, PACKAGE gộp metadata Resource, ba bảng chi tiết và Level, còn ALL gộp đủ 11 bit. operator| gộp nhóm, operator& lấy giao, operator~ đảo các bit của kiểu nền và operator|= cập nhật toán hạng trái bằng phép gộp.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        23,
+        29
+      ],
+      "languageNotes": "enum class StoreTable : unsigned"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:operator|@30:22",
+      "type": "function",
+      "name": "operator|",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "Trả trực tiếp biểu thức static_cast<StoreTable>(static_cast<unsigned>(a) | static_cast<unsigned>(b)).",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        30,
+        32
+      ],
+      "languageNotes": "StoreTable operator|(StoreTable a, StoreTable b) noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:operator&@33:22",
+      "type": "function",
+      "name": "operator&",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "Trả trực tiếp biểu thức static_cast<StoreTable>(static_cast<unsigned>(a) & static_cast<unsigned>(b)).",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        33,
+        35
+      ],
+      "languageNotes": "StoreTable operator&(StoreTable a, StoreTable b) noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:operator~@36:22",
+      "type": "function",
+      "name": "operator~",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "Trả trực tiếp biểu thức static_cast<StoreTable>(~static_cast<unsigned>(tables)).",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        36,
+        38
+      ],
+      "languageNotes": "StoreTable operator~(StoreTable tables) noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:operator|=@39:20",
+      "type": "function",
+      "name": "operator|=",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "Trả trực tiếp biểu thức a = a | b.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        39,
+        39
+      ],
+      "languageNotes": "StoreTable & operator|=(StoreTable& a, StoreTable b) noexcept"
+    },
+    {
+      "id": "class:src/storage/DataStore.h:DataStore@41:0",
+      "type": "class",
+      "name": "DataStore",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "DataStore sở hữu vector của hầu hết bản ghi, DoublyLinkedList<SearchHistory> cho lịch sử, các chỉ mục unordered_map và dirtyTables. dirty() kiểm tra mặt nạ khác NONE. Header khai báo rebuildIndexes, validateRelations, swap, findResource, findLevel, findUser, lowerAscii và tập hợp các kiểu miền, danh sách liên kết, tiện ích phát ID.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        41,
+        66
+      ],
+      "languageNotes": "class DataStore"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:DataStore::dirty@54:10",
+      "type": "function",
+      "name": "DataStore::dirty",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "Trả trực tiếp biểu thức dirtyTables != StoreTable::NONE.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        54,
+        54
+      ],
+      "languageNotes": "bool dirty() const noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:DataStore::rebuildIndexes@59:10",
+      "type": "function",
+      "name": "DataStore::rebuildIndexes",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "DataStore sở hữu vector của hầu hết bản ghi, DoublyLinkedList<SearchHistory> cho lịch sử, các chỉ mục unordered_map và dirtyTables. dirty() kiểm tra mặt nạ khác NONE. Header khai báo rebuildIndexes, validateRelations, swap, findResource, findLevel, findUser, lowerAscii và tập hợp các kiểu miền, danh sách liên kết, tiện ích phát ID.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        59,
+        59
+      ],
+      "languageNotes": "void rebuildIndexes()"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:DataStore::validateRelations@60:10",
+      "type": "function",
+      "name": "DataStore::validateRelations",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "DataStore sở hữu vector của hầu hết bản ghi, DoublyLinkedList<SearchHistory> cho lịch sử, các chỉ mục unordered_map và dirtyTables. dirty() kiểm tra mặt nạ khác NONE. Header khai báo rebuildIndexes, validateRelations, swap, findResource, findLevel, findUser, lowerAscii và tập hợp các kiểu miền, danh sách liên kết, tiện ích phát ID.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        60,
+        60
+      ],
+      "languageNotes": "void validateRelations(bool requireAdmin = false) const"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:DataStore::swap@61:10",
+      "type": "function",
+      "name": "DataStore::swap",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "DataStore sở hữu vector của hầu hết bản ghi, DoublyLinkedList<SearchHistory> cho lịch sử, các chỉ mục unordered_map và dirtyTables. dirty() kiểm tra mặt nạ khác NONE. Header khai báo rebuildIndexes, validateRelations, swap, findResource, findLevel, findUser, lowerAscii và tập hợp các kiểu miền, danh sách liên kết, tiện ích phát ID.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        61,
+        61
+      ],
+      "languageNotes": "void swap(DataStore& other) noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:DataStore::findResource@62:21",
+      "type": "function",
+      "name": "DataStore::findResource",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "DataStore sở hữu vector của hầu hết bản ghi, DoublyLinkedList<SearchHistory> cho lịch sử, các chỉ mục unordered_map và dirtyTables. dirty() kiểm tra mặt nạ khác NONE. Header khai báo rebuildIndexes, validateRelations, swap, findResource, findLevel, findUser, lowerAscii và tập hợp các kiểu miền, danh sách liên kết, tiện ích phát ID.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        62,
+        62
+      ],
+      "languageNotes": "Resource * findResource(const ResourceId& id) const noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:DataStore::findLevel@63:18",
+      "type": "function",
+      "name": "DataStore::findLevel",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "DataStore sở hữu vector của hầu hết bản ghi, DoublyLinkedList<SearchHistory> cho lịch sử, các chỉ mục unordered_map và dirtyTables. dirty() kiểm tra mặt nạ khác NONE. Header khai báo rebuildIndexes, validateRelations, swap, findResource, findLevel, findUser, lowerAscii và tập hợp các kiểu miền, danh sách liên kết, tiện ích phát ID.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        63,
+        63
+      ],
+      "languageNotes": "Level * findLevel(const LevelId& id) const noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:DataStore::findUser@64:17",
+      "type": "function",
+      "name": "DataStore::findUser",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "DataStore sở hữu vector của hầu hết bản ghi, DoublyLinkedList<SearchHistory> cho lịch sử, các chỉ mục unordered_map và dirtyTables. dirty() kiểm tra mặt nạ khác NONE. Header khai báo rebuildIndexes, validateRelations, swap, findResource, findLevel, findUser, lowerAscii và tập hợp các kiểu miền, danh sách liên kết, tiện ích phát ID.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        64,
+        64
+      ],
+      "languageNotes": "User * findUser(const UserId& id) const noexcept"
+    },
+    {
+      "id": "function:src/storage/DataStore.h:DataStore::lowerAscii@65:24",
+      "type": "function",
+      "name": "DataStore::lowerAscii",
+      "filePath": "src/storage/DataStore.h",
+      "summary": "DataStore sở hữu vector của hầu hết bản ghi, DoublyLinkedList<SearchHistory> cho lịch sử, các chỉ mục unordered_map và dirtyTables. dirty() kiểm tra mặt nạ khác NONE. Header khai báo rebuildIndexes, validateRelations, swap, findResource, findLevel, findUser, lowerAscii và tập hợp các kiểu miền, danh sách liên kết, tiện ích phát ID.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        65,
+        65
+      ],
+      "languageNotes": "std::string lowerAscii(std::string value)"
+    },
+    {
+      "id": "file:tests/support/Fixture.h",
+      "type": "file",
+      "name": "Fixture.h",
+      "filePath": "tests/support/Fixture.h",
+      "summary": "fixture dựng một DataStore có admin, hai learner, JLPT N5/N4, ba kiểu học liệu, kana, favorite, lịch sử, câu hỏi active và inactive, cùng một attempt. Hàm tạo chỉ mục và kiểm tra liên kết với yêu cầu có admin trước khi trả giá trị.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tests/support/Fixture.h:fixture@6:18",
+      "type": "function",
+      "name": "fixture",
+      "filePath": "tests/support/Fixture.h",
+      "summary": "fixture dựng một DataStore có admin, hai learner, JLPT N5/N4, ba kiểu học liệu, kana, favorite, lịch sử, câu hỏi active và inactive, cùng một attempt. Hàm tạo chỉ mục và kiểm tra liên kết với yêu cầu có admin trước khi trả giá trị.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        6,
+        28
+      ],
+      "languageNotes": "DataStore fixture()"
+    },
+    {
+      "id": "function:tests/support/Fixture.h:saveFixture@29:13",
+      "type": "function",
+      "name": "saveFixture",
+      "filePath": "tests/support/Fixture.h",
+      "summary": "saveFixture gọi FileStorage::saveAll và dùng CHECK để dừng test nếu fixture chưa ghi được.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        29,
+        32
+      ],
+      "languageNotes": "void saveFixture(const std::filesystem::path& folder, const DataStore& data)"
+    },
+    {
+      "id": "file:tests/support/ReplacedFiles.h",
+      "type": "file",
+      "name": "ReplacedFiles.h",
+      "filePath": "tests/support/ReplacedFiles.h",
+      "summary": "Constructor ReplacedFiles(path) tạo hard link trong một TempDirectory cho từng file TXT thường. Hard link giữ danh tính file cũ để đối chiếu sau thao tác ghi.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:tests/support/ReplacedFiles.h:ReplacedFiles@7:0",
+      "type": "class",
+      "name": "ReplacedFiles",
+      "filePath": "tests/support/ReplacedFiles.h",
+      "summary": "Constructor ReplacedFiles(path) tạo hard link trong một TempDirectory cho từng file TXT thường. Hard link giữ danh tính file cũ để đối chiếu sau thao tác ghi.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        7,
+        26
+      ],
+      "languageNotes": "struct ReplacedFiles"
+    },
+    {
+      "id": "function:tests/support/ReplacedFiles.h:ReplacedFiles::ReplacedFiles@11:14",
+      "type": "function",
+      "name": "ReplacedFiles::ReplacedFiles",
+      "filePath": "tests/support/ReplacedFiles.h",
+      "summary": "Constructor ReplacedFiles(path) tạo hard link trong một TempDirectory cho từng file TXT thường. Hard link giữ danh tính file cũ để đối chiếu sau thao tác ghi.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        11,
+        16
+      ],
+      "languageNotes": "ReplacedFiles(const std::filesystem::path& path)"
+    },
+    {
+      "id": "function:tests/support/ReplacedFiles.h:ReplacedFiles::names@18:27",
+      "type": "function",
+      "name": "ReplacedFiles::names",
+      "filePath": "tests/support/ReplacedFiles.h",
+      "summary": "names so sánh mỗi link với file hiện tại bằng std::filesystem::equivalent, trả tập tên các file đã bị thay thế. test_search, test_storage và benchmark dùng kết quả để kiểm chứng phạm vi ghi thực tế.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        18,
+        25
+      ],
+      "languageNotes": "std::set<std::string> names() const"
+    },
+    {
+      "id": "file:tests/support/TestSupport.h",
+      "type": "file",
+      "name": "TestSupport.h",
+      "filePath": "tests/support/TestSupport.h",
+      "summary": "CHECK là macro đánh giá biểu thức cả khi có NDEBUG. Khi điều kiện sai, macro ném std::runtime_error chứa tên file, số dòng và biểu thức.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:tests/support/TestSupport.h:throws@15:24",
+      "type": "function",
+      "name": "throws",
+      "filePath": "tests/support/TestSupport.h",
+      "summary": "throws<F> chạy callable, đánh dấu khi bắt được std::exception, rồi kiểm tra có ngoại lệ bằng CHECK.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        15,
+        19
+      ],
+      "languageNotes": "void throws(F action)"
+    },
+    {
+      "id": "class:tests/support/TestSupport.h:TempDirectory@20:0",
+      "type": "class",
+      "name": "TempDirectory",
+      "filePath": "tests/support/TestSupport.h",
+      "summary": "TempDirectory sở hữu đường dẫn fixture. Constructor thử tạo thư mục ngẫu nhiên tối đa mười lần trong thư mục tạm, destructor dọn cây thư mục qua overload nhận std::error_code. Copy constructor và copy assignment bị xóa để chỉ một đối tượng thực hiện dọn dẹp.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        20,
+        35
+      ],
+      "languageNotes": "struct TempDirectory"
+    },
+    {
+      "id": "function:tests/support/TestSupport.h:TempDirectory::TempDirectory@22:5",
+      "type": "function",
+      "name": "TempDirectory::TempDirectory",
+      "filePath": "tests/support/TestSupport.h",
+      "summary": "TempDirectory sở hữu đường dẫn fixture. Constructor thử tạo thư mục ngẫu nhiên tối đa mười lần trong thư mục tạm, destructor dọn cây thư mục qua overload nhận std::error_code. Copy constructor và copy assignment bị xóa để chỉ một đối tượng thực hiện dọn dẹp.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        22,
+        28
+      ],
+      "languageNotes": "TempDirectory()"
+    },
+    {
+      "id": "function:tests/support/TestSupport.h:TempDirectory::TempDirectory@29:5",
+      "type": "function",
+      "name": "TempDirectory::TempDirectory",
+      "filePath": "tests/support/TestSupport.h",
+      "summary": "Khai báo C++ đánh dấu thao tác theo quy tắc của lớp (delete).",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        29,
+        29
+      ],
+      "languageNotes": "TempDirectory(const TempDirectory&)"
+    },
+    {
+      "id": "function:tests/support/TestSupport.h:TempDirectory::operator=@30:20",
+      "type": "function",
+      "name": "TempDirectory::operator=",
+      "filePath": "tests/support/TestSupport.h",
+      "summary": "Khai báo C++ đánh dấu thao tác theo quy tắc của lớp (delete).",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        30,
+        30
+      ],
+      "languageNotes": "TempDirectory & operator=(const TempDirectory&)"
+    },
+    {
+      "id": "function:tests/support/TestSupport.h:TempDirectory::~TempDirectory@31:5",
+      "type": "function",
+      "name": "TempDirectory::~TempDirectory",
+      "filePath": "tests/support/TestSupport.h",
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        31,
+        34
+      ],
+      "languageNotes": "~TempDirectory()"
+    },
+    {
+      "id": "function:tests/support/TestSupport.h:writeFile@36:13",
+      "type": "function",
+      "name": "writeFile",
+      "filePath": "tests/support/TestSupport.h",
+      "summary": "writeFile ghi byte ở chế độ nhị phân, thay toàn bộ nội dung và kiểm tra trạng thái sau khi đóng stream.",
+      "tags": [],
+      "complexity": "simple",
+      "lineRange": [
+        36,
+        41
+      ],
+      "languageNotes": "void writeFile(const std::filesystem::path& path, const std::string& bytes)"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/application/ApplicationService.cpp",
+      "target": "file:src/application/ApplicationService.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/ApplicationService.cpp",
+      "target": "file:src/storage/Paths.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/ApplicationService.cpp",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::ApplicationService@6:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/ApplicationService.cpp",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::review@18:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::review@18:16",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::sessionEpoch@18:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.sessionEpoch tại dòng 19."
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::review@18:16",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.currentUser tại dòng 19."
+    },
+    {
+      "source": "file:src/application/ApplicationService.cpp",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::logout@22:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::logout@22:6",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::stop@15:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi quizzes_.stop tại dòng 24."
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::logout@22:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::logout@8:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.logout tại dòng 25."
+    },
+    {
+      "source": "file:src/application/ApplicationService.cpp",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::dirty@28:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::dirty@28:6",
+      "target": "function:src/storage/DataStore.h:DataStore::dirty@54:10",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi data_.dirty tại dòng 29."
+    },
+    {
+      "source": "file:src/application/ApplicationService.cpp",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::removeResource@32:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::removeResource@32:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.isAdmin tại dòng 33."
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::removeResource@32:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findResource@48:17",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi data_.findResource tại dòng 37."
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::removeResource@32:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::swap@137:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi data_.swap tại dòng 81."
+    },
+    {
+      "source": "file:src/application/ApplicationService.cpp",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::startReview@84:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::startReview@84:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.currentUser tại dòng 85."
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::startReview@84:6",
+      "target": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::list@48:23",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi favorites_.list tại dòng 90."
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::startReview@84:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findResource@48:17",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi data_.findResource tại dòng 91."
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::startReview@84:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::sessionEpoch@18:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.sessionEpoch tại dòng 103."
+    },
+    {
+      "source": "file:src/application/ApplicationService.cpp",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::initialize@106:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::initialize@106:6",
+      "target": "function:src/storage/Paths.cpp:pathFromUtf8@177:10",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi pathFromUtf8 tại dòng 107."
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::initialize@106:6",
+      "target": "function:src/storage/FileStorage.cpp:FileStorage::isEmpty@587:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi storage_.isEmpty tại dòng 108."
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::initialize@106:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::swap@137:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi data_.swap tại dòng 110."
+    },
+    {
+      "source": "file:src/application/ApplicationService.cpp",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::load@114:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::load@114:6",
+      "target": "function:src/storage/DataStore.h:DataStore::dirty@54:10",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi data_.dirty tại dòng 115."
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::load@114:6",
+      "target": "function:src/storage/Paths.cpp:pathFromUtf8@177:10",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi pathFromUtf8 tại dòng 120."
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::load@114:6",
+      "target": "function:src/storage/FileStorage.cpp:FileStorage::loadAll@703:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi storage_.loadAll tại dòng 124."
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::load@114:6",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::logout@22:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi logout tại dòng 130."
+    },
+    {
+      "source": "file:src/application/ApplicationService.cpp",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::save@133:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::save@133:6",
+      "target": "function:src/storage/FileStorage.cpp:FileStorage::saveDirty@844:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi storage_.saveDirty tại dòng 134."
+    },
+    {
+      "source": "file:src/application/ApplicationService.cpp",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::importPackage@136:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::importPackage@136:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.isAdmin tại dòng 137."
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::importPackage@136:6",
+      "target": "function:src/storage/Paths.cpp:pathFromUtf8@177:10",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi pathFromUtf8 tại dòng 143."
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::importPackage@136:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::swap@137:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi data_.swap tại dòng 196."
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::importPackage@136:6",
+      "target": "function:src/application/ApplicationService.cpp:check@163:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/ApplicationService.cpp",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::overlaps@199:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::overlaps@199:6",
+      "target": "function:src/storage/Paths.cpp:pathsOverlap@227:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi pathsOverlap tại dòng 200."
+    },
+    {
+      "source": "function:src/application/ApplicationService.cpp:ApplicationService::overlaps@199:6",
+      "target": "function:src/storage/Paths.cpp:pathToUtf8@201:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi pathToUtf8 tại dòng 200."
+    },
+    {
+      "source": "file:src/application/ApplicationService.h",
+      "target": "file:src/application/managers/AlphabetManager.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/ApplicationService.h",
+      "target": "file:src/application/managers/PersonalManagers.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/ApplicationService.h",
+      "target": "file:src/application/managers/QuestionManager.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/ApplicationService.h",
+      "target": "file:src/application/managers/QuizManager.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/ApplicationService.h",
+      "target": "file:src/domain/ReviewSession.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/ApplicationService.h",
+      "target": "file:src/storage/DataStore.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/ApplicationService.h",
+      "target": "file:src/storage/FileStorage.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/ApplicationService.h",
+      "target": "class:src/application/ApplicationService.h:ApplicationService@15:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/application/ApplicationService.h:ApplicationService@15:0",
+      "target": "function:src/application/ApplicationService.h:ApplicationService::ApplicationService@26:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.h:ApplicationService::ApplicationService@26:5",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::ApplicationService@6:1",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/ApplicationService.h:ApplicationService@15:0",
+      "target": "function:src/application/ApplicationService.h:ApplicationService::removeResource@31:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.h:ApplicationService::removeResource@31:10",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::removeResource@32:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/ApplicationService.h:ApplicationService@15:0",
+      "target": "function:src/application/ApplicationService.h:ApplicationService::startReview@32:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.h:ApplicationService::startReview@32:10",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::startReview@84:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/ApplicationService.h:ApplicationService@15:0",
+      "target": "function:src/application/ApplicationService.h:ApplicationService::review@33:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.h:ApplicationService::review@33:20",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::review@18:16",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/ApplicationService.h:ApplicationService@15:0",
+      "target": "function:src/application/ApplicationService.h:ApplicationService::logout@34:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.h:ApplicationService::logout@34:10",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::logout@22:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/ApplicationService.h:ApplicationService@15:0",
+      "target": "function:src/application/ApplicationService.h:ApplicationService::initialize@35:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.h:ApplicationService::initialize@35:10",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::initialize@106:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/ApplicationService.h:ApplicationService@15:0",
+      "target": "function:src/application/ApplicationService.h:ApplicationService::load@36:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.h:ApplicationService::load@36:10",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::load@114:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/ApplicationService.h:ApplicationService@15:0",
+      "target": "function:src/application/ApplicationService.h:ApplicationService::save@37:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.h:ApplicationService::save@37:10",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::save@133:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/ApplicationService.h:ApplicationService@15:0",
+      "target": "function:src/application/ApplicationService.h:ApplicationService::importPackage@38:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.h:ApplicationService::importPackage@38:10",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::importPackage@136:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/ApplicationService.h:ApplicationService@15:0",
+      "target": "function:src/application/ApplicationService.h:ApplicationService::overlaps@39:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.h:ApplicationService::overlaps@39:10",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::overlaps@199:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/ApplicationService.h:ApplicationService@15:0",
+      "target": "function:src/application/ApplicationService.h:ApplicationService::dirty@40:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/ApplicationService.h:ApplicationService::dirty@40:10",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::dirty@28:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:src/application/managers/AlphabetManager.cpp",
+      "target": "file:src/algorithms/MergeSort.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/AlphabetManager.cpp",
+      "target": "file:src/application/managers/AlphabetManager.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/AlphabetManager.cpp",
+      "target": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::AlphabetManager@6:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/managers/AlphabetManager.cpp",
+      "target": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::add@11:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::add@11:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.isAdmin tại dòng 12."
+    },
+    {
+      "source": "file:src/application/managers/AlphabetManager.cpp",
+      "target": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::update@32:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::update@32:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.isAdmin tại dòng 33."
+    },
+    {
+      "source": "file:src/application/managers/AlphabetManager.cpp",
+      "target": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::remove@54:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::remove@54:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.isAdmin tại dòng 55."
+    },
+    {
+      "source": "file:src/application/managers/AlphabetManager.cpp",
+      "target": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::list@69:28",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::list@69:28",
+      "target": "function:src/algorithms/MergeSort.tpp:mergeSort@3:40",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi mergeSort tại dòng 76."
+    },
+    {
+      "source": "file:src/application/managers/AlphabetManager.h",
+      "target": "file:src/application/managers/UserManager.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/AlphabetManager.h",
+      "target": "file:src/storage/DataStore.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/AlphabetManager.h",
+      "target": "class:src/application/managers/AlphabetManager.h:AlphabetManager@8:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/application/managers/AlphabetManager.h:AlphabetManager@8:0",
+      "target": "function:src/application/managers/AlphabetManager.h:AlphabetManager::AlphabetManager@13:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/AlphabetManager.h:AlphabetManager::AlphabetManager@13:5",
+      "target": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::AlphabetManager@6:1",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/AlphabetManager.h:AlphabetManager@8:0",
+      "target": "function:src/application/managers/AlphabetManager.h:AlphabetManager::add@14:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/AlphabetManager.h:AlphabetManager::add@14:10",
+      "target": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::add@11:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/AlphabetManager.h:AlphabetManager@8:0",
+      "target": "function:src/application/managers/AlphabetManager.h:AlphabetManager::update@15:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/AlphabetManager.h:AlphabetManager::update@15:10",
+      "target": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::update@32:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/AlphabetManager.h:AlphabetManager@8:0",
+      "target": "function:src/application/managers/AlphabetManager.h:AlphabetManager::remove@16:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/AlphabetManager.h:AlphabetManager::remove@16:10",
+      "target": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::remove@54:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/AlphabetManager.h:AlphabetManager@8:0",
+      "target": "function:src/application/managers/AlphabetManager.h:AlphabetManager::list@17:32",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/AlphabetManager.h:AlphabetManager::list@17:32",
+      "target": "function:src/application/managers/AlphabetManager.cpp:AlphabetManager::list@69:28",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:src/application/managers/PersonalManagers.cpp",
+      "target": "file:src/application/managers/PersonalManagers.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/PersonalManagers.cpp",
+      "target": "file:src/domain/Time.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/PersonalManagers.cpp",
+      "target": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::FavoriteManager@4:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/managers/PersonalManagers.cpp",
+      "target": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::HistoryManager@9:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/managers/PersonalManagers.cpp",
+      "target": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::add@14:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::add@14:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.currentUser tại dòng 15."
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::add@14:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findResource@48:17",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi data_.findResource tại dòng 20."
+    },
+    {
+      "source": "file:src/application/managers/PersonalManagers.cpp",
+      "target": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::remove@33:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::remove@33:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.currentUser tại dòng 34."
+    },
+    {
+      "source": "file:src/application/managers/PersonalManagers.cpp",
+      "target": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::list@48:23",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::list@48:23",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.currentUser tại dòng 50."
+    },
+    {
+      "source": "file:src/application/managers/PersonalManagers.cpp",
+      "target": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::record@57:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::record@57:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.currentUser tại dòng 58."
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::record@57:6",
+      "target": "function:src/domain/Time.cpp:utcNow@7:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi utcNow tại dòng 72."
+    },
+    {
+      "source": "file:src/application/managers/PersonalManagers.cpp",
+      "target": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::listNewest@80:28",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::listNewest@80:28",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.currentUser tại dòng 82."
+    },
+    {
+      "source": "file:src/application/managers/PersonalManagers.cpp",
+      "target": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::find@90:22",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::find@90:22",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.currentUser tại dòng 91."
+    },
+    {
+      "source": "file:src/application/managers/PersonalManagers.cpp",
+      "target": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::clear@99:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::clear@99:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.currentUser tại dòng 100."
+    },
+    {
+      "source": "file:src/application/managers/PersonalManagers.h",
+      "target": "file:src/application/managers/UserManager.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/PersonalManagers.h",
+      "target": "file:src/storage/DataStore.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/PersonalManagers.h",
+      "target": "class:src/application/managers/PersonalManagers.h:FavoriteManager@7:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/application/managers/PersonalManagers.h:FavoriteManager@7:0",
+      "target": "function:src/application/managers/PersonalManagers.h:FavoriteManager::FavoriteManager@12:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.h:FavoriteManager::FavoriteManager@12:5",
+      "target": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::FavoriteManager@4:1",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/PersonalManagers.h:FavoriteManager@7:0",
+      "target": "function:src/application/managers/PersonalManagers.h:FavoriteManager::add@13:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.h:FavoriteManager::add@13:10",
+      "target": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::add@14:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/PersonalManagers.h:FavoriteManager@7:0",
+      "target": "function:src/application/managers/PersonalManagers.h:FavoriteManager::remove@14:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.h:FavoriteManager::remove@14:10",
+      "target": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::remove@33:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/PersonalManagers.h:FavoriteManager@7:0",
+      "target": "function:src/application/managers/PersonalManagers.h:FavoriteManager::list@15:27",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.h:FavoriteManager::list@15:27",
+      "target": "function:src/application/managers/PersonalManagers.cpp:FavoriteManager::list@48:23",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:src/application/managers/PersonalManagers.h",
+      "target": "class:src/application/managers/PersonalManagers.h:HistoryManager@18:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/application/managers/PersonalManagers.h:HistoryManager@18:0",
+      "target": "function:src/application/managers/PersonalManagers.h:HistoryManager::HistoryManager@23:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.h:HistoryManager::HistoryManager@23:5",
+      "target": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::HistoryManager@9:1",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/PersonalManagers.h:HistoryManager@18:0",
+      "target": "function:src/application/managers/PersonalManagers.h:HistoryManager::record@24:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.h:HistoryManager::record@24:10",
+      "target": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::record@57:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/PersonalManagers.h:HistoryManager@18:0",
+      "target": "function:src/application/managers/PersonalManagers.h:HistoryManager::listNewest@25:32",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.h:HistoryManager::listNewest@25:32",
+      "target": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::listNewest@80:28",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/PersonalManagers.h:HistoryManager@18:0",
+      "target": "function:src/application/managers/PersonalManagers.h:HistoryManager::find@26:26",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.h:HistoryManager::find@26:26",
+      "target": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::find@90:22",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/PersonalManagers.h:HistoryManager@18:0",
+      "target": "function:src/application/managers/PersonalManagers.h:HistoryManager::clear@27:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/PersonalManagers.h:HistoryManager::clear@27:10",
+      "target": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::clear@99:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:src/application/managers/QuestionManager.cpp",
+      "target": "file:src/application/managers/QuestionManager.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/QuestionManager.cpp",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::QuestionManager@5:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/managers/QuestionManager.cpp",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::valid@10:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuestionManager.cpp:QuestionManager::valid@10:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi data_.findLevel tại dòng 11."
+    },
+    {
+      "source": "function:src/application/managers/QuestionManager.cpp:QuestionManager::valid@10:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findResource@48:17",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi data_.findResource tại dòng 17."
+    },
+    {
+      "source": "file:src/application/managers/QuestionManager.cpp",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::add@26:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuestionManager.cpp:QuestionManager::add@26:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.isAdmin tại dòng 27."
+    },
+    {
+      "source": "function:src/application/managers/QuestionManager.cpp:QuestionManager::add@26:6",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::valid@10:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi valid tại dòng 35."
+    },
+    {
+      "source": "function:src/application/managers/QuestionManager.cpp:QuestionManager::add@26:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::rebuildIndexes@12:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi data_.rebuildIndexes tại dòng 38."
+    },
+    {
+      "source": "file:src/application/managers/QuestionManager.cpp",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::update@43:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuestionManager.cpp:QuestionManager::update@43:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.isAdmin tại dòng 44."
+    },
+    {
+      "source": "function:src/application/managers/QuestionManager.cpp:QuestionManager::update@43:6",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::valid@10:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi valid tại dòng 53."
+    },
+    {
+      "source": "file:src/application/managers/QuestionManager.cpp",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::remove@60:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuestionManager.cpp:QuestionManager::remove@60:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.isAdmin tại dòng 61."
+    },
+    {
+      "source": "function:src/application/managers/QuestionManager.cpp:QuestionManager::remove@60:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::rebuildIndexes@12:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi data_.rebuildIndexes tại dòng 71."
+    },
+    {
+      "source": "file:src/application/managers/QuestionManager.cpp",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::setStatus@76:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuestionManager.cpp:QuestionManager::setStatus@76:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.isAdmin tại dòng 77."
+    },
+    {
+      "source": "file:src/application/managers/QuestionManager.h",
+      "target": "file:src/application/managers/UserManager.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/QuestionManager.h",
+      "target": "file:src/storage/DataStore.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/QuestionManager.h",
+      "target": "class:src/application/managers/QuestionManager.h:QuestionManager@8:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/application/managers/QuestionManager.h:QuestionManager@8:0",
+      "target": "function:src/application/managers/QuestionManager.h:QuestionManager::valid@11:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuestionManager.h:QuestionManager::valid@11:10",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::valid@10:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/QuestionManager.h:QuestionManager@8:0",
+      "target": "function:src/application/managers/QuestionManager.h:QuestionManager::QuestionManager@14:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuestionManager.h:QuestionManager::QuestionManager@14:5",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::QuestionManager@5:1",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/QuestionManager.h:QuestionManager@8:0",
+      "target": "function:src/application/managers/QuestionManager.h:QuestionManager::add@15:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuestionManager.h:QuestionManager::add@15:10",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::add@26:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/QuestionManager.h:QuestionManager@8:0",
+      "target": "function:src/application/managers/QuestionManager.h:QuestionManager::update@16:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuestionManager.h:QuestionManager::update@16:10",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::update@43:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/QuestionManager.h:QuestionManager@8:0",
+      "target": "function:src/application/managers/QuestionManager.h:QuestionManager::remove@17:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuestionManager.h:QuestionManager::remove@17:10",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::remove@60:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/QuestionManager.h:QuestionManager@8:0",
+      "target": "function:src/application/managers/QuestionManager.h:QuestionManager::setStatus@18:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuestionManager.h:QuestionManager::setStatus@18:10",
+      "target": "function:src/application/managers/QuestionManager.cpp:QuestionManager::setStatus@76:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:src/application/managers/QuizManager.cpp",
+      "target": "file:src/application/managers/QuizManager.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/QuizManager.cpp",
+      "target": "file:src/domain/Time.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/QuizManager.cpp",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::QuizManager@6:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/managers/QuizManager.cpp",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::session@11:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::session@11:20",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::sessionEpoch@18:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.sessionEpoch tại dòng 12."
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::session@11:20",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.currentUser tại dòng 12."
+    },
+    {
+      "source": "file:src/application/managers/QuizManager.cpp",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::stop@15:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/managers/QuizManager.cpp",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::start@19:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::start@19:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.currentUser tại dòng 23."
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::start@19:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi data_.findLevel tại dòng 27."
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::start@19:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::sessionEpoch@18:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.sessionEpoch tại dòng 50."
+    },
+    {
+      "source": "file:src/application/managers/QuizManager.cpp",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::selectAnswer@54:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::selectAnswer@54:6",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::session@11:20",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi session tại dòng 55."
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::selectAnswer@54:6",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::select@32:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi session_->select tại dòng 55."
+    },
+    {
+      "source": "file:src/application/managers/QuizManager.cpp",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::submit@58:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::submit@58:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.currentUser tại dòng 59."
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::submit@58:6",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::session@11:20",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi session tại dòng 60."
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::submit@58:6",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::submitted@24:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi session_->submitted tại dòng 60."
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::submit@58:6",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::questions@16:30",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi session_->questions tại dòng 64."
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::submit@58:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi data_.findLevel tại dòng 65."
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::submit@58:6",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::correctCount@39:5",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi session_->correctCount tại dòng 75."
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::submit@58:6",
+      "target": "function:src/domain/Time.cpp:utcNow@7:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi utcNow tại dòng 76."
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::submit@58:6",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::markSubmitted@28:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi session_->markSubmitted tại dòng 79."
+    },
+    {
+      "source": "file:src/application/managers/QuizManager.cpp",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::retryWrong@89:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::retryWrong@89:6",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::session@11:20",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi session tại dòng 90."
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::retryWrong@89:6",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::submitted@24:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi session_->submitted tại dòng 90."
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::retryWrong@89:6",
+      "target": "function:src/domain/QuizSession.cpp:QuizSession::wrongQuestions@47:23",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi session_->wrongQuestions tại dòng 94."
+    },
+    {
+      "source": "file:src/application/managers/QuizManager.cpp",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::history@103:26",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.cpp:QuizManager::history@103:26",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi users_.currentUser tại dòng 105."
+    },
+    {
+      "source": "file:src/application/managers/QuizManager.h",
+      "target": "file:src/application/managers/UserManager.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/QuizManager.h",
+      "target": "file:src/domain/QuizSession.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/QuizManager.h",
+      "target": "file:src/storage/DataStore.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/QuizManager.h",
+      "target": "class:src/application/managers/QuizManager.h:QuizManager@10:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/application/managers/QuizManager.h:QuizManager@10:0",
+      "target": "function:src/application/managers/QuizManager.h:QuizManager::QuizManager@17:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.h:QuizManager::QuizManager@17:5",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::QuizManager@6:1",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/QuizManager.h:QuizManager@10:0",
+      "target": "function:src/application/managers/QuizManager.h:QuizManager::start@18:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.h:QuizManager::start@18:10",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::start@19:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/QuizManager.h:QuizManager@10:0",
+      "target": "function:src/application/managers/QuizManager.h:QuizManager::selectAnswer@19:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.h:QuizManager::selectAnswer@19:10",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::selectAnswer@54:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/QuizManager.h:QuizManager@10:0",
+      "target": "function:src/application/managers/QuizManager.h:QuizManager::submit@20:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.h:QuizManager::submit@20:10",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::submit@58:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/QuizManager.h:QuizManager@10:0",
+      "target": "function:src/application/managers/QuizManager.h:QuizManager::retryWrong@21:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.h:QuizManager::retryWrong@21:10",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::retryWrong@89:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/QuizManager.h:QuizManager@10:0",
+      "target": "function:src/application/managers/QuizManager.h:QuizManager::session@22:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.h:QuizManager::session@22:24",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::session@11:20",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/QuizManager.h:QuizManager@10:0",
+      "target": "function:src/application/managers/QuizManager.h:QuizManager::history@23:30",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.h:QuizManager::history@23:30",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::history@103:26",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/QuizManager.h:QuizManager@10:0",
+      "target": "function:src/application/managers/QuizManager.h:QuizManager::stop@24:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/QuizManager.h:QuizManager::stop@24:10",
+      "target": "function:src/application/managers/QuizManager.cpp:QuizManager::stop@15:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:src/application/managers/UserManager.cpp",
+      "target": "file:src/application/managers/UserManager.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/UserManager.cpp",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::UserManager@4:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/managers/UserManager.cpp",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::logout@8:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/managers/UserManager.cpp",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findUser@67:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi data_.findUser tại dòng 14."
+    },
+    {
+      "source": "file:src/application/managers/UserManager.cpp",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::sessionEpoch@18:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/managers/UserManager.cpp",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::login@22:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.cpp:UserManager::login@22:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::logout@8:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi logout tại dòng 23."
+    },
+    {
+      "source": "function:src/application/managers/UserManager.cpp:UserManager::login@22:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::lowerAscii@6:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi DataStore::lowerAscii tại dòng 25."
+    },
+    {
+      "source": "file:src/application/managers/UserManager.cpp",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi currentUser tại dòng 40."
+    },
+    {
+      "source": "file:src/application/managers/UserManager.cpp",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::create@43:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.cpp:UserManager::create@43:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi isAdmin tại dòng 44."
+    },
+    {
+      "source": "function:src/application/managers/UserManager.cpp:UserManager::create@43:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::lowerAscii@6:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi DataStore::lowerAscii tại dòng 50."
+    },
+    {
+      "source": "function:src/application/managers/UserManager.cpp:UserManager::create@43:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::rebuildIndexes@12:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi data_.rebuildIndexes tại dòng 56."
+    },
+    {
+      "source": "file:src/application/managers/UserManager.cpp",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::setStatus@64:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.cpp:UserManager::setStatus@64:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi isAdmin tại dòng 65."
+    },
+    {
+      "source": "function:src/application/managers/UserManager.cpp:UserManager::setStatus@64:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi currentUser tại dòng 80."
+    },
+    {
+      "source": "file:src/application/managers/UserManager.cpp",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::resetPassword@99:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.cpp:UserManager::resetPassword@99:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi isAdmin tại dòng 100."
+    },
+    {
+      "source": "function:src/application/managers/UserManager.cpp:UserManager::resetPassword@99:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::replacePassword@126:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi replacePassword tại dòng 109."
+    },
+    {
+      "source": "file:src/application/managers/UserManager.cpp",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::changePassword@112:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.cpp:UserManager::changePassword@112:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi currentUser tại dòng 114."
+    },
+    {
+      "source": "function:src/application/managers/UserManager.cpp:UserManager::changePassword@112:6",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::replacePassword@126:6",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi replacePassword tại dòng 123."
+    },
+    {
+      "source": "file:src/application/managers/UserManager.cpp",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::replacePassword@126:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/managers/UserManager.h",
+      "target": "file:src/storage/DataStore.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/managers/UserManager.h",
+      "target": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::replacePassword@10:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::replacePassword@10:10",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::replacePassword@126:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::UserManager@13:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::UserManager@13:14",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::UserManager@4:1",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::login@14:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::login@14:10",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::login@22:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::logout@15:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::logout@15:10",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::logout@8:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::currentUser@16:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::currentUser@16:17",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::currentUser@13:13",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::sessionEpoch@17:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::sessionEpoch@17:17",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::sessionEpoch@18:13",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::isAdmin@18:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::isAdmin@18:10",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::isAdmin@39:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::create@19:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::create@19:10",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::create@43:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::setStatus@20:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::setStatus@20:10",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::setStatus@64:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::resetPassword@21:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::resetPassword@21:10",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::resetPassword@99:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/application/managers/UserManager.h:UserManager@6:0",
+      "target": "function:src/application/managers/UserManager.h:UserManager::changePassword@22:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/managers/UserManager.h:UserManager::changePassword@22:10",
+      "target": "function:src/application/managers/UserManager.cpp:UserManager::changePassword@112:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:src/storage/DataStore.cpp",
+      "target": "file:src/storage/DataStore.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.cpp",
+      "target": "function:src/storage/DataStore.cpp:DataStore::lowerAscii@6:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.cpp",
+      "target": "function:src/storage/DataStore.cpp:DataStore::rebuildIndexes@12:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::rebuildIndexes@12:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::lowerAscii@6:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi lowerAscii tại dòng 33."
+    },
+    {
+      "source": "file:src/storage/DataStore.cpp",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findResource@48:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.cpp",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.cpp",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findUser@67:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.cpp",
+      "target": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi findLevel tại dòng 85."
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi findLevel tại dòng 88."
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi findLevel tại dòng 91."
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findUser@67:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi findUser tại dòng 98."
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findResource@48:17",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi findResource tại dòng 98."
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findUser@67:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi findUser tại dòng 106."
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi findLevel tại dòng 120."
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findResource@48:17",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi findResource tại dòng 124."
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi findLevel tại dòng 132."
+    },
+    {
+      "source": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findUser@67:13",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Điểm gọi findUser tại dòng 133."
+    },
+    {
+      "source": "file:src/storage/DataStore.cpp",
+      "target": "function:src/storage/DataStore.cpp:DataStore::swap@137:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/IdGenerator.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/pbl2/domain/AlphabetEntry.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/pbl2/domain/Question.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/pbl2/domain/QuizAttempt.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/pbl2/domain/grammar.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/pbl2/domain/kanji.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/pbl2/domain/level.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/pbl2/domain/search_his.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:include/pbl2/domain/vocabulary.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:src/domain/favorite.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:src/domain/user.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "file:src/dsa/LinkedList.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "class:src/storage/DataStore.h:ResourceLocation@18:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "class:src/storage/DataStore.h:StoreTable@23:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "function:src/storage/DataStore.h:operator|@30:22",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "function:src/storage/DataStore.h:operator&@33:22",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "function:src/storage/DataStore.h:operator~@36:22",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "function:src/storage/DataStore.h:operator|=@39:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/storage/DataStore.h",
+      "target": "class:src/storage/DataStore.h:DataStore@41:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/storage/DataStore.h:DataStore@41:0",
+      "target": "function:src/storage/DataStore.h:DataStore::dirty@54:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/storage/DataStore.h:DataStore@41:0",
+      "target": "function:src/storage/DataStore.h:DataStore::rebuildIndexes@59:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.h:DataStore::rebuildIndexes@59:10",
+      "target": "function:src/storage/DataStore.cpp:DataStore::rebuildIndexes@12:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/storage/DataStore.h:DataStore@41:0",
+      "target": "function:src/storage/DataStore.h:DataStore::validateRelations@60:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.h:DataStore::validateRelations@60:10",
+      "target": "function:src/storage/DataStore.cpp:DataStore::validateRelations@71:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/storage/DataStore.h:DataStore@41:0",
+      "target": "function:src/storage/DataStore.h:DataStore::swap@61:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.h:DataStore::swap@61:10",
+      "target": "function:src/storage/DataStore.cpp:DataStore::swap@137:6",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/storage/DataStore.h:DataStore@41:0",
+      "target": "function:src/storage/DataStore.h:DataStore::findResource@62:21",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.h:DataStore::findResource@62:21",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findResource@48:17",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/storage/DataStore.h:DataStore@41:0",
+      "target": "function:src/storage/DataStore.h:DataStore::findLevel@63:18",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.h:DataStore::findLevel@63:18",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findLevel@63:14",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/storage/DataStore.h:DataStore@41:0",
+      "target": "function:src/storage/DataStore.h:DataStore::findUser@64:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.h:DataStore::findUser@64:17",
+      "target": "function:src/storage/DataStore.cpp:DataStore::findUser@67:13",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "class:src/storage/DataStore.h:DataStore@41:0",
+      "target": "function:src/storage/DataStore.h:DataStore::lowerAscii@65:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/storage/DataStore.h:DataStore::lowerAscii@65:24",
+      "target": "function:src/storage/DataStore.cpp:DataStore::lowerAscii@6:13",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Cài đặt tương ứng với khai báo."
+    },
+    {
+      "source": "file:tests/support/Fixture.h",
+      "target": "file:src/storage/DataStore.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/support/Fixture.h",
+      "target": "file:src/storage/FileStorage.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/support/Fixture.h",
+      "target": "file:tests/support/TestSupport.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/support/Fixture.h",
+      "target": "function:tests/support/Fixture.h:fixture@6:18",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/support/Fixture.h",
+      "target": "function:tests/support/Fixture.h:saveFixture@29:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/support/ReplacedFiles.h",
+      "target": "file:tests/support/TestSupport.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/support/ReplacedFiles.h",
+      "target": "class:tests/support/ReplacedFiles.h:ReplacedFiles@7:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/support/ReplacedFiles.h:ReplacedFiles@7:0",
+      "target": "function:tests/support/ReplacedFiles.h:ReplacedFiles::ReplacedFiles@11:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/support/ReplacedFiles.h:ReplacedFiles@7:0",
+      "target": "function:tests/support/ReplacedFiles.h:ReplacedFiles::names@18:27",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/support/TestSupport.h",
+      "target": "function:tests/support/TestSupport.h:throws@15:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/support/TestSupport.h",
+      "target": "class:tests/support/TestSupport.h:TempDirectory@20:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/support/TestSupport.h:TempDirectory@20:0",
+      "target": "function:tests/support/TestSupport.h:TempDirectory::TempDirectory@22:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/support/TestSupport.h:TempDirectory@20:0",
+      "target": "function:tests/support/TestSupport.h:TempDirectory::TempDirectory@29:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/support/TestSupport.h:TempDirectory@20:0",
+      "target": "function:tests/support/TestSupport.h:TempDirectory::operator=@30:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/support/TestSupport.h:TempDirectory@20:0",
+      "target": "function:tests/support/TestSupport.h:TempDirectory::~TempDirectory@31:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/support/TestSupport.h",
+      "target": "function:tests/support/TestSupport.h:writeFile@36:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

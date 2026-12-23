@@ -1,0 +1,414 @@
+{
+  "nodes": [],
+  "edges": [
+    {
+      "source": "function:tests/test_storage_recovery.cpp:childMode@237:6",
+      "target": "function:tests/test_storage_recovery.cpp:waitToBeKilled@231:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi waitToBeKilled tại dòng 246.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:childMode@237:6",
+      "target": "function:tests/test_storage_recovery.cpp:dieAt@220:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi dieAt tại dòng 249.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:childMode@237:6",
+      "target": "function:tests/test_storage_recovery.cpp:dieAt@220:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi dieAt tại dòng 252.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:childMode@237:6",
+      "target": "function:tests/test_storage_recovery.cpp:openAdmin@97:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi openAdmin tại dòng 255.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:childMode@237:6",
+      "target": "function:tests/test_storage_recovery.cpp:requirePending@103:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requirePending tại dòng 258.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:childMode@237:6",
+      "target": "function:tests/test_storage_recovery.cpp:addWord@93:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi addWord tại dòng 258.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:childMode@237:6",
+      "target": "function:tests/test_storage_recovery.cpp:waitToBeKilled@231:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi waitToBeKilled tại dòng 259.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:childMode@237:6",
+      "target": "function:tests/test_storage_recovery.cpp:dieAt@220:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi dieAt tại dòng 262.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:childMode@237:6",
+      "target": "function:tests/test_storage_recovery.cpp:dieAt@220:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi dieAt tại dòng 266.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:childMode@237:6",
+      "target": "function:tests/test_storage_recovery.cpp:addWord@93:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi addWord tại dòng 267.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_storage_recovery.cpp",
+      "target": "function:tests/test_storage_recovery.cpp:crossProcessOwnership@273:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:crossProcessOwnership@273:6",
+      "target": "function:tests/test_storage_recovery.cpp:requireSearch@35:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSearch tại dòng 283.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:crossProcessOwnership@273:6",
+      "target": "function:tests/test_storage_recovery.cpp:saveSearch@28:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi saveSearch tại dòng 284.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_storage_recovery.cpp",
+      "target": "function:tests/test_storage_recovery.cpp:verifyWordCrash@289:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:verifyWordCrash@289:6",
+      "target": "function:tests/test_storage_recovery.cpp:snapshot@73:33",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi snapshot tại dòng 291.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:verifyWordCrash@289:6",
+      "target": "function:tests/test_storage_recovery.cpp:requirePartialWord@108:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requirePartialWord tại dòng 295.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:verifyWordCrash@289:6",
+      "target": "function:tests/test_storage_recovery.cpp:requirePartialWord@108:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requirePartialWord tại dòng 302.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:verifyWordCrash@289:6",
+      "target": "function:tests/test_storage_recovery.cpp:openAdmin@97:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi openAdmin tại dòng 306.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:verifyWordCrash@289:6",
+      "target": "function:tests/test_storage_recovery.cpp:requireWord@114:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireWord tại dòng 307.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:verifyWordCrash@289:6",
+      "target": "function:tests/test_storage_recovery.cpp:snapshot@73:33",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi snapshot tại dòng 310.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_storage_recovery.cpp",
+      "target": "function:tests/test_storage_recovery.cpp:interruptedRecovery@315:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:interruptedRecovery@315:6",
+      "target": "function:tests/test_storage_recovery.cpp:snapshot@73:33",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi snapshot tại dòng 318.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:interruptedRecovery@315:6",
+      "target": "function:tests/test_storage_recovery.cpp:bytes@67:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi bytes tại dòng 320.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:interruptedRecovery@315:6",
+      "target": "function:tests/test_storage_recovery.cpp:bytes@67:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi bytes tại dòng 321.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:interruptedRecovery@315:6",
+      "target": "function:tests/test_storage_recovery.cpp:bytes@67:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi bytes tại dòng 323.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:interruptedRecovery@315:6",
+      "target": "function:tests/test_storage_recovery.cpp:openAdmin@97:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi openAdmin tại dòng 333.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:interruptedRecovery@315:6",
+      "target": "function:tests/test_storage_recovery.cpp:snapshot@73:33",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi snapshot tại dòng 335.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:interruptedRecovery@315:6",
+      "target": "function:tests/test_storage_recovery.cpp:requireSaved@15:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 336.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:interruptedRecovery@315:6",
+      "target": "function:tests/test_storage_recovery.cpp:openAdmin@97:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi openAdmin tại dòng 338.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_storage_recovery.cpp",
+      "target": "function:tests/test_storage_recovery.cpp:interruptedInitialize@348:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:interruptedInitialize@348:6",
+      "target": "function:tests/test_storage_recovery.cpp:requireSaved@15:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 354.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:interruptedInitialize@348:6",
+      "target": "function:tests/test_storage_recovery.cpp:openAdmin@97:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi openAdmin tại dòng 356.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_storage_recovery.cpp",
+      "target": "function:tests/test_storage_recovery.cpp:exportRecovery@361:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:exportRecovery@361:6",
+      "target": "function:tests/test_storage_recovery.cpp:snapshot@73:33",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi snapshot tại dòng 366.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:exportRecovery@361:6",
+      "target": "function:tests/test_storage_recovery.cpp:openAdmin@97:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi openAdmin tại dòng 368.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:exportRecovery@361:6",
+      "target": "function:tests/test_storage_recovery.cpp:snapshot@73:33",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi snapshot tại dòng 372.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:exportRecovery@361:6",
+      "target": "function:tests/test_storage_recovery.cpp:snapshot@73:33",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi snapshot tại dòng 378.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:exportRecovery@361:6",
+      "target": "function:tests/test_storage_recovery.cpp:snapshot@73:33",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi snapshot tại dòng 383.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:exportRecovery@361:6",
+      "target": "function:tests/test_storage_recovery.cpp:bytes@67:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi bytes tại dòng 387.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_storage_recovery.cpp",
+      "target": "function:tests/test_storage_recovery.cpp:wmain@394:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:wmain@394:5",
+      "target": "function:tests/test_storage_recovery.cpp:childMode@237:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi childMode tại dòng 396.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:wmain@394:5",
+      "target": "function:tests/test_storage_recovery.cpp:exclusiveSessions@41:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exclusiveSessions tại dòng 399.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:wmain@394:5",
+      "target": "function:tests/test_storage_recovery.cpp:crossProcessOwnership@273:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi crossProcessOwnership tại dòng 400.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:wmain@394:5",
+      "target": "function:tests/test_storage_recovery.cpp:lockedRetry@122:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi lockedRetry tại dòng 401.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:wmain@394:5",
+      "target": "function:tests/test_storage_recovery.cpp:verifyWordCrash@289:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi verifyWordCrash tại dòng 402.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:wmain@394:5",
+      "target": "function:tests/test_storage_recovery.cpp:verifyWordCrash@289:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi verifyWordCrash tại dòng 403.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:wmain@394:5",
+      "target": "function:tests/test_storage_recovery.cpp:verifyWordCrash@289:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi verifyWordCrash tại dòng 404.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:wmain@394:5",
+      "target": "function:tests/test_storage_recovery.cpp:interruptedRecovery@315:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi interruptedRecovery tại dòng 406.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:wmain@394:5",
+      "target": "function:tests/test_storage_recovery.cpp:interruptedInitialize@348:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi interruptedInitialize tại dòng 407.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:wmain@394:5",
+      "target": "function:tests/test_storage_recovery.cpp:exportRecovery@361:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exportRecovery tại dòng 408.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_storage_recovery.cpp",
+      "target": "function:tests/test_storage_recovery.cpp:main@413:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_storage_recovery.cpp:main@413:5",
+      "target": "function:tests/test_storage_recovery.cpp:exclusiveSessions@41:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exclusiveSessions tại dòng 414.",
+      "weight": 0.8
+    }
+  ]
+}

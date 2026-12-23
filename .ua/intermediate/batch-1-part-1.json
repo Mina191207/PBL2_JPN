@@ -1,0 +1,1726 @@
+{
+  "nodes": [
+    {
+      "id": "file:apps/raylib/FolderField.cpp",
+      "type": "file",
+      "name": "FolderField.cpp",
+      "filePath": "apps/raylib/FolderField.cpp",
+      "summary": "Triển khai trường thư mục dùng ở Startup và Import/Export. Phụ thuộc helper input, theme và khai báo pickNativeFolder trên Windows.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/raylib/FolderField.cpp:pickNativeFolder@5:28",
+      "type": "function",
+      "name": "pickNativeFolder",
+      "filePath": "apps/raylib/FolderField.cpp",
+      "lineRange": [
+        5,
+        5
+      ],
+      "summary": "Triển khai trường thư mục dùng ở Startup và Import/Export. Phụ thuộc helper input, theme và khai báo pickNativeFolder trên Windows.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::optional<std::string> pickNativeFolder(void* owner, const std::string& current)"
+    },
+    {
+      "id": "function:apps/raylib/FolderField.cpp:browseBounds@9:11",
+      "type": "function",
+      "name": "browseBounds",
+      "filePath": "apps/raylib/FolderField.cpp",
+      "lineRange": [
+        9,
+        11
+      ],
+      "summary": "Trả trực tiếp biểu thức {field.x + field.width - 104, field.y, 104, field.height}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle browseBounds(Rectangle field)"
+    },
+    {
+      "id": "function:apps/raylib/FolderField.cpp:pathBounds@13:11",
+      "type": "function",
+      "name": "pathBounds",
+      "filePath": "apps/raylib/FolderField.cpp",
+      "lineRange": [
+        13,
+        16
+      ],
+      "summary": "browseBounds đặt nút chọn bên phải. pathBounds chừa chỗ cho nút khi nền tảng hỗ trợ. browse chuyển đường dẫn hiện tại và cửa sổ cha đến hộp thoại hệ điều hành hoặc trả optional rỗng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle pathBounds(Rectangle field)"
+    },
+    {
+      "id": "function:apps/raylib/FolderField.cpp:browse@18:28",
+      "type": "function",
+      "name": "browse",
+      "filePath": "apps/raylib/FolderField.cpp",
+      "lineRange": [
+        18,
+        25
+      ],
+      "summary": "browseBounds đặt nút chọn bên phải. pathBounds chừa chỗ cho nút khi nền tảng hỗ trợ. browse chuyển đường dẫn hiện tại và cửa sổ cha đến hộp thoại hệ điều hành hoặc trả optional rỗng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::optional<std::string> browse(const std::string& current)"
+    },
+    {
+      "id": "function:apps/raylib/FolderField.cpp:FolderField::set@28:6",
+      "type": "function",
+      "name": "FolderField::set",
+      "filePath": "apps/raylib/FolderField.cpp",
+      "lineRange": [
+        28,
+        32
+      ],
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void FolderField::set(std::string value)"
+    },
+    {
+      "id": "function:apps/raylib/FolderField.cpp:FolderField::path@34:13",
+      "type": "function",
+      "name": "FolderField::path",
+      "filePath": "apps/raylib/FolderField.cpp",
+      "lineRange": [
+        34,
+        40
+      ],
+      "summary": "FolderField::set thay dữ liệu và đặt lại trạng thái sửa. path bỏ cặp nháy kép bao ngoài trên Windows, phù hợp với đường dẫn copy từ Explorer.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string FolderField::path() const"
+    },
+    {
+      "id": "function:apps/raylib/FolderField.cpp:FolderField::update@42:6",
+      "type": "function",
+      "name": "FolderField::update",
+      "filePath": "apps/raylib/FolderField.cpp",
+      "lineRange": [
+        42,
+        68
+      ],
+      "summary": "update đặt focus từ chuột hoặc Browse, điền đường dẫn được chọn, hỗ trợ Ctrl+A để lần chỉnh tiếp theo thay toàn bộ, và gọi UiInput::text với giới hạn 4096 byte. draw hiển thị trường, caret và nút Browse khi hỗ trợ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool FolderField::update(Rectangle bounds, UiInput::Focus& focus, int pathId, int browseId)"
+    },
+    {
+      "id": "function:apps/raylib/FolderField.cpp:FolderField::draw@70:6",
+      "type": "function",
+      "name": "FolderField::draw",
+      "filePath": "apps/raylib/FolderField.cpp",
+      "lineRange": [
+        70,
+        76
+      ],
+      "summary": "update đặt focus từ chuột hoặc Browse, điền đường dẫn được chọn, hỗ trợ Ctrl+A để lần chỉnh tiếp theo thay toàn bộ, và gọi UiInput::text với giới hạn 4096 byte. draw hiển thị trường, caret và nút Browse khi hỗ trợ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void FolderField::draw(Rectangle bounds, const char* label, const UiInput::Focus& focus, int pathId, int browseId, bool enabled) const"
+    },
+    {
+      "id": "file:apps/raylib/FolderField.h",
+      "type": "file",
+      "name": "FolderField.h",
+      "filePath": "apps/raylib/FolderField.h",
+      "summary": "FolderField giữ chuỗi đường dẫn, con trỏ UTF-8 và trạng thái đợi thay cả chuỗi khi sửa. Dùng UiInput và UITheme. FolderField(value) khởi tạo trường. set đặt đường dẫn, path đọc đường dẫn, update xử lý phím và chọn thư mục, draw hiển thị trường. Cờ tĩnh nativeBrowse quyết định có nút Browse trên Windows.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:apps/raylib/FolderField.h:FolderField@7:0",
+      "type": "class",
+      "name": "FolderField",
+      "filePath": "apps/raylib/FolderField.h",
+      "lineRange": [
+        7,
+        25
+      ],
+      "summary": "FolderField giữ chuỗi đường dẫn, con trỏ UTF-8 và trạng thái đợi thay cả chuỗi khi sửa. Dùng UiInput và UITheme. FolderField(value) khởi tạo trường. set đặt đường dẫn, path đọc đường dẫn, update xử lý phím và chọn thư mục, draw hiển thị trường. Cờ tĩnh nativeBrowse quyết định có nút Browse trên Windows.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "class FolderField"
+    },
+    {
+      "id": "function:apps/raylib/FolderField.h:FolderField::FolderField@9:14",
+      "type": "function",
+      "name": "FolderField::FolderField",
+      "filePath": "apps/raylib/FolderField.h",
+      "lineRange": [
+        9,
+        9
+      ],
+      "summary": "FolderField giữ chuỗi đường dẫn, con trỏ UTF-8 và trạng thái đợi thay cả chuỗi khi sửa. Dùng UiInput và UITheme. FolderField(value) khởi tạo trường. set đặt đường dẫn, path đọc đường dẫn, update xử lý phím và chọn thư mục, draw hiển thị trường. Cờ tĩnh nativeBrowse quyết định có nút Browse trên Windows.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "FolderField(std::string value = {})"
+    },
+    {
+      "id": "function:apps/raylib/FolderField.h:FolderField::set@10:10",
+      "type": "function",
+      "name": "FolderField::set",
+      "filePath": "apps/raylib/FolderField.h",
+      "lineRange": [
+        10,
+        10
+      ],
+      "summary": "FolderField giữ chuỗi đường dẫn, con trỏ UTF-8 và trạng thái đợi thay cả chuỗi khi sửa. Dùng UiInput và UITheme. FolderField(value) khởi tạo trường. set đặt đường dẫn, path đọc đường dẫn, update xử lý phím và chọn thư mục, draw hiển thị trường. Cờ tĩnh nativeBrowse quyết định có nút Browse trên Windows.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void set(std::string value)"
+    },
+    {
+      "id": "function:apps/raylib/FolderField.h:FolderField::path@11:17",
+      "type": "function",
+      "name": "FolderField::path",
+      "filePath": "apps/raylib/FolderField.h",
+      "lineRange": [
+        11,
+        11
+      ],
+      "summary": "FolderField giữ chuỗi đường dẫn, con trỏ UTF-8 và trạng thái đợi thay cả chuỗi khi sửa. Dùng UiInput và UITheme. FolderField(value) khởi tạo trường. set đặt đường dẫn, path đọc đường dẫn, update xử lý phím và chọn thư mục, draw hiển thị trường. Cờ tĩnh nativeBrowse quyết định có nút Browse trên Windows.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string path() const"
+    },
+    {
+      "id": "function:apps/raylib/FolderField.h:FolderField::update@12:10",
+      "type": "function",
+      "name": "FolderField::update",
+      "filePath": "apps/raylib/FolderField.h",
+      "lineRange": [
+        12,
+        12
+      ],
+      "summary": "FolderField giữ chuỗi đường dẫn, con trỏ UTF-8 và trạng thái đợi thay cả chuỗi khi sửa. Dùng UiInput và UITheme. FolderField(value) khởi tạo trường. set đặt đường dẫn, path đọc đường dẫn, update xử lý phím và chọn thư mục, draw hiển thị trường. Cờ tĩnh nativeBrowse quyết định có nút Browse trên Windows.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool update(Rectangle bounds, UiInput::Focus& focus, int pathId, int browseId)"
+    },
+    {
+      "id": "function:apps/raylib/FolderField.h:FolderField::draw@13:10",
+      "type": "function",
+      "name": "FolderField::draw",
+      "filePath": "apps/raylib/FolderField.h",
+      "lineRange": [
+        13,
+        14
+      ],
+      "summary": "FolderField giữ chuỗi đường dẫn, con trỏ UTF-8 và trạng thái đợi thay cả chuỗi khi sửa. Dùng UiInput và UITheme. FolderField(value) khởi tạo trường. set đặt đường dẫn, path đọc đường dẫn, update xử lý phím và chọn thư mục, draw hiển thị trường. Cờ tĩnh nativeBrowse quyết định có nút Browse trên Windows.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void draw(Rectangle bounds, const char* label, const UiInput::Focus& focus, int pathId, int browseId, bool enabled = true) const"
+    },
+    {
+      "id": "file:apps/raylib/PasswordInput.h",
+      "type": "file",
+      "name": "PasswordInput.h",
+      "filePath": "apps/raylib/PasswordInput.h",
+      "summary": "PasswordInput sở hữu chuỗi nhập và cờ vượt giới hạn. Dùng giới hạn API maxPasswordBytes và helper Utf8.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:apps/raylib/PasswordInput.h:PasswordInput@7:0",
+      "type": "class",
+      "name": "PasswordInput",
+      "filePath": "apps/raylib/PasswordInput.h",
+      "lineRange": [
+        7,
+        56
+      ],
+      "summary": "PasswordInput sở hữu chuỗi nhập và cờ vượt giới hạn. Dùng giới hạn API maxPasswordBytes và helper Utf8.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "class PasswordInput"
+    },
+    {
+      "id": "function:apps/raylib/PasswordInput.h:PasswordInput::wipe@10:17",
+      "type": "function",
+      "name": "PasswordInput::wipe",
+      "filePath": "apps/raylib/PasswordInput.h",
+      "lineRange": [
+        10,
+        13
+      ],
+      "summary": "wipe ghi đè byte bằng truy cập volatile. clear dọn vùng đang dùng và đặt lại cờ. backspace xóa toàn bộ codepoint cuối. erase dời phần còn lại và dọn đoạn đuôi dư. insert chèn byte ở offset do thao tác nhập tính. append mã hóa codepoint, chặn ký tự điều khiển ngoài tab, giới hạn số byte, đặt cờ khi quá dài và dọn buffer mã hóa tạm.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void wipe(char* buffer, std::size_t count) noexcept"
+    },
+    {
+      "id": "function:apps/raylib/PasswordInput.h:PasswordInput::PasswordInput@16:5",
+      "type": "function",
+      "name": "PasswordInput::PasswordInput",
+      "filePath": "apps/raylib/PasswordInput.h",
+      "lineRange": [
+        16,
+        16
+      ],
+      "summary": "PasswordInput sở hữu chuỗi nhập và cờ vượt giới hạn. Dùng giới hạn API maxPasswordBytes và helper Utf8.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "PasswordInput()"
+    },
+    {
+      "id": "function:apps/raylib/PasswordInput.h:PasswordInput::~PasswordInput@17:5",
+      "type": "function",
+      "name": "PasswordInput::~PasswordInput",
+      "filePath": "apps/raylib/PasswordInput.h",
+      "lineRange": [
+        17,
+        17
+      ],
+      "summary": "PasswordInput() dự trữ dung lượng giới hạn. Copy constructor và operator= dạng sao chép bị xóa. ~PasswordInput gọi clear.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "~PasswordInput()"
+    },
+    {
+      "id": "function:apps/raylib/PasswordInput.h:PasswordInput::PasswordInput@18:5",
+      "type": "function",
+      "name": "PasswordInput::PasswordInput",
+      "filePath": "apps/raylib/PasswordInput.h",
+      "lineRange": [
+        18,
+        18
+      ],
+      "summary": "Khai báo C++ đánh dấu thao tác theo quy tắc của lớp (delete).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "PasswordInput(const PasswordInput&)"
+    },
+    {
+      "id": "function:apps/raylib/PasswordInput.h:PasswordInput::operator=@19:20",
+      "type": "function",
+      "name": "PasswordInput::operator=",
+      "filePath": "apps/raylib/PasswordInput.h",
+      "lineRange": [
+        19,
+        19
+      ],
+      "summary": "Khai báo C++ đánh dấu thao tác theo quy tắc của lớp (delete).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "PasswordInput & operator=(const PasswordInput&)"
+    },
+    {
+      "id": "function:apps/raylib/PasswordInput.h:PasswordInput::value@20:24",
+      "type": "function",
+      "name": "PasswordInput::value",
+      "filePath": "apps/raylib/PasswordInput.h",
+      "lineRange": [
+        20,
+        20
+      ],
+      "summary": "Trả trực tiếp biểu thức value_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & value() const noexcept"
+    },
+    {
+      "id": "function:apps/raylib/PasswordInput.h:PasswordInput::tooLong@21:10",
+      "type": "function",
+      "name": "PasswordInput::tooLong",
+      "filePath": "apps/raylib/PasswordInput.h",
+      "lineRange": [
+        21,
+        21
+      ],
+      "summary": "Trả trực tiếp biểu thức tooLong_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool tooLong() const noexcept"
+    },
+    {
+      "id": "function:apps/raylib/PasswordInput.h:PasswordInput::markTooLong@22:10",
+      "type": "function",
+      "name": "PasswordInput::markTooLong",
+      "filePath": "apps/raylib/PasswordInput.h",
+      "lineRange": [
+        22,
+        22
+      ],
+      "summary": "value trả tham chiếu đọc, tooLong đọc cờ và markTooLong bật cờ. masked tạo số dấu sao theo số codepoint.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void markTooLong() noexcept"
+    },
+    {
+      "id": "function:apps/raylib/PasswordInput.h:PasswordInput::masked@23:17",
+      "type": "function",
+      "name": "PasswordInput::masked",
+      "filePath": "apps/raylib/PasswordInput.h",
+      "lineRange": [
+        23,
+        25
+      ],
+      "summary": "Trả trực tiếp biểu thức std::string(Utf8::countValid(value_), '*').",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string masked() const"
+    },
+    {
+      "id": "function:apps/raylib/PasswordInput.h:PasswordInput::clear@26:10",
+      "type": "function",
+      "name": "PasswordInput::clear",
+      "filePath": "apps/raylib/PasswordInput.h",
+      "lineRange": [
+        26,
+        30
+      ],
+      "summary": "PasswordInput() dự trữ dung lượng giới hạn. Copy constructor và operator= dạng sao chép bị xóa. ~PasswordInput gọi clear.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void clear() noexcept"
+    },
+    {
+      "id": "function:apps/raylib/PasswordInput.h:PasswordInput::backspace@31:10",
+      "type": "function",
+      "name": "PasswordInput::backspace",
+      "filePath": "apps/raylib/PasswordInput.h",
+      "lineRange": [
+        31,
+        37
+      ],
+      "summary": "wipe ghi đè byte bằng truy cập volatile. clear dọn vùng đang dùng và đặt lại cờ. backspace xóa toàn bộ codepoint cuối. erase dời phần còn lại và dọn đoạn đuôi dư. insert chèn byte ở offset do thao tác nhập tính. append mã hóa codepoint, chặn ký tự điều khiển ngoài tab, giới hạn số byte, đặt cờ khi quá dài và dọn buffer mã hóa tạm.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void backspace()"
+    },
+    {
+      "id": "function:apps/raylib/PasswordInput.h:PasswordInput::erase@38:10",
+      "type": "function",
+      "name": "PasswordInput::erase",
+      "filePath": "apps/raylib/PasswordInput.h",
+      "lineRange": [
+        38,
+        44
+      ],
+      "summary": "wipe ghi đè byte bằng truy cập volatile. clear dọn vùng đang dùng và đặt lại cờ. backspace xóa toàn bộ codepoint cuối. erase dời phần còn lại và dọn đoạn đuôi dư. insert chèn byte ở offset do thao tác nhập tính. append mã hóa codepoint, chặn ký tự điều khiển ngoài tab, giới hạn số byte, đặt cờ khi quá dài và dọn buffer mã hóa tạm.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void erase(std::size_t first, std::size_t count)"
+    },
+    {
+      "id": "function:apps/raylib/PasswordInput.h:PasswordInput::insert@45:10",
+      "type": "function",
+      "name": "PasswordInput::insert",
+      "filePath": "apps/raylib/PasswordInput.h",
+      "lineRange": [
+        45,
+        48
+      ],
+      "summary": "wipe ghi đè byte bằng truy cập volatile. clear dọn vùng đang dùng và đặt lại cờ. backspace xóa toàn bộ codepoint cuối. erase dời phần còn lại và dọn đoạn đuôi dư. insert chèn byte ở offset do thao tác nhập tính. append mã hóa codepoint, chặn ký tự điều khiển ngoài tab, giới hạn số byte, đặt cờ khi quá dài và dọn buffer mã hóa tạm.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void insert(std::size_t offset, std::string_view bytes)"
+    },
+    {
+      "id": "function:apps/raylib/PasswordInput.h:PasswordInput::append@49:10",
+      "type": "function",
+      "name": "PasswordInput::append",
+      "filePath": "apps/raylib/PasswordInput.h",
+      "lineRange": [
+        49,
+        55
+      ],
+      "summary": "wipe ghi đè byte bằng truy cập volatile. clear dọn vùng đang dùng và đặt lại cờ. backspace xóa toàn bộ codepoint cuối. erase dời phần còn lại và dọn đoạn đuôi dư. insert chèn byte ở offset do thao tác nhập tính. append mã hóa codepoint, chặn ký tự điều khiển ngoài tab, giới hạn số byte, đặt cờ khi quá dài và dọn buffer mã hóa tạm.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void append(int codepoint)"
+    },
+    {
+      "id": "file:apps/raylib/UITheme.cpp",
+      "type": "file",
+      "name": "UITheme.cpp",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "summary": "Triển khai theme và hình học control trên raylib, UiText, Utf8 và tùy chọn chuyển động hệ điều hành.",
+      "tags": [],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:nativeClientAnimationEnabled@11:6",
+      "type": "function",
+      "name": "nativeClientAnimationEnabled",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        11,
+        11
+      ],
+      "summary": "roundness chuẩn hóa bán kính sang tham số bo góc. loadArtwork nạp ảnh cạnh executable, bật lọc texture, hỏi nativeClientAnimationEnabled trên Windows và đọc biến PBL2_REDUCE_MOTION. unloadArtwork dỡ texture. motionEnabled đọc cờ. easeOut làm mượt bằng hàm cubic sau khi kẹp tiến độ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool nativeClientAnimationEnabled()"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::roundness@26:7",
+      "type": "function",
+      "name": "UITheme::roundness",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        26,
+        28
+      ],
+      "summary": "Trả trực tiếp biểu thức std::clamp(radius * 2.0f / std::max(1.0f, std::min(bounds.width, bounds.height)), 0.0f, 1.0f).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "float roundness(Rectangle bounds, float radius)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::loadArtwork@31:6",
+      "type": "function",
+      "name": "UITheme::loadArtwork",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        31,
+        47
+      ],
+      "summary": "roundness chuẩn hóa bán kính sang tham số bo góc. loadArtwork nạp ảnh cạnh executable, bật lọc texture, hỏi nativeClientAnimationEnabled trên Windows và đọc biến PBL2_REDUCE_MOTION. unloadArtwork dỡ texture. motionEnabled đọc cờ. easeOut làm mượt bằng hàm cubic sau khi kẹp tiến độ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool loadArtwork()"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::unloadArtwork@49:6",
+      "type": "function",
+      "name": "UITheme::unloadArtwork",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        49,
+        52
+      ],
+      "summary": "roundness chuẩn hóa bán kính sang tham số bo góc. loadArtwork nạp ảnh cạnh executable, bật lọc texture, hỏi nativeClientAnimationEnabled trên Windows và đọc biến PBL2_REDUCE_MOTION. unloadArtwork dỡ texture. motionEnabled đọc cờ. easeOut làm mượt bằng hàm cubic sau khi kẹp tiến độ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void unloadArtwork()"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::motionEnabled@54:6",
+      "type": "function",
+      "name": "UITheme::motionEnabled",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        54,
+        54
+      ],
+      "summary": "Trả trực tiếp biểu thức animate.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool motionEnabled()"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::easeOut@56:7",
+      "type": "function",
+      "name": "UITheme::easeOut",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        56,
+        59
+      ],
+      "summary": "roundness chuẩn hóa bán kính sang tham số bo góc. loadArtwork nạp ảnh cạnh executable, bật lọc texture, hỏi nativeClientAnimationEnabled trên Windows và đọc biến PBL2_REDUCE_MOTION. unloadArtwork dỡ texture. motionEnabled đọc cờ. easeOut làm mượt bằng hàm cubic sau khi kẹp tiến độ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "float easeOut(float progress)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::drawArtwork@61:6",
+      "type": "function",
+      "name": "UITheme::drawArtwork",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        61,
+        96
+      ],
+      "summary": "drawArtwork crop ảnh phủ vùng theo điểm neo, có nền dự phòng và hiệu ứng hé mở. drawDarkButton vẽ nút tối với hover, nhấn và focus. drawPanel, drawDialog, drawBrandMark, drawWashi, drawTape vẽ nền bo, bóng hộp thoại, biểu tượng hoa, nền giấy chấm và băng trang trí.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void drawArtwork(Rectangle bounds, float horizontalAnchor, float verticalAnchor, double openedAt)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::drawDarkButton@98:6",
+      "type": "function",
+      "name": "UITheme::drawDarkButton",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        98,
+        111
+      ],
+      "summary": "drawArtwork crop ảnh phủ vùng theo điểm neo, có nền dự phòng và hiệu ứng hé mở. drawDarkButton vẽ nút tối với hover, nhấn và focus. drawPanel, drawDialog, drawBrandMark, drawWashi, drawTape vẽ nền bo, bóng hộp thoại, biểu tượng hoa, nền giấy chấm và băng trang trí.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void drawDarkButton(Rectangle bounds, const char* label, bool focused)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::drawPanel@113:6",
+      "type": "function",
+      "name": "UITheme::drawPanel",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        113,
+        117
+      ],
+      "summary": "drawArtwork crop ảnh phủ vùng theo điểm neo, có nền dự phòng và hiệu ứng hé mở. drawDarkButton vẽ nút tối với hover, nhấn và focus. drawPanel, drawDialog, drawBrandMark, drawWashi, drawTape vẽ nền bo, bóng hộp thoại, biểu tượng hoa, nền giấy chấm và băng trang trí.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void drawPanel(Rectangle bounds, Color fill, float radius, bool outline)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::drawDialog@119:6",
+      "type": "function",
+      "name": "UITheme::drawDialog",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        119,
+        126
+      ],
+      "summary": "drawArtwork crop ảnh phủ vùng theo điểm neo, có nền dự phòng và hiệu ứng hé mở. drawDarkButton vẽ nút tối với hover, nhấn và focus. drawPanel, drawDialog, drawBrandMark, drawWashi, drawTape vẽ nền bo, bóng hộp thoại, biểu tượng hoa, nền giấy chấm và băng trang trí.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void drawDialog(Rectangle bounds)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::drawBrandMark@128:6",
+      "type": "function",
+      "name": "UITheme::drawBrandMark",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        128,
+        135
+      ],
+      "summary": "drawArtwork crop ảnh phủ vùng theo điểm neo, có nền dự phòng và hiệu ứng hé mở. drawDarkButton vẽ nút tối với hover, nhấn và focus. drawPanel, drawDialog, drawBrandMark, drawWashi, drawTape vẽ nền bo, bóng hộp thoại, biểu tượng hoa, nền giấy chấm và băng trang trí.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void drawBrandMark(Vector2 c, float size, Color color)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::drawWashi@137:6",
+      "type": "function",
+      "name": "UITheme::drawWashi",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        137,
+        144
+      ],
+      "summary": "drawArtwork crop ảnh phủ vùng theo điểm neo, có nền dự phòng và hiệu ứng hé mở. drawDarkButton vẽ nút tối với hover, nhấn và focus. drawPanel, drawDialog, drawBrandMark, drawWashi, drawTape vẽ nền bo, bóng hộp thoại, biểu tượng hoa, nền giấy chấm và băng trang trí.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void drawWashi(Rectangle bounds)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::drawTape@146:6",
+      "type": "function",
+      "name": "UITheme::drawTape",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        146,
+        151
+      ],
+      "summary": "drawArtwork crop ảnh phủ vùng theo điểm neo, có nền dự phòng và hiệu ứng hé mở. drawDarkButton vẽ nút tối với hover, nhấn và focus. drawPanel, drawDialog, drawBrandMark, drawWashi, drawTape vẽ nền bo, bóng hộp thoại, biểu tượng hoa, nền giấy chấm và băng trang trí.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void drawTape(Vector2 center, float width)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "function",
+      "name": "UITheme::drawText",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        153,
+        155
+      ],
+      "summary": "drawText và measureText ủy quyền cho UiText. drawFocus vẽ viền focus. buttonWidth tính chiều ngang từ chữ và padding. drawButton làm rõ primary, disabled, hover, pressed, selected, focus và tự wrap hoặc cắt nhãn nếu cần.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void drawText(const char* value, int x, int y, int size, Color color)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::measureText@157:5",
+      "type": "function",
+      "name": "UITheme::measureText",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        157,
+        159
+      ],
+      "summary": "Trả trực tiếp biểu thức UiText::measure(value, size).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int measureText(const char* value, int size)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::drawFocus@161:6",
+      "type": "function",
+      "name": "UITheme::drawFocus",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        161,
+        163
+      ],
+      "summary": "drawText và measureText ủy quyền cho UiText. drawFocus vẽ viền focus. buttonWidth tính chiều ngang từ chữ và padding. drawButton làm rõ primary, disabled, hover, pressed, selected, focus và tự wrap hoặc cắt nhãn nếu cần.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void drawFocus(Rectangle bounds)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::buttonWidth@165:7",
+      "type": "function",
+      "name": "UITheme::buttonWidth",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        165,
+        167
+      ],
+      "summary": "Trả trực tiếp biểu thức measureText(label, buttonSize) + buttonPadding * 2.0f.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "float buttonWidth(const char* label)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::drawButton@169:6",
+      "type": "function",
+      "name": "UITheme::drawButton",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        169,
+        201
+      ],
+      "summary": "drawText và measureText ủy quyền cho UiText. drawFocus vẽ viền focus. buttonWidth tính chiều ngang từ chữ và padding. drawButton làm rõ primary, disabled, hover, pressed, selected, focus và tự wrap hoặc cắt nhãn nếu cần.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void drawButton(Rectangle bounds, const char* label, bool isPrimary, bool enabled, bool leftAligned, bool focused, bool isSelected)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::fieldView@203:11",
+      "type": "function",
+      "name": "UITheme::fieldView",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        203,
+        231
+      ],
+      "summary": "fieldView chọn đoạn UTF-8 quanh caret ưu tiên giữ ngữ cảnh hai phía. fieldCaretAt tìm offset byte gần vị trí bấm chuột. drawField vẽ nhãn, placeholder hoặc giá trị, đặt caret và clip chữ vào ô, có thể dùng font riêng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "FieldView fieldView(std::string_view value, std::size_t cursor, float width, int size, const Font* privateFont)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::fieldCaretAt@233:13",
+      "type": "function",
+      "name": "UITheme::fieldCaretAt",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        233,
+        243
+      ],
+      "summary": "fieldView chọn đoạn UTF-8 quanh caret ưu tiên giữ ngữ cảnh hai phía. fieldCaretAt tìm offset byte gần vị trí bấm chuột. drawField vẽ nhãn, placeholder hoặc giá trị, đặt caret và clip chữ vào ô, có thể dùng font riêng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::size_t fieldCaretAt(Rectangle bounds, std::string_view value, std::size_t cursor, float mouseX)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::drawField@245:6",
+      "type": "function",
+      "name": "UITheme::drawField",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        245,
+        261
+      ],
+      "summary": "fieldView chọn đoạn UTF-8 quanh caret ưu tiên giữ ngữ cảnh hai phía. fieldCaretAt tìm offset byte gần vị trí bấm chuột. drawField vẽ nhãn, placeholder hoặc giá trị, đặt caret và clip chữ vào ô, có thể dùng font riêng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void drawField(Rectangle bounds, const std::string& label, std::string_view value, bool focused, std::size_t cursor, const char* placeholder, const Font* privateFont)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:WrappedText::lineHeight@263:5",
+      "type": "function",
+      "name": "WrappedText::lineHeight",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        263,
+        263
+      ],
+      "summary": "Trả trực tiếp biểu thức fontSize + std::max(4, fontSize / 3).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int WrappedText::lineHeight() const"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:WrappedText::height@264:5",
+      "type": "function",
+      "name": "WrappedText::height",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        264,
+        264
+      ],
+      "summary": "Trả trực tiếp biểu thức static_cast<int>(lines.size()) * lineHeight().",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int WrappedText::height() const"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:WrappedText::draw@266:6",
+      "type": "function",
+      "name": "WrappedText::draw",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        266,
+        269
+      ],
+      "summary": "WrappedText::lineHeight tính khoảng cách dòng, height tính tổng độ cao, draw vẽ tối đa số dòng yêu cầu. wrap tách theo độ tiến glyph, ưu tiên điểm ngắt do lambda space nhận diện và hỗ trợ xuống dòng tường minh. ellipsize giữ tiền tố tới ranh giới UTF-8 rồi thêm dấu ba chấm nếu đủ chỗ. drawWrapped kết hợp wrap và draw.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void WrappedText::draw(int x, int y, Color color, int maxLines) const"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::wrap@271:13",
+      "type": "function",
+      "name": "UITheme::wrap",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        271,
+        302
+      ],
+      "summary": "WrappedText::lineHeight tính khoảng cách dòng, height tính tổng độ cao, draw vẽ tối đa số dòng yêu cầu. wrap tách theo độ tiến glyph, ưu tiên điểm ngắt do lambda space nhận diện và hỗ trợ xuống dòng tường minh. ellipsize giữ tiền tố tới ranh giới UTF-8 rồi thêm dấu ba chấm nếu đủ chỗ. drawWrapped kết hợp wrap và draw.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "WrappedText wrap(std::string_view value, float width, int fontSize)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:space@276:16",
+      "type": "function",
+      "name": "space",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        276,
+        276
+      ],
+      "summary": "WrappedText::lineHeight tính khoảng cách dòng, height tính tổng độ cao, draw vẽ tối đa số dòng yêu cầu. wrap tách theo độ tiến glyph, ưu tiên điểm ngắt do lambda space nhận diện và hỗ trợ xuống dòng tường minh. ellipsize giữ tiền tố tới ranh giới UTF-8 rồi thêm dấu ba chấm nếu đủ chỗ. drawWrapped kết hợp wrap và draw.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(int cp)"
+    },
+    {
+      "id": "function:apps/raylib/UITheme.cpp:UITheme::ellipsize@304:13",
+      "type": "function",
+      "name": "UITheme::ellipsize",
+      "filePath": "apps/raylib/UITheme.cpp",
+      "lineRange": [
+        304,
+        320
+      ],
+      "summary": "WrappedText::lineHeight tính khoảng cách dòng, height tính tổng độ cao, draw vẽ tối đa số dòng yêu cầu. wrap tách theo độ tiến glyph, ưu tiên điểm ngắt do lambda space nhận diện và hỗ trợ xuống dòng tường minh. ellipsize giữ tiền tố tới ranh giới UTF-8 rồi thêm dấu ba chấm nếu đủ chỗ. drawWrapped kết hợp wrap và draw.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string ellipsize(std::string_view value, float width, int fontSize)"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:apps/raylib/FolderField.cpp",
+      "target": "file:apps/raylib/FolderField.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/FolderField.cpp",
+      "target": "function:apps/raylib/FolderField.cpp:pickNativeFolder@5:28",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/FolderField.cpp",
+      "target": "function:apps/raylib/FolderField.cpp:browseBounds@9:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/FolderField.cpp",
+      "target": "function:apps/raylib/FolderField.cpp:pathBounds@13:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/FolderField.cpp",
+      "target": "function:apps/raylib/FolderField.cpp:browse@18:28",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/FolderField.cpp",
+      "target": "function:apps/raylib/FolderField.cpp:FolderField::set@28:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/FolderField.cpp",
+      "target": "function:apps/raylib/FolderField.cpp:FolderField::path@34:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/FolderField.cpp",
+      "target": "function:apps/raylib/FolderField.cpp:FolderField::update@42:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/FolderField.cpp:FolderField::update@42:6",
+      "target": "function:apps/raylib/UiInput.h:UiInput::click@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::click tại dòng 43.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/FolderField.cpp:FolderField::update@42:6",
+      "target": "function:apps/raylib/FolderField.cpp:pathBounds@13:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathBounds tại dòng 43.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/FolderField.cpp:FolderField::update@42:6",
+      "target": "function:apps/raylib/FolderField.cpp:browseBounds@9:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi browseBounds tại dòng 44.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/FolderField.cpp:FolderField::update@42:6",
+      "target": "function:apps/raylib/FolderField.cpp:browse@18:28",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi browse tại dòng 45.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/FolderField.cpp:FolderField::update@42:6",
+      "target": "function:apps/raylib/FolderField.cpp:FolderField::path@34:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi path tại dòng 45.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/FolderField.cpp:FolderField::update@42:6",
+      "target": "function:apps/raylib/FolderField.cpp:FolderField::set@28:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi set tại dòng 45.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/FolderField.cpp:FolderField::update@42:6",
+      "target": "function:apps/raylib/UiInput.h:UiInput::text@145:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::text tại dòng 58.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/FolderField.cpp:FolderField::update@42:6",
+      "target": "function:apps/raylib/UiInput.h:UiInput::key@19:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::key tại dòng 59.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/FolderField.cpp:FolderField::update@42:6",
+      "target": "function:apps/raylib/FolderField.cpp:FolderField::set@28:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi set tại dòng 60.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/FolderField.cpp:FolderField::update@42:6",
+      "target": "function:apps/raylib/UiInput.h:UiInput::text@145:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::text tại dòng 67.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/FolderField.cpp",
+      "target": "function:apps/raylib/FolderField.cpp:FolderField::draw@70:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/FolderField.cpp:FolderField::draw@70:6",
+      "target": "function:apps/raylib/FolderField.cpp:pathBounds@13:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathBounds tại dòng 73.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/FolderField.cpp:FolderField::draw@70:6",
+      "target": "function:apps/raylib/FolderField.cpp:browseBounds@9:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi browseBounds tại dòng 75.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/FolderField.h",
+      "target": "file:apps/raylib/UITheme.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/FolderField.h",
+      "target": "file:apps/raylib/UiInput.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/FolderField.h",
+      "target": "class:apps/raylib/FolderField.h:FolderField@7:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/FolderField.h:FolderField@7:0",
+      "target": "function:apps/raylib/FolderField.h:FolderField::FolderField@9:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/FolderField.h:FolderField@7:0",
+      "target": "function:apps/raylib/FolderField.h:FolderField::set@10:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/FolderField.h:FolderField::set@10:10",
+      "target": "function:apps/raylib/FolderField.cpp:FolderField::set@28:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/FolderField.h:FolderField@7:0",
+      "target": "function:apps/raylib/FolderField.h:FolderField::path@11:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/FolderField.h:FolderField::path@11:17",
+      "target": "function:apps/raylib/FolderField.cpp:FolderField::path@34:13",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/FolderField.h:FolderField@7:0",
+      "target": "function:apps/raylib/FolderField.h:FolderField::update@12:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/FolderField.h:FolderField::update@12:10",
+      "target": "function:apps/raylib/FolderField.cpp:FolderField::update@42:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/FolderField.h:FolderField@7:0",
+      "target": "function:apps/raylib/FolderField.h:FolderField::draw@13:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/FolderField.h:FolderField::draw@13:10",
+      "target": "function:apps/raylib/FolderField.cpp:FolderField::draw@70:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/PasswordInput.h",
+      "target": "file:apps/raylib/Utf8.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/PasswordInput.h",
+      "target": "file:include/pbl2/InputLimits.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/PasswordInput.h",
+      "target": "class:apps/raylib/PasswordInput.h:PasswordInput@7:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/PasswordInput.h:PasswordInput@7:0",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::wipe@10:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/PasswordInput.h:PasswordInput@7:0",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::PasswordInput@16:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/PasswordInput.h:PasswordInput@7:0",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::~PasswordInput@17:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/PasswordInput.h:PasswordInput::~PasswordInput@17:5",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::clear@26:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi clear tại dòng 17.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/PasswordInput.h:PasswordInput@7:0",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::PasswordInput@18:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/PasswordInput.h:PasswordInput@7:0",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::operator=@19:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/PasswordInput.h:PasswordInput@7:0",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::value@20:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/PasswordInput.h:PasswordInput@7:0",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::tooLong@21:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/PasswordInput.h:PasswordInput@7:0",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::markTooLong@22:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/PasswordInput.h:PasswordInput@7:0",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::masked@23:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/PasswordInput.h:PasswordInput::masked@23:17",
+      "target": "function:apps/raylib/Utf8.h:Utf8::countValid@90:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::countValid tại dòng 24.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/PasswordInput.h:PasswordInput@7:0",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::clear@26:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/PasswordInput.h:PasswordInput::clear@26:10",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::wipe@10:17",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi wipe tại dòng 27.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/PasswordInput.h:PasswordInput@7:0",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::backspace@31:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/PasswordInput.h:PasswordInput::backspace@31:10",
+      "target": "function:apps/raylib/Utf8.h:Utf8::lastOffset@70:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::lastOffset tại dòng 33.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/PasswordInput.h:PasswordInput::backspace@31:10",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::wipe@10:17",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi wipe tại dòng 34.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/PasswordInput.h:PasswordInput@7:0",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::erase@38:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/PasswordInput.h:PasswordInput::erase@38:10",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::wipe@10:17",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi wipe tại dòng 41.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/PasswordInput.h:PasswordInput@7:0",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::insert@45:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/PasswordInput.h:PasswordInput@7:0",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::append@49:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/PasswordInput.h:PasswordInput::append@49:10",
+      "target": "function:apps/raylib/Utf8.h:Utf8::encode@43:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::encode tại dòng 51.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/PasswordInput.h:PasswordInput::append@49:10",
+      "target": "function:apps/raylib/PasswordInput.h:PasswordInput::wipe@10:17",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi wipe tại dòng 54.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "file:apps/raylib/UITheme.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "file:apps/raylib/UiText.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "file:apps/raylib/Utf8.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:nativeClientAnimationEnabled@11:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::roundness@26:7",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::loadArtwork@31:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::unloadArtwork@49:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::motionEnabled@54:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::easeOut@56:7",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawArtwork@61:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawArtwork@61:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::easeOut@56:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi easeOut tại dòng 77.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawDarkButton@98:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawDarkButton@98:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::roundness@26:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi roundness tại dòng 101.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawDarkButton@98:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::wrap@271:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi wrap tại dòng 104.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawDarkButton@98:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawText tại dòng 108.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawDarkButton@98:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::measureText@157:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi measureText tại dòng 108.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawPanel@113:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawPanel@113:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::roundness@26:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi roundness tại dòng 114.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawDialog@119:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawDialog@119:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawPanel@113:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawPanel tại dòng 122.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawDialog@119:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawPanel@113:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawPanel tại dòng 125.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawBrandMark@128:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawWashi@137:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawTape@146:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::measureText@157:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::measureText@157:5",
+      "target": "function:apps/raylib/UiText.cpp:UiText::measure@203:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiText::measure tại dòng 158.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawFocus@161:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawFocus@161:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::roundness@26:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi roundness tại dòng 162.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::buttonWidth@165:7",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::buttonWidth@165:7",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::measureText@157:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi measureText tại dòng 166.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawButton@169:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawButton@169:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::roundness@26:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi roundness tại dòng 176.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawButton@169:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::wrap@271:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi wrap tại dòng 181.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawButton@169:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::measureText@157:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi measureText tại dòng 188.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawButton@169:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawText tại dòng 189.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawButton@169:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::ellipsize@304:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi ellipsize tại dòng 193.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawButton@169:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::measureText@157:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi measureText tại dòng 195.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawButton@169:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawText tại dòng 196.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawButton@169:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawFocus@161:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawFocus tại dòng 200.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::fieldView@203:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::fieldView@203:11",
+      "target": "function:apps/raylib/Utf8.h:Utf8::boundary@72:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::boundary tại dòng 204.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::fieldView@203:11",
+      "target": "function:apps/raylib/UiText.cpp:UiText::glyphAdvance@195:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiText::glyphAdvance tại dòng 210.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::fieldView@203:11",
+      "target": "function:apps/raylib/Utf8.h:Utf8::next@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::next tại dòng 210.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::fieldView@203:11",
+      "target": "function:apps/raylib/Utf8.h:Utf8::previous@63:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::previous tại dòng 216.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::fieldView@203:11",
+      "target": "function:apps/raylib/UiText.cpp:UiText::glyphAdvance@195:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiText::glyphAdvance tại dòng 218.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::fieldView@203:11",
+      "target": "function:apps/raylib/Utf8.h:Utf8::next@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::next tại dòng 218.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::fieldView@203:11",
+      "target": "function:apps/raylib/UiText.cpp:UiText::glyphAdvance@195:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiText::glyphAdvance tại dòng 226.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::fieldView@203:11",
+      "target": "function:apps/raylib/Utf8.h:Utf8::next@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::next tại dòng 226.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::fieldCaretAt@233:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::fieldCaretAt@233:13",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::fieldView@203:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi fieldView tại dòng 234.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::fieldCaretAt@233:13",
+      "target": "function:apps/raylib/Utf8.h:Utf8::next@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::next tại dòng 238.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawField@245:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawField@245:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawText tại dòng 248.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawField@245:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::roundness@26:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi roundness tại dòng 249.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawField@245:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::roundness@26:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi roundness tại dòng 250.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawField@245:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawFocus@161:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawFocus tại dòng 251.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawField@245:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::fieldView@203:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi fieldView tại dòng 253.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:UITheme::drawField@245:6",
+      "target": "function:apps/raylib/UiText.cpp:UiText::draw@180:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiText::draw tại dòng 257.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:WrappedText::lineHeight@263:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/UITheme.cpp",
+      "target": "function:apps/raylib/UITheme.cpp:WrappedText::height@264:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/UITheme.cpp:WrappedText::height@264:5",
+      "target": "function:apps/raylib/UITheme.cpp:WrappedText::lineHeight@263:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi lineHeight tại dòng 264.",
+      "weight": 0.8
+    }
+  ]
+}

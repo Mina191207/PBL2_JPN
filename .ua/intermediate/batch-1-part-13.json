@@ -1,0 +1,946 @@
+{
+  "nodes": [],
+  "edges": [
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::update@259:16",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::bannerHeight@327:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::bannerHeight tại dòng 267.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::update@259:16",
+      "target": "function:apps/raylib/UiInput.h:UiInput::scroll@66:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::scroll tại dòng 269.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::update@259:16",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateSearchControls@354:31",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi updateSearchControls tại dòng 275.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::update@259:16",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceSelection@408:31",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi updateResourceSelection tại dòng 276.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::update@259:16",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::click@230:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 278.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::update@259:16",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:detailBlocks@200:26",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi detailBlocks tại dòng 279.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::update@259:16",
+      "target": "function:apps/raylib/UiInput.h:UiInput::scroll@66:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::scroll tại dòng 280.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::update@259:16",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:detailHeight@216:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi detailHeight tại dòng 280.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::update@259:16",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceActions@450:16",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi updateResourceActions tại dòng 282.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateDeleteConfirmation@285:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateDeleteConfirmation@285:16",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::centeredDialog@23:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::centeredDialog tại dòng 286.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateDeleteConfirmation@285:16",
+      "target": "function:apps/raylib/UiInput.h:UiInput::tab@16:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::tab tại dòng 289.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceForm@299:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceForm@299:16",
+      "target": "function:apps/raylib/UiInput.h:UiInput::tab@16:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::tab tại dòng 302.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceForm@299:16",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:formCancelButton@125:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi formCancelButton tại dòng 313.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceForm@299:16",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::closeForm@714:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi closeForm tại dòng 314.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceForm@299:16",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:formTypeButton@110:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi formTypeButton tại dòng 317.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceForm@299:16",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:resourceFields@127:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resourceFields tại dòng 319.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceForm@299:16",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:formLevelButton@111:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi formLevelButton tại dòng 323.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceForm@299:16",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:formSaveButton@124:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi formSaveButton tại dòng 328.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceForm@299:16",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:formField@112:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi formField tại dòng 333.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceForm@299:16",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:cyclePartOfSpeech@139:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi cyclePartOfSpeech tại dòng 336.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceForm@299:16",
+      "target": "function:apps/raylib/UiInput.h:UiInput::click@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::click tại dòng 341.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceForm@299:16",
+      "target": "function:apps/raylib/UiInput.h:UiInput::text@145:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::text tại dòng 346.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceForm@299:16",
+      "target": "function:apps/raylib/UiInput.h:UiInput::enter@17:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::enter tại dòng 347.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "class:apps/raylib/screens/ResourcesScreen.cpp:Event@300:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateSearchControls@354:31",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateSearchControls@354:31",
+      "target": "function:apps/raylib/UiInput.h:UiInput::click@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::click tại dòng 362.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateSearchControls@354:31",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::fieldCaretAt@233:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::fieldCaretAt tại dòng 364.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateSearchControls@354:31",
+      "target": "function:apps/raylib/UiInput.h:UiInput::text@145:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::text tại dòng 375.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateSearchControls@354:31",
+      "target": "function:apps/raylib/UiInput.h:UiInput::printable@82:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::printable tại dòng 376.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateSearchControls@354:31",
+      "target": "function:apps/raylib/UiInput.h:UiInput::enter@17:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::enter tại dòng 378.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "class:apps/raylib/screens/ResourcesScreen.cpp:Event@356:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceSelection@408:31",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceSelection@408:31",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:resultRow@222:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resultRow tại dòng 423.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceSelection@408:31",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::click@230:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi click tại dòng 424.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceSelection@408:31",
+      "target": "function:apps/raylib/UiInput.h:UiInput::rowKey@49:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::rowKey tại dòng 433.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceSelection@408:31",
+      "target": "function:apps/raylib/UiInput.h:UiInput::row@51:35",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::row tại dòng 439.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceSelection@408:31",
+      "target": "function:apps/raylib/UiInput.h:UiInput::revealRow@61:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::revealRow tại dòng 443.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceActions@450:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceActions@450:16",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::closeForm@714:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi closeForm tại dòng 455.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceActions@450:16",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:resourceFields@127:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resourceFields tại dòng 458.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawSearchSection@477:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawSearchSection@477:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawPanel@113:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawPanel tại dòng 479.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawSearchSection@477:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::modalOpen@53:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi modalOpen tại dòng 481.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawSearchSection@477:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawButton@169:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawButton tại dòng 486.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawSearchSection@477:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::modalOpen@53:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi modalOpen tại dòng 486.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawSearchSection@477:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:typeName@39:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi typeName tại dòng 489.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawSearchSection@477:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:levelLabel@181:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi levelLabel tại dòng 490.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawSearchSection@477:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:filter@485:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawPanelHeaders@501:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawPanelHeaders@501:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 505.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::beginClip@347:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::beginClip tại dòng 511.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:resultRow@222:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resultRow tại dòng 513.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::modalOpen@53:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi modalOpen tại dòng 516.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawPanel@113:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawPanel tại dòng 517.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::modalOpen@53:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi modalOpen tại dòng 520.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawFocus@161:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawFocus tại dòng 520.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::ellipsize@304:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::ellipsize tại dòng 523.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 524.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:typeName@39:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi typeName tại dòng 529.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:levelLabel@181:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi levelLabel tại dòng 529.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::measureText@157:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::measureText tại dòng 533.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::ellipsize@304:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::ellipsize tại dòng 536.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 537.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:learnerMetadata@186:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi learnerMetadata tại dòng 540.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawWrapped@322:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawWrapped tại dòng 554.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:drawLine@522:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceDetails@558:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceDetails@558:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 563.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceDetails@558:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:detailBlocks@200:26",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi detailBlocks tại dòng 569.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceDetails@558:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:detailHeight@216:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi detailHeight tại dòng 570.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceDetails@558:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::beginClip@347:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::beginClip tại dòng 572.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceDetails@558:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawPanel@113:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawPanel tại dòng 575.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceDetails@558:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 581.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceDetails@558:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawScrollbar@352:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawScrollbar tại dòng 589.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceDetails@558:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::modalOpen@53:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi modalOpen tại dòng 590.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceDetails@558:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawFocus@161:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawFocus tại dòng 590.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceActions@593:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceActions@593:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::controlButton@233:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi controlButton tại dòng 597.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceActions@593:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::controlButton@233:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi controlButton tại dòng 598.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceActions@593:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::controlButton@233:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi controlButton tại dòng 601.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceActions@593:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:favoriteLabel@50:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi favoriteLabel tại dòng 601.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResultRange@605:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResultRange@605:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 610.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResultRange@605:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::controlButton@233:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi controlButton tại dòng 613.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResultRange@605:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::controlButton@233:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi controlButton tại dòng 614.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceForm@618:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceForm@618:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:formDialog@109:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi formDialog tại dòng 620.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceForm@618:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawDialog@119:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawDialog tại dòng 621.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceForm@618:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 622.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceForm@618:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:formTypeButton@110:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi formTypeButton tại dòng 624.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceForm@618:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:typeName@39:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi typeName tại dòng 624.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceForm@618:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:formLevelButton@111:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi formLevelButton tại dòng 626.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceForm@618:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:formField@112:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi formField tại dòng 629.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceForm@618:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::bannerHeight@327:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::bannerHeight tại dòng 641.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceForm@618:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:formSaveButton@124:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi formSaveButton tại dòng 642.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceForm@618:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:formSaveButton@124:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi formSaveButton tại dòng 644.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceForm@618:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:formCancelButton@125:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi formCancelButton tại dòng 645.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawDeleteConfirmation@648:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawDeleteConfirmation@648:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::centeredDialog@23:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::centeredDialog tại dòng 650.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawDeleteConfirmation@648:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawDialog@119:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawDialog tại dòng 651.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawDeleteConfirmation@648:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 652.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawDeleteConfirmation@648:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawWrapped@322:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawWrapped tại dòng 653.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::draw@658:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::draw@658:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:layout@55:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi layout tại dòng 662.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::draw@658:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawSearchSection@477:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawSearchSection tại dòng 663.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::draw@658:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawPanelHeaders@501:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawPanelHeaders tại dòng 664.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::draw@658:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawResourceList tại dòng 665.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::draw@658:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::modalOpen@53:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi modalOpen tại dòng 666.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::draw@658:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawFocus@161:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawFocus tại dòng 666.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::draw@658:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceDetails@558:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawResourceDetails tại dòng 667.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::draw@658:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceActions@593:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawResourceActions tại dòng 668.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::draw@658:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawStatusBanner@331:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawStatusBanner tại dòng 669.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::draw@658:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResultRange@605:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawResultRange tại dòng 670.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::draw@658:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceForm@618:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawResourceForm tại dòng 671.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::draw@658:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawDeleteConfirmation@648:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawDeleteConfirmation tại dòng 672.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::setEditing@675:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::setEditing@675:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::closeForm@714:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi closeForm tại dòng 676.",
+      "weight": 0.8
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "runId": "9f132cac-b8e1-41ff-8f9c-a7aeec8e9aaf",
+  "batchIndex": 10,
+  "partCount": 1,
+  "parts": [
+    {
+      "name": "batch-10.json",
+      "sha256": "61a4cd974c65fa4d72381157d416c6bd0be5ea2a5d3e7f914a845e4f51be8fa3"
+    }
+  ],
+  "failures": []
+}

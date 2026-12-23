@@ -1,0 +1,909 @@
+{
+  "nodes": [],
+  "edges": [
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::setEditing@675:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:resourceFields@127:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resourceFields tại dòng 683.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "class:apps/raylib/screens/ResourcesScreen.cpp:T@679:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::setEditing@675:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:set@684:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::setSearch@703:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::setSearch@703:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::clearSelection@708:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi clearSelection tại dòng 706.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::clearSelection@708:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::closeForm@714:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.cpp",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::reset@721:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::reset@721:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::clearSelection@708:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi clearSelection tại dòng 723.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::reset@721:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::closeForm@714:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi closeForm tại dòng 724.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::reset@721:6",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::clearFocus@56:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi clearFocus tại dòng 725.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.h",
+      "target": "file:include/pbl2/Application.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.h",
+      "target": "class:apps/raylib/screens/ResourcesScreen.h:ResourceForm@14:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.h",
+      "target": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesEvent@20:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesEvent@20:0",
+      "target": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesEvent::Type@21:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesEvent@20:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesEvent::ResourcesEvent@26:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesEvent@20:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesEvent::ResourcesEvent@27:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/ResourcesScreen.h",
+      "target": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::update@35:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::update@35:20",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::update@259:16",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::draw@41:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::draw@41:10",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::draw@658:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::setEditing@48:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::setEditing@48:10",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::setEditing@675:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::setSearch@49:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::setSearch@49:10",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::setSearch@703:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::closeForm@50:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::closeForm@50:10",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::closeForm@714:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::clearSelection@51:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::clearSelection@51:10",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::clearSelection@708:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::reset@52:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::reset@52:10",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::reset@721:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::modalOpen@53:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::tab@54:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::tab@54:10",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::tab@237:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::clearFocus@56:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::Control@59:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::FormControl@61:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::click@75:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::click@75:17",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::click@230:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::controlButton@76:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::controlButton@76:10",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::controlButton@233:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::updateDeleteConfirmation@77:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::updateDeleteConfirmation@77:20",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateDeleteConfirmation@285:16",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::updateResourceForm@78:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::updateResourceForm@78:20",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceForm@299:16",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::updateSearchControls@79:35",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::updateSearchControls@79:35",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateSearchControls@354:31",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::updateResourceSelection@81:35",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::updateResourceSelection@81:35",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceSelection@408:31",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::updateResourceActions@83:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::updateResourceActions@83:20",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::updateResourceActions@450:16",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::drawSearchSection@86:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::drawSearchSection@86:10",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawSearchSection@477:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::drawPanelHeaders@87:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::drawPanelHeaders@87:10",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawPanelHeaders@501:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::drawResourceList@88:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::drawResourceList@88:10",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceList@508:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::drawResourceDetails@90:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::drawResourceDetails@90:10",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceDetails@558:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::drawResourceActions@92:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::drawResourceActions@92:10",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceActions@593:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::drawResultRange@94:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::drawResultRange@94:10",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResultRange@605:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::drawResourceForm@95:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::drawResourceForm@95:10",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawResourceForm@618:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen@33:0",
+      "target": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::drawDeleteConfirmation@96:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/ResourcesScreen.h:ResourcesScreen::drawDeleteConfirmation@96:10",
+      "target": "function:apps/raylib/screens/ResourcesScreen.cpp:ResourcesScreen::drawDeleteConfirmation@648:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/StartupScreen.cpp",
+      "target": "file:apps/raylib/UITheme.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/screens/StartupScreen.cpp",
+      "target": "file:apps/raylib/UiLayout.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/screens/StartupScreen.cpp",
+      "target": "file:apps/raylib/screens/StartupScreen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/screens/StartupScreen.cpp",
+      "target": "file:include/pbl2/InputLimits.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/screens/StartupScreen.cpp",
+      "target": "class:apps/raylib/screens/StartupScreen.cpp:StartupLayout@12:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/StartupScreen.cpp",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:exitBanner@21:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:exitBanner@21:11",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::bannerHeight@327:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::bannerHeight tại dòng 24.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/StartupScreen.cpp",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::closeButton@28:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/StartupScreen.cpp",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::exitChoiceButton@32:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/StartupScreen.cpp",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:exitBanner@21:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exitBanner tại dòng 43.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::centeredDialog@23:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::centeredDialog tại dòng 43.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::exitChoiceButton@32:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exitChoiceButton tại dòng 43.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::bannerHeight@327:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::bannerHeight tại dòng 44.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/UiInput.h:UiInput::scroll@66:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::scroll tại dòng 45.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/UiInput.h:UiInput::tab@16:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::tab tại dòng 47.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::exitChoiceButton@32:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exitChoiceButton tại dòng 48.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::exitChoiceButton@32:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exitChoiceButton tại dòng 49.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::exitChoiceButton@32:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exitChoiceButton tại dòng 50.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/UiInput.h:UiInput::tab@16:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::tab tại dòng 55.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::closeButton@28:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi closeButton tại dòng 68.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/screens/StartupScreen.h:StartupScreen::clearPassword@27:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi clearPassword tại dòng 71.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/UiInput.h:UiInput::click@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::click tại dòng 81.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/UiInput.h:UiInput::click@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::click tại dòng 82.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/UiInput.h:UiInput::text@145:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::text tại dòng 83.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/UiInput.h:UiInput::password@152:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::password tại dòng 84.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/UiInput.h:UiInput::enter@17:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::enter tại dòng 86.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "target": "function:apps/raylib/UiInput.h:UiInput::enter@17:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::enter tại dòng 90.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/StartupScreen.cpp",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::setFolder@100:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::setFolder@100:6",
+      "target": "function:apps/raylib/screens/StartupScreen.h:StartupScreen::clearPassword@27:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi clearPassword tại dòng 106.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/StartupScreen.cpp",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::waitForSave@110:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/StartupScreen.cpp",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::draw@116:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::draw@116:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawDialog@119:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawDialog tại dòng 123.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::draw@116:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 126.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::draw@116:6",
+      "target": "function:apps/raylib/Utf8.h:Utf8::countValid@90:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::countValid tại dòng 132.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::draw@116:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawWrapped@322:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawWrapped tại dòng 140.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::draw@116:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawDarkButton@98:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawDarkButton tại dòng 142.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::draw@116:6",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::closeButton@28:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi closeButton tại dòng 142.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/StartupScreen.cpp",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::drawExitDialog@145:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::drawExitDialog@145:6",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::centeredDialog@23:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::centeredDialog tại dòng 147.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::drawExitDialog@145:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawDialog@119:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawDialog tại dòng 148.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::drawExitDialog@145:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 149.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::drawExitDialog@145:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 150.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::drawExitDialog@145:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawStatusBanner@331:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawStatusBanner tại dòng 152.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::drawExitDialog@145:6",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:exitBanner@21:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exitBanner tại dòng 152.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::drawExitDialog@145:6",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::exitChoiceButton@32:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exitChoiceButton tại dòng 152.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::drawExitDialog@145:6",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::exitChoiceButton@32:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exitChoiceButton tại dòng 154.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::drawExitDialog@145:6",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::exitChoiceButton@32:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exitChoiceButton tại dòng 155.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::drawExitDialog@145:6",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::exitChoiceButton@32:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exitChoiceButton tại dòng 156.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/StartupScreen.h",
+      "target": "class:apps/raylib/screens/StartupScreen.h:StartupAction@7:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/StartupScreen.h",
+      "target": "class:apps/raylib/screens/StartupScreen.h:StartupScreen@19:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/StartupScreen.h:StartupScreen@19:0",
+      "target": "function:apps/raylib/screens/StartupScreen.h:StartupScreen::poll@21:19",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

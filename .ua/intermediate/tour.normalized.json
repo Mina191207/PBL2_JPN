@@ -1,0 +1,52 @@
+[
+  {
+    "order": 1,
+    "title": "Khởi động và đăng nhập",
+    "description": "Từ entry point đến lần vẽ đầu và cập nhật phiên.",
+    "nodeIds": [
+      "file:apps/raylib/main.cpp",
+      "file:apps/raylib/app/AppController.cpp",
+      "file:src/application/Application.cpp"
+    ]
+  },
+  {
+    "order": 2,
+    "title": "Tìm kiếm và lịch sử",
+    "description": "So sánh đường tìm theo ID với KMP và theo dõi lần ghi lịch sử.",
+    "nodeIds": [
+      "file:apps/raylib/app/ResourceActions.cpp",
+      "file:src/search/ResourceSearch.cpp",
+      "file:src/application/managers/PersonalManagers.cpp"
+    ]
+  },
+  {
+    "order": 3,
+    "title": "Ôn thẻ và quiz",
+    "description": "Đi theo hai cách lưu trạng thái học.",
+    "nodeIds": [
+      "file:apps/raylib/app/StudyActions.cpp",
+      "file:src/domain/ReviewSession.cpp",
+      "file:src/application/managers/QuizManager.cpp"
+    ]
+  },
+  {
+    "order": 4,
+    "title": "Ghi dữ liệu và phục hồi",
+    "description": "Theo dõi dirty bit, staging, khóa và commit.",
+    "nodeIds": [
+      "file:src/application/ApplicationService.cpp",
+      "file:src/storage/DataStore.cpp",
+      "file:src/storage/FileStorage.cpp"
+    ]
+  },
+  {
+    "order": 5,
+    "title": "Đối chiếu với kiểm thử",
+    "description": "Tìm use case tương ứng trong test và client API.",
+    "nodeIds": [
+      "file:tests/test_algorithms.cpp",
+      "file:tests/test_storage_recovery.cpp",
+      "file:examples/backend_example.cpp"
+    ]
+  }
+]

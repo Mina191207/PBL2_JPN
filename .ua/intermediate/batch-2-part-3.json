@@ -1,0 +1,1736 @@
+{
+  "nodes": [
+    {
+      "id": "function:include/pbl2/Application.h:Application::submitQuiz@177:25",
+      "type": "function",
+      "name": "Application::submitQuiz",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        177,
+        177
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<QuizAttempt> submitQuiz()"
+    },
+    {
+      "id": "function:include/pbl2/Application.h:Application::quizAnswers@178:43",
+      "type": "function",
+      "name": "Application::quizAnswers",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        178,
+        178
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<std::vector<QuizAnswerDetail>> quizAnswers() const"
+    },
+    {
+      "id": "function:include/pbl2/Application.h:Application::retryWrong@179:12",
+      "type": "function",
+      "name": "Application::retryWrong",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        179,
+        179
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status retryWrong()"
+    },
+    {
+      "id": "function:include/pbl2/Application.h:Application::stopQuiz@180:10",
+      "type": "function",
+      "name": "Application::stopQuiz",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        180,
+        180
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void stopQuiz() noexcept"
+    },
+    {
+      "id": "function:include/pbl2/Application.h:Application::attempts@181:38",
+      "type": "function",
+      "name": "Application::attempts",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        181,
+        181
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<std::vector<QuizAttempt>> attempts() const"
+    },
+    {
+      "id": "function:include/pbl2/Application.h:Application::importPackage@182:12",
+      "type": "function",
+      "name": "Application::importPackage",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        182,
+        182
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status importPackage(const std::string& folder)"
+    },
+    {
+      "id": "function:include/pbl2/Application.h:Application::inspectPackageExport@183:31",
+      "type": "function",
+      "name": "Application::inspectPackageExport",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        183,
+        183
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<PackageExportPlan> inspectPackageExport(const std::string& folder) const"
+    },
+    {
+      "id": "function:include/pbl2/Application.h:Application::exportPackage@185:12",
+      "type": "function",
+      "name": "Application::exportPackage",
+      "filePath": "include/pbl2/Application.h",
+      "lineRange": [
+        185,
+        186
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status exportPackage(const std::string& folder, const std::vector<std::string>& approvedFiles = {}) const"
+    },
+    {
+      "id": "file:src/application/Application.cpp",
+      "type": "file",
+      "name": "Application.cpp",
+      "filePath": "src/application/Application.cpp",
+      "summary": "Đây là façade nhận dữ liệu từ UI/CLI rồi gọi manager hoặc service. File dùng DTO công khai, hợp đồng ApplicationService, trợ giúp đường dẫn/kiểm tra đầu vào, LevelManager, ResourceManager và Merge Sort.",
+      "tags": [],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/application/Application.cpp:failure@16:8",
+      "type": "function",
+      "name": "failure",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        16,
+        18
+      ],
+      "summary": "Trả trực tiếp biểu thức {code, SaveState::UNCHANGED, std::move(message)}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status failure(BackendError code, std::string message)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:summary@19:16",
+      "type": "function",
+      "name": "summary",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        19,
+        21
+      ],
+      "summary": "Trả trực tiếp biểu thức {u.getId(), u.getUsername(), u.getRole(), u.getStatus()}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "AccountSummary summary(const User& u)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:make@22:12",
+      "type": "function",
+      "name": "make",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        22,
+        24
+      ],
+      "summary": "Trả trực tiếp biểu thức {id, in.levelId, in.word, in.reading, in.meaning, in.partOfSpeech, in.example}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Vocabulary make(const ResourceId& id, const VocabularyInput& in)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:make@25:9",
+      "type": "function",
+      "name": "make",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        25,
+        27
+      ],
+      "summary": "Trả trực tiếp biểu thức {id, in.levelId, in.pattern, in.meaning, in.structure, in.usage, in.example, in.note}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Grammar make(const ResourceId& id, const GrammarInput& in)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:make@28:7",
+      "type": "function",
+      "name": "make",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        28,
+        30
+      ],
+      "summary": "Trả trực tiếp biểu thức {id, in.levelId, in.character, in.meaning, in.strokeCount, in.onyomi, in.kunyomi, in.examples}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Kanji make(const ResourceId& id, const KanjiInput& in)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:make@31:7",
+      "type": "function",
+      "name": "make",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        31,
+        33
+      ],
+      "summary": "Trả trực tiếp biểu thức {id, in.category, in.name, in.order, in.description}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Level make(const LevelId& id, const LevelInput& in)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:make@34:15",
+      "type": "function",
+      "name": "make",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        34,
+        36
+      ],
+      "summary": "Trả trực tiếp biểu thức {id, in.script, in.glyph, in.romaji, in.groupName, in.displayOrder, in.note}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "AlphabetEntry make(const AlphabetId& id, const AlphabetInput& in)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:make@37:10",
+      "type": "function",
+      "name": "make",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        37,
+        39
+      ],
+      "summary": "Trả trực tiếp biểu thức {id, in.levelId, in.resourceId, in.prompt, in.options, in.correctOption, in.explanation, in.status}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Question make(const QuestionId& id, const QuestionInput& in)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:detail@40:16",
+      "type": "function",
+      "name": "detail",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        40,
+        48
+      ],
+      "summary": "levels, resource, statistics · levels sao chép và Merge Sort theo thứ tự rồi số ID. resource kiểm tra ID tồn tại và dùng detail. statistics xác nhận cấp nếu chọn rồi giao cho ResourceManager.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ResourceDetail detail(const DataStore& data, const ResourceId& id)"
+    },
+    {
+      "id": "class:src/application/Application.cpp:Application::Impl@51:0",
+      "type": "class",
+      "name": "Application::Impl",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        51,
+        121
+      ],
+      "summary": "Application::Impl sở hữu DataStore, tám manager theo nhóm chức năng, FileStorage, service, bộ sinh mt19937 và cờ đã mở kho. Constructor Impl(seed) đặt seed. guard(admin) kiểm tra đã mở, đăng nhập và quyền Admin theo thứ tự. persist trả UNCHANGED nếu kho sạch, hoặc gọi service.save để trả SAVED hay PENDING.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "struct Application::Impl"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::Impl::Impl@66:14",
+      "type": "function",
+      "name": "Application::Impl::Impl",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        66,
+        66
+      ],
+      "summary": "Application(), Application(quizSeed), ~Application() · Bản mặc định sinh seed bằng random_device, bản có seed dựng Impl, destructor mặc định giải phóng PImpl.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Impl(std::uint32_t seed)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::Impl::guard@67:12",
+      "type": "function",
+      "name": "Application::Impl::guard",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        67,
+        72
+      ],
+      "summary": "Impl::change(admin, apply) dùng chung cho lệnh ghi. Hàm gọi guard, chạy callback nghiệp vụ một lần và chuyển lỗi miền, hết ID hay lỗi credential sang BackendError phù hợp. Nếu callback thành công, persist quyết định trạng thái lưu. Cần phân biệt lỗi lệnh với lệnh thành công trong RAM nhưng gặp lỗi ghi đĩa.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status guard(bool admin = false) const"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::Impl::persist@73:12",
+      "type": "function",
+      "name": "Application::Impl::persist",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        73,
+        78
+      ],
+      "summary": "retrySave · Kiểm tra đã mở rồi gọi persist nếu còn dirty. Khi ghi vẫn lỗi, trả IO_ERROR kèm trạng thái PENDING.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status persist()"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::Impl::prepareSearch@79:12",
+      "type": "function",
+      "name": "Application::Impl::prepareSearch",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        79,
+        96
+      ],
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status prepareSearch(SearchOptions& options, bool legacy = false) const"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::Impl::submitPreparedSearch@97:36",
+      "type": "function",
+      "name": "Application::Impl::submitPreparedSearch",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        97,
+        104
+      ],
+      "summary": "Impl::prepareSearch cắt khoảng trắng, kiểm tra UTF-8/giới hạn và xác nhận enum, cấp độ cũng như định dạng ID. Với lịch sử cũ, một chuỗi ID chỉ tự chuyển sang chế độ ID nếu học liệu hiện tồn tại. submitPreparedSearch lấy kết quả trước rồi ghi lịch sử khi truy vấn có nội dung. Khi ghi được bản ghi vào RAM, hàm thử lưu. Khi manager báo lỗi ghi lịch sử, hàm giữ kết quả tìm và thông điệp lỗi trong Status.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<std::vector<SearchRow>> submitPreparedSearch(const SearchOptions& options)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "function",
+      "name": "Application::Impl::change",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        106,
+        120
+      ],
+      "summary": "submitQuiz, quizAnswers · Nộp qua change để sinh và lưu QuizAttempt, rồi cho phép xem chi tiết đáp án khi phiên đã nộp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status change(bool admin, F apply)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::Application@123:1",
+      "type": "function",
+      "name": "Application::Application",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        123,
+        123
+      ],
+      "summary": "Application(), Application(quizSeed), ~Application() · Bản mặc định sinh seed bằng random_device, bản có seed dựng Impl, destructor mặc định giải phóng PImpl.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Application::Application()"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::Application@124:1",
+      "type": "function",
+      "name": "Application::Application",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        124,
+        124
+      ],
+      "summary": "Application(), Application(quizSeed), ~Application() · Bản mặc định sinh seed bằng random_device, bản có seed dựng Impl, destructor mặc định giải phóng PImpl.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Application::Application(std::uint32_t quizSeed)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::~Application@125:1",
+      "type": "function",
+      "name": "Application::~Application",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        125,
+        125
+      ],
+      "summary": "Khai báo C++ đánh dấu thao tác theo quy tắc của lớp (default).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Application::~Application()"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::loaded@126:6",
+      "type": "function",
+      "name": "Application::loaded",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        126,
+        126
+      ],
+      "summary": "Trả trực tiếp biểu thức impl_->ready.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool Application::loaded() const noexcept"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::dirty@127:6",
+      "type": "function",
+      "name": "Application::dirty",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        127,
+        127
+      ],
+      "summary": "Trả trực tiếp biểu thức impl_->data.dirty().",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool Application::dirty() const noexcept"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::initialize@129:8",
+      "type": "function",
+      "name": "Application::initialize",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        129,
+        148
+      ],
+      "summary": "initialize · Từ chối khi đã mở hoặc đường dẫn rỗng. Dựng kho tạm với Admin ACTIVE U001, lập chỉ mục, chuyển qua service, bật ready và thử lưu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status Application::initialize(const std::string& folder, const std::string& name, const std::string& password)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::load@149:8",
+      "type": "function",
+      "name": "Application::load",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        149,
+        161
+      ],
+      "summary": "load · Kiểm tra chính sách dữ liệu chưa lưu và đường dẫn. Gọi service tải kho. Phân biệt thư mục rỗng với lỗi đọc.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status Application::load(const std::string& folder, UnsavedPolicy unsaved)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::retrySave@162:8",
+      "type": "function",
+      "name": "Application::retrySave",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        162,
+        168
+      ],
+      "summary": "retrySave · Kiểm tra đã mở rồi gọi persist nếu còn dirty. Khi ghi vẫn lỗi, trả IO_ERROR kèm trạng thái PENDING.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status Application::retrySave()"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::close@169:8",
+      "type": "function",
+      "name": "Application::close",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        169,
+        173
+      ],
+      "summary": "close, discardAndClose · close yêu cầu kho sạch. discardAndClose dựng lại Impl rồi chuyển trạng thái bộ ngẫu nhiên sang phiên mới, giải phóng kho cũ và khóa khi Impl cũ bị hủy.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status Application::close()"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::discardAndClose@174:6",
+      "type": "function",
+      "name": "Application::discardAndClose",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        174,
+        178
+      ],
+      "summary": "close, discardAndClose · close yêu cầu kho sạch. discardAndClose dựng lại Impl rồi chuyển trạng thái bộ ngẫu nhiên sang phiên mới, giải phóng kho cũ và khóa khi Impl cũ bị hủy.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void Application::discardAndClose()"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::login@179:8",
+      "type": "function",
+      "name": "Application::login",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        179,
+        191
+      ],
+      "summary": "login, logout · login yêu cầu kho mở, kết thúc phiên cũ rồi nhờ UserManager::login. Nếu manager cập nhật hash, gọi persist. logout giao cho service hủy trạng thái người dùng và phiên học.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status Application::login(const std::string& name, const std::string& password)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::logout@192:6",
+      "type": "function",
+      "name": "Application::logout",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        192,
+        192
+      ],
+      "summary": "login, logout · login yêu cầu kho mở, kết thúc phiên cũ rồi nhờ UserManager::login. Nếu manager cập nhật hash, gọi persist. logout giao cho service hủy trạng thái người dùng và phiên học.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void Application::logout() noexcept"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::currentAccount@193:24",
+      "type": "function",
+      "name": "Application::currentAccount",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        193,
+        197
+      ],
+      "summary": "currentAccount, accounts · currentAccount lấy bản tóm tắt phiên hiện tại. accounts yêu cầu Admin và chiếu toàn bộ bản ghi tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<AccountSummary> Application::currentAccount() const"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::accounts@198:37",
+      "type": "function",
+      "name": "Application::accounts",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        198,
+        204
+      ],
+      "summary": "currentAccount, accounts · currentAccount lấy bản tóm tắt phiên hiện tại. accounts yêu cầu Admin và chiếu toàn bộ bản ghi tài khoản.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<std::vector<AccountSummary>> Application::accounts() const"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::createAccount@205:16",
+      "type": "function",
+      "name": "Application::createAccount",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        205,
+        213
+      ],
+      "summary": "createAccount · Phát ID bằng nextId<UserId>, dựng User, chuyển cho manager và trả ID khi lệnh thành công.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<UserId> Application::createAccount(const std::string& name, const std::string& password, UserRole role, UserStatus state)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::setAccountStatus@214:8",
+      "type": "function",
+      "name": "Application::setAccountStatus",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        214,
+        216
+      ],
+      "summary": "setAccountStatus, resetPassword, changePassword · Lần lượt chuyển sang setStatus, resetPassword, changePassword của UserManager. Hai lệnh đầu yêu cầu Admin, lệnh cuối cần phiên hợp lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status Application::setAccountStatus(const UserId& id, UserStatus state)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::resetPassword@217:8",
+      "type": "function",
+      "name": "Application::resetPassword",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        217,
+        219
+      ],
+      "summary": "setAccountStatus, resetPassword, changePassword · Lần lượt chuyển sang setStatus, resetPassword, changePassword của UserManager. Hai lệnh đầu yêu cầu Admin, lệnh cuối cần phiên hợp lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status Application::resetPassword(const UserId& id, const std::string& password)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::changePassword@220:8",
+      "type": "function",
+      "name": "Application::changePassword",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        220,
+        224
+      ],
+      "summary": "setAccountStatus, resetPassword, changePassword · Lần lượt chuyển sang setStatus, resetPassword, changePassword của UserManager. Hai lệnh đầu yêu cầu Admin, lệnh cuối cần phiên hợp lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status Application::changePassword(const std::string& currentPassword, const std::string& newPassword)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::levels@226:28",
+      "type": "function",
+      "name": "Application::levels",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        226,
+        235
+      ],
+      "summary": "levels, resource, statistics · levels sao chép và Merge Sort theo thứ tự rồi số ID. resource kiểm tra ID tồn tại và dùng detail. statistics xác nhận cấp nếu chọn rồi giao cho ResourceManager.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<std::vector<Level>> Application::levels() const"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::resource@236:24",
+      "type": "function",
+      "name": "Application::resource",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        236,
+        241
+      ],
+      "summary": "levels, resource, statistics · levels sao chép và Merge Sort theo thứ tự rồi số ID. resource kiểm tra ID tồn tại và dùng detail. statistics xác nhận cấp nếu chọn rồi giao cho ResourceManager.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<ResourceDetail> Application::resource(const ResourceId& id) const"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::search@242:32",
+      "type": "function",
+      "name": "Application::search",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        242,
+        249
+      ],
+      "summary": "search, submitSearch · Cùng chuẩn bị bản sao SearchOptions. search trả từ manager. submitSearch gọi đường có ghi lịch sử.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<std::vector<SearchRow>> Application::search(const SearchOptions& options) const"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::submitSearch@250:32",
+      "type": "function",
+      "name": "Application::submitSearch",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        250,
+        257
+      ],
+      "summary": "search, submitSearch · Cùng chuẩn bị bản sao SearchOptions. search trả từ manager. submitSearch gọi đường có ghi lịch sử.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<std::vector<SearchRow>> Application::submitSearch(const SearchOptions& options)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::statistics@258:23",
+      "type": "function",
+      "name": "Application::statistics",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        258,
+        263
+      ],
+      "summary": "levels, resource, statistics · levels sao chép và Merge Sort theo thứ tự rồi số ID. resource kiểm tra ID tồn tại và dùng detail. statistics xác nhận cấp nếu chọn rồi giao cho ResourceManager.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<ResourceStats> Application::statistics(std::optional<LevelId> level) const"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::favorites@264:37",
+      "type": "function",
+      "name": "Application::favorites",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        264,
+        270
+      ],
+      "summary": "favorites, addFavorite, removeFavorite · favorites lấy danh sách của phiên và ánh xạ sang chi tiết học liệu. Hai lệnh còn lại dùng change(false, ...) gọi FavoriteManager.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<std::vector<ResourceDetail>> Application::favorites() const"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::history@271:36",
+      "type": "function",
+      "name": "Application::history",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        271,
+        275
+      ],
+      "summary": "history, searchAgain, clearHistory · Lần lượt lấy thứ tự mới nhất qua listNewest, tìm theo ID thuộc người dùng rồi chạy lại theo đường ghi lịch sử, hoặc xóa các mục của tài khoản qua manager. searchAgain chuẩn bị options cho cả định dạng hiện tại và định dạng cũ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<std::vector<SearchHistory>> Application::history() const"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::searchAgain@276:22",
+      "type": "function",
+      "name": "Application::searchAgain",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        276,
+        286
+      ],
+      "summary": "history, searchAgain, clearHistory · Lần lượt lấy thứ tự mới nhất qua listNewest, tìm theo ID thuộc người dùng rồi chạy lại theo đường ghi lịch sử, hoặc xóa các mục của tài khoản qua manager. searchAgain chuẩn bị options cho cả định dạng hiện tại và định dạng cũ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<SearchReplay> Application::searchAgain(const HistoryId& id)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::clearHistory@287:8",
+      "type": "function",
+      "name": "Application::clearHistory",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        287,
+        289
+      ],
+      "summary": "history, searchAgain, clearHistory · Lần lượt lấy thứ tự mới nhất qua listNewest, tìm theo ID thuộc người dùng rồi chạy lại theo đường ghi lịch sử, hoặc xóa các mục của tài khoản qua manager. searchAgain chuẩn bị options cho cả định dạng hiện tại và định dạng cũ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status Application::clearHistory()"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::startReview@290:8",
+      "type": "function",
+      "name": "Application::startReview",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        290,
+        296
+      ],
+      "summary": "startReview, review · startReview gọi service dựng phiên từ Favorites. review chụp trạng thái hiện tại và chỉ điền mặt sau nếu phiên đã lật thẻ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status Application::startReview()"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::review@297:21",
+      "type": "function",
+      "name": "Application::review",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        297,
+        308
+      ],
+      "summary": "startReview, review · startReview gọi service dựng phiên từ Favorites. review chụp trạng thái hiện tại và chỉ điền mặt sau nếu phiên đã lật thẻ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<ReviewState> Application::review() const"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::revealReview@309:8",
+      "type": "function",
+      "name": "Application::revealReview",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        309,
+        315
+      ],
+      "summary": "revealReview, rateReview, stopReview · Lần lượt lật mặt sau, đánh dấu nhớ/chưa nhớ sau khi lật và dừng phiên nếu có.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status Application::revealReview()"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::rateReview@316:8",
+      "type": "function",
+      "name": "Application::rateReview",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        316,
+        323
+      ],
+      "summary": "revealReview, rateReview, stopReview · Lần lượt lật mặt sau, đánh dấu nhớ/chưa nhớ sau khi lật và dừng phiên nếu có.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status Application::rateReview(bool remembered)"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::stopReview@324:6",
+      "type": "function",
+      "name": "Application::stopReview",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        324,
+        326
+      ],
+      "summary": "revealReview, rateReview, stopReview · Lần lượt lật mặt sau, đánh dấu nhớ/chưa nhớ sau khi lật và dừng phiên nếu có.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void Application::stopReview() noexcept"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::alphabet@327:36",
+      "type": "function",
+      "name": "Application::alphabet",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        327,
+        333
+      ],
+      "summary": "alphabet · Kiểm tra enum hệ chữ rồi giao cho AlphabetManager::list áp bộ lọc và sắp xếp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<std::vector<AlphabetEntry>> Application::alphabet(std::optional<Script> script, const std::string& group) const"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::questions@334:31",
+      "type": "function",
+      "name": "Application::questions",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        334,
+        344
+      ],
+      "summary": "questions, question, setQuestionStatus · Admin lọc danh sách theo cấp/trạng thái, tra chi tiết qua questionById, hoặc đổi trạng thái qua QuestionManager.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<std::vector<Question>> Application::questions(std::optional<LevelId> level, std::optional<QuestionStatus> state) const"
+    },
+    {
+      "id": "function:src/application/Application.cpp:Application::activeQuestionCount@345:21",
+      "type": "function",
+      "name": "Application::activeQuestionCount",
+      "filePath": "src/application/Application.cpp",
+      "lineRange": [
+        345,
+        356
+      ],
+      "summary": "activeQuestionCount · Với phiên hợp lệ, duyệt cấp để xác nhận ID rồi đếm câu ACTIVE cùng cấp. Có thể dùng số lượng để cấu hình quiz.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Result<std::size_t> Application::activeQuestionCount(const LevelId& level) const"
+    }
+  ],
+  "edges": [
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::resource@146:28",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::resource@146:28",
+      "target": "function:src/application/Application.cpp:Application::resource@236:24",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::search@147:36",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::search@147:36",
+      "target": "function:src/application/Application.cpp:Application::search@242:32",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::submitSearch@148:36",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::submitSearch@148:36",
+      "target": "function:src/application/Application.cpp:Application::submitSearch@250:32",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::statistics@149:27",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::statistics@149:27",
+      "target": "function:src/application/Application.cpp:Application::statistics@258:23",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::addFavorite@150:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::addFavorite@150:12",
+      "target": "function:src/application/Application.cpp:Application::addFavorite@559:8",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::removeFavorite@151:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::removeFavorite@151:12",
+      "target": "function:src/application/Application.cpp:Application::removeFavorite@565:8",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::favorites@152:41",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::favorites@152:41",
+      "target": "function:src/application/Application.cpp:Application::favorites@264:37",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::history@153:40",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::history@153:40",
+      "target": "function:src/application/Application.cpp:Application::history@271:36",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::searchAgain@154:26",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::searchAgain@154:26",
+      "target": "function:src/application/Application.cpp:Application::searchAgain@276:22",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::clearHistory@155:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::clearHistory@155:12",
+      "target": "function:src/application/Application.cpp:Application::clearHistory@287:8",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::startReview@156:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::startReview@156:12",
+      "target": "function:src/application/Application.cpp:Application::startReview@290:8",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::review@157:25",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::review@157:25",
+      "target": "function:src/application/Application.cpp:Application::review@297:21",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::revealReview@158:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::revealReview@158:12",
+      "target": "function:src/application/Application.cpp:Application::revealReview@309:8",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::rateReview@159:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::rateReview@159:12",
+      "target": "function:src/application/Application.cpp:Application::rateReview@316:8",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::stopReview@160:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::stopReview@160:10",
+      "target": "function:src/application/Application.cpp:Application::stopReview@324:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::alphabet@161:40",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::alphabet@161:40",
+      "target": "function:src/application/Application.cpp:Application::alphabet@327:36",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::createAlphabet@163:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::createAlphabet@163:24",
+      "target": "function:src/application/Application.cpp:Application::createAlphabet@507:20",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::updateAlphabet@164:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::updateAlphabet@164:12",
+      "target": "function:src/application/Application.cpp:Application::updateAlphabet@515:8",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::removeAlphabet@165:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::removeAlphabet@165:12",
+      "target": "function:src/application/Application.cpp:Application::removeAlphabet@547:8",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::questions@166:35",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::questions@166:35",
+      "target": "function:src/application/Application.cpp:Application::questions@334:31",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::activeQuestionCount@168:25",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::activeQuestionCount@168:25",
+      "target": "function:src/application/Application.cpp:Application::activeQuestionCount@345:21",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::question@169:22",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::question@169:22",
+      "target": "function:src/application/Application.cpp:Application::question@357:18",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::createQuestion@170:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::createQuestion@170:24",
+      "target": "function:src/application/Application.cpp:Application::createQuestion@521:20",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::updateQuestion@171:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::updateQuestion@171:12",
+      "target": "function:src/application/Application.cpp:Application::updateQuestion@529:8",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::removeQuestion@172:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::removeQuestion@172:12",
+      "target": "function:src/application/Application.cpp:Application::removeQuestion@553:8",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::setQuestionStatus@173:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::setQuestionStatus@173:12",
+      "target": "function:src/application/Application.cpp:Application::setQuestionStatus@364:8",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::startQuiz@174:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::startQuiz@174:12",
+      "target": "function:src/application/Application.cpp:Application::startQuiz@367:8",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::quiz@175:23",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::quiz@175:23",
+      "target": "function:src/application/Application.cpp:Application::quiz@374:19",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::selectAnswer@176:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::selectAnswer@176:12",
+      "target": "function:src/application/Application.cpp:Application::selectAnswer@384:8",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::submitQuiz@177:25",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::submitQuiz@177:25",
+      "target": "function:src/application/Application.cpp:Application::submitQuiz@391:21",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::quizAnswers@178:43",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::quizAnswers@178:43",
+      "target": "function:src/application/Application.cpp:Application::quizAnswers@396:39",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::retryWrong@179:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::retryWrong@179:12",
+      "target": "function:src/application/Application.cpp:Application::retryWrong@408:8",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::stopQuiz@180:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::stopQuiz@180:10",
+      "target": "function:src/application/Application.cpp:Application::stopQuiz@415:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::attempts@181:38",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::attempts@181:38",
+      "target": "function:src/application/Application.cpp:Application::attempts@416:34",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::importPackage@182:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::importPackage@182:12",
+      "target": "function:src/application/Application.cpp:Application::importPackage@421:8",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::inspectPackageExport@183:31",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::inspectPackageExport@183:31",
+      "target": "function:src/application/Application.cpp:Application::inspectPackageExport@424:27",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:include/pbl2/Application.h:Application@106:0",
+      "target": "function:include/pbl2/Application.h:Application::exportPackage@185:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:include/pbl2/Application.h:Application::exportPackage@185:12",
+      "target": "function:src/application/Application.cpp:Application::exportPackage@438:8",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "file:include/pbl2/Application.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "file:src/algorithms/MergeSort.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "file:src/application/ApplicationService.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "file:src/application/managers/LevelManager.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "file:src/application/managers/ResourceManager.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "file:src/domain/Validation.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "file:src/storage/Paths.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:summary@19:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:make@22:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:make@25:9",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:make@28:7",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:make@31:7",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:make@34:15",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:make@37:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:detail@40:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "class:src/application/Application.cpp:Application::Impl@51:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/application/Application.cpp:Application::Impl@51:0",
+      "target": "function:src/application/Application.cpp:Application::Impl::Impl@66:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/application/Application.cpp:Application::Impl@51:0",
+      "target": "function:src/application/Application.cpp:Application::Impl::guard@67:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::guard@67:12",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 68.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::guard@67:12",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 69.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::guard@67:12",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 70.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/application/Application.cpp:Application::Impl@51:0",
+      "target": "function:src/application/Application.cpp:Application::Impl::persist@73:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::persist@73:12",
+      "target": "function:src/application/ApplicationService.cpp:ApplicationService::save@133:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi service.save tại dòng 76.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/application/Application.cpp:Application::Impl@51:0",
+      "target": "function:src/application/Application.cpp:Application::Impl::prepareSearch@79:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::prepareSearch@79:12",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 83.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::prepareSearch@79:12",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 85.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::prepareSearch@79:12",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 90.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::prepareSearch@79:12",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 94.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/application/Application.cpp:Application::Impl@51:0",
+      "target": "function:src/application/Application.cpp:Application::Impl::submitPreparedSearch@97:36",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::submitPreparedSearch@97:36",
+      "target": "function:src/search/ResourceSearch.cpp:ResourceManager::search@53:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi resources.search tại dòng 98.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::submitPreparedSearch@97:36",
+      "target": "function:src/application/managers/PersonalManagers.cpp:HistoryManager::record@57:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi histories.record tại dòng 101.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::submitPreparedSearch@97:36",
+      "target": "function:src/application/Application.cpp:Application::Impl::persist@73:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi persist tại dòng 101.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/application/Application.cpp:Application::Impl@51:0",
+      "target": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "target": "function:src/application/Application.cpp:Application::Impl::guard@67:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi guard tại dòng 107.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 111.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 113.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 115.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "target": "function:src/application/Application.cpp:failure@16:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi failure tại dòng 117.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::Impl::change@106:30",
+      "target": "function:src/application/Application.cpp:Application::Impl::persist@73:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi persist tại dòng 119.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::Application@123:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::Application@124:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::~Application@125:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::loaded@126:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/application/Application.cpp",
+      "target": "function:src/application/Application.cpp:Application::dirty@127:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/application/Application.cpp:Application::dirty@127:6",
+      "target": "function:src/storage/DataStore.h:DataStore::dirty@54:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi impl_->data.dirty tại dòng 127.",
+      "weight": 0.8
+    }
+  ]
+}

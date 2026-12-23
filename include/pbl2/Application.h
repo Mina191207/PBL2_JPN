@@ -9,6 +9,8 @@
 #include "pbl2/domain/search_his.h"
 #include "pbl2/UserRole.h"
 #include "pbl2/domain/vocabulary.h"
+#include "pbl2/Rating.h"
+#include <functional>
 #include <array>
 #include <cstddef>
 #include <cstdint>
@@ -81,10 +83,16 @@ struct ReviewView {
     std::string front;
     std::optional<std::string> back;
 };
+struct ReviewSummary {
+    std::size_t due = 0, fresh = 0;
+    std::int64_t next = 0;
+};
 struct ReviewState {
     std::optional<ReviewView> current;
     std::size_t remaining, initialCount, ratingCount;
     bool finished;
+    bool scheduled = false, saving = false;
+    std::array<std::int64_t,4> intervals{};
 };
 struct QuizQuestionView {
     std::string prompt;
@@ -153,7 +161,11 @@ class Application {
     Result<std::vector<SearchHistory>> history() const;
     Result<SearchReplay> searchAgain(const HistoryId&);
     Status clearHistory();
-    Status startReview();
+    Application(std::uint32_t quizSeed, std::function<std::int64_t()> clock);
+    Result<ReviewSummary> reviewSummary() const;
+    Status startScheduledReview();
+    Status rateScheduled(Rating rating);
+    Status startReview(); // Free practice
     Result<ReviewState> review() const;
     Status revealReview();
     Status rateReview(bool remembered);

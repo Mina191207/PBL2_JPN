@@ -1,0 +1,923 @@
+{
+  "scriptCompleted": true,
+  "contentDigest": "8bce613d4ac75891dd7861b462a31f06014bd9ec292d660c53a93b84e4d3fb24",
+  "excludePatterns": [
+    "/build/",
+    "/build-*/",
+    "/cmake-build-*/",
+    "**/third_party/",
+    "**/third-party/",
+    "**/vendor/",
+    "**/external/",
+    "/assets/",
+    "/.agents/",
+    "/.impeccable/",
+    "/docs/report/",
+    "/outputs/",
+    "/skills-lock.json",
+    "/PBL2_Prompt_Codex_Bao_Cao (1).md",
+    "/*.docx",
+    "/database/user.txt",
+    "/database/favorites.txt",
+    "/database/question.txt",
+    "/database/search_history.txt"
+  ],
+  "excludeAnalysisData": true,
+  "files": [
+    {
+      "path": ".clang-format",
+      "language": "unknown",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".clangd",
+      "language": "unknown",
+      "sizeLines": 2,
+      "fileCategory": "code"
+    },
+    {
+      "path": "CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 232,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "DESIGN.md",
+      "language": "markdown",
+      "sizeLines": 180,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "PRODUCT.md",
+      "language": "markdown",
+      "sizeLines": 19,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 74,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "apps/raylib/FolderField.cpp",
+      "language": "cpp",
+      "sizeLines": 76,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/FolderField.h",
+      "language": "c",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/Forms.h",
+      "language": "c",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/PasswordInput.h",
+      "language": "c",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/Sections.h",
+      "language": "c",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/UITheme.cpp",
+      "language": "cpp",
+      "sizeLines": 360,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/UITheme.h",
+      "language": "c",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/UiInput.h",
+      "language": "c",
+      "sizeLines": 160,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/UiLayout.h",
+      "language": "c",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/UiText.cpp",
+      "language": "cpp",
+      "sizeLines": 245,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/UiText.h",
+      "language": "c",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/Utf8.h",
+      "language": "c",
+      "sizeLines": 96,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/WindowsFolderPicker.cpp",
+      "language": "cpp",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/WindowsMotion.cpp",
+      "language": "cpp",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/app/AdminActions.cpp",
+      "language": "cpp",
+      "sizeLines": 197,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/app/AppController.cpp",
+      "language": "cpp",
+      "sizeLines": 534,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/app/AppController.h",
+      "language": "c",
+      "sizeLines": 93,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/app/ResourceActions.cpp",
+      "language": "cpp",
+      "sizeLines": 172,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/app/StudyActions.cpp",
+      "language": "cpp",
+      "sizeLines": 257,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/main.cpp",
+      "language": "cpp",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/screens/AdminForm.cpp",
+      "language": "cpp",
+      "sizeLines": 163,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/screens/BackendScreen.cpp",
+      "language": "cpp",
+      "sizeLines": 956,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/screens/BackendScreen.h",
+      "language": "c",
+      "sizeLines": 150,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/screens/ChangePasswordDialog.cpp",
+      "language": "cpp",
+      "sizeLines": 136,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/screens/ChangePasswordDialog.h",
+      "language": "c",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/screens/LoginScreen.cpp",
+      "language": "cpp",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/screens/LoginScreen.h",
+      "language": "c",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/screens/MainScreen.cpp",
+      "language": "cpp",
+      "sizeLines": 476,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/screens/MainScreen.h",
+      "language": "c",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/screens/ResourcesScreen.cpp",
+      "language": "cpp",
+      "sizeLines": 727,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/screens/ResourcesScreen.h",
+      "language": "c",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/screens/StartupScreen.cpp",
+      "language": "cpp",
+      "sizeLines": 157,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/screens/StartupScreen.h",
+      "language": "c",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/raylib/screens/StudyScreen.cpp",
+      "language": "cpp",
+      "sizeLines": 612,
+      "fileCategory": "code"
+    },
+    {
+      "path": "database/NGUON_DU_LIEU.md",
+      "language": "markdown",
+      "sizeLines": 7233,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "database/alphabet.txt",
+      "language": "txt",
+      "sizeLines": 270,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "database/grammar.txt",
+      "language": "txt",
+      "sizeLines": 528,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "database/kanji.txt",
+      "language": "txt",
+      "sizeLines": 2383,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "database/learning_resource.txt",
+      "language": "txt",
+      "sizeLines": 10720,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "database/quiz_attempt.txt",
+      "language": "txt",
+      "sizeLines": 2,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "database/resource_levels.txt",
+      "language": "txt",
+      "sizeLines": 5,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "database/vocabulary.txt",
+      "language": "txt",
+      "sizeLines": 7809,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/backend_api.md",
+      "language": "markdown",
+      "sizeLines": 131,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/backend_architecture.md",
+      "language": "markdown",
+      "sizeLines": 134,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/backend_audit.md",
+      "language": "markdown",
+      "sizeLines": 67,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/backend_completion.md",
+      "language": "markdown",
+      "sizeLines": 90,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/backend_design_3.md",
+      "language": "markdown",
+      "sizeLines": 745,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/backend_learning_guide.md",
+      "language": "markdown",
+      "sizeLines": 82,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/backend_review.md",
+      "language": "markdown",
+      "sizeLines": 25,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/data_format.md",
+      "language": "markdown",
+      "sizeLines": 61,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/search_benchmark.md",
+      "language": "markdown",
+      "sizeLines": 56,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "examples/backend_example.cpp",
+      "language": "cpp",
+      "sizeLines": 147,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/Application.h",
+      "language": "c",
+      "sizeLines": 2,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/IdGenerator.h",
+      "language": "c",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/Application.h",
+      "language": "c",
+      "sizeLines": 187,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/InputLimits.h",
+      "language": "c",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/Search.h",
+      "language": "c",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/UserRole.h",
+      "language": "c",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/domain/AlphabetEntry.h",
+      "language": "c",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/domain/EntityId.h",
+      "language": "c",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/domain/PartOfSpeech.h",
+      "language": "c",
+      "sizeLines": 12,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/domain/Question.h",
+      "language": "c",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/domain/QuizAttempt.h",
+      "language": "c",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/domain/ResourceType.h",
+      "language": "c",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/domain/ReviewCard.h",
+      "language": "c",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/domain/grammar.h",
+      "language": "c",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/domain/kanji.h",
+      "language": "c",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/domain/level.h",
+      "language": "c",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/domain/resource.h",
+      "language": "c",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/domain/search_his.h",
+      "language": "c",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "include/pbl2/domain/vocabulary.h",
+      "language": "c",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/algorithms/KmpMatcher.cpp",
+      "language": "cpp",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/algorithms/KmpMatcher.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/algorithms/MergeSort.h",
+      "language": "c",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/algorithms/MergeSort.tpp",
+      "language": "tpp",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/Application.cpp",
+      "language": "cpp",
+      "sizeLines": 569,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/ApplicationService.cpp",
+      "language": "cpp",
+      "sizeLines": 201,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/ApplicationService.h",
+      "language": "c",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/managers/AlphabetManager.cpp",
+      "language": "cpp",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/managers/AlphabetManager.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/managers/LevelManager.cpp",
+      "language": "cpp",
+      "sizeLines": 98,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/managers/LevelManager.h",
+      "language": "c",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/managers/PersonalManagers.cpp",
+      "language": "cpp",
+      "sizeLines": 109,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/managers/PersonalManagers.h",
+      "language": "c",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/managers/QuestionManager.cpp",
+      "language": "cpp",
+      "sizeLines": 93,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/managers/QuestionManager.h",
+      "language": "c",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/managers/QuizManager.cpp",
+      "language": "cpp",
+      "sizeLines": 111,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/managers/QuizManager.h",
+      "language": "c",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/managers/ResourceManager.cpp",
+      "language": "cpp",
+      "sizeLines": 119,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/managers/ResourceManager.h",
+      "language": "c",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/managers/UserManager.cpp",
+      "language": "cpp",
+      "sizeLines": 135,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/application/managers/UserManager.h",
+      "language": "c",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/AlphabetEntry.cpp",
+      "language": "cpp",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/EntityId.cpp",
+      "language": "cpp",
+      "sizeLines": 62,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/Question.cpp",
+      "language": "cpp",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/QuizAttempt.cpp",
+      "language": "cpp",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/QuizSession.cpp",
+      "language": "cpp",
+      "sizeLines": 53,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/QuizSession.h",
+      "language": "c",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/ReviewSession.cpp",
+      "language": "cpp",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/ReviewSession.h",
+      "language": "c",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/Time.cpp",
+      "language": "cpp",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/Time.h",
+      "language": "c",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/Validation.cpp",
+      "language": "cpp",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/Validation.h",
+      "language": "c",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/favorite.cpp",
+      "language": "cpp",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/favorite.h",
+      "language": "c",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/grammar.cpp",
+      "language": "cpp",
+      "sizeLines": 55,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/kanji.cpp",
+      "language": "cpp",
+      "sizeLines": 65,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/level.cpp",
+      "language": "cpp",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/resource.cpp",
+      "language": "cpp",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/search_his.cpp",
+      "language": "cpp",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/user.cpp",
+      "language": "cpp",
+      "sizeLines": 140,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/user.h",
+      "language": "c",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/domain/vocabulary.cpp",
+      "language": "cpp",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/dsa/LinkedList.h",
+      "language": "c",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/dsa/LinkedList.tpp",
+      "language": "tpp",
+      "sizeLines": 162,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/search/ResourceSearch.cpp",
+      "language": "cpp",
+      "sizeLines": 136,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/search/SearchText.cpp",
+      "language": "cpp",
+      "sizeLines": 84,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/search/SearchText.h",
+      "language": "c",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/storage/DataStore.cpp",
+      "language": "cpp",
+      "sizeLines": 155,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/storage/DataStore.h",
+      "language": "c",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/storage/FileStorage.cpp",
+      "language": "cpp",
+      "sizeLines": 902,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/storage/FileStorage.h",
+      "language": "c",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/storage/Paths.cpp",
+      "language": "cpp",
+      "sizeLines": 232,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/storage/Paths.h",
+      "language": "c",
+      "sizeLines": 12,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/storage/migrate_users.cpp",
+      "language": "cpp",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/search_benchmark.cpp",
+      "language": "cpp",
+      "sizeLines": 119,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/support/Fixture.h",
+      "language": "c",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/support/InternalApplication.cpp",
+      "language": "cpp",
+      "sizeLines": 53,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/support/InternalApplication.h",
+      "language": "c",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/support/ReplacedFiles.h",
+      "language": "c",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/support/TestSupport.h",
+      "language": "c",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/test_algorithms.cpp",
+      "language": "cpp",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/test_api.cpp",
+      "language": "cpp",
+      "sizeLines": 523,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/test_backend.cpp",
+      "language": "cpp",
+      "sizeLines": 176,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/test_credentials.cpp",
+      "language": "cpp",
+      "sizeLines": 408,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/test_raylib_state.cpp",
+      "language": "cpp",
+      "sizeLines": 1714,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/test_search.cpp",
+      "language": "cpp",
+      "sizeLines": 398,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/test_storage.cpp",
+      "language": "cpp",
+      "sizeLines": 180,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/test_storage_recovery.cpp",
+      "language": "cpp",
+      "sizeLines": 417,
+      "fileCategory": "code"
+    }
+  ],
+  "totalFiles": 146,
+  "filteredByIgnore": 734,
+  "estimatedComplexity": "moderate",
+  "failures": [],
+  "stats": {
+    "filesScanned": 146,
+    "byCategory": {
+      "code": 125,
+      "docs": 21
+    },
+    "byLanguage": {
+      "unknown": 2,
+      "txt": 8,
+      "markdown": 13,
+      "cpp": 61,
+      "c": 60,
+      "tpp": 2
+    }
+  }
+}

@@ -4,6 +4,7 @@
 
 #include <algorithm>
 #include <cmath>
+#include <ctime>
 #include <type_traits>
 
 namespace {
@@ -166,9 +167,40 @@ ReviewDisplayDetails reviewDisplayDetails(const BackendActivityState& activity, 
     return details;
 }
 
+constexpr Event grades[] = {Event::GRADE_AGAIN,Event::GRADE_HARD,Event::GRADE_GOOD,Event::GRADE_EASY};
+bool waitingForReview(const BackendActivityState& activity) {
+    const auto& summary = activity.summary;
+    return activity.scheduled && !summary.due && !summary.fresh && summary.next;
+}
+Rectangle gradeBox(Rectangle list, int i) {
+    const float width = (list.width - 56)/4;
+    return {list.x+16+i*(width+8),list.y+list.height-76,width,62};
+}
+std::string intervalText(std::int64_t seconds) {
+    if (seconds >= 86400) return std::to_string(seconds/86400) + (seconds==86400 ? " day" : " days");
+    return std::to_string(seconds/60)+"m"+(seconds%60 ? " 30s" : "");
+}
+std::string nextText(ReviewSummary summary) {
+    if (summary.due) return "Cards are ready now.";
+    if (!summary.next) return summary.fresh ? "Start with your new cards." : "Add a resource to Favorites to begin.";
+    const std::time_t time = summary.next;
+    std::tm local{};
+#ifdef _WIN32
+    if (localtime_s(&local,&time)) return "Local time unavailable";
+#else
+    if (!localtime_r(&time,&local)) return "Local time unavailable";
+#endif
+    char label[64]{};
+    std::strftime(label,sizeof(label),"Next review   %Y-%m-%d   %H:%M:%S",&local);
+    return label;
+}
+
+float reviewFaceHeight(Rectangle list) {
+    return std::clamp(list.height-215.0f,88.0f,136.0f);
+}
 Rectangle reviewDetailsViewport(Rectangle list) {
-    const float top = list.y + 154.0f;
-    const float bottom = list.y + list.height - 52.0f;
+    const float top = list.y + reviewFaceHeight(list) + 18;
+    const float bottom = list.y + list.height - 108.0f;
     return {list.x + 18.0f, top, list.width - 36.0f, std::max(18.0f, bottom - top)};
 }
 
@@ -206,10 +238,18 @@ void BackendScreen::addStudyControls(std::vector<int>& order, Section section, c
     const auto add = [&](Event event) { order.push_back(actionControl(event)); };
     if (section == Section::Review) {
         const auto& state = activity.review;
-        if (!state || state->finished) add(Event::START_REVIEW);
+        if (!state || state->finished) {
+            if (!waitingForReview(activity))
+                add(Event::START_REVIEW);
+            add(Event::MODE_SCHEDULED);
+            add(Event::MODE_FREE);
+            add(Event::REVIEW_BACK);
+        } else if (state->saving) add(Event::REVIEW_RETRY);
         else if (state->current) {
             if (!state->current->back) add(Event::REVEAL_REVIEW);
-            else if (reviewAnswerReady()) { add(Event::RATE_KNOWN); add(Event::RATE_UNKNOWN); }
+            else if (reviewAnswerReady() && state->scheduled) {
+                for (auto grade : grades) add(grade);
+            } else if (reviewAnswerReady()) { add(Event::RATE_KNOWN); add(Event::RATE_UNKNOWN); }
             add(Event::STOP_REVIEW);
         }
     } else if (section == Section::Quiz) {
@@ -237,23 +277,41 @@ BackendScreenEvent BackendScreen::updateReview(Rectangle list, float x, float y,
     const auto& state = activity.review;
     const bool active = state && !state->finished && state->current.has_value();
     const bool revealed = active && state->current->back.has_value();
+    if (active && state->saving)
+        return {focus_.activate(actionControl(Event::REVIEW_RETRY),action(x,y)) ? Event::REVIEW_RETRY : Event::NONE};
     const bool canRate = revealed && reviewAnswerReady();
     if (canRate) {
         const auto details = reviewDisplayDetails(activity, *state->current);
         const Rectangle viewport = reviewDetailsViewport(list);
         const float maxScroll = std::max(0.0f, reviewDetailsContentHeight(details, viewport.width) - viewport.height);
         const float wheel = CheckCollisionPointRec(GetMousePosition(), viewport) ? GetMouseWheelMove() : 0.0f;
+        if (UiInput::key(KEY_DOWN)) reviewDetailsScrollOffset_ += 48;
+        if (UiInput::key(KEY_UP)) reviewDetailsScrollOffset_ -= 48;
         reviewDetailsScrollOffset_ = std::clamp(reviewDetailsScrollOffset_ - wheel * 48.0f, 0.0f, maxScroll);
     } else {
         reviewDetailsScrollOffset_ = 0.0f;
     }
 
     Event event = Event::NONE;
-    if ((!state || state->finished) && focus_.activate(actionControl(Event::START_REVIEW), action(x, y))) event = Event::START_REVIEW;
-    else if (active && !revealed && focus_.activate(actionControl(Event::REVEAL_REVIEW), action(x, y + 48))) event = Event::REVEAL_REVIEW;
-    else if (canRate && focus_.activate(actionControl(Event::RATE_KNOWN), action(x, y + 96, 80))) event = Event::RATE_KNOWN;
-    else if (canRate && focus_.activate(actionControl(Event::RATE_UNKNOWN), action(x + 90, y + 96, 80))) event = Event::RATE_UNKNOWN;
-    else if (active && focus_.activate(actionControl(Event::STOP_REVIEW), action(x, y + 144))) event = Event::STOP_REVIEW;
+    auto activate = [&](Event id, Rectangle bounds) { return focus_.activate(actionControl(id),bounds); };
+    if (!active) {
+        if (!waitingForReview(activity) &&
+            activate(Event::START_REVIEW,action(x,y))) event = Event::START_REVIEW;
+        else if (activate(Event::MODE_SCHEDULED,action(x,y+48))) event = Event::MODE_SCHEDULED;
+        else if (activate(Event::MODE_FREE,action(x,y+96))) event = Event::MODE_FREE;
+        else if (activate(Event::REVIEW_BACK,action(x,y+144))) event = Event::REVIEW_BACK;
+    } else if (activate(Event::STOP_REVIEW,action(x,y+144))) event = Event::STOP_REVIEW;
+    else if (!revealed && (IsKeyPressed(KEY_SPACE) || activate(Event::REVEAL_REVIEW,action(x,y+48))))
+        event = Event::REVEAL_REVIEW;
+    else if (canRate && state->scheduled) {
+        for (int i=0; i<4; ++i)
+            if (IsKeyPressed(KEY_ONE+i) || activate(grades[i],gradeBox(list,i))) {
+                event = grades[i];
+                focus_.id = UiInput::Focus::none;
+                break;
+            }
+    } else if (canRate && activate(Event::RATE_KNOWN,action(x,y+96,80))) event = Event::RATE_KNOWN;
+    else if (canRate && activate(Event::RATE_UNKNOWN,action(x+90,y+96,80))) event = Event::RATE_UNKNOWN;
     if (event != Event::NONE) reviewDetailsScrollOffset_ = 0.0f;
     return {event};
 }
@@ -360,32 +418,27 @@ void BackendScreen::drawReviewPage(Rectangle list, const BackendActivityState& a
         reviewShowingAnswer_ = showingAnswer;
         reviewTurnedAt_ = showingAnswer ? GetTime() : -1.0;
     }
-    if (!activity.review) {
-        const float artWidth = list.width >= 470.0f ? list.width * 0.38f : 0.0f;
-        if (artWidth > 0) {
-            UITheme::drawArtwork({list.x + list.width - artWidth - 9.0f, list.y + 9,
-                                 artWidth, list.height - 18.0f}, 0.62f, 0.57f);
-        }
-        const int x = static_cast<int>(list.x + 24.0f);
-        UITheme::drawText("Review favorites", x, static_cast<int>(list.y + 29.0f), 30, UITheme::strongText);
-        UITheme::drawWrapped("Start a review to study cards from your favorites.", x,
-            static_cast<int>(list.y + 79.0f), static_cast<int>(list.width - artWidth - 52.0f),
-            18, kMuted, 4);
-    } else if (activity.review->finished) {
-        const char* endText = activity.reviewStopped ? "Review stopped" : "Review complete";
-        UITheme::drawText(endText, static_cast<int>(list.x + 24.0f), static_cast<int>(list.y + 34.0f), 26, kText);
-        UITheme::drawWrapped(TextFormat("Ratings recorded: %zu", activity.review->ratingCount),
-            static_cast<int>(list.x + 24.0f), static_cast<int>(list.y + 82.0f),
-            static_cast<int>(list.width - 48.0f), 18, kMuted, 3);
+    if (!activity.review || activity.review->finished) {
+        const float artWidth = list.width >= 610 ? list.width * .36f : 0;
+        if (artWidth) UITheme::drawArtwork({list.x+list.width-artWidth-9,list.y+9,artWidth,list.height-18},.62f,.57f);
+        const int x = list.x+24, y = list.y+25, width = list.width-artWidth-54;
+        const auto summary = activity.summary;
+        const char* title = activity.review ? (activity.reviewStopped ? "Review stopped" : "Review complete") :
+            (activity.scheduled ? "Scheduled" : "Free practice");
+        UITheme::drawText(title,x,y,28,UITheme::strongText);
+        if (activity.review)
+            UITheme::drawText(TextFormat(activity.review->scheduled ? "Ratings saved   %zu" : "Practice ratings   %zu",
+                activity.review->ratingCount),x,y+48,18,kMuted);
+        const int top = y+(activity.review ? 96 : 58);
+        UITheme::drawText(TextFormat("Due  %zu      New  %zu",summary.due,summary.fresh),x,top,23,UITheme::roseInk);
+        UITheme::drawWrapped(!activity.scheduled && (summary.due || summary.fresh || summary.next) ?
+            "Practise all favorites without changing your schedule." : nextText(summary),
+            x,top+44,width,17,kMuted,4);
     } else if (activity.review->current) {
         const auto& card = *activity.review->current;
         const float phase = showingAnswer ? reviewTurnProgress() : 0.0f;
         const bool answerSide = phase >= 0.5f;
-        const float width = std::min(list.width - 30, 610.0f);
-        const float height = std::min(list.height - 23, 323.0f);
-        const Rectangle face = answerSide
-            ? Rectangle{list.x + 8, list.y + 8, list.width - 16, 136}
-            : Rectangle{list.x + (list.width - width) * 0.5f, list.y + (list.height - height) * 0.5f, width, height};
+        const Rectangle face{list.x+8,list.y+8,list.width-16,reviewFaceHeight(list)};
         const float turn = phase * phase * (3.0f - 2.0f * phase);
         const float faceWidth = std::max(3.0f, face.width * std::abs(std::cos(turn * PI)));
         const Rectangle visible{face.x + (face.width - faceWidth) * 0.5f, face.y, faceWidth, face.height};
@@ -399,37 +452,37 @@ void BackendScreen::drawReviewPage(Rectangle list, const BackendActivityState& a
         UITheme::drawText(TextFormat("Card %zu  /  %zu remaining", activity.review->ratingCount + 1, activity.review->remaining),
             static_cast<int>(face.x + 17), static_cast<int>(face.y + 13), 16,
             answerSide ? UITheme::rosePaper : kMuted);
-        if (answerSide) {
-            UITheme::drawWrapped(card.front, static_cast<int>(face.x + 17), static_cast<int>(face.y + 42),
-                static_cast<int>(face.width - 78), 36, UITheme::lightInk, 2);
-            UITheme::drawBrandMark({face.x + face.width - 31, face.y + 67}, 31, UITheme::sakura);
-        } else {
-            const float seam = face.y + 46;
-            for (float x = face.x + 16; x < face.x + face.width - 13; x += 8)
-                DrawCircleV({x, seam}, 1.22f, UITheme::sakura);
-            DrawCircleV({face.x, seam}, 7, UITheme::card);
-            DrawCircleV({face.x + face.width, seam}, 7, UITheme::card);
-            UITheme::drawBrandMark({face.x + face.width - 26, face.y + 22}, 23, UITheme::roseInk);
-            const bool tall = face.height >= 168;
-            const int size = static_cast<int>(std::clamp((face.height - 80) * 0.34f, 20.0f, 78.0f));
-            const auto word = UITheme::wrap(card.front, face.width - 34, size);
-            const std::size_t lines = std::min<std::size_t>(word.lines.size(), tall ? 2 : 1);
-            const float bodyY = seam + (face.height - 46 - (tall ? 36 : 0) -
-                                       static_cast<float>(lines) * word.lineHeight()) * 0.5f;
-            for (std::size_t i = 0; i < lines; ++i) {
-                auto label = word.lines[i];
-                if (i + 1 == lines && lines < word.lines.size())
-                    label = UITheme::ellipsize(label + "...", face.width - 34, size);
-                const float left = face.x + (face.width - UITheme::measureText(label.c_str(), size)) * 0.5f;
-                UITheme::drawText(label.c_str(), static_cast<int>(left),
-                    static_cast<int>(std::max(seam + 5, bodyY) + i * word.lineHeight()), size, UITheme::plum);
-            }
-            if (tall)
-                UITheme::drawText("Recall the answer, then reveal the card.",
-                    static_cast<int>(face.x + 17), static_cast<int>(face.y + face.height - 29), 15, kMuted);
-        }
+        UITheme::drawBrandMark({face.x + face.width - 31, face.y + 67}, 31,
+            answerSide ? UITheme::sakura : UITheme::roseInk);
+        int size = face.height < 120 ? 32 : 50;
+        while (size > 20 && UITheme::measureText(card.front.c_str(),size) > face.width-78) size -= 2;
+        UITheme::drawWrapped(card.front,face.x+17,face.y+(face.height < 120 ? 37 : 44),face.width-78,size,
+            answerSide ? UITheme::lightInk : UITheme::plum,3);
         rlPopMatrix();
         EndScissorMode();
+        if (!showingAnswer) {
+            UITheme::drawWrapped("Recall the reading and meaning.",list.x+25,face.y+face.height+26,
+                list.width-50,18,kMuted,2);
+            UITheme::drawWrapped("Press Space to show the answer.",list.x+25,face.y+face.height+88,
+                list.width-50,16,UITheme::roseInk,2);
+        }
+        if (activity.review->scheduled && showingAnswer && reviewAnswerReady() && !activity.review->saving) {
+            constexpr const char* labels[] = {"1  Again","2  Hard","3  Good","4  Easy"};
+            constexpr const char* hints[] = {"Forgot","Recalled with effort","Recalled","Recalled instantly"};
+            const char* hint = "How well did you remember?";
+            for (int i=0; i<4; ++i) {
+                const Rectangle box = gradeBox(list,i);
+                const bool focused = focus_.on(actionControl(grades[i]));
+                if (focused || CheckCollisionPointRec(GetMousePosition(),box)) hint = hints[i];
+                UITheme::drawButton(box,"",false,true,false,focused);
+                auto centered = [&](const char* text, int y, int size, Color ink) {
+                    UITheme::drawText(text,box.x+(box.width-UITheme::measureText(text,size))/2,box.y+y,size,ink);
+                };
+                centered(labels[i],8,box.width < 96 ? 14 : 17,kText);
+                centered(intervalText(activity.review->intervals[i]).c_str(),34,14,UITheme::roseInk);
+            }
+            UITheme::drawText(hint,list.x+18,gradeBox(list,0).y-26,15,kMuted);
+        }
         if (answerSide && card.back) {
             const auto details = reviewDisplayDetails(activity, card);
             const Rectangle viewport = reviewDetailsViewport(list);
@@ -588,10 +641,22 @@ void BackendScreen::drawStudyActions(Section section, float x, float y, const Ba
     if (reviewPage) {
         const bool active = activity.review && !activity.review->finished && activity.review->current.has_value();
         const bool revealed = active && activity.review->current->back.has_value();
-        controlButton(actionControl(Event::START_REVIEW), action(x,y),activity.review&& !activity.review->finished ? "Review active" : "Start review",
-               !activity.review || activity.review->finished, !activity.review || activity.review->finished);
-        if (active && !revealed) controlButton(actionControl(Event::REVEAL_REVIEW), action(x,y+48),"Reveal answer",true,true);
-        if (active && revealed && reviewAnswerReady()) {
+        if (!active) {
+            const bool waiting = waitingForReview(activity);
+            controlButton(actionControl(Event::START_REVIEW),action(x,y),"Start review",true,!waiting);
+            UITheme::drawButton(action(x,y+48),"Scheduled",false,true,false,
+                focus_.on(actionControl(Event::MODE_SCHEDULED)),activity.scheduled);
+            UITheme::drawButton(action(x,y+96),"Free practice",false,true,false,
+                focus_.on(actionControl(Event::MODE_FREE)),!activity.scheduled);
+            controlButton(actionControl(Event::REVIEW_BACK),action(x,y+144),"Back",false,true);
+        } else if (activity.review->saving) {
+            controlButton(actionControl(Event::REVIEW_RETRY),action(x,y),"Retry save",true,true);
+            return;
+        } else {
+            UITheme::drawText(activity.review->scheduled ? "Scheduled" : "Free practice",x+8,y+9,18,UITheme::roseInk);
+        }
+        if (active && !revealed) controlButton(actionControl(Event::REVEAL_REVIEW),action(x,y+48),"Show answer (Space)",true,true);
+        if (revealed && !activity.review->scheduled && reviewAnswerReady()) {
             controlButton(actionControl(Event::RATE_KNOWN), action(x,y+96,80,40),"Known",true,true);
             controlButton(actionControl(Event::RATE_UNKNOWN), action(x+90,y+96,80,40),"Again",false,true);
         }

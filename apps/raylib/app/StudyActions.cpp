@@ -82,6 +82,8 @@ void AppController::refreshLearnerBackendSection(Section section) {
         backendActivity_.review.reset();
         backendActivity_.reviewResource.reset();
         auto result=application_.review();
+        if (!result.value || result.value->finished)
+            backendActivity_.summary = application_.reviewSummary().value.value_or(ReviewSummary{});
         if(result.ok()&&result.value){
             backendActivity_.review=*result.value;
             if(backendActivity_.review->current && backendActivity_.review->current->back){
@@ -175,8 +177,27 @@ bool AppController::handleBackendLearningEvent(const BackendScreenEvent& event) 
         showResourceResults({std::move(result.status), std::move(result.value->rows)});
         return true;
     }
+    case BackendScreenEvent::Type::MODE_FREE:
+    case BackendScreenEvent::Type::MODE_SCHEDULED:
+        backendActivity_.scheduled = event.type == BackendScreenEvent::Type::MODE_SCHEDULED;
+        return true;
+    case BackendScreenEvent::Type::REVIEW_BACK:
+        navigate(Section::Dashboard);
+        return true;
+    case BackendScreenEvent::Type::REVIEW_RETRY:
+    case BackendScreenEvent::Type::GRADE_AGAIN:
+    case BackendScreenEvent::Type::GRADE_HARD:
+    case BackendScreenEvent::Type::GRADE_GOOD:
+    case BackendScreenEvent::Type::GRADE_EASY: {
+        const auto status = event.type == BackendScreenEvent::Type::REVIEW_RETRY ? application_.retrySave() :
+            application_.rateScheduled(static_cast<Rating>(1 + static_cast<int>(event.type) -
+                static_cast<int>(BackendScreenEvent::Type::GRADE_AGAIN)));
+        refreshBackendSection();
+        reportBackend(status,"Rating saved.");
+        return true;
+    }
     case BackendScreenEvent::Type::START_REVIEW: {
-        const Status status = application_.startReview();
+        const Status status = backendActivity_.scheduled ? application_.startScheduledReview() : application_.startReview();
         if (status.ok()) backendActivity_.reviewStopped = false;
         refreshBackendSection();
         if (status.ok()) reportBackend(status, "Review started.");

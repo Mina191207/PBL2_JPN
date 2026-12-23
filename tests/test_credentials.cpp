@@ -87,7 +87,7 @@ void accountFlow() {
     CHECK(app.initialize(folder, "fixture-admin", secret).save == SaveState::SAVED);
     CHECK(app.login("fixture-admin", secret).ok());
     const auto initial = otherFiles(temp.path);
-    CHECK(initial.size() == 10);
+    CHECK(initial.size() == 11 && initial.count("review_state.txt"));
     const auto blocker = temp.path / "alphabet.txt.tmp";
     CHECK(fs::create_directory(blocker));
 

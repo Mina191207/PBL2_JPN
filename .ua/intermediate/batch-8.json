@@ -1,0 +1,41 @@
+{
+  "nodes": [
+    {
+      "id": "document:CMakeLists.txt",
+      "type": "document",
+      "name": "CMakeLists.txt",
+      "filePath": "CMakeLists.txt",
+      "summary": "Định nghĩa thư viện tĩnh pbl2_backend, frontend pbl2_app và các target kiểm thử, migration, benchmark, ví dụ.",
+      "tags": [],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:DESIGN.md",
+      "type": "document",
+      "name": "DESIGN.md",
+      "filePath": "DESIGN.md",
+      "summary": "Hướng dẫn thiết kế giao diện desktop.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:PRODUCT.md",
+      "type": "document",
+      "name": "PRODUCT.md",
+      "filePath": "PRODUCT.md",
+      "summary": "Mô tả người dùng, chức năng và mục tiêu của sản phẩm.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "Giới thiệu ứng dụng, chức năng, cách build và cấu trúc repo.",
+      "tags": [],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": []
+}

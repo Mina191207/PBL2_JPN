@@ -1,0 +1,347 @@
+{
+    "projectRoot":  "D:\\Truong Le\\PBL 2",
+    "batchImportData":  {
+                            "apps/raylib/screens/LoginScreen.cpp":  [
+                                                                        "apps/raylib/UITheme.h",
+                                                                        "apps/raylib/UiLayout.h",
+                                                                        "apps/raylib/Utf8.h",
+                                                                        "apps/raylib/screens/LoginScreen.h"
+                                                                    ],
+                            "apps/raylib/screens/ChangePasswordDialog.h":  [
+                                                                               "include/pbl2/Application.h"
+                                                                           ],
+                            "apps/raylib/screens/AdminForm.cpp":  [
+                                                                      "apps/raylib/screens/BackendScreen.h",
+                                                                      "include/pbl2/InputLimits.h"
+                                                                  ],
+                            "apps/raylib/screens/LoginScreen.h":  [
+                                                                      "apps/raylib/UiInput.h",
+                                                                      "apps/raylib/UiText.h"
+                                                                  ],
+                            "apps/raylib/Sections.h":  [
+                                                           "include/pbl2/UserRole.h"
+                                                       ],
+                            "apps/raylib/UiText.cpp":  [
+                                                           "apps/raylib/UiText.h",
+                                                           "apps/raylib/Utf8.h"
+                                                       ],
+                            "apps/raylib/app/AdminActions.cpp":  [
+                                                                     "apps/raylib/app/AppController.h",
+                                                                     "include/pbl2/InputLimits.h"
+                                                                 ],
+                            "apps/raylib/main.cpp":  [
+                                                         "apps/raylib/app/AppController.h"
+                                                     ],
+                            "apps/raylib/Utf8.h":  [
+
+                                                   ],
+                            "apps/raylib/screens/ChangePasswordDialog.cpp":  [
+                                                                                 "apps/raylib/screens/ChangePasswordDialog.h"
+                                                                             ],
+                            "apps/raylib/screens/StartupScreen.cpp":  [
+                                                                          "apps/raylib/UITheme.h",
+                                                                          "apps/raylib/UiLayout.h",
+                                                                          "apps/raylib/screens/StartupScreen.h",
+                                                                          "include/pbl2/InputLimits.h"
+                                                                      ],
+                            "apps/raylib/UiInput.h":  [
+                                                          "apps/raylib/PasswordInput.h"
+                                                      ],
+                            "apps/raylib/Forms.h":  [
+
+                                                    ],
+                            "apps/raylib/screens/MainScreen.cpp":  [
+                                                                       "apps/raylib/UITheme.h",
+                                                                       "apps/raylib/UiLayout.h",
+                                                                       "apps/raylib/screens/MainScreen.h"
+                                                                   ],
+                            "apps/raylib/app/StudyActions.cpp":  [
+                                                                     "apps/raylib/app/AppController.h"
+                                                                 ],
+                            "apps/raylib/WindowsFolderPicker.cpp":  [
+
+                                                                    ],
+                            "apps/raylib/PasswordInput.h":  [
+                                                                "apps/raylib/Utf8.h",
+                                                                "include/pbl2/InputLimits.h"
+                                                            ],
+                            "apps/raylib/app/ResourceActions.cpp":  [
+                                                                        "apps/raylib/app/AppController.h",
+                                                                        "include/pbl2/InputLimits.h"
+                                                                    ],
+                            "apps/raylib/screens/ResourcesScreen.h":  [
+                                                                          "include/pbl2/Application.h"
+                                                                      ],
+                            "apps/raylib/UiText.h":  [
+
+                                                     ],
+                            "apps/raylib/screens/BackendScreen.h":  [
+                                                                        "include/pbl2/Application.h"
+                                                                    ],
+                            "apps/raylib/screens/ResourcesScreen.cpp":  [
+                                                                            "apps/raylib/UITheme.h",
+                                                                            "apps/raylib/UiLayout.h",
+                                                                            "apps/raylib/Utf8.h",
+                                                                            "apps/raylib/screens/ResourcesScreen.h",
+                                                                            "include/pbl2/InputLimits.h"
+                                                                        ],
+                            "apps/raylib/UITheme.h":  [
+
+                                                      ],
+                            "apps/raylib/screens/BackendScreen.cpp":  [
+                                                                          "apps/raylib/UITheme.h",
+                                                                          "apps/raylib/UiLayout.h",
+                                                                          "apps/raylib/Utf8.h",
+                                                                          "apps/raylib/screens/BackendScreen.h"
+                                                                      ],
+                            "apps/raylib/screens/StartupScreen.h":  [
+
+                                                                    ],
+                            "apps/raylib/UITheme.cpp":  [
+                                                            "apps/raylib/UITheme.h",
+                                                            "apps/raylib/UiText.h",
+                                                            "apps/raylib/Utf8.h"
+                                                        ],
+                            "apps/raylib/screens/MainScreen.h":  [
+                                                                     "include/pbl2/Application.h"
+                                                                 ],
+                            "apps/raylib/UiLayout.h":  [
+
+                                                       ],
+                            "apps/raylib/WindowsMotion.cpp":  [
+
+                                                              ],
+                            "apps/raylib/FolderField.h":  [
+                                                              "apps/raylib/UITheme.h",
+                                                              "apps/raylib/UiInput.h"
+                                                          ],
+                            "apps/raylib/FolderField.cpp":  [
+                                                                "apps/raylib/FolderField.h"
+                                                            ],
+                            "apps/raylib/app/AppController.h":  [
+                                                                    "apps/raylib/screens/BackendScreen.h",
+                                                                    "apps/raylib/screens/ChangePasswordDialog.h",
+                                                                    "apps/raylib/screens/LoginScreen.h",
+                                                                    "apps/raylib/screens/MainScreen.h",
+                                                                    "apps/raylib/screens/ResourcesScreen.h",
+                                                                    "apps/raylib/screens/StartupScreen.h",
+                                                                    "include/pbl2/Application.h"
+                                                                ],
+                            "apps/raylib/app/AppController.cpp":  [
+                                                                      "apps/raylib/UITheme.h",
+                                                                      "apps/raylib/UiLayout.h",
+                                                                      "apps/raylib/UiText.h",
+                                                                      "apps/raylib/app/AppController.h",
+                                                                      "include/pbl2/InputLimits.h"
+                                                                  ],
+                            "apps/raylib/screens/StudyScreen.cpp":  [
+                                                                        "apps/raylib/screens/BackendScreen.h"
+                                                                    ]
+                        },
+    "batchFiles":  [
+                       {
+                           "path":  "apps/raylib/FolderField.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  76,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/FolderField.h",
+                           "language":  "c",
+                           "sizeLines":  25,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/Forms.h",
+                           "language":  "c",
+                           "sizeLines":  36,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/PasswordInput.h",
+                           "language":  "c",
+                           "sizeLines":  56,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/Sections.h",
+                           "language":  "c",
+                           "sizeLines":  34,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/UITheme.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  360,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/UITheme.h",
+                           "language":  "c",
+                           "sizeLines":  81,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/UiInput.h",
+                           "language":  "c",
+                           "sizeLines":  160,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/UiLayout.h",
+                           "language":  "c",
+                           "sizeLines":  48,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/UiText.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  245,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/UiText.h",
+                           "language":  "c",
+                           "sizeLines":  31,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/Utf8.h",
+                           "language":  "c",
+                           "sizeLines":  96,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/WindowsFolderPicker.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  37,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/WindowsMotion.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  7,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/app/AdminActions.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  197,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/app/AppController.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  534,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/app/AppController.h",
+                           "language":  "c",
+                           "sizeLines":  93,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/app/ResourceActions.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  172,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/app/StudyActions.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  257,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/main.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  45,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/AdminForm.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  163,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/BackendScreen.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  956,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/BackendScreen.h",
+                           "language":  "c",
+                           "sizeLines":  150,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/ChangePasswordDialog.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  136,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/ChangePasswordDialog.h",
+                           "language":  "c",
+                           "sizeLines":  36,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/LoginScreen.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  130,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/LoginScreen.h",
+                           "language":  "c",
+                           "sizeLines":  31,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/MainScreen.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  476,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/MainScreen.h",
+                           "language":  "c",
+                           "sizeLines":  44,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/ResourcesScreen.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  727,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/ResourcesScreen.h",
+                           "language":  "c",
+                           "sizeLines":  97,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/StartupScreen.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  157,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/StartupScreen.h",
+                           "language":  "c",
+                           "sizeLines":  45,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "apps/raylib/screens/StudyScreen.cpp",
+                           "language":  "cpp",
+                           "sizeLines":  612,
+                           "fileCategory":  "code"
+                       }
+                   ]
+}

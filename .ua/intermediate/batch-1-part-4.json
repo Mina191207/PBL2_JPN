@@ -1,0 +1,1777 @@
+{
+  "nodes": [
+    {
+      "id": "function:apps/raylib/app/AdminActions.cpp:missingRecord@9:8",
+      "type": "function",
+      "name": "missingRecord",
+      "filePath": "apps/raylib/app/AdminActions.cpp",
+      "lineRange": [
+        9,
+        11
+      ],
+      "summary": "Trả trực tiếp biểu thức {BackendError::NOT_FOUND, SaveState::UNCHANGED, \"That record is no longer available.\"}.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Status missingRecord()"
+    },
+    {
+      "id": "function:apps/raylib/app/AdminActions.cpp:AppController::refreshAdminBackendSection@14:6",
+      "type": "function",
+      "name": "AppController::refreshAdminBackendSection",
+      "filePath": "apps/raylib/app/AdminActions.cpp",
+      "lineRange": [
+        14,
+        43
+      ],
+      "summary": "refreshAdminBackendSection gọi levels, accounts hoặc questions rồi chuyển dữ liệu thành hàng và tiêu đề cho Levels, Accounts hoặc Question bank. Nhánh Question tra tên cấp độ theo ID.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::refreshAdminBackendSection(Section section)"
+    },
+    {
+      "id": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "type": "function",
+      "name": "AppController::handleAdminEvent",
+      "filePath": "apps/raylib/app/AdminActions.cpp",
+      "lineRange": [
+        45,
+        197
+      ],
+      "summary": "handleAdminEvent điều phối import, lập kế hoạch export, xác nhận thay tệp, đổi trạng thái tài khoản/câu hỏi và xóa cấp độ, mục bảng chữ hoặc câu hỏi. Nhánh sửa dựng sẵn FormFields từ bản ghi hiện tại hoặc mở form đặt lại mật khẩu. Nhánh lưu đọc giá trị form, chuyển sang LevelInput, AlphabetInput, QuestionInput hoặc tạo tài khoản, bắt lỗi chuyển kiểu, dọn mật khẩu và làm mới bảng khi thành công. Các lambda cục bộ refreshAndReport, set, value lần lượt gom luồng refresh, ghi trường bản nháp và đọc trường bản nháp.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void AppController::handleAdminEvent(const BackendScreenEvent& event)"
+    },
+    {
+      "id": "function:apps/raylib/app/AdminActions.cpp:refreshAndReport@46:10",
+      "type": "function",
+      "name": "refreshAndReport",
+      "filePath": "apps/raylib/app/AdminActions.cpp",
+      "lineRange": [
+        46,
+        49
+      ],
+      "summary": "handleAdminEvent điều phối import, lập kế hoạch export, xác nhận thay tệp, đổi trạng thái tài khoản/câu hỏi và xóa cấp độ, mục bảng chữ hoặc câu hỏi. Nhánh sửa dựng sẵn FormFields từ bản ghi hiện tại hoặc mở form đặt lại mật khẩu. Nhánh lưu đọc giá trị form, chuyển sang LevelInput, AlphabetInput, QuestionInput hoặc tạo tài khoản, bắt lỗi chuyển kiểu, dọn mật khẩu và làm mới bảng khi thành công. Các lambda cục bộ refreshAndReport, set, value lần lượt gom luồng refresh, ghi trường bản nháp và đọc trường bản nháp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const Status& status, const char* success)"
+    },
+    {
+      "id": "function:apps/raylib/app/AdminActions.cpp:set@113:14",
+      "type": "function",
+      "name": "set",
+      "filePath": "apps/raylib/app/AdminActions.cpp",
+      "lineRange": [
+        113,
+        113
+      ],
+      "summary": "handleAdminEvent điều phối import, lập kế hoạch export, xác nhận thay tệp, đổi trạng thái tài khoản/câu hỏi và xóa cấp độ, mục bảng chữ hoặc câu hỏi. Nhánh sửa dựng sẵn FormFields từ bản ghi hiện tại hoặc mở form đặt lại mật khẩu. Nhánh lưu đọc giá trị form, chuyển sang LevelInput, AlphabetInput, QuestionInput hoặc tạo tài khoản, bắt lỗi chuyển kiểu, dọn mật khẩu và làm mới bảng khi thành công. Các lambda cục bộ refreshAndReport, set, value lần lượt gom luồng refresh, ghi trường bản nháp và đọc trường bản nháp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(Field id, std::string value)"
+    },
+    {
+      "id": "function:apps/raylib/app/AdminActions.cpp:value@162:16",
+      "type": "function",
+      "name": "value",
+      "filePath": "apps/raylib/app/AdminActions.cpp",
+      "lineRange": [
+        162,
+        162
+      ],
+      "summary": "handleAdminEvent điều phối import, lập kế hoạch export, xác nhận thay tệp, đổi trạng thái tài khoản/câu hỏi và xóa cấp độ, mục bảng chữ hoặc câu hỏi. Nhánh sửa dựng sẵn FormFields từ bản ghi hiện tại hoặc mở form đặt lại mật khẩu. Nhánh lưu đọc giá trị form, chuyển sang LevelInput, AlphabetInput, QuestionInput hoặc tạo tài khoản, bắt lỗi chuyển kiểu, dọn mật khẩu và làm mới bảng khi thành công. Các lambda cục bộ refreshAndReport, set, value lần lượt gom luồng refresh, ghi trường bản nháp và đọc trường bản nháp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(Field field) -> const std::string&"
+    },
+    {
+      "id": "file:apps/raylib/app/AppController.cpp",
+      "type": "file",
+      "name": "AppController.cpp",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "summary": "Cài vòng lặp và máy trạng thái giao diện. Phụ thuộc màn hình khai báo trong header, backend công khai, raylib, UITheme, UiText, UiLayout và thao tác ngày giờ chuẩn.",
+      "tags": [],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:dayOrdinal@20:5",
+      "type": "function",
+      "name": "dayOrdinal",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        20,
+        28
+      ],
+      "summary": "dayOrdinal đổi ngày dân sự thành số thứ tự để trừ giữa các ngày. parseIsoDate tách năm, tháng và ngày từ đầu timestamp. currentUtcDayOrdinal lấy ngày UTC hiện tại rồi chuyển sang cùng hệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int dayOrdinal(int year, unsigned month, unsigned day)"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:parseIsoDate@30:6",
+      "type": "function",
+      "name": "parseIsoDate",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        30,
+        38
+      ],
+      "summary": "dayOrdinal đổi ngày dân sự thành số thứ tự để trừ giữa các ngày. parseIsoDate tách năm, tháng và ngày từ đầu timestamp. currentUtcDayOrdinal lấy ngày UTC hiện tại rồi chuyển sang cùng hệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool parseIsoDate(const std::string& timestamp, int& year, unsigned& month, unsigned& day)"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:currentUtcDayOrdinal@40:5",
+      "type": "function",
+      "name": "currentUtcDayOrdinal",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        40,
+        46
+      ],
+      "summary": "dayOrdinal đổi ngày dân sự thành số thứ tự để trừ giữa các ngày. parseIsoDate tách năm, tháng và ngày từ đầu timestamp. currentUtcDayOrdinal lấy ngày UTC hiện tại rồi chuyển sang cùng hệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int currentUtcDayOrdinal()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::~AppController@51:1",
+      "type": "function",
+      "name": "AppController::~AppController",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        51,
+        51
+      ],
+      "summary": "run khởi tạo cửa sổ và backend, gọi processFrame rồi drawFrame khi còn chạy. Công việc đăng nhập đồng bộ diễn ra sau khi đã vẽ trạng thái bận. ~AppController gọi lại shutdownWindow để xử lý cả đường thoát do ngoại lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "AppController::~AppController()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::run@53:5",
+      "type": "function",
+      "name": "AppController::run",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        53,
+        68
+      ],
+      "summary": "run khởi tạo cửa sổ và backend, gọi processFrame rồi drawFrame khi còn chạy. Công việc đăng nhập đồng bộ diễn ra sau khi đã vẽ trạng thái bận. ~AppController gọi lại shutdownWindow để xử lý cả đường thoát do ngoại lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int AppController::run(const std::string& dataFolder)"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::initializeWindow@70:6",
+      "type": "function",
+      "name": "AppController::initializeWindow",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        70,
+        98
+      ],
+      "summary": "initializeWindow bật resize, mở cửa sổ, nạp font và ảnh, thay đổi kích thước theo monitor, đặt FPS và chuyển quyền xử lý phím thoát cho ứng dụng. shutdownWindow đóng hộp đổi mật khẩu, dọn dữ liệu mật khẩu, ảnh, font và cửa sổ đang mở.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool AppController::initializeWindow()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::initializeApplication@100:6",
+      "type": "function",
+      "name": "AppController::initializeApplication",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        100,
+        112
+      ],
+      "summary": "initializeApplication gọi Application::load, cấu hình màn hình thử lại nếu có lỗi và chuyển sang login khi cả kho lẫn font đã sẵn sàng. finishInitialization phân nhánh theo lỗi, lưu chờ và thành công. Khi tạo thành công, nó đóng rồi mở lại kho để về luồng đăng nhập chung. handleStartup đọc sự kiện từ StartupScreen::poll, chuyển thành mở kho, tạo Admin đầu tiên, thử lưu hoặc đóng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::initializeApplication(const std::string& dataFolder)"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::finishInitialization@114:6",
+      "type": "function",
+      "name": "AppController::finishInitialization",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        114,
+        126
+      ],
+      "summary": "initializeApplication gọi Application::load, cấu hình màn hình thử lại nếu có lỗi và chuyển sang login khi cả kho lẫn font đã sẵn sàng. finishInitialization phân nhánh theo lỗi, lưu chờ và thành công. Khi tạo thành công, nó đóng rồi mở lại kho để về luồng đăng nhập chung. handleStartup đọc sự kiện từ StartupScreen::poll, chuyển thành mở kho, tạo Admin đầu tiên, thử lưu hoặc đóng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::finishInitialization(const Status& status)"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::handleStartup@128:6",
+      "type": "function",
+      "name": "AppController::handleStartup",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        128,
+        148
+      ],
+      "summary": "initializeApplication gọi Application::load, cấu hình màn hình thử lại nếu có lỗi và chuyển sang login khi cả kho lẫn font đã sẵn sàng. finishInitialization phân nhánh theo lỗi, lưu chờ và thành công. Khi tạo thành công, nó đóng rồi mở lại kho để về luồng đăng nhập chung. handleStartup đọc sự kiện từ StartupScreen::poll, chuyển thành mở kho, tạo Admin đầu tiên, thử lưu hoặc đóng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::handleStartup()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "type": "function",
+      "name": "AppController::processFrame",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        150,
+        189
+      ],
+      "summary": "run khởi tạo cửa sổ và backend, gọi processFrame rồi drawFrame khi còn chạy. Công việc đăng nhập đồng bộ diễn ra sau khi đã vẽ trạng thái bận. ~AppController gọi lại shutdownWindow để xử lý cả đường thoát do ngoại lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::processFrame()"
+    },
+    {
+      "id": "class:apps/raylib/app/AppController.cpp:Action@166:0",
+      "type": "class",
+      "name": "Action",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        166,
+        166
+      ],
+      "summary": "Bí danh cho kiểu C++ đã khai báo.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "using Action = ChangePasswordDialog::Action;"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::contentModal@191:6",
+      "type": "function",
+      "name": "AppController::contentModal",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        191,
+        193
+      ],
+      "summary": "Trả trực tiếp biểu thức selectedSection_ == Section::Resources ? resourcesScreen_.modalOpen() : backendScreen_.modalOpen().",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool AppController::contentModal() const"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::contentTab@195:6",
+      "type": "function",
+      "name": "AppController::contentTab",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        195,
+        202
+      ],
+      "summary": "processFrame ưu tiên yêu cầu thoát và hộp thoại thoát, sau đó xử lý startup, login hoặc màn hình đã xác thực. Trong workspace, hộp đổi mật khẩu hoặc modal của phần nội dung nhận input trước. contentModal hỏi màn hình nội dung về modal, contentTab chuyển Tab cho vùng nội dung tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool AppController::contentTab()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::handleMainScreenEvent@204:6",
+      "type": "function",
+      "name": "AppController::handleMainScreenEvent",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        204,
+        244
+      ],
+      "summary": "handleMainScreenEvent mở đổi mật khẩu, điều hướng, đăng xuất hoặc đóng. Khi đăng xuất, nó xóa tài khoản cùng dữ liệu view cũ và trở lại login. updateContent gọi ResourcesScreen::update hoặc BackendScreen::update và chuyển sự kiện vào handler. navigate cập nhật section và làm mới Dashboard, Resources hoặc phần backend khi yêu cầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::handleMainScreenEvent(MainScreenEvent event)"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::updateContent@246:6",
+      "type": "function",
+      "name": "AppController::updateContent",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        246,
+        254
+      ],
+      "summary": "handleMainScreenEvent mở đổi mật khẩu, điều hướng, đăng xuất hoặc đóng. Khi đăng xuất, nó xóa tài khoản cùng dữ liệu view cũ và trở lại login. updateContent gọi ResourcesScreen::update hoặc BackendScreen::update và chuyển sự kiện vào handler. navigate cập nhật section và làm mới Dashboard, Resources hoặc phần backend khi yêu cầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::updateContent()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::navigate@256:6",
+      "type": "function",
+      "name": "AppController::navigate",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        256,
+        268
+      ],
+      "summary": "handleMainScreenEvent mở đổi mật khẩu, điều hướng, đăng xuất hoặc đóng. Khi đăng xuất, nó xóa tài khoản cùng dữ liệu view cũ và trở lại login. updateContent gọi ResourcesScreen::update hoặc BackendScreen::update và chuyển sự kiện vào handler. navigate cập nhật section và làm mới Dashboard, Resources hoặc phần backend khi yêu cầu.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::navigate(Section section, bool refresh)"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::drawFrame@270:6",
+      "type": "function",
+      "name": "AppController::drawFrame",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        270,
+        274
+      ],
+      "summary": "drawFrame đặt cặp BeginDrawing/EndDrawing quanh drawScene. drawScene chọn canvas theo ViewState. Khi đã đăng nhập, nó vẽ khung chính, phần nội dung, trạng thái lưu mật khẩu và các lớp modal phù hợp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::drawFrame()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::drawScene@276:6",
+      "type": "function",
+      "name": "AppController::drawScene",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        276,
+        302
+      ],
+      "summary": "drawFrame đặt cặp BeginDrawing/EndDrawing quanh drawScene. drawScene chọn canvas theo ViewState. Khi đã đăng nhập, nó vẽ khung chính, phần nội dung, trạng thái lưu mật khẩu và các lớp modal phù hợp.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::drawScene()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::shutdownWindow@304:6",
+      "type": "function",
+      "name": "AppController::shutdownWindow",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        304,
+        312
+      ],
+      "summary": "run khởi tạo cửa sổ và backend, gọi processFrame rồi drawFrame khi còn chạy. Công việc đăng nhập đồng bộ diễn ra sau khi đã vẽ trạng thái bận. ~AppController gọi lại shutdownWindow để xử lý cả đường thoát do ngoại lệ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::shutdownWindow()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::handleLoginEvent@314:6",
+      "type": "function",
+      "name": "AppController::handleLoginEvent",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        314,
+        336
+      ],
+      "summary": "handleLoginEvent đặt thông báo lỗi nhập hoặc cờ bận. performPendingLogin gọi Application::login, dọn dữ liệu mật khẩu, truy xuất currentAccount, nạp Dashboard và chuyển sang workspace. Nếu đọc tài khoản lỗi sau login, nó đăng xuất lại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::handleLoginEvent(LoginEvent event)"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::performPendingLogin@338:6",
+      "type": "function",
+      "name": "AppController::performPendingLogin",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        338,
+        378
+      ],
+      "summary": "handleLoginEvent đặt thông báo lỗi nhập hoặc cờ bận. performPendingLogin gọi Application::login, dọn dữ liệu mật khẩu, truy xuất currentAccount, nạp Dashboard và chuyển sang workspace. Nếu đọc tài khoản lỗi sau login, nó đăng xuất lại.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::performPendingLogin()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::refreshDashboard@380:6",
+      "type": "function",
+      "name": "AppController::refreshDashboard",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        380,
+        425
+      ],
+      "summary": "refreshDashboard tổng hợp học liệu, tài khoản và câu hỏi cho Admin. Cho Learner, nó lấy Favorites, số lượt quiz, các ngày UTC đã hoạt động và đếm chuỗi ngày liên tiếp nếu ngày gần nhất là hôm nay hoặc hôm qua. Lambda addError gom các thông báo tải dữ liệu. refreshBackendSection làm mới bảng chữ trực tiếp hoặc ủy quyền cho nhánh Admin/Learner, rồi kiểm tra lại lựa chọn đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::refreshDashboard()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:addError@384:10",
+      "type": "function",
+      "name": "addError",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        384,
+        388
+      ],
+      "summary": "refreshDashboard tổng hợp học liệu, tài khoản và câu hỏi cho Admin. Cho Learner, nó lấy Favorites, số lượt quiz, các ngày UTC đã hoạt động và đếm chuỗi ngày liên tiếp nếu ngày gần nhất là hôm nay hoặc hôm qua. Lambda addError gom các thông báo tải dữ liệu. refreshBackendSection làm mới bảng chữ trực tiếp hoặc ủy quyền cho nhánh Admin/Learner, rồi kiểm tra lại lựa chọn đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(const std::string& message)"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::refreshBackendSection@427:6",
+      "type": "function",
+      "name": "AppController::refreshBackendSection",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        427,
+        443
+      ],
+      "summary": "refreshDashboard tổng hợp học liệu, tài khoản và câu hỏi cho Admin. Cho Learner, nó lấy Favorites, số lượt quiz, các ngày UTC đã hoạt động và đếm chuỗi ngày liên tiếp nếu ngày gần nhất là hôm nay hoặc hôm qua. Lambda addError gom các thông báo tải dữ liệu. refreshBackendSection làm mới bảng chữ trực tiếp hoặc ủy quyền cho nhánh Admin/Learner, rồi kiểm tra lại lựa chọn đang hiển thị.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::refreshBackendSection()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "function",
+      "name": "AppController::reportBackend",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        445,
+        450
+      ],
+      "summary": "reportBackend chuyển Status thành banner lỗi, lưu chờ hoặc thành công. handleBackendEvent xử lý refresh rồi định tuyến sự kiện học tập và quản trị theo section và vai trò.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::reportBackend(const Status& status, const char* success)"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::handleBackendEvent@452:6",
+      "type": "function",
+      "name": "AppController::handleBackendEvent",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        452,
+        465
+      ],
+      "summary": "reportBackend chuyển Status thành banner lỗi, lưu chờ hoặc thành công. handleBackendEvent xử lý refresh rồi định tuyến sự kiện học tập và quản trị theo section và vai trò.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::handleBackendEvent(const BackendScreenEvent& event)"
+    },
+    {
+      "id": "class:apps/raylib/app/AppController.cpp:Event@453:0",
+      "type": "class",
+      "name": "Event",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        453,
+        453
+      ],
+      "summary": "Bí danh cho kiểu C++ đã khai báo.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "using Event = BackendScreenEvent::Type;"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::requestClose@467:6",
+      "type": "function",
+      "name": "AppController::requestClose",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        467,
+        486
+      ],
+      "summary": "requestClose thử Application::close và dừng vòng lặp nếu backend đóng xong. Nếu còn thay đổi, nó mở hộp thoại. retrySaveAndClose lưu lại và xác nhận đã hết dirty trước khi đóng. discardAndClose bỏ thay đổi sau lựa chọn của người dùng rồi kiểm tra kết quả. cancelClose bỏ hộp thoại và tiếp tục phiên.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::requestClose()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::retrySaveAndClose@488:6",
+      "type": "function",
+      "name": "AppController::retrySaveAndClose",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        488,
+        513
+      ],
+      "summary": "requestClose thử Application::close và dừng vòng lặp nếu backend đóng xong. Nếu còn thay đổi, nó mở hộp thoại. retrySaveAndClose lưu lại và xác nhận đã hết dirty trước khi đóng. discardAndClose bỏ thay đổi sau lựa chọn của người dùng rồi kiểm tra kết quả. cancelClose bỏ hộp thoại và tiếp tục phiên.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::retrySaveAndClose()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::discardAndClose@515:6",
+      "type": "function",
+      "name": "AppController::discardAndClose",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        515,
+        529
+      ],
+      "summary": "requestClose thử Application::close và dừng vòng lặp nếu backend đóng xong. Nếu còn thay đổi, nó mở hộp thoại. retrySaveAndClose lưu lại và xác nhận đã hết dirty trước khi đóng. discardAndClose bỏ thay đổi sau lựa chọn của người dùng rồi kiểm tra kết quả. cancelClose bỏ hộp thoại và tiếp tục phiên.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::discardAndClose()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.cpp:AppController::cancelClose@531:6",
+      "type": "function",
+      "name": "AppController::cancelClose",
+      "filePath": "apps/raylib/app/AppController.cpp",
+      "lineRange": [
+        531,
+        534
+      ],
+      "summary": "requestClose thử Application::close và dừng vòng lặp nếu backend đóng xong. Nếu còn thay đổi, nó mở hộp thoại. retrySaveAndClose lưu lại và xác nhận đã hết dirty trước khi đóng. discardAndClose bỏ thay đổi sau lựa chọn của người dùng rồi kiểm tra kết quả. cancelClose bỏ hộp thoại và tiếp tục phiên.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void AppController::cancelClose()"
+    },
+    {
+      "id": "file:apps/raylib/app/AppController.h",
+      "type": "file",
+      "name": "AppController.h",
+      "filePath": "apps/raylib/app/AppController.h",
+      "summary": "AppController sở hữu một Application và các đối tượng màn hình. Các trường resourceRows_, selectedResource_, backendTable_, backendActivity_ và dashboardData_ giữ dữ liệu đã chuyển đổi cho từng màn hình. ViewState có ba pha startup lỗi, đăng nhập và đã xác thực. Các cờ riêng theo dõi tài nguyên cửa sổ, đăng nhập đang xử lý và hộp thoại thoát. Header phụ thuộc API công khai và hợp đồng của các màn hình.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:apps/raylib/app/AppController.h:AppController@14:0",
+      "type": "class",
+      "name": "AppController",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        14,
+        93
+      ],
+      "summary": "run là API điều phối công khai. ~AppController giải phóng tài nguyên cửa sổ theo vòng đời đối tượng.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "class AppController"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::~AppController@16:5",
+      "type": "function",
+      "name": "AppController::~AppController",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        16,
+        16
+      ],
+      "summary": "run là API điều phối công khai. ~AppController giải phóng tài nguyên cửa sổ theo vòng đời đối tượng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "~AppController()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::run@17:9",
+      "type": "function",
+      "name": "AppController::run",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        17,
+        17
+      ],
+      "summary": "run là API điều phối công khai. ~AppController giải phóng tài nguyên cửa sổ theo vòng đời đối tượng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int run(const std::string& dataFolder)"
+    },
+    {
+      "id": "class:apps/raylib/app/AppController.h:AppController::ViewState@21:0",
+      "type": "class",
+      "name": "AppController::ViewState",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        21,
+        21
+      ],
+      "summary": "AppController sở hữu một Application và các đối tượng màn hình. Các trường resourceRows_, selectedResource_, backendTable_, backendActivity_ và dashboardData_ giữ dữ liệu đã chuyển đổi cho từng màn hình. ViewState có ba pha startup lỗi, đăng nhập và đã xác thực. Các cờ riêng theo dõi tài nguyên cửa sổ, đăng nhập đang xử lý và hộp thoại thoát. Header phụ thuộc API công khai và hợp đồng của các màn hình.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "enum class ViewState"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::initializeWindow@62:10",
+      "type": "function",
+      "name": "AppController::initializeWindow",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        62,
+        62
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool initializeWindow()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::initializeApplication@63:10",
+      "type": "function",
+      "name": "AppController::initializeApplication",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        63,
+        63
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void initializeApplication(const std::string& dataFolder)"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::handleStartup@64:10",
+      "type": "function",
+      "name": "AppController::handleStartup",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        64,
+        64
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void handleStartup()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::finishInitialization@65:10",
+      "type": "function",
+      "name": "AppController::finishInitialization",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        65,
+        65
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void finishInitialization(const Status& status)"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::processFrame@66:10",
+      "type": "function",
+      "name": "AppController::processFrame",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        66,
+        66
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void processFrame()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::drawFrame@67:10",
+      "type": "function",
+      "name": "AppController::drawFrame",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        67,
+        67
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void drawFrame()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::drawScene@68:10",
+      "type": "function",
+      "name": "AppController::drawScene",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        68,
+        68
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void drawScene()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::shutdownWindow@69:10",
+      "type": "function",
+      "name": "AppController::shutdownWindow",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        69,
+        69
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void shutdownWindow()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::handleMainScreenEvent@70:10",
+      "type": "function",
+      "name": "AppController::handleMainScreenEvent",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        70,
+        70
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void handleMainScreenEvent(MainScreenEvent event)"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::updateContent@71:10",
+      "type": "function",
+      "name": "AppController::updateContent",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        71,
+        71
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void updateContent()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::contentTab@72:10",
+      "type": "function",
+      "name": "AppController::contentTab",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        72,
+        72
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool contentTab()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::contentModal@73:10",
+      "type": "function",
+      "name": "AppController::contentModal",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        73,
+        73
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool contentModal() const"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::navigate@74:10",
+      "type": "function",
+      "name": "AppController::navigate",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        74,
+        74
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void navigate(Section section, bool refresh = true)"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::handleLoginEvent@75:10",
+      "type": "function",
+      "name": "AppController::handleLoginEvent",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        75,
+        75
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void handleLoginEvent(LoginEvent event)"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::performPendingLogin@76:10",
+      "type": "function",
+      "name": "AppController::performPendingLogin",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        76,
+        76
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void performPendingLogin()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::requestClose@77:10",
+      "type": "function",
+      "name": "AppController::requestClose",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        77,
+        77
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void requestClose()"
+    },
+    {
+      "id": "function:apps/raylib/app/AppController.h:AppController::retrySaveAndClose@78:10",
+      "type": "function",
+      "name": "AppController::retrySaveAndClose",
+      "filePath": "apps/raylib/app/AppController.h",
+      "lineRange": [
+        78,
+        78
+      ],
+      "summary": "Khai báo chữ ký trong file này.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void retrySaveAndClose()"
+    }
+  ],
+  "edges": [
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::refreshAdminBackendSection@14:6",
+      "target": "function:src/application/Application.cpp:Application::accounts@198:37",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.accounts tại dòng 23.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::refreshAdminBackendSection@14:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reportBackend tại dòng 24.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::refreshAdminBackendSection@14:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reportBackend tại dòng 32.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/app/AdminActions.cpp",
+      "target": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::refreshBackendSection@427:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi refreshBackendSection tại dòng 47.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reportBackend tại dòng 48.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::importPackage@421:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.importPackage tại dòng 51.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::inspectPackageExport@424:27",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.inspectPackageExport tại dòng 55.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reportBackend tại dòng 57.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reportBackend tại dòng 59.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/screens/BackendScreen.cpp:BackendScreen::confirm@536:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi backendScreen_.confirm tại dòng 69.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reportBackend tại dòng 74.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::exportPackage@438:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.exportPackage tại dòng 74.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reportBackend tại dòng 78.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::accounts@198:37",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.accounts tại dòng 88.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reportBackend tại dòng 89.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reportBackend tại dòng 92.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AdminActions.cpp:missingRecord@9:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi missingRecord tại dòng 92.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::setAccountStatus@214:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.setAccountStatus tại dòng 94.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::question@357:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.question tại dòng 98.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reportBackend tại dòng 99.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::setQuestionStatus@364:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.setQuestionStatus tại dòng 101.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::removeLevel@535:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.removeLevel tại dòng 105.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::removeAlphabet@547:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.removeAlphabet tại dòng 106.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::removeQuestion@553:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.removeQuestion tại dòng 107.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AdminActions.cpp:missingRecord@9:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi missingRecord tại dòng 107.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::levels@226:28",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.levels tại dòng 115.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reportBackend tại dòng 116.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reportBackend tại dòng 119.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AdminActions.cpp:missingRecord@9:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi missingRecord tại dòng 119.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reportBackend tại dòng 127.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AdminActions.cpp:missingRecord@9:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi missingRecord tại dòng 127.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::question@357:18",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.question tại dòng 135.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reportBackend tại dòng 136.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/screens/AdminForm.cpp:BackendScreen::openResetPasswordForm@74:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi backendScreen_.openResetPasswordForm tại dòng 148.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::reportBackend@445:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi reportBackend tại dòng 151.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AdminActions.cpp:missingRecord@9:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi missingRecord tại dòng 151.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/screens/AdminForm.cpp:BackendScreen::openEditForm@67:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi backendScreen_.openEditForm tại dòng 154.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/screens/BackendScreen.h:BackendScreen::formFields@73:23",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi backendScreen_.formFields tại dòng 161.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::resetPassword@217:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.resetPassword tại dòng 166.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/screens/BackendScreen.h:BackendScreen::password@71:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi backendScreen_.password tại dòng 166.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/screens/BackendScreen.h:BackendScreen::password@71:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi backendScreen_.password tại dòng 168.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::updateLevel@501:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.updateLevel tại dòng 173.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::createLevel@493:17",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.createLevel tại dòng 173.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::updateAlphabet@515:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.updateAlphabet tại dòng 178.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::createAlphabet@507:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.createAlphabet tại dòng 178.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::updateQuestion@529:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.updateQuestion tại dòng 187.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:src/application/Application.cpp:Application::createQuestion@521:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.createQuestion tại dòng 187.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AdminActions.cpp:missingRecord@9:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi missingRecord tại dòng 189.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/screens/BackendScreen.h:BackendScreen::clearPassword@72:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi backendScreen_.clearPassword tại dòng 194.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/screens/AdminForm.cpp:BackendScreen::closeForm@52:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi backendScreen_.closeForm tại dòng 195.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AdminActions.cpp:refreshAndReport@46:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AdminActions.cpp:set@113:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AdminActions.cpp:AppController::handleAdminEvent@45:6",
+      "target": "function:apps/raylib/app/AdminActions.cpp:value@162:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/app/AppController.cpp",
+      "target": "file:apps/raylib/UITheme.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/app/AppController.cpp",
+      "target": "file:apps/raylib/UiLayout.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/app/AppController.cpp",
+      "target": "file:apps/raylib/UiText.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/app/AppController.cpp",
+      "target": "file:apps/raylib/app/AppController.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/app/AppController.cpp",
+      "target": "file:include/pbl2/InputLimits.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/app/AppController.cpp",
+      "target": "function:apps/raylib/app/AppController.cpp:dayOrdinal@20:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/app/AppController.cpp",
+      "target": "function:apps/raylib/app/AppController.cpp:parseIsoDate@30:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/app/AppController.cpp",
+      "target": "function:apps/raylib/app/AppController.cpp:currentUtcDayOrdinal@40:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:currentUtcDayOrdinal@40:5",
+      "target": "function:apps/raylib/app/AppController.cpp:dayOrdinal@20:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi dayOrdinal tại dòng 44.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/app/AppController.cpp",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::~AppController@51:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::~AppController@51:1",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::shutdownWindow@304:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi shutdownWindow tại dòng 51.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/app/AppController.cpp",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::run@53:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::run@53:5",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::initializeWindow@70:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi initializeWindow tại dòng 54.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::run@53:5",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::initializeApplication@100:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi initializeApplication tại dòng 55.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::run@53:5",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi processFrame tại dòng 58.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::run@53:5",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::drawFrame@270:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawFrame tại dòng 60.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::run@53:5",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::performPendingLogin@338:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi performPendingLogin tại dòng 63.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::run@53:5",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::shutdownWindow@304:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi shutdownWindow tại dòng 66.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/app/AppController.cpp",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::initializeWindow@70:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::initializeWindow@70:6",
+      "target": "function:apps/raylib/UiText.cpp:UiText::initialize@125:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiText::initialize tại dòng 79.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::initializeWindow@70:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::loadArtwork@31:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::loadArtwork tại dòng 80.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/app/AppController.cpp",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::initializeApplication@100:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::initializeApplication@100:6",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::setFolder@100:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi startupScreen_.setFolder tại dòng 102.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::initializeApplication@100:6",
+      "target": "function:apps/raylib/UiText.cpp:UiText::error@244:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiText::error tại dòng 108.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/app/AppController.cpp",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::finishInitialization@114:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::finishInitialization@114:6",
+      "target": "function:apps/raylib/screens/StartupScreen.h:StartupScreen::folder@24:17",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi startupScreen_.folder tại dòng 115.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::finishInitialization@114:6",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::waitForSave@110:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi startupScreen_.waitForSave tại dòng 117.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::finishInitialization@114:6",
+      "target": "function:src/application/Application.cpp:Application::close@169:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.close tại dòng 122.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::finishInitialization@114:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::initializeApplication@100:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi initializeApplication tại dòng 123.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/app/AppController.cpp",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::handleStartup@128:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::handleStartup@128:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::requestClose@467:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requestClose tại dòng 130.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::handleStartup@128:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::initializeApplication@100:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi initializeApplication tại dòng 131.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::handleStartup@128:6",
+      "target": "function:apps/raylib/screens/StartupScreen.h:StartupScreen::folder@24:17",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi startupScreen_.folder tại dòng 131.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::handleStartup@128:6",
+      "target": "function:apps/raylib/screens/StartupScreen.h:StartupScreen::password@26:26",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi startupScreen_.password tại dòng 134.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::handleStartup@128:6",
+      "target": "function:apps/raylib/screens/StartupScreen.h:StartupScreen::clearPassword@27:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi startupScreen_.clearPassword tại dòng 137.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::handleStartup@128:6",
+      "target": "function:src/application/Application.cpp:Application::initialize@129:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.initialize tại dòng 140.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::handleStartup@128:6",
+      "target": "function:apps/raylib/screens/StartupScreen.h:StartupScreen::folder@24:17",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi startupScreen_.folder tại dòng 140.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::handleStartup@128:6",
+      "target": "function:apps/raylib/screens/StartupScreen.h:StartupScreen::admin@25:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi startupScreen_.admin tại dòng 140.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::handleStartup@128:6",
+      "target": "function:apps/raylib/screens/StartupScreen.h:StartupScreen::clearPassword@27:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi startupScreen_.clearPassword tại dòng 141.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::handleStartup@128:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::finishInitialization@114:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi finishInitialization tại dòng 142.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::handleStartup@128:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::finishInitialization@114:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi finishInitialization tại dòng 145.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::handleStartup@128:6",
+      "target": "function:src/application/Application.cpp:Application::retrySave@162:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.retrySave tại dòng 145.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/app/AppController.cpp",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::requestClose@467:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requestClose tại dòng 151.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/screens/StartupScreen.cpp:StartupScreen::poll@41:15",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi startupScreen_.poll tại dòng 154.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::retrySaveAndClose@488:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi retrySaveAndClose tại dòng 155.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::discardAndClose@515:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi discardAndClose tại dòng 156.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::cancelClose@531:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi cancelClose tại dòng 157.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::handleStartup@128:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi handleStartup tại dòng 161.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::handleLoginEvent@314:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi handleLoginEvent tại dòng 163.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::update@36:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi loginScreen_.update tại dòng 163.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::isOpen@15:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi changePasswordDialog_.isOpen tại dòng 165.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::update@36:30",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi changePasswordDialog_.update tại dòng 167.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::showResult@88:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi changePasswordDialog_.showResult tại dòng 169.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:src/application/Application.cpp:Application::changePassword@220:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.changePassword tại dòng 169.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::currentPassword@17:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi changePasswordDialog_.currentPassword tại dòng 170.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.h:ChangePasswordDialog::newPassword@18:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi changePasswordDialog_.newPassword tại dòng 170.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/screens/ChangePasswordDialog.cpp:ChangePasswordDialog::showResult@88:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi changePasswordDialog_.showResult tại dòng 172.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:src/application/Application.cpp:Application::retrySave@162:8",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi application_.retrySave tại dòng 172.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::requestClose@467:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requestClose tại dòng 173.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::contentModal@191:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi contentModal tại dòng 178.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::updateContent@246:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi updateContent tại dòng 178.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/UiInput.h:UiInput::tab@16:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::tab tại dòng 179.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/screens/MainScreen.h:MainScreen::hasFocus@35:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi mainScreen_.hasFocus tại dòng 181.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:MainScreen::tab@342:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi mainScreen_.tab tại dòng 182.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/app/AppController.cpp:AppController::processFrame@150:6",
+      "target": "function:apps/raylib/app/AppController.cpp:AppController::contentTab@195:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi contentTab tại dòng 182.",
+      "weight": 0.8
+    }
+  ]
+}

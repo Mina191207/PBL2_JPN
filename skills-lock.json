@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "skills": {
+    "archify": {
+      "source": "tt-a1i/archify",
+      "commit": "fe63737a0e06dc59db4d4e0f11e44bd4c0ff6ffd",
+      "sourceType": "github",
+      "skillPath": "archify/SKILL.md",
+      "computedHash": "bb2089d6702a90407af959da82006a7b9115fbfeeba6654b5977da965bb3a791"
+    },
+    "clarity": {
+      "source": "addyosmani/clarity",
+      "commit": "e27ceeff60368cf6966b4ea00a5b9b36418ee9a0",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "a6a0bceb9dd289960d504620bb977020ee179e356766d984fbc9555d99836376"
+    },
+    "doc-coauthoring": {
+      "source": "anthropics/skills",
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "sourceType": "github",
+      "skillPath": "skills/doc-coauthoring/SKILL.md",
+      "computedHash": "d32facc16a25b47a21a90e79c1e6c072d342a9e41b595b58b86f869ff33ccc26"
+    },
+    "documentation-and-adrs": {
+      "source": "addyosmani/agent-skills",
+      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "sourceType": "github",
+      "skillPath": "skills/documentation-and-adrs/SKILL.md",
+      "computedHash": "deb39d7c8157563bc14a48f0d22003c82f4d8370b69c96efde476fe12318d188"
+    },
+    "docx": {
+      "source": "anthropics/skills",
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "sourceType": "github",
+      "skillPath": "skills/docx/SKILL.md",
+      "computedHash": "20881307726dc87b9a1b0b2f9770ae869c2753081faedb5f89249d89a94e30a2"
+    },
+    "humanizer-vi": {
+      "source": "longhang2004/vietnamese-humanizer",
+      "commit": "bc6833d444a95003ebe39b7bce6df35a33d43090",
+      "sourceType": "github",
+      "skillPath": "skills/humanizer-vi/SKILL.md",
+      "computedHash": "abc9cc9349f234137ac4bf036fd5ec6e17d4ea47bab7e07076f1a773038d4880"
+    }
+  }
+}

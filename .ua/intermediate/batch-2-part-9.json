@@ -1,0 +1,934 @@
+{
+  "nodes": [],
+  "edges": [
+    {
+      "source": "function:tests/support/InternalApplication.h:InternalApplication::histories@26:21",
+      "target": "function:tests/support/InternalApplication.cpp:InternalApplication::histories@35:17",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:tests/support/InternalApplication.h:InternalApplication@6:0",
+      "target": "function:tests/support/InternalApplication.h:InternalApplication::alphabet@27:22",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/support/InternalApplication.h:InternalApplication::alphabet@27:22",
+      "target": "function:tests/support/InternalApplication.cpp:InternalApplication::alphabet@39:18",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:tests/support/InternalApplication.h:InternalApplication@6:0",
+      "target": "function:tests/support/InternalApplication.h:InternalApplication::questions@28:22",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/support/InternalApplication.h:InternalApplication::questions@28:22",
+      "target": "function:tests/support/InternalApplication.cpp:InternalApplication::questions@43:18",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:tests/support/InternalApplication.h:InternalApplication@6:0",
+      "target": "function:tests/support/InternalApplication.h:InternalApplication::quizzes@29:18",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/support/InternalApplication.h:InternalApplication::quizzes@29:18",
+      "target": "function:tests/support/InternalApplication.cpp:InternalApplication::quizzes@47:14",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:tests/support/InternalApplication.h:InternalApplication@6:0",
+      "target": "function:tests/support/InternalApplication.h:InternalApplication::service@30:25",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/support/InternalApplication.h:InternalApplication::service@30:25",
+      "target": "function:tests/support/InternalApplication.cpp:InternalApplication::service@51:21",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_api.cpp",
+      "target": "file:include/pbl2/Application.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/test_api.cpp",
+      "target": "file:src/storage/Paths.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/test_api.cpp",
+      "target": "function:tests/test_api.cpp:createDirectoryJunction@22:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_api.cpp",
+      "target": "class:tests/test_api.cpp:MountPointData@25:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_api.cpp",
+      "target": "function:tests/test_api.cpp:questionInput@89:15",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_api.cpp",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_api.cpp",
+      "target": "function:tests/test_api.cpp:utf8Literal@96:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_api.cpp",
+      "target": "function:tests/test_api.cpp:apiFlow@100:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 106.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 144.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 146.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 155.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 157.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:questionInput@89:15",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi questionInput tại dòng 159.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:questionInput@89:15",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi questionInput tại dòng 160.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:questionInput@89:15",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi questionInput tại dòng 161.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:questionInput@89:15",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi questionInput tại dòng 165.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:questionInput@89:15",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi questionInput tại dòng 168.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 181.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 182.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 189.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:questionInput@89:15",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi questionInput tại dòng 211.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 212.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:questionInput@89:15",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi questionInput tại dòng 241.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:questionInput@89:15",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi questionInput tại dòng 242.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 251.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 273.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 274.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 297.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathFromUtf8@177:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathFromUtf8 tại dòng 361.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:utf8Literal@96:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi utf8Literal tại dòng 361.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathFromUtf8@177:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathFromUtf8 tại dòng 362.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:utf8Literal@96:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi utf8Literal tại dòng 362.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathToUtf8@201:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathToUtf8 tại dòng 364.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathToUtf8@201:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathToUtf8 tại dòng 370.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathFromUtf8@177:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathFromUtf8 tại dòng 376.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:utf8Literal@96:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi utf8Literal tại dòng 376.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathFromUtf8@177:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathFromUtf8 tại dòng 377.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:utf8Literal@96:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi utf8Literal tại dòng 377.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathToUtf8@201:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathToUtf8 tại dòng 380.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathToUtf8@201:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathToUtf8 tại dòng 384.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathFromUtf8@177:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathFromUtf8 tại dòng 386.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:utf8Literal@96:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi utf8Literal tại dòng 386.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathToUtf8@201:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathToUtf8 tại dòng 388.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathFromUtf8@177:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathFromUtf8 tại dòng 390.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:utf8Literal@96:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi utf8Literal tại dòng 390.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathFromUtf8@177:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathFromUtf8 tại dòng 391.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:utf8Literal@96:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi utf8Literal tại dòng 391.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathToUtf8@201:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathToUtf8 tại dòng 392.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathFromUtf8@177:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathFromUtf8 tại dòng 393.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:utf8Literal@96:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi utf8Literal tại dòng 393.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathFromUtf8@177:10",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathFromUtf8 tại dòng 395.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:utf8Literal@96:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi utf8Literal tại dòng 395.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:createDirectoryJunction@22:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi createDirectoryJunction tại dòng 401.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathToUtf8@201:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathToUtf8 tại dòng 412.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathToUtf8@201:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathToUtf8 tại dòng 420.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:src/storage/Paths.cpp:pathToUtf8@201:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathToUtf8 tại dòng 422.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:createDirectoryJunction@22:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi createDirectoryJunction tại dòng 433.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:questionInput@89:15",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi questionInput tại dòng 460.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 462.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 463.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 465.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 466.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 469.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 471.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 472.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 474.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 475.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 476.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:apiFlow@100:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 477.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_api.cpp",
+      "target": "function:tests/test_api.cpp:exportRejectsOccupiedStage@483:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_api.cpp:exportRejectsOccupiedStage@483:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 488.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_api.cpp",
+      "target": "function:tests/test_api.cpp:deletedQuestionSnapshot@506:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_api.cpp:deletedQuestionSnapshot@506:6",
+      "target": "function:tests/test_api.cpp:questionInput@89:15",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi questionInput tại dòng 512.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:deletedQuestionSnapshot@506:6",
+      "target": "function:tests/test_api.cpp:requireSaved@92:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi requireSaved tại dòng 514.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_api.cpp",
+      "target": "function:tests/test_api.cpp:main@520:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_api.cpp:main@520:5",
+      "target": "function:tests/test_api.cpp:apiFlow@100:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi apiFlow tại dòng 521.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:main@520:5",
+      "target": "function:tests/test_api.cpp:exportRejectsOccupiedStage@483:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi exportRejectsOccupiedStage tại dòng 521.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_api.cpp:main@520:5",
+      "target": "function:tests/test_api.cpp:deletedQuestionSnapshot@506:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi deletedQuestionSnapshot tại dòng 521.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_credentials.cpp",
+      "target": "file:include/pbl2/Application.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/test_credentials.cpp",
+      "target": "file:src/storage/Paths.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/test_credentials.cpp",
+      "target": "class:tests/test_credentials.cpp:Clock@22:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_credentials.cpp",
+      "target": "function:tests/test_credentials.cpp:bytes@27:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_credentials.cpp",
+      "target": "function:tests/test_credentials.cpp:otherFiles@33:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_credentials.cpp:otherFiles@33:6",
+      "target": "function:tests/test_credentials.cpp:bytes@27:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi bytes tại dòng 38.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_credentials.cpp",
+      "target": "function:tests/test_credentials.cpp:rows@43:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_credentials.cpp",
+      "target": "function:tests/test_credentials.cpp:encodedFromRow@49:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_credentials.cpp",
+      "target": "function:tests/test_credentials.cpp:earlierHash@58:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_credentials.cpp",
+      "target": "function:tests/test_credentials.cpp:passwordField@65:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_credentials.cpp",
+      "target": "function:tests/test_credentials.cpp:accountFlow@82:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_credentials.cpp:accountFlow@82:6",
+      "target": "function:src/storage/Paths.cpp:pathToUtf8@201:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi pathToUtf8 tại dòng 85.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_credentials.cpp:accountFlow@82:6",
+      "target": "function:tests/test_credentials.cpp:otherFiles@33:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi otherFiles tại dòng 89.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_credentials.cpp:accountFlow@82:6",
+      "target": "function:tests/test_credentials.cpp:bytes@27:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi bytes tại dòng 96.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_credentials.cpp:accountFlow@82:6",
+      "target": "function:tests/test_credentials.cpp:encodedFromRow@49:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi encodedFromRow tại dòng 97.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_credentials.cpp:accountFlow@82:6",
+      "target": "function:tests/test_credentials.cpp:encodedFromRow@49:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi encodedFromRow tại dòng 98.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_credentials.cpp:accountFlow@82:6",
+      "target": "function:tests/test_credentials.cpp:bytes@27:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi bytes tại dòng 113.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_credentials.cpp:accountFlow@82:6",
+      "target": "function:tests/test_credentials.cpp:otherFiles@33:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi otherFiles tại dòng 124.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_credentials.cpp",
+      "target": "function:tests/test_credentials.cpp:ownPasswordFlow@149:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_credentials.cpp:ownPasswordFlow@149:6",
+      "target": "function:tests/test_credentials.cpp:bytes@27:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi bytes tại dòng 154.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_credentials.cpp:ownPasswordFlow@149:6",
+      "target": "function:tests/test_credentials.cpp:otherFiles@33:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi otherFiles tại dòng 155.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_credentials.cpp:ownPasswordFlow@149:6",
+      "target": "function:tests/test_credentials.cpp:bytes@27:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi bytes tại dòng 165.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_credentials.cpp:ownPasswordFlow@149:6",
+      "target": "function:tests/test_credentials.cpp:bytes@27:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi bytes tại dòng 170.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_credentials.cpp:ownPasswordFlow@149:6",
+      "target": "function:tests/test_credentials.cpp:bytes@27:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi bytes tại dòng 175.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_credentials.cpp:ownPasswordFlow@149:6",
+      "target": "function:tests/test_credentials.cpp:encodedFromRow@49:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi encodedFromRow tại dòng 178.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_credentials.cpp:ownPasswordFlow@149:6",
+      "target": "function:tests/test_credentials.cpp:otherFiles@33:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi otherFiles tại dòng 179.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_credentials.cpp",
+      "target": "class:tests/test_credentials.cpp:BlockReplace@196:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/test_credentials.cpp:BlockReplace@196:0",
+      "target": "function:tests/test_credentials.cpp:BlockReplace::BlockReplace@198:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/test_credentials.cpp:BlockReplace@196:0",
+      "target": "function:tests/test_credentials.cpp:BlockReplace::~BlockReplace@203:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_credentials.cpp",
+      "target": "function:tests/test_credentials.cpp:checkWriteDenied@206:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_credentials.cpp:checkWriteDenied@206:6",
+      "target": "function:tests/test_credentials.cpp:bytes@27:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi bytes tại dòng 223.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_credentials.cpp",
+      "target": "function:tests/test_credentials.cpp:checkWriteDenied@226:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

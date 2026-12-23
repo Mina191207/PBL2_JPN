@@ -1,0 +1,26 @@
+{
+  "outputLanguage": "vi",
+  "exclude": [
+    "/build/",
+    "/build-*/",
+    "/cmake-build-*/",
+    "**/third_party/",
+    "**/third-party/",
+    "**/vendor/",
+    "**/external/",
+    "/assets/",
+    "/.agents/",
+    "/.impeccable/",
+    "/docs/report/",
+    "/outputs/",
+    "/skills-lock.json",
+    "/PBL2_Prompt_Codex_Bao_Cao (1).md",
+    "/*.docx",
+    "/database/user.txt",
+    "/database/favorites.txt",
+    "/database/question.txt",
+    "/database/search_history.txt"
+  ],
+  "review": false,
+  "mode": "full"
+}

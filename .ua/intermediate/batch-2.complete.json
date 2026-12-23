@@ -1,0 +1,52 @@
+{
+  "runId": "9f132cac-b8e1-41ff-8f9c-a7aeec8e9aaf",
+  "batchIndex": 2,
+  "partCount": 11,
+  "parts": [
+    {
+      "name": "batch-2-part-1.json",
+      "sha256": "ae6898a1bdb01f2a4cac6f8e24cfe336e59645d4fbe4540a2df7d08511c76465"
+    },
+    {
+      "name": "batch-2-part-2.json",
+      "sha256": "a249ccf1c0c1fb46f6e11a2ee69429c79f3183a9aded00398b252283b3668952"
+    },
+    {
+      "name": "batch-2-part-3.json",
+      "sha256": "07066ad827e628b128a13c1e7e5efb73bb966eec101d51fc96fffcb3bda19ba5"
+    },
+    {
+      "name": "batch-2-part-4.json",
+      "sha256": "979c871c8f5f8efa227dc9d679fbc8d492fdbcfe48db65fedd34c635e9558814"
+    },
+    {
+      "name": "batch-2-part-5.json",
+      "sha256": "32ee19bb35ddc132d1978a9f9ec4d8fc3559d113d4d1d23d4b269c137e84bf8b"
+    },
+    {
+      "name": "batch-2-part-6.json",
+      "sha256": "fd2603624cc476c931e9534bfd7d02b843cfde8990be11bbc9a956506a6f87b2"
+    },
+    {
+      "name": "batch-2-part-7.json",
+      "sha256": "a9e6538f7b15a35c7ce696c39637ed19c09cfc20474753546a16f1d4906b9b04"
+    },
+    {
+      "name": "batch-2-part-8.json",
+      "sha256": "6d11f001128fed195365800698159039e409a8c8431488f32fc2e52aa2040ce2"
+    },
+    {
+      "name": "batch-2-part-9.json",
+      "sha256": "44cb85ddb4e8bacf8f4c0ab52cb2575ee302440653bc4ef12e009c6624b3fc07"
+    },
+    {
+      "name": "batch-2-part-10.json",
+      "sha256": "eb57e478887ef0337d6c7ebbc217ccd0b2e046f9b9ad5732d214b962218e35ee"
+    },
+    {
+      "name": "batch-2-part-11.json",
+      "sha256": "4a968bd3b08a5eb9c4146799410d45358ea67662d32f10748731a6453a8dfc65"
+    }
+  ],
+  "failures": []
+}

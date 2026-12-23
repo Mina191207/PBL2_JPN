@@ -1,0 +1,950 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/domain/Time.h",
+      "type": "file",
+      "name": "Time.h",
+      "filePath": "src/domain/Time.h",
+      "summary": "utcNow tạo timestamp UTC. validUtcTimestamp xác nhận timestamp do các entity lịch sử và quiz nhận được.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/domain/Time.h:utcNow@4:13",
+      "type": "function",
+      "name": "utcNow",
+      "filePath": "src/domain/Time.h",
+      "lineRange": [
+        4,
+        4
+      ],
+      "summary": "utcNow tạo timestamp UTC. validUtcTimestamp xác nhận timestamp do các entity lịch sử và quiz nhận được.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string utcNow()"
+    },
+    {
+      "id": "function:src/domain/Time.h:validUtcTimestamp@5:6",
+      "type": "function",
+      "name": "validUtcTimestamp",
+      "filePath": "src/domain/Time.h",
+      "lineRange": [
+        5,
+        5
+      ],
+      "summary": "utcNow tạo timestamp UTC. validUtcTimestamp xác nhận timestamp do các entity lịch sử và quiz nhận được.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool validUtcTimestamp(const std::string& text)"
+    },
+    {
+      "id": "file:src/domain/Validation.cpp",
+      "type": "file",
+      "name": "Validation.cpp",
+      "filePath": "src/domain/Validation.cpp",
+      "summary": "trimBasic cắt space/tab ở hai đầu, isBlank kiểm kết quả rỗng. validUtf8 duyệt byte, kiểm byte đầu và byte tiếp, bác mã hóa thừa, surrogate, giá trị ngoài Unicode và BOM nhúng. validateTxtField kiểm kích thước, trường bắt buộc, dấu phân cách, ký tự xuống dòng, NUL và UTF-8. validateTxtRecord cộng độ dài cột và dấu phân cách, giới hạn 16.384 byte. validatePositive yêu cầu số dương.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/domain/Validation.cpp:isBlank@4:6",
+      "type": "function",
+      "name": "isBlank",
+      "filePath": "src/domain/Validation.cpp",
+      "lineRange": [
+        4,
+        6
+      ],
+      "summary": "Trả trực tiếp biểu thức trimBasic(text).empty().",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool isBlank(const std::string& text)"
+    },
+    {
+      "id": "function:src/domain/Validation.cpp:trimBasic@8:13",
+      "type": "function",
+      "name": "trimBasic",
+      "filePath": "src/domain/Validation.cpp",
+      "lineRange": [
+        8,
+        13
+      ],
+      "summary": "trimBasic cắt space/tab ở hai đầu, isBlank kiểm kết quả rỗng. validUtf8 duyệt byte, kiểm byte đầu và byte tiếp, bác mã hóa thừa, surrogate, giá trị ngoài Unicode và BOM nhúng. validateTxtField kiểm kích thước, trường bắt buộc, dấu phân cách, ký tự xuống dòng, NUL và UTF-8. validateTxtRecord cộng độ dài cột và dấu phân cách, giới hạn 16.384 byte. validatePositive yêu cầu số dương.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string trimBasic(const std::string& text)"
+    },
+    {
+      "id": "function:src/domain/Validation.cpp:validUtf8@15:6",
+      "type": "function",
+      "name": "validUtf8",
+      "filePath": "src/domain/Validation.cpp",
+      "lineRange": [
+        15,
+        41
+      ],
+      "summary": "trimBasic cắt space/tab ở hai đầu, isBlank kiểm kết quả rỗng. validUtf8 duyệt byte, kiểm byte đầu và byte tiếp, bác mã hóa thừa, surrogate, giá trị ngoài Unicode và BOM nhúng. validateTxtField kiểm kích thước, trường bắt buộc, dấu phân cách, ký tự xuống dòng, NUL và UTF-8. validateTxtRecord cộng độ dài cột và dấu phân cách, giới hạn 16.384 byte. validatePositive yêu cầu số dương.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool validUtf8(const std::string& text)"
+    },
+    {
+      "id": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "function",
+      "name": "validateTxtField",
+      "filePath": "src/domain/Validation.cpp",
+      "lineRange": [
+        43,
+        48
+      ],
+      "summary": "trimBasic cắt space/tab ở hai đầu, isBlank kiểm kết quả rỗng. validUtf8 duyệt byte, kiểm byte đầu và byte tiếp, bác mã hóa thừa, surrogate, giá trị ngoài Unicode và BOM nhúng. validateTxtField kiểm kích thước, trường bắt buộc, dấu phân cách, ký tự xuống dòng, NUL và UTF-8. validateTxtRecord cộng độ dài cột và dấu phân cách, giới hạn 16.384 byte. validatePositive yêu cầu số dương.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void validateTxtField(const std::string& text, const char* field, bool required)"
+    },
+    {
+      "id": "function:src/domain/Validation.cpp:validateTxtRecord@50:6",
+      "type": "function",
+      "name": "validateTxtRecord",
+      "filePath": "src/domain/Validation.cpp",
+      "lineRange": [
+        50,
+        58
+      ],
+      "summary": "trimBasic cắt space/tab ở hai đầu, isBlank kiểm kết quả rỗng. validUtf8 duyệt byte, kiểm byte đầu và byte tiếp, bác mã hóa thừa, surrogate, giá trị ngoài Unicode và BOM nhúng. validateTxtField kiểm kích thước, trường bắt buộc, dấu phân cách, ký tự xuống dòng, NUL và UTF-8. validateTxtRecord cộng độ dài cột và dấu phân cách, giới hạn 16.384 byte. validatePositive yêu cầu số dương.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void validateTxtRecord(std::initializer_list<std::string> fields)"
+    },
+    {
+      "id": "function:src/domain/Validation.cpp:validatePositive@60:6",
+      "type": "function",
+      "name": "validatePositive",
+      "filePath": "src/domain/Validation.cpp",
+      "lineRange": [
+        60,
+        64
+      ],
+      "summary": "trimBasic cắt space/tab ở hai đầu, isBlank kiểm kết quả rỗng. validUtf8 duyệt byte, kiểm byte đầu và byte tiếp, bác mã hóa thừa, surrogate, giá trị ngoài Unicode và BOM nhúng. validateTxtField kiểm kích thước, trường bắt buộc, dấu phân cách, ký tự xuống dòng, NUL và UTF-8. validateTxtRecord cộng độ dài cột và dấu phân cách, giới hạn 16.384 byte. validatePositive yêu cầu số dương.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void validatePositive(int value, const char* field)"
+    },
+    {
+      "id": "file:src/domain/Validation.h",
+      "type": "file",
+      "name": "Validation.h",
+      "filePath": "src/domain/Validation.h",
+      "summary": "Khai báo isBlank, trimBasic, validUtf8, validateTxtField, validateTxtRecord, validatePositive và nhập giới hạn dùng chung từ API. Cùng một quy tắc được gọi từ constructor miền và đọc TXT.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/domain/Validation.h:isBlank@6:6",
+      "type": "function",
+      "name": "isBlank",
+      "filePath": "src/domain/Validation.h",
+      "lineRange": [
+        6,
+        6
+      ],
+      "summary": "Khai báo isBlank, trimBasic, validUtf8, validateTxtField, validateTxtRecord, validatePositive và nhập giới hạn dùng chung từ API. Cùng một quy tắc được gọi từ constructor miền và đọc TXT.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool isBlank(const std::string& text)"
+    },
+    {
+      "id": "function:src/domain/Validation.h:trimBasic@7:13",
+      "type": "function",
+      "name": "trimBasic",
+      "filePath": "src/domain/Validation.h",
+      "lineRange": [
+        7,
+        7
+      ],
+      "summary": "Khai báo isBlank, trimBasic, validUtf8, validateTxtField, validateTxtRecord, validatePositive và nhập giới hạn dùng chung từ API. Cùng một quy tắc được gọi từ constructor miền và đọc TXT.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string trimBasic(const std::string& text)"
+    },
+    {
+      "id": "function:src/domain/Validation.h:validUtf8@8:6",
+      "type": "function",
+      "name": "validUtf8",
+      "filePath": "src/domain/Validation.h",
+      "lineRange": [
+        8,
+        8
+      ],
+      "summary": "Khai báo isBlank, trimBasic, validUtf8, validateTxtField, validateTxtRecord, validatePositive và nhập giới hạn dùng chung từ API. Cùng một quy tắc được gọi từ constructor miền và đọc TXT.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool validUtf8(const std::string& text)"
+    },
+    {
+      "id": "function:src/domain/Validation.h:validateTxtField@9:6",
+      "type": "function",
+      "name": "validateTxtField",
+      "filePath": "src/domain/Validation.h",
+      "lineRange": [
+        9,
+        9
+      ],
+      "summary": "Khai báo isBlank, trimBasic, validUtf8, validateTxtField, validateTxtRecord, validatePositive và nhập giới hạn dùng chung từ API. Cùng một quy tắc được gọi từ constructor miền và đọc TXT.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void validateTxtField(const std::string& text, const char* field, bool required = true)"
+    },
+    {
+      "id": "function:src/domain/Validation.h:validateTxtRecord@10:6",
+      "type": "function",
+      "name": "validateTxtRecord",
+      "filePath": "src/domain/Validation.h",
+      "lineRange": [
+        10,
+        10
+      ],
+      "summary": "Khai báo isBlank, trimBasic, validUtf8, validateTxtField, validateTxtRecord, validatePositive và nhập giới hạn dùng chung từ API. Cùng một quy tắc được gọi từ constructor miền và đọc TXT.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void validateTxtRecord(std::initializer_list<std::string> fields)"
+    },
+    {
+      "id": "function:src/domain/Validation.h:validatePositive@11:6",
+      "type": "function",
+      "name": "validatePositive",
+      "filePath": "src/domain/Validation.h",
+      "lineRange": [
+        11,
+        11
+      ],
+      "summary": "Khai báo isBlank, trimBasic, validUtf8, validateTxtField, validateTxtRecord, validatePositive và nhập giới hạn dùng chung từ API. Cùng một quy tắc được gọi từ constructor miền và đọc TXT.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void validatePositive(int value, const char* field)"
+    },
+    {
+      "id": "file:src/domain/level.cpp",
+      "type": "file",
+      "name": "level.cpp",
+      "filePath": "src/domain/level.cpp",
+      "summary": "Constructor Level kiểm trường bắt buộc và thứ tự dương, đổi chữ ASCII trong category sang in hoa rồi kiểm kích thước bản ghi. getId, getCategory, getName, getOrder, getDescription trả các thuộc tính tương ứng. getOrder được dùng trong sắp xếp kết quả.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/domain/level.cpp:Level::Level@7:1",
+      "type": "function",
+      "name": "Level::Level",
+      "filePath": "src/domain/level.cpp",
+      "lineRange": [
+        7,
+        25
+      ],
+      "summary": "Constructor Level kiểm trường bắt buộc và thứ tự dương, đổi chữ ASCII trong category sang in hoa rồi kiểm kích thước bản ghi. getId, getCategory, getName, getOrder, getDescription trả các thuộc tính tương ứng. getOrder được dùng trong sắp xếp kết quả.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Level::Level( const LevelId& id, std::string category, std::string name, int order, std::string description)"
+    },
+    {
+      "id": "function:src/domain/level.cpp:Level::getId@26:16",
+      "type": "function",
+      "name": "Level::getId",
+      "filePath": "src/domain/level.cpp",
+      "lineRange": [
+        26,
+        28
+      ],
+      "summary": "Trả trực tiếp biểu thức id_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "LevelId & Level::getId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/level.cpp:Level::getCategory@29:20",
+      "type": "function",
+      "name": "Level::getCategory",
+      "filePath": "src/domain/level.cpp",
+      "lineRange": [
+        29,
+        31
+      ],
+      "summary": "Trả trực tiếp biểu thức category_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Level::getCategory() const noexcept"
+    },
+    {
+      "id": "function:src/domain/level.cpp:Level::getName@32:20",
+      "type": "function",
+      "name": "Level::getName",
+      "filePath": "src/domain/level.cpp",
+      "lineRange": [
+        32,
+        34
+      ],
+      "summary": "Trả trực tiếp biểu thức name_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Level::getName() const noexcept"
+    },
+    {
+      "id": "function:src/domain/level.cpp:Level::getOrder@35:5",
+      "type": "function",
+      "name": "Level::getOrder",
+      "filePath": "src/domain/level.cpp",
+      "lineRange": [
+        35,
+        37
+      ],
+      "summary": "Trả trực tiếp biểu thức order_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int Level::getOrder() const noexcept"
+    },
+    {
+      "id": "function:src/domain/level.cpp:Level::getDescription@38:20",
+      "type": "function",
+      "name": "Level::getDescription",
+      "filePath": "src/domain/level.cpp",
+      "lineRange": [
+        38,
+        40
+      ],
+      "summary": "Trả trực tiếp biểu thức description_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & Level::getDescription() const noexcept"
+    },
+    {
+      "id": "file:src/domain/search_his.cpp",
+      "type": "file",
+      "name": "search_his.cpp",
+      "filePath": "src/domain/search_his.cpp",
+      "summary": "Overload SearchHistory(query) ủy quyền cho overload SearchHistory(options) rồi hạ hasOptions_. Overload nhận options kiểm query, UTC và miền hợp lệ của chế độ/bộ lọc/sắp xếp. getId và getUserId đọc ID lịch sử và chủ sở hữu. getQuery trích query từ options, getOptions trả cả options, hasSearchOptions đọc cờ định dạng và getSearchedAt trả thời điểm tìm.",
+      "tags": [],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/domain/search_his.cpp:SearchHistory::SearchHistory@7:1",
+      "type": "function",
+      "name": "SearchHistory::SearchHistory",
+      "filePath": "src/domain/search_his.cpp",
+      "lineRange": [
+        7,
+        11
+      ],
+      "summary": "Overload SearchHistory(query) ủy quyền cho overload SearchHistory(options) rồi hạ hasOptions_. Overload nhận options kiểm query, UTC và miền hợp lệ của chế độ/bộ lọc/sắp xếp. getId và getUserId đọc ID lịch sử và chủ sở hữu. getQuery trích query từ options, getOptions trả cả options, hasSearchOptions đọc cờ định dạng và getSearchedAt trả thời điểm tìm.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "SearchHistory::SearchHistory(HistoryId id, UserId userId, std::string query, std::string searchedAt)"
+    },
+    {
+      "id": "function:src/domain/search_his.cpp:SearchHistory::SearchHistory@13:1",
+      "type": "function",
+      "name": "SearchHistory::SearchHistory",
+      "filePath": "src/domain/search_his.cpp",
+      "lineRange": [
+        13,
+        26
+      ],
+      "summary": "Overload SearchHistory(query) ủy quyền cho overload SearchHistory(options) rồi hạ hasOptions_. Overload nhận options kiểm query, UTC và miền hợp lệ của chế độ/bộ lọc/sắp xếp. getId và getUserId đọc ID lịch sử và chủ sở hữu. getQuery trích query từ options, getOptions trả cả options, hasSearchOptions đọc cờ định dạng và getSearchedAt trả thời điểm tìm.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "SearchHistory::SearchHistory(HistoryId id, UserId userId, SearchOptions options, std::string searchedAt)"
+    },
+    {
+      "id": "function:src/domain/search_his.cpp:SearchHistory::getId@28:18",
+      "type": "function",
+      "name": "SearchHistory::getId",
+      "filePath": "src/domain/search_his.cpp",
+      "lineRange": [
+        28,
+        30
+      ],
+      "summary": "Trả trực tiếp biểu thức id_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "HistoryId & SearchHistory::getId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/search_his.cpp:SearchHistory::getUserId@31:15",
+      "type": "function",
+      "name": "SearchHistory::getUserId",
+      "filePath": "src/domain/search_his.cpp",
+      "lineRange": [
+        31,
+        33
+      ],
+      "summary": "Trả trực tiếp biểu thức userId_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "UserId & SearchHistory::getUserId() const noexcept"
+    },
+    {
+      "id": "function:src/domain/search_his.cpp:SearchHistory::getQuery@34:20",
+      "type": "function",
+      "name": "SearchHistory::getQuery",
+      "filePath": "src/domain/search_his.cpp",
+      "lineRange": [
+        34,
+        36
+      ],
+      "summary": "Trả trực tiếp biểu thức options_.query.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & SearchHistory::getQuery() const noexcept"
+    },
+    {
+      "id": "function:src/domain/search_his.cpp:SearchHistory::getOptions@37:22",
+      "type": "function",
+      "name": "SearchHistory::getOptions",
+      "filePath": "src/domain/search_his.cpp",
+      "lineRange": [
+        37,
+        39
+      ],
+      "summary": "Trả trực tiếp biểu thức options_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "SearchOptions & SearchHistory::getOptions() const noexcept"
+    },
+    {
+      "id": "function:src/domain/search_his.cpp:SearchHistory::hasSearchOptions@40:6",
+      "type": "function",
+      "name": "SearchHistory::hasSearchOptions",
+      "filePath": "src/domain/search_his.cpp",
+      "lineRange": [
+        40,
+        42
+      ],
+      "summary": "Trả trực tiếp biểu thức hasOptions_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "bool SearchHistory::hasSearchOptions() const noexcept"
+    },
+    {
+      "id": "function:src/domain/search_his.cpp:SearchHistory::getSearchedAt@43:20",
+      "type": "function",
+      "name": "SearchHistory::getSearchedAt",
+      "filePath": "src/domain/search_his.cpp",
+      "lineRange": [
+        43,
+        45
+      ],
+      "summary": "Trả trực tiếp biểu thức searchedAt_.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string & SearchHistory::getSearchedAt() const noexcept"
+    },
+    {
+      "id": "file:tests/test_storage.cpp",
+      "type": "file",
+      "name": "test_storage.cpp",
+      "filePath": "tests/test_storage.cpp",
+      "summary": "File liên kết fixture, lớp kiểm tra dữ liệu, thời gian và tiện ích theo dõi đổi file. Phần fault injection cấp hệ điều hành dành cho nền tảng có RLIMIT_FSIZE.",
+      "tags": [],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:tests/test_storage.cpp:malformedTests@12:6",
+      "type": "function",
+      "name": "malformedTests",
+      "filePath": "tests/test_storage.cpp",
+      "lineRange": [
+        12,
+        69
+      ],
+      "summary": "main chạy malformedTests → roundTripTests → writerFailureTests, bắt ngoại lệ và trả 1.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void malformedTests()"
+    },
+    {
+      "id": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "type": "function",
+      "name": "roundTripTests",
+      "filePath": "tests/test_storage.cpp",
+      "lineRange": [
+        71,
+        119
+      ],
+      "summary": "main chạy malformedTests → roundTripTests → writerFailureTests, bắt ngoại lệ và trả 1.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void roundTripTests()"
+    },
+    {
+      "id": "function:tests/test_storage.cpp:writerFailureTests@121:6",
+      "type": "function",
+      "name": "writerFailureTests",
+      "filePath": "tests/test_storage.cpp",
+      "lineRange": [
+        121,
+        176
+      ],
+      "summary": "main chạy malformedTests → roundTripTests → writerFailureTests, bắt ngoại lệ và trả 1.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void writerFailureTests()"
+    },
+    {
+      "id": "class:tests/test_storage.cpp:FileLimit@141:0",
+      "type": "class",
+      "name": "FileLimit",
+      "filePath": "tests/test_storage.cpp",
+      "lineRange": [
+        141,
+        156
+      ],
+      "summary": "writerFailureTests mô phỏng staging không mở được, đích thay thế sai loại và lỗi flush. FileLimit là guard cục bộ lưu rồi khôi phục giới hạn kích thước file và signal handler trên POSIX. ReplacedFiles::names kiểm tra sự cố trước rename giữ các file gốc, còn ghi quá giới hạn 32 MiB bị từ chối trước khi xuất gói.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct FileLimit"
+    },
+    {
+      "id": "function:tests/test_storage.cpp:FileLimit::FileLimit@144:13",
+      "type": "function",
+      "name": "FileLimit::FileLimit",
+      "filePath": "tests/test_storage.cpp",
+      "lineRange": [
+        144,
+        154
+      ],
+      "summary": "writerFailureTests mô phỏng staging không mở được, đích thay thế sai loại và lỗi flush. FileLimit là guard cục bộ lưu rồi khôi phục giới hạn kích thước file và signal handler trên POSIX. ReplacedFiles::names kiểm tra sự cố trước rename giữ các file gốc, còn ghi quá giới hạn 32 MiB bị từ chối trước khi xuất gói.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "FileLimit()"
+    },
+    {
+      "id": "function:tests/test_storage.cpp:FileLimit::~FileLimit@155:13",
+      "type": "function",
+      "name": "FileLimit::~FileLimit",
+      "filePath": "tests/test_storage.cpp",
+      "lineRange": [
+        155,
+        155
+      ],
+      "summary": "Phần cài đặt tại dòng nguồn.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "~FileLimit()"
+    },
+    {
+      "id": "function:tests/test_storage.cpp:main@177:5",
+      "type": "function",
+      "name": "main",
+      "filePath": "tests/test_storage.cpp",
+      "lineRange": [
+        177,
+        180
+      ],
+      "summary": "main chạy malformedTests → roundTripTests → writerFailureTests, bắt ngoại lệ và trả 1.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "int main()"
+    }
+  ],
+  "edges": [
+    {
+      "source": "function:src/domain/Validation.h:trimBasic@7:13",
+      "target": "function:src/domain/Validation.cpp:trimBasic@8:13",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/Validation.h",
+      "target": "function:src/domain/Validation.h:validUtf8@8:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/Validation.h:validUtf8@8:6",
+      "target": "function:src/domain/Validation.cpp:validUtf8@15:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/Validation.h",
+      "target": "function:src/domain/Validation.h:validateTxtField@9:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/Validation.h:validateTxtField@9:6",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/Validation.h",
+      "target": "function:src/domain/Validation.h:validateTxtRecord@10:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/Validation.h:validateTxtRecord@10:6",
+      "target": "function:src/domain/Validation.cpp:validateTxtRecord@50:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/Validation.h",
+      "target": "function:src/domain/Validation.h:validatePositive@11:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/Validation.h:validatePositive@11:6",
+      "target": "function:src/domain/Validation.cpp:validatePositive@60:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/level.cpp",
+      "target": "file:include/pbl2/domain/level.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/level.cpp",
+      "target": "file:src/domain/Validation.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/level.cpp",
+      "target": "function:src/domain/level.cpp:Level::Level@7:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/level.cpp:Level::Level@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 14.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/level.cpp:Level::Level@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 15.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/level.cpp:Level::Level@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 16.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/level.cpp:Level::Level@7:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtRecord@50:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtRecord tại dòng 24.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/level.cpp",
+      "target": "function:src/domain/level.cpp:Level::getId@26:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/level.cpp",
+      "target": "function:src/domain/level.cpp:Level::getCategory@29:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/level.cpp",
+      "target": "function:src/domain/level.cpp:Level::getName@32:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/level.cpp",
+      "target": "function:src/domain/level.cpp:Level::getOrder@35:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/level.cpp",
+      "target": "function:src/domain/level.cpp:Level::getDescription@38:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "file:include/pbl2/domain/search_his.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "file:src/domain/Time.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "file:src/domain/Validation.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::SearchHistory@7:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::SearchHistory@13:1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:src/domain/search_his.cpp:SearchHistory::SearchHistory@13:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 18.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/search_his.cpp:SearchHistory::SearchHistory@13:1",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 19.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/domain/search_his.cpp:SearchHistory::SearchHistory@13:1",
+      "target": "function:src/domain/Time.cpp:validUtcTimestamp@21:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validUtcTimestamp tại dòng 20.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::getId@28:18",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::getUserId@31:15",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::getQuery@34:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::getOptions@37:22",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::hasSearchOptions@40:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/domain/search_his.cpp",
+      "target": "function:src/domain/search_his.cpp:SearchHistory::getSearchedAt@43:20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_storage.cpp",
+      "target": "file:src/domain/Time.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/test_storage.cpp",
+      "target": "file:src/domain/Validation.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:tests/test_storage.cpp",
+      "target": "function:tests/test_storage.cpp:malformedTests@12:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_storage.cpp",
+      "target": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "target": "function:src/domain/Time.cpp:validUtcTimestamp@21:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validUtcTimestamp tại dòng 107.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "target": "function:src/domain/Time.cpp:validUtcTimestamp@21:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validUtcTimestamp tại dòng 108.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "target": "function:src/domain/Time.cpp:validUtcTimestamp@21:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validUtcTimestamp tại dòng 109.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "target": "function:src/domain/Time.cpp:validUtcTimestamp@21:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validUtcTimestamp tại dòng 110.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "target": "function:src/domain/Time.cpp:utcNow@7:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi utcNow tại dòng 110.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 117.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "target": "function:src/domain/Validation.cpp:validateTxtField@43:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi validateTxtField tại dòng 118.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:tests/test_storage.cpp",
+      "target": "function:tests/test_storage.cpp:writerFailureTests@121:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_storage.cpp",
+      "target": "class:tests/test_storage.cpp:FileLimit@141:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/test_storage.cpp:FileLimit@141:0",
+      "target": "function:tests/test_storage.cpp:FileLimit::FileLimit@144:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:tests/test_storage.cpp:FileLimit@141:0",
+      "target": "function:tests/test_storage.cpp:FileLimit::~FileLimit@155:13",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:tests/test_storage.cpp",
+      "target": "function:tests/test_storage.cpp:main@177:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:tests/test_storage.cpp:main@177:5",
+      "target": "function:tests/test_storage.cpp:malformedTests@12:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi malformedTests tại dòng 178.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage.cpp:main@177:5",
+      "target": "function:tests/test_storage.cpp:roundTripTests@71:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi roundTripTests tại dòng 178.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_storage.cpp:main@177:5",
+      "target": "function:tests/test_storage.cpp:writerFailureTests@121:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi writerFailureTests tại dòng 178.",
+      "weight": 0.8
+    }
+  ]
+}

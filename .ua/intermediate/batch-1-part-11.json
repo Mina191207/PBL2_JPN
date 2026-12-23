@@ -1,0 +1,1180 @@
+{
+  "nodes": [
+    {
+      "id": "function:apps/raylib/screens/StudyScreen.cpp:partOfSpeechLabel@102:13",
+      "type": "function",
+      "name": "partOfSpeechLabel",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        102,
+        112
+      ],
+      "summary": "partOfSpeechLabel đổi enum thành nhãn từ loại. addReviewField chỉ thêm trường có nội dung. ReviewDisplayDetails giữ nhãn/giá trị và ví dụ. reviewDisplayDetails dựng chi tiết từ variant nếu có hoặc tách nhãn và dòng trong mặt sau thẻ. reviewDetailsViewport, reviewFieldRowHeights và reviewDetailsContentHeight tính vùng, độ cao từng hàng hai cột và chiều cao phần ví dụ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::string partOfSpeechLabel(PartOfSpeech value)"
+    },
+    {
+      "id": "function:apps/raylib/screens/StudyScreen.cpp:addReviewField@114:6",
+      "type": "function",
+      "name": "addReviewField",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        114,
+        117
+      ],
+      "summary": "partOfSpeechLabel đổi enum thành nhãn từ loại. addReviewField chỉ thêm trường có nội dung. ReviewDisplayDetails giữ nhãn/giá trị và ví dụ. reviewDisplayDetails dựng chi tiết từ variant nếu có hoặc tách nhãn và dòng trong mặt sau thẻ. reviewDetailsViewport, reviewFieldRowHeights và reviewDetailsContentHeight tính vùng, độ cao từng hàng hai cột và chiều cao phần ví dụ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void addReviewField(std::vector<std::pair<std::string, std::string>>& fields, const std::string& label, const std::string& value)"
+    },
+    {
+      "id": "class:apps/raylib/screens/StudyScreen.cpp:ReviewDisplayDetails@119:0",
+      "type": "class",
+      "name": "ReviewDisplayDetails",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        119,
+        123
+      ],
+      "summary": "partOfSpeechLabel đổi enum thành nhãn từ loại. addReviewField chỉ thêm trường có nội dung. ReviewDisplayDetails giữ nhãn/giá trị và ví dụ. reviewDisplayDetails dựng chi tiết từ variant nếu có hoặc tách nhãn và dòng trong mặt sau thẻ. reviewDetailsViewport, reviewFieldRowHeights và reviewDetailsContentHeight tính vùng, độ cao từng hàng hai cột và chiều cao phần ví dụ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "struct ReviewDisplayDetails"
+    },
+    {
+      "id": "function:apps/raylib/screens/StudyScreen.cpp:reviewDisplayDetails@125:22",
+      "type": "function",
+      "name": "reviewDisplayDetails",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        125,
+        167
+      ],
+      "summary": "partOfSpeechLabel đổi enum thành nhãn từ loại. addReviewField chỉ thêm trường có nội dung. ReviewDisplayDetails giữ nhãn/giá trị và ví dụ. reviewDisplayDetails dựng chi tiết từ variant nếu có hoặc tách nhãn và dòng trong mặt sau thẻ. reviewDetailsViewport, reviewFieldRowHeights và reviewDetailsContentHeight tính vùng, độ cao từng hàng hai cột và chiều cao phần ví dụ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "ReviewDisplayDetails reviewDisplayDetails(const BackendActivityState& activity, const ReviewView& card)"
+    },
+    {
+      "id": "class:apps/raylib/screens/StudyScreen.cpp:T@130:0",
+      "type": "class",
+      "name": "T",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        130,
+        130
+      ],
+      "summary": "Bí danh cho kiểu C++ đã khai báo.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "using T = std::decay_t<decltype(resource)>;"
+    },
+    {
+      "id": "function:apps/raylib/screens/StudyScreen.cpp:reviewDetailsViewport@169:11",
+      "type": "function",
+      "name": "reviewDetailsViewport",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        169,
+        173
+      ],
+      "summary": "partOfSpeechLabel đổi enum thành nhãn từ loại. addReviewField chỉ thêm trường có nội dung. ReviewDisplayDetails giữ nhãn/giá trị và ví dụ. reviewDisplayDetails dựng chi tiết từ variant nếu có hoặc tách nhãn và dòng trong mặt sau thẻ. reviewDetailsViewport, reviewFieldRowHeights và reviewDetailsContentHeight tính vùng, độ cao từng hàng hai cột và chiều cao phần ví dụ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "Rectangle reviewDetailsViewport(Rectangle list)"
+    },
+    {
+      "id": "function:apps/raylib/screens/StudyScreen.cpp:reviewFieldRowHeights@175:20",
+      "type": "function",
+      "name": "reviewFieldRowHeights",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        175,
+        184
+      ],
+      "summary": "partOfSpeechLabel đổi enum thành nhãn từ loại. addReviewField chỉ thêm trường có nội dung. ReviewDisplayDetails giữ nhãn/giá trị và ví dụ. reviewDisplayDetails dựng chi tiết từ variant nếu có hoặc tách nhãn và dòng trong mặt sau thẻ. reviewDetailsViewport, reviewFieldRowHeights và reviewDetailsContentHeight tính vùng, độ cao từng hàng hai cột và chiều cao phần ví dụ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "std::vector<float> reviewFieldRowHeights(const ReviewDisplayDetails& details, float width)"
+    },
+    {
+      "id": "function:apps/raylib/screens/StudyScreen.cpp:reviewDetailsContentHeight@186:7",
+      "type": "function",
+      "name": "reviewDetailsContentHeight",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        186,
+        196
+      ],
+      "summary": "partOfSpeechLabel đổi enum thành nhãn từ loại. addReviewField chỉ thêm trường có nội dung. ReviewDisplayDetails giữ nhãn/giá trị và ví dụ. reviewDisplayDetails dựng chi tiết từ variant nếu có hoặc tách nhãn và dòng trong mặt sau thẻ. reviewDetailsViewport, reviewFieldRowHeights và reviewDetailsContentHeight tính vùng, độ cao từng hàng hai cột và chiều cao phần ví dụ.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "float reviewDetailsContentHeight(const ReviewDisplayDetails& details, float width)"
+    },
+    {
+      "id": "function:apps/raylib/screens/StudyScreen.cpp:BackendScreen::reviewTurnProgress@200:7",
+      "type": "function",
+      "name": "BackendScreen::reviewTurnProgress",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        200,
+        203
+      ],
+      "summary": "Trả trực tiếp biểu thức reviewTurnedAt_ < 0 || !UITheme::motionEnabled() ? 1.0f : std::clamp(static_cast<float>((GetTime() - reviewTurnedAt_) / 0.42), 0.0f, 1.0f).",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "float BackendScreen::reviewTurnProgress() const"
+    },
+    {
+      "id": "function:apps/raylib/screens/StudyScreen.cpp:BackendScreen::addStudyControls@205:6",
+      "type": "function",
+      "name": "BackendScreen::addStudyControls",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        205,
+        234
+      ],
+      "summary": "BackendScreen::reviewTurnProgress tính tiến độ lật theo thời gian và tùy chọn motion. addStudyControls nối focus cho các thao tác đang khả dụng qua lambda add. updateReview điều chỉnh cuộn mặt sau và phát bắt đầu, lật, đánh giá hoặc dừng khi đủ điều kiện.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void BackendScreen::addStudyControls(std::vector<int>& order, Section section, const BackendActivityState& activity) const"
+    },
+    {
+      "id": "function:apps/raylib/screens/StudyScreen.cpp:add@206:16",
+      "type": "function",
+      "name": "add",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        206,
+        206
+      ],
+      "summary": "BackendScreen::reviewTurnProgress tính tiến độ lật theo thời gian và tùy chọn motion. addStudyControls nối focus cho các thao tác đang khả dụng qua lambda add. updateReview điều chỉnh cuộn mặt sau và phát bắt đầu, lật, đánh giá hoặc dừng khi đủ điều kiện.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "(Event event)"
+    },
+    {
+      "id": "function:apps/raylib/screens/StudyScreen.cpp:BackendScreen::updateReview@236:20",
+      "type": "function",
+      "name": "BackendScreen::updateReview",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        236,
+        259
+      ],
+      "summary": "BackendScreen::reviewTurnProgress tính tiến độ lật theo thời gian và tùy chọn motion. addStudyControls nối focus cho các thao tác đang khả dụng qua lambda add. updateReview điều chỉnh cuộn mặt sau và phát bắt đầu, lật, đánh giá hoặc dừng khi đủ điều kiện.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "BackendScreenEvent BackendScreen::updateReview(Rectangle list, float x, float y, const BackendActivityState& activity)"
+    },
+    {
+      "id": "function:apps/raylib/screens/StudyScreen.cpp:BackendScreen::revealQuizOption@261:6",
+      "type": "function",
+      "name": "BackendScreen::revealQuizOption",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        261,
+        273
+      ],
+      "summary": "revealQuizOption đưa đáp án đang focus vào viewport. updateQuiz chọn cấp trước phiên, giữ chỉ số và cuộn câu, phát đáp án A–D, chuyển câu trước/sau, xác nhận khi vẫn còn bỏ trống, phát nộp, làm lại hoặc dừng. drawQuizPage vẽ pha chọn cấp, câu hỏi đang làm hoặc thẻ kết quả. Lambda head vẽ nền thanh điểm. drawReviewPage vẽ thẻ với mặt trước/sau, tiến độ hoặc trạng thái kết thúc. drawStudyActions vẽ nhóm nút cùng các điều kiện kích hoạt tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void BackendScreen::revealQuizOption(Rectangle list, const BackendActivityState& activity)"
+    },
+    {
+      "id": "function:apps/raylib/screens/StudyScreen.cpp:BackendScreen::updateQuiz@275:20",
+      "type": "function",
+      "name": "BackendScreen::updateQuiz",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        275,
+        353
+      ],
+      "summary": "revealQuizOption đưa đáp án đang focus vào viewport. updateQuiz chọn cấp trước phiên, giữ chỉ số và cuộn câu, phát đáp án A–D, chuyển câu trước/sau, xác nhận khi vẫn còn bỏ trống, phát nộp, làm lại hoặc dừng. drawQuizPage vẽ pha chọn cấp, câu hỏi đang làm hoặc thẻ kết quả. Lambda head vẽ nền thanh điểm. drawReviewPage vẽ thẻ với mặt trước/sau, tiến độ hoặc trạng thái kết thúc. drawStudyActions vẽ nhóm nút cùng các điều kiện kích hoạt tương ứng.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "BackendScreenEvent BackendScreen::updateQuiz(Rectangle list, float x, float y, const BackendActivityState& activity)"
+    },
+    {
+      "id": "function:apps/raylib/screens/StudyScreen.cpp:BackendScreen::drawReviewPage@355:6",
+      "type": "function",
+      "name": "BackendScreen::drawReviewPage",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        355,
+        483
+      ],
+      "summary": "revealQuizOption đưa đáp án đang focus vào viewport. updateQuiz chọn cấp trước phiên, giữ chỉ số và cuộn câu, phát đáp án A–D, chuyển câu trước/sau, xác nhận khi vẫn còn bỏ trống, phát nộp, làm lại hoặc dừng. drawQuizPage vẽ pha chọn cấp, câu hỏi đang làm hoặc thẻ kết quả. Lambda head vẽ nền thanh điểm. drawReviewPage vẽ thẻ với mặt trước/sau, tiến độ hoặc trạng thái kết thúc. drawStudyActions vẽ nhóm nút cùng các điều kiện kích hoạt tương ứng.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void BackendScreen::drawReviewPage(Rectangle list, const BackendActivityState& activity, float scrollOffset) const"
+    },
+    {
+      "id": "function:apps/raylib/screens/StudyScreen.cpp:BackendScreen::drawQuizPage@485:6",
+      "type": "function",
+      "name": "BackendScreen::drawQuizPage",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        485,
+        583
+      ],
+      "summary": "revealQuizOption đưa đáp án đang focus vào viewport. updateQuiz chọn cấp trước phiên, giữ chỉ số và cuộn câu, phát đáp án A–D, chuyển câu trước/sau, xác nhận khi vẫn còn bỏ trống, phát nộp, làm lại hoặc dừng. drawQuizPage vẽ pha chọn cấp, câu hỏi đang làm hoặc thẻ kết quả. Lambda head vẽ nền thanh điểm. drawReviewPage vẽ thẻ với mặt trước/sau, tiến độ hoặc trạng thái kết thúc. drawStudyActions vẽ nhóm nút cùng các điều kiện kích hoạt tương ứng.",
+      "tags": [],
+      "complexity": "moderate",
+      "languageNotes": "void BackendScreen::drawQuizPage(Rectangle list, const BackendActivityState& activity) const"
+    },
+    {
+      "id": "function:apps/raylib/screens/StudyScreen.cpp:head@490:16",
+      "type": "function",
+      "name": "head",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        490,
+        492
+      ],
+      "summary": "revealQuizOption đưa đáp án đang focus vào viewport. updateQuiz chọn cấp trước phiên, giữ chỉ số và cuộn câu, phát đáp án A–D, chuyển câu trước/sau, xác nhận khi vẫn còn bỏ trống, phát nộp, làm lại hoặc dừng. drawQuizPage vẽ pha chọn cấp, câu hỏi đang làm hoặc thẻ kết quả. Lambda head vẽ nền thanh điểm. drawReviewPage vẽ thẻ với mặt trước/sau, tiến độ hoặc trạng thái kết thúc. drawStudyActions vẽ nhóm nút cùng các điều kiện kích hoạt tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "[]"
+    },
+    {
+      "id": "function:apps/raylib/screens/StudyScreen.cpp:BackendScreen::drawStudyActions@585:6",
+      "type": "function",
+      "name": "BackendScreen::drawStudyActions",
+      "filePath": "apps/raylib/screens/StudyScreen.cpp",
+      "lineRange": [
+        585,
+        612
+      ],
+      "summary": "revealQuizOption đưa đáp án đang focus vào viewport. updateQuiz chọn cấp trước phiên, giữ chỉ số và cuộn câu, phát đáp án A–D, chuyển câu trước/sau, xác nhận khi vẫn còn bỏ trống, phát nộp, làm lại hoặc dừng. drawQuizPage vẽ pha chọn cấp, câu hỏi đang làm hoặc thẻ kết quả. Lambda head vẽ nền thanh điểm. drawReviewPage vẽ thẻ với mặt trước/sau, tiến độ hoặc trạng thái kết thúc. drawStudyActions vẽ nhóm nút cùng các điều kiện kích hoạt tương ứng.",
+      "tags": [],
+      "complexity": "simple",
+      "languageNotes": "void BackendScreen::drawStudyActions(Section section, float x, float y, const BackendActivityState& activity) const"
+    },
+    {
+      "id": "file:include/pbl2/InputLimits.h",
+      "type": "file",
+      "name": "InputLimits.h",
+      "filePath": "include/pbl2/InputLimits.h",
+      "summary": "Hai hằng maxTxtFieldBytes (8192) và maxPasswordBytes (128) chia sẻ giới hạn theo byte nhằm đồng bộ đầu vào giữa UI, domain và lưu trữ.",
+      "tags": [],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:apps/raylib/screens/LoginScreen.cpp",
+      "target": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::update@36:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::update@36:12",
+      "target": "function:apps/raylib/UiInput.h:UiInput::tab@16:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::tab tại dòng 40.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::update@36:12",
+      "target": "function:apps/raylib/UiInput.h:UiInput::click@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::click tại dòng 45.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::update@36:12",
+      "target": "function:apps/raylib/UiInput.h:UiInput::click@12:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::click tại dòng 46.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::update@36:12",
+      "target": "function:apps/raylib/UiInput.h:UiInput::text@145:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::text tại dòng 55.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::update@36:12",
+      "target": "function:apps/raylib/UiInput.h:UiInput::password@152:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::password tại dòng 56.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::update@36:12",
+      "target": "function:apps/raylib/UiInput.h:UiInput::enter@17:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiInput::enter tại dòng 57.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::update@36:12",
+      "target": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::clearPassword@116:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi clearPassword tại dòng 60.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::update@36:12",
+      "target": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::password@19:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi password tại dòng 64.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/LoginScreen.cpp",
+      "target": "class:apps/raylib/screens/LoginScreen.cpp:Event@37:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/LoginScreen.cpp",
+      "target": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawWashi@137:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawWashi tại dòng 76.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "target": "function:apps/raylib/screens/LoginScreen.cpp:drawCover@8:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawCover tại dòng 79.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawPanel@113:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawPanel tại dòng 83.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawBrandMark@128:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawBrandMark tại dòng 84.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 85.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 88.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 89.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "target": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::password@19:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi password tại dòng 92.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawField@245:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawField tại dòng 94.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "target": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::password@19:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi password tại dòng 94.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "target": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::password@19:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi password tại dòng 95.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "target": "function:apps/raylib/Utf8.h:Utf8::countValid@90:20",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi Utf8::countValid tại dòng 98.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "target": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::password@19:24",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi password tại dòng 98.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::bannerHeight@327:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::bannerHeight tại dòng 106.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawWrapped@322:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawWrapped tại dòng 111.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/LoginScreen.cpp",
+      "target": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::clearPassword@116:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/LoginScreen.cpp",
+      "target": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::reset@123:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::reset@123:6",
+      "target": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::clearPassword@116:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi clearPassword tại dòng 124.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/LoginScreen.h",
+      "target": "file:apps/raylib/UiInput.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/screens/LoginScreen.h",
+      "target": "file:apps/raylib/UiText.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/screens/LoginScreen.h",
+      "target": "class:apps/raylib/screens/LoginScreen.h:LoginEvent@9:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/LoginScreen.h:LoginEvent@9:0",
+      "target": "class:apps/raylib/screens/LoginScreen.h:LoginEvent::Type@10:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/LoginScreen.h",
+      "target": "class:apps/raylib/screens/LoginScreen.h:LoginScreen@13:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/LoginScreen.h:LoginScreen@13:0",
+      "target": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::update@15:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::update@15:16",
+      "target": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::update@36:12",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/LoginScreen.h:LoginScreen@13:0",
+      "target": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::draw@16:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::draw@16:10",
+      "target": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::draw@73:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/LoginScreen.h:LoginScreen@13:0",
+      "target": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::clearPassword@17:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::clearPassword@17:10",
+      "target": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::clearPassword@116:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/LoginScreen.h:LoginScreen@13:0",
+      "target": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::username@18:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/LoginScreen.h:LoginScreen@13:0",
+      "target": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::password@19:24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/LoginScreen.h:LoginScreen@13:0",
+      "target": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::reset@20:10",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/LoginScreen.h:LoginScreen::reset@20:10",
+      "target": "function:apps/raylib/screens/LoginScreen.cpp:LoginScreen::reset@123:6",
+      "type": "related",
+      "direction": "forward",
+      "description": "Cài đặt tương ứng với khai báo.",
+      "weight": 0.8
+    },
+    {
+      "source": "class:apps/raylib/screens/LoginScreen.h:LoginScreen@13:0",
+      "target": "class:apps/raylib/screens/LoginScreen.h:LoginScreen::Control@25:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "file:apps/raylib/UITheme.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "file:apps/raylib/UiLayout.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "file:apps/raylib/screens/MainScreen.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:sectionBounds@18:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:sectionBounds@18:11",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::sidebarWidth@8:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::sidebarWidth tại dòng 30.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:logoutBounds@33:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:logoutBounds@33:11",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::sidebarWidth@8:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::sidebarWidth tại dòng 35.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:changePasswordBounds@38:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:changePasswordBounds@38:11",
+      "target": "function:apps/raylib/UiLayout.h:UiLayout::sidebarWidth@8:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UiLayout::sidebarWidth tại dòng 39.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:closeBounds@41:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:drawText@44:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawText@44:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 45.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:drawSectionIcon@48:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawSectionIcon@48:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:line@49:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawSectionIcon@48:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:box@52:16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "class:apps/raylib/screens/MainScreen.cpp:CalendarMonth@99:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:currentUtcMonth@101:15",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:daysInMonth@112:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:weekdaySundayFirst@118:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:calendarPreviousButton@129:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:calendarNextButton@132:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:calendarWeeks@136:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:calendarWeeks@136:5",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:weekdaySundayFirst@118:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi weekdaySundayFirst tại dòng 137.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:calendarWeeks@136:5",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:daysInMonth@112:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi daysInMonth tại dòng 137.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "class:apps/raylib/screens/MainScreen.cpp:DeskLayout@140:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:deskLayout@147:12",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:deskLayout@147:12",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:calendarWeeks@136:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi calendarWeeks tại dòng 155.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:deskAction@169:11",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "class:apps/raylib/screens/MainScreen.cpp:CalendarGrid@178:0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:apps/raylib/screens/MainScreen.cpp:CalendarGrid@178:0",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:CalendarGrid::day@181:15",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:calendarGrid@188:14",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:calendarGrid@188:14",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:calendarWeeks@136:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi calendarWeeks tại dòng 191.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:calendarGrid@188:14",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:weekdaySundayFirst@118:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi weekdaySundayFirst tại dòng 192.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:currentUtcDay@195:5",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:drawMetricRow@201:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawMetricRow@201:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:drawText@44:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawText tại dòng 204.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawMetricRow@201:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:drawText@44:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawText tại dòng 205.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawMetricRow@201:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::measureText@157:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::measureText tại dòng 205.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:drawCover@212:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawCover@212:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawTape@146:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawTape tại dòng 219.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawCover@212:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:drawText@44:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawText tại dòng 222.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawCover@212:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawBrandMark@128:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawBrandMark tại dòng 223.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawCover@212:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:deskAction@169:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi deskAction tại dòng 226.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawCover@212:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::ellipsize@304:13",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::ellipsize tại dòng 227.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawCover@212:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:drawText@44:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawText tại dòng 228.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawCover@212:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:deskAction@169:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi deskAction tại dòng 230.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawCover@212:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:deskAction@169:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi deskAction tại dòng 232.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:currentUtcMonth@101:15",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi currentUtcMonth tại dòng 239.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:deskLayout@147:12",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi deskLayout tại dòng 240.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:drawCover@212:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawCover tại dòng 241.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::bannerHeight@327:7",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::bannerHeight tại dòng 245.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:drawText@44:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawText tại dòng 259.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:drawMetricRow@201:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawMetricRow tại dòng 262.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawPanel@113:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawPanel tại dòng 278.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:drawText@44:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawText tại dòng 285.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:drawText@44:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawText tại dòng 286.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 291.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:drawText@44:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawText tại dòng 293.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:calendarPreviousButton@129:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi calendarPreviousButton tại dòng 294.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:calendarNextButton@132:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi calendarNextButton tại dòng 295.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:calendarGrid@188:14",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi calendarGrid tại dòng 297.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:drawText@44:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi drawText tại dòng 300.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::measureText@157:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::measureText tại dòng 301.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:calendarWeeks@136:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi calendarWeeks tại dòng 303.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:daysInMonth@112:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi daysInMonth tại dòng 314.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::measureText@157:5",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::measureText tại dòng 326.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawText@153:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawText tại dòng 327.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawFocus@161:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawFocus tại dòng 329.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:drawDashboard@235:6",
+      "target": "function:apps/raylib/UITheme.cpp:UITheme::drawWrapped@322:6",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi UITheme::drawWrapped tại dòng 335.",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:MainScreen::tab@342:6",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/raylib/screens/MainScreen.cpp",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:MainScreen::update@360:17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:MainScreen::update@360:17",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:closeBounds@41:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi closeBounds tại dòng 361.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:MainScreen::update@360:17",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:logoutBounds@33:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi logoutBounds tại dòng 362.",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/raylib/screens/MainScreen.cpp:MainScreen::update@360:17",
+      "target": "function:apps/raylib/screens/MainScreen.cpp:changePasswordBounds@38:11",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Điểm gọi changePasswordBounds tại dòng 363.",
+      "weight": 0.8
+    }
+  ]
+}

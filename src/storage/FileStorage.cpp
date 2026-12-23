@@ -4,6 +4,7 @@
 #include "domain/Time.h"
 #include <sodium.h>
 #include <algorithm>
+#include <charconv>
 #include <array>
 #include <filesystem>
 #include <fstream>
@@ -34,6 +35,20 @@ namespace {
 namespace fs = std::filesystem;
 using Fields = std::vector<std::string>;
 using Rows = std::map<StoreTable, std::string>;
+constexpr char reviewFile[] = "review_state.txt";
+double decimal(const std::string& field) {
+    double value{};
+    auto end = field.data()+field.size();
+    auto result = std::from_chars(field.data(),end,value);
+    if (result.ec != std::errc{} || result.ptr != end) throw std::invalid_argument("invalid decimal");
+    return value;
+}
+std::string decimal(double value) {
+    char buf[64];
+    auto result = std::to_chars(buf,buf+sizeof(buf),value,std::chars_format::general);
+    if (result.ec != std::errc{}) throw std::invalid_argument("cannot encode decimal");
+    return {buf,result.ptr};
+}
 constexpr char userFile[] = "user.txt";
 constexpr char userMarker[] = "PBL2_USERS_V2";
 constexpr char stageName[] = ".pbl2-stage";
@@ -54,6 +69,7 @@ bool emptyStore(const fs::path& root) {
 }
 
 constexpr std::array tableFiles{
+    std::pair{StoreTable::REVIEWS, reviewFile},
     std::pair{StoreTable::ALPHABET, "alphabet.txt"},
     std::pair{StoreTable::FAVORITES, "favorites.txt"},
     std::pair{StoreTable::GRAMMAR, "grammar.txt"},
@@ -749,6 +765,21 @@ bool FileStorage::loadAll(const StoreLock& lock, DataStore& out, std::string& er
                                           f[9],
                                           status);
         });
+        const auto reviewStatus = fs::symlink_status(root / reviewFile);
+        if (reviewStatus.type() != fs::file_type::not_found) {
+            if (!fs::is_regular_file(reviewStatus)) throw std::runtime_error("cannot read review_state.txt");
+            staged.rebuildIndexes();
+            readRows(root, reviewFile, 8, [&](const Fields& f) {
+                ReviewKey key{UserId(f[0]),ResourceId(f[1])};
+                Phase phase = f[2]=="Learning" ? Phase::Learning : f[2]=="Review" ? Phase::Review :
+                    f[2]=="Relearning" ? Phase::Relearning : throw std::invalid_argument("invalid phase");
+                MemoryState state{phase,f[3].empty() ? -1 : integer(f[3],0,1),
+                    decimal(f[4]),decimal(f[5]),utcSeconds(f[6]),utcSeconds(f[7])};
+                if (!FsrsScheduler::valid(state) || !staged.findUser(key.user) || !staged.findResource(key.resource))
+                    throw std::invalid_argument("invalid review state or reference");
+                if (!staged.reviews.emplace(key,state).second) throw std::invalid_argument("duplicate review key");
+            });
+        }
         readRows(root, "favorites.txt", 3, [&](const Fields& f) {
             staged.favorites.emplace_back(FavoriteId(f[0]), UserId(f[1]), ResourceId(f[2]));
         });
@@ -855,6 +886,13 @@ bool FileStorage::saveTables(const StoreLock& lock, const DataStore& data, Store
         auto rows = emptyRows(tables);
         fillPackageRows(data, rows);
         if (rows.count(StoreTable::USERS)) rows[StoreTable::USERS] = userRows(data.users);
+        if (rows.count(StoreTable::REVIEWS)) {
+            for (const auto& [key,x] : data.reviews)
+                append(rows, StoreTable::REVIEWS, {key.user.getId(),key.resource.getId(),
+                    x.phase == Phase::Review ? "Review" : x.phase == Phase::Learning ? "Learning" : "Relearning",
+                    x.step < 0 ? "" : std::to_string(x.step),decimal(x.difficulty),decimal(x.stability),
+                    utcText(x.last),utcText(x.due)});
+        }
         if (rows.count(StoreTable::FAVORITES)) {
             for (const auto& item : data.favorites)
                 append(rows, StoreTable::FAVORITES,

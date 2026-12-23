@@ -15,6 +15,18 @@
 #include <unordered_map>
 #include <vector>
 
+#include "domain/FsrsScheduler.h"
+#include <map>
+#include <tuple>
+
+struct ReviewKey {
+    UserId user;
+    ResourceId resource;
+    bool operator<(const ReviewKey& b) const {
+        return std::tie(user.getId(),resource.getId()) < std::tie(b.user.getId(),b.resource.getId());
+    }
+};
+
 struct ResourceLocation {
     ResourceType type;
     std::size_t index;
@@ -25,7 +37,8 @@ enum class StoreTable : unsigned {
     RESOURCES = 1 << 4, QUESTIONS = 1 << 5, ATTEMPTS = 1 << 6, LEVELS = 1 << 7,
     HISTORY = 1 << 8, USERS = 1 << 9, VOCABULARY = 1 << 10,
     PACKAGE = GRAMMAR | KANJI | RESOURCES | LEVELS | VOCABULARY,
-    ALL = (1 << 11) - 1
+    REVIEWS = 1 << 11,
+    ALL = (1 << 12) - 1
 };
 constexpr StoreTable operator|(StoreTable a, StoreTable b) noexcept {
     return static_cast<StoreTable>(static_cast<unsigned>(a) | static_cast<unsigned>(b));
@@ -45,6 +58,7 @@ class DataStore {
     std::vector<Kanji> kanjis;
     std::vector<Level> levels;
     std::vector<User> users;
+    std::map<ReviewKey,MemoryState> reviews;
     std::vector<Favorite> favorites;
     DoublyLinkedList<SearchHistory> histories;
     std::vector<AlphabetEntry> alphabet;

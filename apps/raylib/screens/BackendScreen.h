@@ -36,12 +36,16 @@ struct BackendActivityState {
     std::vector<QuizAnswerDetail> quizAnswers;
     std::optional<ReviewState> review;
     std::optional<ResourceDetail> reviewResource;
+    ReviewSummary summary{};
+    bool scheduled = true; // Session preference, reset on sign-out.
     bool reviewStopped = false;
 };
 FormFields adminFormFields(Section section);
 
 struct BackendScreenEvent {
     enum class Type { NONE, REFRESH, REQUEST_CLEAR_HISTORY, CLEAR_HISTORY, REPLAY_HISTORY, REMOVE_FAVORITE,
+        MODE_SCHEDULED, MODE_FREE, REVIEW_BACK, REVIEW_RETRY,
+        GRADE_AGAIN, GRADE_HARD, GRADE_GOOD, GRADE_EASY,
         START_REVIEW, REVEAL_REVIEW, RATE_KNOWN, RATE_UNKNOWN, STOP_REVIEW,
         START_QUIZ, SELECT_QUIZ_LEVEL,
         ANSWER, SUBMIT_QUIZ, RETRY_WRONG, STOP_QUIZ,
@@ -126,7 +130,7 @@ class BackendScreen {
     void drawForm(Section section, const std::string& error) const;
     BackendScreenEvent updateReview(Rectangle list, float actionX, float actionY, const BackendActivityState& activity);
     float reviewTurnProgress() const;
-    bool reviewAnswerReady() const { return reviewTurnProgress() >= 0.68f; }
+    bool reviewAnswerReady() const { return reviewTurnProgress() >= 1.0f; }
     BackendScreenEvent updateQuiz(Rectangle list, float actionX, float actionY, const BackendActivityState& activity);
     void addStudyControls(std::vector<int>& order, Section section, const BackendActivityState& activity) const;
     void revealQuizOption(Rectangle list, const BackendActivityState& activity);
